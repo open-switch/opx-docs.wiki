@@ -79,7 +79,7 @@ The main function of this thread is to walk through the route database (radix tr
 - Notification service to clients such as PBR, ERSPAN, and sFlow for monitoring reachability of routes and next-hops, and also a lookup service, notification of the next-hop state (reachable, down, up) with tracking ID using its own object tracking functionality.
 - Get/Set of routes, next-hop/host entries into the FIB for the Linux kernel netlink events, or applications such as special RTM which needs to program routes into NAS.
 
-## NAS-routing layers
+## NAS routing layers
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/nas_l3_2.png)
 
