@@ -1,9 +1,9 @@
 The NAS routing subsystem provides functionality for Layer 3 routing, and database for forwarding data to program routing information into the NPU via the SAI and SDKs.
 
-NAS-L3 routing components include:
+NAS L3 routing components include:
 - Northbound interface with CPS APIs
-- Core NAS-L3 routing functionality
-- L3-NDI(network device interface) layer in lower HAL
+- Core NAS L3 routing functionality
+- L3 NDI (network device interface) layer in lower HAL
 - Southbound interface to SAI APIs
 
 ## NAS routing functionality
@@ -55,7 +55,7 @@ The NAS routing module has few logical sub-task functions:
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/nas_l3.png)
 
-NAS-Routing functionality is implemented using a few threads.
+NAS routing functionality is implemented using a few threads.
 
 ### Main thread
 - Handles the CPS object messages from the CPS interface for routes and next-hop information, and ARP/NDP information. This information is fed to the CPS event service via the Linux netlink interface.
@@ -63,14 +63,17 @@ NAS-Routing functionality is implemented using a few threads.
 - Performs route lookups, next-hop lookup, route/next-hop object tracking, configuration/show commands (FIB table entries, next-hop entries, ECMP count) and bookkeeping tasks.
 
 ### Next-hop thread
+
 - The main function of this thread is to walk through the route database (radix tree of the route) and resolve recursive and simple routes based on next-hop resolution.
 - Host routes are ARP resolved and installed into hardware by calling SAI APIs.
 - During the process of resolution of next-hop, any dependent resolved routes checked are programmed into hardware using NDI/southbound SAI interface.
 
 ### Direct route thread
+
 The main function of this thread is to walk through the route database (radix tree of the route) and resolves recursive and simple routes. During route resolution, resolved routes are programmed into hardware using NDI/southbound SAI interface.
 
 ## Services provided via the CPS interface
+
 - Configuration of NPU forwarding table modes, configuration of ECMP size, and ECMP hash
 - Show/clear commands for FIB table entries, nexthop entries, and ECMP count
 - Notification service to clients such as PBR, ERSPAN, and sFlow for monitoring reachability of routes and next-hops, and also a lookup service, notification of the next-hop state (reachable, down, up) with tracking ID using its own object tracking functionality.
