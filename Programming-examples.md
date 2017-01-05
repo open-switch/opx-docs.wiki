@@ -10,4 +10,5 @@ This information contains links which describe how to write Python and C/C++ app
 - [Event application examples](https://github.com/open-switch/opx-docs/wiki/Event-application-examples)
 
 ## C/C++ examples
-TBD
+- [MAC address table application examples](https://github.com/open-switch/opx-docs/wiki/MAC-address-table-application-examples)
+- [Event application examples](https://github.com/open-switch/opx-docs/wiki/Event-application-examples)
