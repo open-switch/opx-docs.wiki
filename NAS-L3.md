@@ -3,7 +3,7 @@ The NAS routing subsystem provides functionality for Layer 3 routing, and databa
 NAS L3 routing components include:
 - Northbound interface with CPS APIs
 - Core NAS L3 routing functionality
-- L3 NDI (network device interface) layer in lower HAL
+- L3 network device interface (NDI) layer in lower HAL
 - Southbound interface to SAI APIs
 
 ## NAS routing functionality
