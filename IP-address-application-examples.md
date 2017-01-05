@@ -8,12 +8,12 @@
 
     ifindex=16 ip_addr="10.0.0.1"
     pfix_len=16
-    ip_attributes = {"opx-ip/ipv4/ifindex": ifindex,"ip":ip_addr,"prefix-length":pfix_len}
+    ip_attributes = {"base-ip/ipv4/ifindex": ifindex,"ip":ip_addr,"prefix-length":pfix_len}
 
 **3**. Define the attribute type to convert the IP address between string and byte-array format.
 
-    cps_utils.add_attr_type('opx-ip/ipv4/address/ip',"ipv4")
-    cps_obj=cps_utils.CPSObject('opx-ip/ipv4/address',data=ip_attributes)
+    cps_utils.add_attr_type('base-ip/ipv4/address/ip',"ipv4")
+    cps_obj=cps_utils.CPSObject('base-ip/ipv4/address',data=ip_attributes)
 
 **4**. Create the CPS transaction.
 
@@ -33,14 +33,14 @@ See [configure_ip_address.py](https://github.com/open-switch/opx-docs/blob/maste
 
 #### Verify IP address configuring using CPS get
 
-    # cps_get_oid.py 'opx-ip/ipv4/address'
+    # cps_get_oid.py 'base-ip/ipv4/address'
 
     Key: 1.34.2228241.2228246.2228236.2228240.2228228.
-    opx-ip/ipv4/address/prefix-length = 16
-    opx-ip/ipv4/vrf-id = 0
-    opx-ip/ipv4/name = e101-001-0
-    opx-ip/ipv4/ifindex = 16
-    opx-ip/ipv4/address/ip = 0a000001
+    base-ip/ipv4/address/prefix-length = 16
+    base-ip/ipv4/vrf-id = 0
+    base-ip/ipv4/name = e101-001-0
+    base-ip/ipv4/ifindex = 16
+    base-ip/ipv4/address/ip = 0a000001
 
 #### Verify IP address configuration using Linux
 
@@ -59,11 +59,11 @@ See [configure_ip_address.py](https://github.com/open-switch/opx-docs/blob/maste
 
     idx=16 ip_addr="10.0.0.1"
     pfix_len=16
-    ip_attributes = {"opx-ip/ipv4/ifindex":idx,"ip":ip_addr,"prefix-length":pfix_len}
+    ip_attributes = {"base-ip/ipv4/ifindex":idx,"ip":ip_addr,"prefix-length":pfix_len}
 
 **3**. Define the attribute type to convert the IP address between string and byte-array format.
 
-    cps_utils.add_attr_type('opx-ip/ipv4/address/ip',"ipv4")
+    cps_utils.add_attr_type('base-ip/ipv4/address/ip',"ipv4")
     cps_obj=cps_utils.CPSObject('base-ip/ipv4/address',data=ip_attributes)
 
 **4**. Create the CPS transaction.
