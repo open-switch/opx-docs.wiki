@@ -9,7 +9,7 @@ The NAS port management feature consists of managing physical ports and providin
 
 ## Interface objects
 ### Front panel port
-This object model provides a list of all front panel ports in the system that are known to NAS. The Key for these objects is unit, slot, and front panel port.
+This object model provides a list of all front panel ports in the system that are known to NAS. The key for these objects is unit, slot, and front panel port.
 
 | Name | Description |
 |------------|-------------|
