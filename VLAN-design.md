@@ -61,7 +61,3 @@ The NAS L2 LAG is part of the interface object with sub-interface type (LAG). Th
 **3**. Notifications received on the deletion of the LAG group into NAS updates the mapping table to remove the bond master, and its associated points initialize.
 
 **4**. The SAI `lagId` is retrieved from the bond master kernel `ifindex`, and the program NPU to delete the ports from trunk group and its trunk ID (SAI APIs are used).
-
-The following shows the functional flow/interaction of the LAG module from CPS to the SAI.
-
-![](https://github.com/open-switch/opx-docs/blob/master/images/nas_lag.png)
