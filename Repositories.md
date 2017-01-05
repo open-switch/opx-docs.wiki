@@ -21,7 +21,7 @@ This information provides a list of all OpenSwitch OPX repositories which are ma
 | [opx-nas-linux](https://github.com/open-switch/opx-nas-linux) | Linux native API mediation layer |
 | [opx-nas-ndi](https://github.com/open-switch/opx-nas-ndi) | NDI implementation — middleware to access the SAI API |
 | [opx-nas-ndi-api](https://github.com/open-switch/opx-nas-ndi-api) | NDI API definitions |
-| [opx-nas-platform-s6000](https://github.com/open-switch/opx-nas-platform-s6000) | Network adaptation description files for S6000 devices |
+| opx-nas-platform-s6000| Network adaptation description files for S6000 devices |
 | [opx-nas-platform-vm](https://github.com/open-switch/opx-nas-platform-vm) | Network adaptation description files for VMs |
 | [opx-nas-qos](https://github.com/open-switch/opx-nas-qos) | QoS functionality |
 | [opx-nas-sai-api](https://github.com/open-switch/opx-nas-sai-api) | SAI API definitions |
