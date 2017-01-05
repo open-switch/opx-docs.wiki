@@ -38,4 +38,4 @@ This information provides a list of all OpenSwitch OPX repositories which are ma
 | [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Middleware module — mediation between SDI higher level implementation and device drivers |
 | [opx-sdi-sys](https://github.com/open-switch/opx-sdi-sys) | High-level SDI device aggregation functionality |
 | opx-sdi-sys-vm | SDI implementation for the OpenSwitch simulator/virtual machine |
-| [opx-tmpctrl](https://github.com/open-switch/opx-tmpctrl) | Temperature control |
+| opx-tmpctrl | Temperature control |
