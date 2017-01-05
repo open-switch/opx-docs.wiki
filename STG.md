@@ -22,5 +22,3 @@ If there is a bridge with no VLAN configured and STP is enabled on it, interface
 It is assumed that the NAS-CoPP module takes care of assigning respective priority queue in NPU for protocol xSTP (handling BPDU) and related discussion is out of the current scope.
 
 This module listens for VLAN updates from NAS-VLAN module. If default VLAN ID changes (generally VLAN 1 is initialized as default VLAN), it updates the default STG instance associated with default VLAN.
-
-![](https://github.com/open-switch/opx-docs/blob/master/images/nas_stg2.png)
