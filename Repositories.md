@@ -26,8 +26,8 @@ This information provides a list of all OpenSwitch OPX repositories which are ma
 | [opx-nas-qos](https://github.com/open-switch/opx-nas-qos) | QoS functionality |
 | opx-nas-sai-api | SAI API definitions |
 | opx-object-library | Object library files |
-| [opx-pas](https://github.com/open-switch/opx-pas) | PAS daemon implementation |
-| [opx-pas-config-s6000](https://github.com/open-switch/opx-pas-config-s6000) | PAS configuration files for S6000 devices |
+| opx-pas | PAS daemon implementation |
+| opx-pas-config-s6000 | PAS configuration files for S6000 devices |
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
 | [opx-sai-api](https://github.com/open-switch/opx-sai-api) | SAI API function definitions |
 | [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Common code used for the SAI implementation |
