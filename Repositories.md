@@ -9,7 +9,7 @@ This information provides a list of all OpenSwitch OPX repositories which are ma
 | opx-common-utils | Common utilities and OS wrapper |
 | opx-cps | CPS object library |
 | opx-db-sql | SQL database implementation |
-| opx-docs | OpenSwitch OPX documentation |
+| opx-docs | OPX documentation |
 | opx-logging | Log functions — syslog |
 | opx-manifest | Manifest files |
 | opx-nas-acl | ACL implementation |
