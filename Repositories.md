@@ -11,7 +11,6 @@ This information provides a list of all OpenSwitch OPX repositories which are ma
 | [opx-db-sql](https://github.com/open-switch/opx-db-sql) | SQL database implementation |
 | [opx-docs](https://github.com/open-switch/opx-docs) | OPX documentation |
 | [opx-logging](https://github.com/open-switch/opx-logging) | Log functions — syslog |
-| opx-manifest | Manifest files |
 | [opx-nas-acl](https://github.com/open-switch/opx-nas-acl) | ACL implementation |
 | [opx-nas-common](https://github.com/open-switch/opx-nas-common) | Common utilities used by NAS modules |
 | [opx-nas-daemon](https://github.com/open-switch/opx-nas-daemon) | Main NAS daemon source file and packet I/O implementation |
