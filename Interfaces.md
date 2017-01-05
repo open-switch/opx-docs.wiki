@@ -57,7 +57,7 @@ See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programm
 ## Fanout (4x10G) interfaces
 Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports — only if supported by the NPU. Each 4x10G port is represented by a Linux interface with a fan-out field in the interface name that identifies the 4x10G port.
 
-Use the `base-config-fanout` command to fan-out a 40GbE port (true), or disable the port configuration (false), and return the physical port to 40G operation.
+Use the `opx-config-fanout` command to fan-out a 40GbE port (true), or disable the port configuration (false), and return the physical port to 40G operation.
 
     opx-config-fanout <Linux-interface> [true | false]
 
