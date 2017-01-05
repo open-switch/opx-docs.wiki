@@ -34,7 +34,7 @@ Welcome to the OpenSwitch OPX documentation!
 ### Troubleshooting
 
 ### Contributing
-- [Contributing to OpenSwitch OPX](https://github.com/open-switch/opx-docs/wiki/Contributing-to-OPX)
+- [Contributing to OPX](https://github.com/open-switch/opx-docs/wiki/Contributing-to-OPX)
 - [Reporting bugs](https://github.com/open-switch/opx-docs/wiki/Reporting-bugs)
 
 ### OpenSwitch
