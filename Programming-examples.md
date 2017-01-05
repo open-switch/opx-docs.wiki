@@ -1,4 +1,4 @@
-This information contains links which describe how to write Python and C/C++ applications using the CPS. These links contain complete instructions, as well as links to directly view example application files.
+This information contains links which describe how to write Python and C/C++ applications using the CPS API. These links contain complete instructions, as well as links to directly view example application files.
 
 ## Python examples
 
