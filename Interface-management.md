@@ -2,7 +2,7 @@ The NAS port management feature consists of managing physical ports and providin
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/map_ports.png)
 
-- NAS Port Management exposes the `dell-base-phy-interface.yang` model to clients. Through this model, applications are given access to NPU port resources.
+- NAS port management exposes the `dell-base-phy-interface.yang` model to clients. Through this model, applications are given access to NPU port resources.
 - Users will generally add and delete _interfaces_ using physical port objects.
 - Advanced users may also split a single front panel port into multiple physical ports. This operation is called _breakout_. There is also the opposite operation called _breakin_.
 - To breakout or _breakin_ a port, a user must first delete all of the _interfaces_ associated with the physical ports that are effected. Developers can check the front panel port object to determine which hardware ports are related to the physical port and then map these hardware ports into physical ports which then can be mapped to interfaces.
