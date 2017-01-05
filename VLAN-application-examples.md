@@ -36,23 +36,23 @@ See [create_vlan.py](https://github.com/open-switch/opx-docs/blob/master/example
 
 #### Verify VLAN creation using CPS get
 
-    # cps_get_oid.py dell-base-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
+    # cps_get_oid.py dell-opx-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
 
     Key: 1.19.44.2883617.2883612.2883613.
-    dell-base-if-cmn/if/interfaces/interface/if-index = 40
+    dell-opx-if-cmn/if/interfaces/interface/if-index = 40
     dell-if/if/interfaces/interface/phys-address =base-if-vlan/if/interfaces/interface/id = 100
     if/interfaces/interface/name = br100dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
 
     Key: 1.19.44.2883617.2883612.2883613.
-    dell-base-if-cmn/if/interfaces/interface/if-index = 3
+    dell-opx-if-cmn/if/interfaces/interface/if-index = 3
     dell-if/if/interfaces/interface/phys-address = 90:b1:1c:f4:ab:ed
-    base-if-vlan/if/interfaces/interface/id = 0
+    opx-if-vlan/if/interfaces/interface/id = 0
     if/interfaces/interface/name = docker0
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
 
-> **NOTE**: OpenSwitch allocates an `ifindex` for each VLAN created. Further CPS set and get operations can use `ifindex` as the key.
+> **NOTE**: OPX allocates an `ifindex` for each VLAN created. Further CPS set and get operations can use `ifindex` as the key.
 
 #### Verify VLAN creation using Linux
 
@@ -98,21 +98,21 @@ See [add_vlan_port.py](https://github.com/open-switch/opx-docs/blob/master/examp
 
 #### Verify VLAN port addition using CPS get
 
-    # cps_get_oid.py dell-base-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
+    # cps_get_oid.py dell-opx-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
 
     Key: 1.19.44.2883617.2883612.2883613.
-    dell-base-if-cmn/if/interfaces/interface/if-index = 43
+    dell-opx-if-cmn/if/interfaces/interface/if-index = 43
     dell-if/if/interfaces/interface/phys-address =
     dell-if/if/interfaces/interface/untagged-ports = e101-003-0,e101-002-0,e101-001-0
-    base-if-vlan/if/interfaces/interface/id = 100
+    opx-if-vlan/if/interfaces/interface/id = 100
     if/interfaces/interface/name = br100
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
 
     Key: 1.19.44.2883617.2883612.2883613.
-    dell-base-if-cmn/if/interfaces/interface/if-index = 3
+    dell-opx-if-cmn/if/interfaces/interface/if-index = 3
     dell-if/if/interfaces/interface/phys-address = 90:b1:1c:f4:ab:ed
-    base-if-vlan/if/interfaces/interface/id = 0
+    opx-if-vlan/if/interfaces/interface/id = 0
     if/interfaces/interface/name = docker0
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
@@ -167,18 +167,18 @@ See [delete_ports_vlan.py](https://github.com/open-switch/opx-docs/blob/master/e
     # cps_get_oid.py dell-base-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
 
     Key: 1.19.44.2883617.2883612.2883613.
-    dell-base-if-cmn/if/interfaces/interface/if-index = 47
+    dell-opx-if-cmn/if/interfaces/interface/if-index = 47
     dell-if/if/interfaces/interface/phys-address =
     dell-if/if/interfaces/interface/untagged-ports = e101-002-0
-    base-if-vlan/if/interfaces/interface/id = 100
+    opx-if-vlan/if/interfaces/interface/id = 100
     if/interfaces/interface/name = br100
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
 
     Key: 1.19.44.2883617.2883612.2883613.
-    dell-base-if-cmn/if/interfaces/interface/if-index = 3
+    dell-opx-if-cmn/if/interfaces/interface/if-index = 3
     dell-if/if/interfaces/interface/phys-address = 90:b1:1c:f4:ab:ed
-    base-if-vlan/if/interfaces/interface/id = 0
+    opx-if-vlan/if/interfaces/interface/id = 0
     if/interfaces/interface/name = docker0
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
@@ -226,9 +226,9 @@ See [delete_vlan.py](https://github.com/open-switch/opx-docs/blob/master/example
     # cps_get_oid.py dell-base-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
 
     Key: 1.19.44.2883617.2883612.2883613.
-    dell-base-if-cmn/if/interfaces/interface/if-index = 3
+    dell-opx-if-cmn/if/interfaces/interface/if-index = 3
     dell-if/if/interfaces/interface/phys-address = 90:b1:1c:f4:ab:ed
-    base-if-vlan/if/interfaces/interface/id = 0
+    opx-if-vlan/if/interfaces/interface/id = 0
     if/interfaces/interface/name = docker0
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
