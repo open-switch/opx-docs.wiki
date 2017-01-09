@@ -41,7 +41,14 @@ At initialization time, device drivers register with the SDI core framework as _
 ### SDI system abstraction layer
 The SDI system entity abstraction layer provides abstract implementation for resources (such as thermal, fans, LEDs, media/transceivers, and so on), and a generic implementation of SDI entities which is platform-independent. The SDI abstraction  layer implementation calls the functions registered by the device driver layer with the SDI core framework.
 
-This component maps resources to entities and ensure that every API defined for an _entity_ is translated to the appropriate resource/driver API. The devices and resources that makeup a specific entity are specified using an XML configuration (`entity.xml`).
+This component maps resources to entities and also ensures that every API defined for an _entity_ is translated to the appropriate resource/driver API. The devices and resources that makeup a specific entity are specified using an XML configuration (`entity.xml`).
 
 ### Device drivers
+The SDI _device drivers_ component provides low-level, chip-specific implementation for hardware access. Drivers are responsible for initializing devices and representing their functionality as a set of SDI resources. Device drivers are executed in Linux user space.
 
+Each device driver implements the following:
+
+- Driver registration function
+- Driver initialization function
+
+These functions are provided as _call backs_ in the `sdi_driver_t` structure. Each device driver must export a function with the `sdi_<driver_name>_query_callbacks` name that returns a pointer to the `sdi_driver_t` structure for that particular driver. The _driver name_ must match the name of the driver provided in the configuration file — the SDI core framework reads the configuration file, then invokes the `sdi_<driver_name>_query_callbacks` function to initialize and register that particular driver.
