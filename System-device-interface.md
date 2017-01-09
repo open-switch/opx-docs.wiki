@@ -9,3 +9,13 @@ Entities represent physical objects that can be replaced or represented as a sin
 
 > **NOTE**: Entities and resources are defined in the `sdi_entity.h` file, located in the _opx-sdi-api/inc_ repository.
 
+## Design concepts
+The SDI component implements the SDI API. Since the ADI API is an abstract layer, any other SDI implementation that provides the functions, entities, and resources defined in the SDI API can theoretically be used. 
+
+To illustrate how entities and resources are related to one another, consider the case of a _fan tray_ unit.  The SDI API represents the fan tray unit as an _entity_ — this is the only object that an application (PAS) interacts with. Internally the SDI implementation for the fan tray entity of a specific hardware platform may aggregate the following:
+
+- _Fan-specific resources_ — provided by a fan controller device driver
+- _Fan tray presence_ — provided by a CPLD or GPIO pin (optional)
+- _Fan tray LED failure_ — provided by a CPLD pin (optional)
+
+Other platforms and/or fan tray devices may also provide _temperature sensors_. In this case, a temperature sensor resource is also added to the fan tray.
