@@ -1,0 +1,1 @@
+The system device interface (SDI) API provides an abstraction of all hardware devices that realize a switching platform - except for network processors.
