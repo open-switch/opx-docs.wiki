@@ -12,10 +12,36 @@ Entities represent physical objects that can be replaced or represented as a sin
 ## Design concepts
 The SDI component implements the SDI API. Since the ADI API is an abstract layer, any other SDI implementation that provides the functions, entities, and resources defined in the SDI API can theoretically be used. 
 
-To illustrate how entities and resources are related to one another, consider the case of a _fan tray_ unit.  The SDI API represents the fan tray unit as an _entity_ — this is the only object that an application (PAS) interacts with. Internally the SDI implementation for the fan tray entity of a specific hardware platform may aggregate the following:
+To illustrate how entities and resources are related to one another, consider the case of a _fan tray_ unit.  The SDI API represents the fan tray unit as an _entity_ — this is the only object that an application (PAS) interacts with. Internally, the SDI implementation for the fan tray entity of a specific hardware platform may aggregate the following:
 
 - **Fan-specific resources** — provided by a fan controller device driver
 - **Fan tray presence** — provided by a CPLD or GPIO pin (optional)
 - **Fan tray LED failure** — provided by a CPLD pin (optional)
 
-Other platforms and/or fan tray devices may also provide _temperature sensors_. In this case, a temperature sensor resource is also added to the fan tray.
+Other platforms and/or fan tray devices may also provide _temperature sensors_. In this case, a temperature sensor resource is also added to the fan tray. See [#Application notes] for more information about using entities and resources.
+
+Aggregation of resources and corresponding device drivers into entities is defined in configuration files (see [*SDI configuration files] for more information). The aggregation is not hard coded — you can customize it for any particular hardware platform or devices.
+
+## Components
+The main components of the SDI implementation include:
+
+- SDI core framework
+- SDI system abstraction layer
+- Device drivers
+
+### SDI core framework
+The SDI core provides a framework for SDI resources and drivers. This component provides a south-bound (hardware facing) API for device drivers to register with the core framework — hardware resources and driver call-back functions.
+
+The north-bound SDI core framework SDI provides a generic set of query, set, and control functions implemented by the device drivers call-back functions. These APIs are used to aggregate devices and their resources into platform-independent logical SDI entities.
+
+![](https://github.com/open-switch/opx-docs/blob/master/images/sdi_arch.png)
+
+At initialization time, device drivers register with the SDI core framework as _plugins_. Registration is performed based on the platform configuration files.
+
+### SDI system abstraction layer
+The SDI system entity abstraction layer provides abstract implementation for resources (such as thermal, fans, LEDs, media/transceivers, and so on), and a generic implementation of SDI entities which is platform-independent. The SDI abstraction  layer implementation calls the functions registered by the device driver layer with the SDI core framework.
+
+This component maps resources to entities and ensure that every API defined for an _entity_ is translated to the appropriate resource/driver API. The devices and resources that makeup a specific entity are specified using an XML configuration (`entity.xml`).
+
+### Device drivers
+
