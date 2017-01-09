@@ -4,7 +4,6 @@ Welcome to the OpenSwitch OPX documentation!
 - [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
-  - [Network device interface (NDI)](https://github.com/open-switch/opx-docs/wiki/Network-device-interface)
   - [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
