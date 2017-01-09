@@ -67,7 +67,7 @@ Other approaches not mentioned are also possible, as long as the implementation 
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/oe_prodarch2.png)
 
-This example shows a simple implementation of the standard SDI function `sdi_temperature_get` using `sysfs`. See [SDI implementation design](https://github.com/open-switch/SDI-implementation-design) for more information.
+This example shows a simple implementation of the standard SDI function `sdi_temperature_get` using `sysfs`. 
 
 ### Platform description infrastructure
 The platform description infrastructure describes platform-specific configuration parameters — number of ports per system, supported transceiver modules, mapping of Linux interfaces to physical ports, and number of fans and power supply units. This component also contains the platform-specific system startup configuration and scripts.
