@@ -43,7 +43,7 @@ At initialization time, device drivers register with the SDI core framework as _
 ### SDI system abstraction layer
 The SDI system entity abstraction layer provides abstract implementation for resources (such as thermal, fans, LEDs, media/transceivers, and so on), and a generic implementation of SDI entities which is platform-independent. The SDI abstraction  layer implementation calls the functions registered by the device driver layer with the SDI core framework.
 
-This component maps resources to entities and also ensures that every API defined for an _entity_ is translated to the appropriate resource/driver API. The devices and resources that makeup a specific entity are specified using an XML configuration (`entity.xml`).
+This component maps resources to entities and also ensures that every API defined for an _entity_ is translated to the appropriate resource/driver API. The devices and resources that makeup a specific entity are specified using the `entity.xml` configuration file.
 
 ### Device drivers
 The SDI _device drivers_ component provides low-level, chip-specific implementation for hardware access. Drivers are responsible for initializing devices and representing their functionality as a set of SDI resources. Device drivers are executed in Linux user space.
@@ -53,7 +53,7 @@ Each device driver implements the following:
 - Driver registration function
 - Driver initialization function
 
-These functions are provided as _call backs_ in the `sdi_driver_t` structure. Each device driver must export a function with the `sdi_<driver_name>_query_callbacks` name that returns a pointer to the `sdi_driver_t` structure for that particular driver. The _driver name_ must match the name of the driver provided in the configuration file — the SDI core framework reads the configuration file, then invokes the `sdi_<driver_name>_query_callbacks` function to initialize and register that particular driver.
+These functions are provided as _callbacks_ in the `sdi_driver_t` structure. Each device driver must export a function with the `sdi_<driver_name>_query_callbacks` name that returns a pointer to the `sdi_driver_t` structure for that particular driver. The _driver name_ must match the name of the driver provided in the configuration file — the SDI core framework reads the configuration file, then invokes the `sdi_<driver_name>_query_callbacks` function to initialize and register that particular driver.
 
 | Repository | Description |
 |------|------|
@@ -84,7 +84,7 @@ Implementing a new driver requires:
 
 - Driver initialization function (perform chipset and driver data structure initialization functions as needed)
 - Driver registration function
-- Driver-specific call-back functions
+- Driver-specific callback functions
 
 Consider a device driver for a temperature sensor — `sdi_max6699.c`. The driver implements and exports the registration and initialization functions:
 
@@ -178,7 +178,7 @@ Each device is identified by an XML node in the `device.xml` configuration file.
     …
     </root>
 
-A `max6699` temperature sensor device driver can contain up to five sensor instances. In this example, there are two devices (instance 0 and instance 1) — one of them accessed using I2C bus instance 3 (`/dev/i2c-3`) and the other one accessed through I2C bus instance 11 (`/dev/i2c-11`).
+A `max6699` temperature sensor device driver can contain up to five sensor instances. In this example, there are two devices (instance 0 and instance 1) — one of them accessed using `I2C bus instance 3` (Linux device `/dev/i2c-3`) and the other one accessed through `I2C bus instance 11` (Linux device `/dev/i2c-11`).
 
 The sensor device is addressed using the `0x1a` I2C address in both cases. Only two of the sensors are used for the `max6699 device instance 0`.
 
@@ -201,7 +201,7 @@ The `entity.xml` configuration file identifies devices and resources associated 
         </entity instance>
     </root>
 
-Note the values of each resource reference attribute. `max6699-0-1` refers to the `temp_sensor instance 1` node, and `max6699-0-2` refers to the `temp_sensor instance 2` node of the `device.xml` file.
+Note the values of each resource reference attribute. `max6699-0-1` refers to the `temp_sensor instance 1` node, and `max6699-0-2` refers to the `temp_sensor instance 2` node in the `device.xml` file.
 
     <max6699 instance="0" addr="0x1a">
         <temp_sensor instance="1" low_threshold="10" high_threshold="100" />
