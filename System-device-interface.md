@@ -63,4 +63,42 @@ These functions are provided as _call backs_ in the `sdi_driver_t` structure. Ea
 | `opx-sdi-sdi` | SDI API definitions (header files) |
 | `opx-sdi-sys` | SDI abstraction layer |
 
+## New hardware platform portability
+When porting the SDI to a new platform, you must consider the following:
 
+- Determine if the current device drivers support all hardware devices of the new platform. If not, new device drivers must be implemented (such as a new fan controller or temperature sensor device driver)
+- Create an SDI configuration file (`device.xml` and `entity.xml`) for the new platform
+
+### Writing an SDI device driver
+The current SDI implementation provides device drivers for the following which must be maintained in XML configuration files:
+
+- Temperature sensors
+- Fan controllers
+- Transceivers (QSFPs and SFPs)
+- EEPROM
+- PSU controllers
+- CPLD
+- I2C bus devices and multiplexors
+
+Implementing a new driver requires:
+
+- Driver initialization function (perform chipset and driver data structure initialization functions as needed)
+- Driver registration function
+- Driver-specific call-back functions
+
+Consider a device driver for a temperature sensor — `sdi_max6699.c`. The driver implements and exports the registration and initialization functions:
+
+    /*
+     * Every driver must export a function with name sdi_<driver_name>_query_callbacks
+     * so that the driver framework is able to look up and invoke it to get the callbacks
+     */
+    const sdi_driver_t * sdi_max6699_entry_callbacks(void)
+    {
+        /*Export Driver table*/
+        static const sdi_driver_t max6699_entry = {
+            sdi_max6699_register,
+            sdi_max6699_init
+        };
+
+        return &max6699_entry;
+    }
