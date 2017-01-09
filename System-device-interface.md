@@ -201,4 +201,9 @@ The `entity.xml` configuration file identifies devices and resources associated 
         </entity instance>
     </root>
 
-Note the values of each resource reference attribute. 
+Note the values of each resource reference attribute. `max6699-0-1` refers to the `temp_sensor instance 1` node, and `max6699-0-2` refers to the `temp_sensor instance 2` node of the `device.xml` file.
+
+    <max6699 instance="0" addr="0x1a">
+        <temp_sensor instance="1" low_threshold="10" high_threshold="100" />
+        <temp_sensor instance="2" low_threshold="10" high_threshold="100" />
+    </max6699>
