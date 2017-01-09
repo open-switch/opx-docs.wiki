@@ -2,12 +2,12 @@ The system device interface (SDI) API provides an abstraction of all hardware de
 
 The SDI API defines the following:
 
-- **Entities** — aggregate resources into higher level abstractions
-- **Resources** — represent hardware devices that an entity aggregates
+- **Entities** — aggregate resources into higher-level abstractions
+- **Resources** — hardware devices that an entity aggregates
 
-Entities represent physical objects that can be replaced or represented as a single unit — power supply units (PSU), fan trays, and the system board. Entities are identifiable with unique part numbers.
+Entities represent physical objects that can be replaced or represented as a single unit — power supply units (PSUs), fan trays, and the system board. Entities are identifiable with unique part numbers.
 
-> **NOTE**: Entities and resources are defined in the `sdi_entity.h` file, located in the _opx-sdi-api/inc_ repository.
+> **NOTE**: Entities and resources are defined in the `sdi_entity.h` file which is located in the `opx-sdi-api/inc` repository.
 
 ## Design concepts
 The SDI component implements the SDI API. Since the ADI API is an abstract layer, any other SDI implementation that provides the functions, entities, and resources defined in the SDI API can theoretically be used. 
@@ -22,7 +22,7 @@ Other platforms and/or fan tray devices may also provide _temperature sensors_. 
 
 > **CAUTION**: The OpenSwitch OPX SDI library is intended to be used by the PAS process only. Using the library concurrently from other applications may lead to undesired race conditions (such as accessing the i2C/SMBus).
 
-Aggregation of resources and corresponding device drivers into entities is defined in configuration files (see SDI configuration files for more information). The aggregation is not hard coded — you can customize it for any particular hardware platform or devices.
+Aggregation of resources and corresponding device drivers into entities is defined in configuration files (see [SDI configuration files](##SDI configuration files) for more information). The aggregation is not hard coded — you can customize it for any particular hardware platform or devices.
 
 ## Components
 The main components of the SDI implementation include:
