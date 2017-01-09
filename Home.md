@@ -5,6 +5,7 @@ Welcome to the OpenSwitch OPX documentation!
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
   - [Network device interface (NDI)](https://github.com/open-switch/opx-docs/wiki/Network-device-interface)
+  - [System device interface (SAI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 - [Install OPX on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-S6000-ON-platform)
