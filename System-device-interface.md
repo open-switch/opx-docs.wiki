@@ -134,7 +134,7 @@ The `sdi_max6699_init` driver registration function registers these functions wi
 
 The `sdi_max6699_device_database_init` function is called from `sdi_max6699_register` at driver registration time. A _node_ corresponds to a device (temperature sensor resource) in the platform configuration file. Similar callback structures are defined for other driver types (fan controllers, PSUs, transceivers such as SFPs and QSFPs, and so on).
 
-> **NOTE**: Each temperature sensor _resource_ is registered according to each XML configuration file.
+> **NOTE**: Each temperature sensor _resource_ is registered according to the XML configuration file.
 
     static t_std_error sdi_max6699_register(
         std_config_node_t node, void *bus_handle,
@@ -146,3 +146,59 @@ The `sdi_max6699_device_database_init` function is called from `sdi_max6699_regi
     }
 
 ## SDI configuration files
+The SDI implementation uses two XML configuration files:
+
+- `device.xml`
+- `entity.xml`
+
+### Device configuration file
+Each device is identified by an XML node in the `device.xml` configuration file. A device typically requires per-platform configuration after which the device could export specific resources. XML nodes (devices) can embed other devices such as an IC2 bus or multiplexor (MUX) devices can _embed_ temperature sensors and other devices — the relationship describes which I2C devices can be accessed using a given I2C bus or MUX.
+
+#### `device.xml` — multiple temperature sensor devices
+
+    <root>
+    …
+
+         <sys_i2c instance="3" sysfs_name="i2c-1-mux (chan_id 1)" bus_name="smbus3" dev_name="/dev/i2c-3">
+              <max6699 instance="0" addr="0x1a">
+                <temp_sensor instance="1" low_threshold="10" high_threshold="100" />
+                <temp_sensor instance="2" low_threshold="10" high_threshold="100" />
+              </max6699>
+         </sys_i2c>
+
+        <sys_i2c instance="11" sysfs_name="i2c-8-mux (chan_id 1)" bus_name="smbus11" dev_name="/dev/i2c-11">
+            <max6699 instance="1" addr="0x1a">
+                <temp_sensor instance="0" low_threshold="10" high_threshold="100" />
+                <temp_sensor instance="1" low_threshold="10" high_threshold="100" />
+                <temp_sensor instance="2" low_threshold="10" high_threshold="100" />
+                <temp_sensor instance="3" low_threshold="10" high_threshold="100" />
+                <temp_sensor instance="4" low_threshold="10" high_threshold="100" />
+            </max6699>
+       </sys_i2c>
+    …
+    </root>
+
+A `max6699` temperature sensor device driver can contain up to five sensor instances. In this example, there are two devices (instance 0 and instance 1) — one of them accessed using I2C bus instance 3 (`/dev/i2c-3`) and the other one accessed through I2C bus instance 11 (`/dev/i2c-11`).
+
+The sensor device is addressed using the `0x1a` I2C address in both cases. Only two of the sensors are used for the `max6699 device instance 0`.
+
+### Entity configuration file
+The `entity.xml` configuration file identifies devices and resources associated with each entity. An entity node in the file contains a list of associated resources specified using a _reference_ attribute value. The values of the reference attribute refer to device names and instances defined in the `device.xml` file.
+
+#### `entity.xml` — system board with multiple temperature sensor resources
+
+    <root>
+    …
+        <entity instance="1" type="SDI_ENTITY_SYSTEM_BOARD" presence="FIXED_SLOT" alias="System Board" cold_reset="0xaa" cold_reset_register="software_reset_control">
+            <resource reference="max6699-0-1" name="CPU Front to Rear temp sensor" />
+            <resource reference="max6699-0-2" name="CPU Rear to Front temp sensor" />
+            <resource reference="max6699-1-0" name="Rear to Front Inlet Ambient sensor" />
+            <resource reference="max6699-1-1" name="Rear to Front Helix shutdown sensor" />
+            <resource reference="max6699-1-2" name="Front to Rear right Inlet Ambient sensor" />
+            <resource reference="max6699-1-3" name="Front to Rear Helix shutdown sensor" />
+            <resource reference="max6699-1-4" name="Front to Rear left Inlet Ambient sensor" />
+    …
+        </entity instance>
+    </root>
+
+Note the values of each resource reference attribute. 
