@@ -70,7 +70,7 @@ Linux interfaces are created during bootup and represent the physical ports on t
 
 The NDI abstracts the NPU accessibility to NAS components and provides uniform interface towards NPU irrespective of whether it is local or remote. It also maintains platforms specific details. The NDI layer is the part of NAS which is responsible for instantiating and providing interface to the NPU via SAI. 
 
-## Main functionality provided by NDI layer
+### Main functionality provided by NDI layer
 - Initialization of SAI instances. NDI maintains NDI NPU database for each NPU present in the system or line card running base package. A SAI instance is created for each NPU and linked with NDI NPU databasxe. 
 - Provides mapping between NPU ID/port ID to SAI instance. Each NAS feature component needs to implement the corresponding southbound `ndi_xxx()` APIs. `ndi_xxx()` maps to SAI APIs stored in the NDI NPU database. It is recommended to have one to one mapping between each `ndi_xxx()` with SAI API but it is permissible to have `ndi_xxx()` calling multiple SAI APIs to improve readability and reduce overhead.
 - Maintains default platform and vendor specific settings like port configuration and properties. 
@@ -78,7 +78,7 @@ The NDI abstracts the NPU accessibility to NAS components and provides uniform i
 
 See [NDI design](https://github.com/open-switch/opx-docs/wiki/NDI-design) for more information.
 
-## NDI vs. SAI
+### NDI vs. SAI
 - NDI is a higher level of abstraction, and uses the SAI API.
 - NDI aggregates and abstracts access to all networking devices (media/optics, FPGA, BFD functionality). SAI API only implements an SDK abstraction only
 For instance, `ndi_set_port_admin_state(npu_id, port_id, enable)` performs two functions: 
