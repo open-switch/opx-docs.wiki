@@ -32,9 +32,9 @@ The main components of the SDI implementation include:
 - Device drivers
 
 ### SDI core framework
-The SDI core provides a framework for SDI resources and drivers. This component provides a south-bound (hardware facing) API for device drivers to register with the core framework — hardware resources and driver call-back functions.
+The SDI core provides a framework for SDI resources and drivers. This component provides a south-bound (hardware facing) API for device drivers to register with the core framework — hardware resources and driver callback functions.
 
-The north-bound SDI core framework SDI provides a generic set of query, set, and control functions implemented by the device drivers call-back functions. These APIs are used to aggregate devices and their resources into platform-independent logical SDI entities.
+The north-bound SDI core framework SDI provides a generic set of query, set, and control functions implemented by the device drivers callback functions. These APIs are used to aggregate devices and their resources into platform-independent logical SDI entities.
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/sdi_arch.png)
 
@@ -102,3 +102,34 @@ Consider a device driver for a temperature sensor — `sdi_max6699.c`. The drive
 
         return &max6699_entry;
     }
+
+The SDI driver framework (`sdi_driver_framework.c` and `sdi_get_device_driver` function) calls `sdi_max_6699_entry_callbacks` at initialization time when loading the driver library (assuming the max6699 device is configured for the current platform). The callbacks field of the `sdi_device_hdl_t` SDI driver framework (`sdi_driver_framework.c` and `sdi_device_init` function) invokes `sdi_max6699_init` as a callback (device -> callbacks -> init).
+
+All temperature sensor drivers must implement a set of temperature sensor-specific functions:
+
+- Resource initialization (for data structures and temperature sensor resources)
+- Get temperature
+- Threshold set/get functions (for temperature sensor alerts and actions)
+- Get status
+
+The `sdi_max6699_init` driver registration function registers these functions with the SDI driver framework as callbacks:
+
+    static temperature_sensor_t max6699_sensor={
+            sdi_max6699_resource_init,
+            sdi_max6699_temperature_get,
+            sdi_max6699_threshold_get,
+            sdi_max6699_threshold_set,
+            sdi_max6699_status_get
+    };
+    …
+    static void sdi_max6699_device_database_init(
+        std_config_node_t cur_node, void *dev)
+    {
+    …
+       sdi_resource_add(SDI_RESOURCE_TEMPERATURE,
+          max6699_data->alias[sensor_id],
+          sdi_max6699_create_resource_hdl(dev_hdl,sensor_id),
+          &max6699_sensor);
+    }
+
+The `sdi_max6699_device_database_init` function is called from `sdi_max6699_register` (at driver registration time).
