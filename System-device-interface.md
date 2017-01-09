@@ -22,7 +22,7 @@ Other platforms and/or fan tray devices may also provide _temperature sensors_. 
 
 > **CAUTION**: The OpenSwitch OPX SDI library is intended to be used by the PAS process only. Using the library concurrently from other applications may lead to undesired race conditions (such as accessing the i2C/SMBus).
 
-Aggregation of resources and corresponding device drivers into entities is defined in configuration files (see [SDI configuration files](##SDI configuration files) for more information). The aggregation is not hard coded — you can customize it for any particular hardware platform or devices.
+Aggregation of resources and corresponding device drivers into entities is defined in configuration files (see SDI configuration files below for more information). The aggregation is not hard coded — you can customize it for any particular hardware platform or devices.
 
 ## Components
 The main components of the SDI implementation include:
