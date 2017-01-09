@@ -79,7 +79,7 @@ The NDI abstracts the NPU accessibility to NAS components and provides uniform i
 See [NDI design](https://github.com/open-switch/opx-docs/wiki/NDI-design) for more information.
 
 ### NDI vs. SAI
-- NDI is a higher level of abstraction, and uses the SAI API.
+- NDI is a higher level of abstraction, and uses the SAI API
 - NDI aggregates and abstracts access to all networking devices (media/optics, FPGA, BFD functionality). SAI API only implements an SDK abstraction only
 For instance, `ndi_set_port_admin_state(npu_id, port_id, enable)` performs two functions: 
   - Enable tx laser, enable rx on QSFP corresponding to NPU port 
