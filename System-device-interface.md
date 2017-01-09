@@ -18,7 +18,9 @@ To illustrate how entities and resources are related to one another, consider th
 - **Fan tray presence** — provided by a CPLD or GPIO pin (optional)
 - **Fan tray LED failure** — provided by a CPLD pin (optional)
 
-Other platforms and/or fan tray devices may also provide _temperature sensors_. In this case, a temperature sensor resource is also added to the fan tray. See [#Application notes] for more information about using entities and resources.
+Other platforms and/or fan tray devices may also provide _temperature sensors_. In this case, a temperature sensor resource is also added to the fan tray. 
+
+> **CAUTION**: The OpenSwitch OPX SDI library is intended to be used by the PAS process only. Using the library concurrently from other applications may lead to undesired race conditions (such as accessing the i2C/SMBus).
 
 Aggregation of resources and corresponding device drivers into entities is defined in configuration files (see [*SDI configuration files] for more information). The aggregation is not hard coded — you can customize it for any particular hardware platform or devices.
 
@@ -52,3 +54,13 @@ Each device driver implements the following:
 - Driver initialization function
 
 These functions are provided as _call backs_ in the `sdi_driver_t` structure. Each device driver must export a function with the `sdi_<driver_name>_query_callbacks` name that returns a pointer to the `sdi_driver_t` structure for that particular driver. The _driver name_ must match the name of the driver provided in the configuration file — the SDI core framework reads the configuration file, then invokes the `sdi_<driver_name>_query_callbacks` function to initialize and register that particular driver.
+
+| Repository | Description |
+|------|------|
+| `opx-pas-config-<platform_name>/cfg/sdi` | Configuration files for a specific platform |
+| `opx-sdi-device-driver` | SDI device drivers |
+| `opx-sdi-framework` | SDI core framework |
+| `opx-sdi-sdi` | SDI API definitions (header files) |
+| `opx-sdi-sys` | SDI abstraction layer |
+
+
