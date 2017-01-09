@@ -103,7 +103,7 @@ Consider a device driver for a temperature sensor — `sdi_max6699.c`. The drive
         return &max6699_entry;
     }
 
-The SDI driver framework (`sdi_driver_framework.c` and `sdi_get_device_driver` function) calls `sdi_max_6699_entry_callbacks` at initialization time when loading the driver library (assuming the max6699 device is configured for the current platform). The callbacks field of the `sdi_device_hdl_t` SDI driver framework (`sdi_driver_framework.c` and `sdi_device_init` function) invokes `sdi_max6699_init` as a callback (device -> callbacks -> init).
+The SDI driver framework (`sdi_driver_framework.c` and `sdi_get_device_driver` function) calls `sdi_max_6699_entry_callbacks` at initialization time when loading the driver library (assuming the `max6699` device is configured for the current platform). The callbacks field of the `sdi_device_hdl_t` SDI driver framework (`sdi_driver_framework.c` and `sdi_device_init` function) invokes `sdi_max6699_init` as a callback (device > callbacks > init).
 
 All temperature sensor drivers must implement a set of temperature sensor-specific functions:
 
@@ -132,4 +132,17 @@ The `sdi_max6699_init` driver registration function registers these functions wi
           &max6699_sensor);
     }
 
-The `sdi_max6699_device_database_init` function is called from `sdi_max6699_register` (at driver registration time).
+The `sdi_max6699_device_database_init` function is called from `sdi_max6699_register` at driver registration time. A _node_ corresponds to a device (temperature sensor resource) in the platform configuration file. Similar callback structures are defined for other driver types (fan controllers, PSUs, transceivers such as SFPs and QSFPs, and so on).
+
+> **NOTE**: Each temperature sensor _resource_ is registered according to each XML configuration file.
+
+    static t_std_error sdi_max6699_register(
+        std_config_node_t node, void *bus_handle,
+        sdi_device_hdl_t* device_hdl)
+    {
+    …
+        std_config_for_each_node(node, 
+             sdi_max6699_device_database_init, dev_hdl);
+    }
+
+## SDI configuration files
