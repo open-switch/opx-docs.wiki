@@ -30,7 +30,7 @@ This information provides a list of all OpenSwitch OPX repositories which are ma
 | [opx-sai-api](https://github.com/open-switch/opx-sai-api) | SAI API function definitions |
 | [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Common code used for the SAI implementation |
 | opx-sai-common-utilities | Common utilities used for the SAI implementation |
-| opx-sai-vm | SAI implementation for the OpenSwitch simulator/virtual machine |
+| [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for the OpenSwitch simulator/virtual machine |
 | [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | SDI API function definitions — implemented by the SDI system module |
 | [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Low-level system device drivers |
 | [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Middleware module — mediation between SDI higher level implementation and device drivers |
