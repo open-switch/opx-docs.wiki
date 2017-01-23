@@ -5,7 +5,7 @@ This information provides a list of all OpenSwitch OPX repositories which are ma
 | Respository | Description |
 |------------|-------------|
 | [opx-base-model](https://github.com/open-switch/opx-base-model) | YANG model definitions |
-| [opx-build](https://github.com/open-switch/opx-build) | OPX build information |
+| [opx-build](https://github.com/open-switch/opx-build) | OPX image build information |
 | [opx-common-utils](https://github.com/open-switch/opx-common-utils) | Common utilities and OS wrapper |
 | [opx-cps](https://github.com/open-switch/opx-cps) | CPS object library |
 | [opx-db-sql](https://github.com/open-switch/opx-db-sql) | SQL database implementation |
