@@ -14,4 +14,7 @@ All platform configuration files are stored in [opx-platform-config](https://git
 These scripts are called at platform initialization time and shutdown. The scripts can be adapted for new platforms and are optional depending on how developers decide to initialize or shutdown a given hardware platform.
 
 ###Platform initialization script
-The script is executed once at startup — it needs to be included in the `systemd` startup configuration. It can perform various tasks, such as CPLD initialization or SMBus controller initialization — depending on the platform.
+The platform initialization script is executed once at startup — it needs to be included in the `systemd` startup configuration. It can perform various tasks, such as CPLD initialization or SMBus controller initialization — depending on the platform. See [s6k_platform.sh](https://github.com/open-switch/opx-platform-config/blob/master/dell/S6000/cfg/s6k_platform.sh) for an example of a platform initialization script.
+
+###Platform shutdown script
+See [platform_shutdown.sh](https://github.com/open-switch/opx-platform-config/blob/master/dell/S6000/cfg/lib/systemd/system-shutdown/platform_shutdown.sh) for an example of a platform shutdown script.
