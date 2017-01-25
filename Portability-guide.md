@@ -18,3 +18,25 @@ The platform initialization script is executed once at startup — it needs to b
 
 ###Platform shutdown script
 See [platform_shutdown.sh](https://github.com/open-switch/opx-platform-config/blob/master/dell/S6000/cfg/lib/systemd/system-shutdown/platform_shutdown.sh) for an example of a platform shutdown script.
+
+##SDI component portability information
+Porting the SDI component to a new hardware platform includes:
+
+- Implementing new low-level device drivers (if the new hardware platform has previously unsupported hardware modules)
+- Creating SDI configuration files for the new platform
+
+##NPU porting information
+OPX uses SAI API 0.9.4 currently.
+
+##SAI portability — using a compatible Broadcom NPU
+A Broadcom-compatible SAI binary (SAI API 0.9.4 compatible) is available in binary form. Its current version supports Trident-II, Maverick, and Tomahawk Broadcom chipsets.
+
+You need to create a SAI initialization file (`init.xml`) which is required by the OPX SAI BCM implementation. This file contains parameter definitions including:
+
+- Port LED information
+- Logical port description
+- NPU traffic scheduler configuration
+- Number of lanes per port (correspond to logical ports in breakout modes)
+- Number of physical and logical ports for the NPU (logical ports corresponding to breakout modes)
+
+See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/dell/S6000/cfg/sai/init.xml) for an example of a SAI initialization file.
