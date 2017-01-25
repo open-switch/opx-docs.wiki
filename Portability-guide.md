@@ -59,7 +59,7 @@ See [cfg](https://github.com/open-switch/opx-nas-platform-s6000/tree/master/cfg)
 | `phy_media_default_npu_setting.xml` | Transceivers supported including optical media. |
 | `switch.xml` | Switch (NPU) configuration — **do not modify this file for single NPU systems**. |
 
-###Configuration of platform supported statistics/counters
+###Platform supported statistics/counters configuration
 NPU supported counters for a specific platform are defined in the `nas_ndi_plat_stat.c` file. Per platform functions defined in this file return the list of counters supported including:
 
 - VLAN interfaces
