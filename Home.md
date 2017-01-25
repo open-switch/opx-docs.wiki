@@ -11,7 +11,7 @@ Welcome to the OpenSwitch OPX documentation!
 - [Build ONIE NOS installer image](https://github.com/open-switch/opx-docs/wiki/Build-ONIE-NOS-installer-image)
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
-- [OPX Porting Guide](https://github.com/open-switch/opx-docs/wiki/OPX-portability-guide)
+- [OPX Porting Guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
 ### Network configuration
 - [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
