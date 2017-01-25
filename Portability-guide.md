@@ -57,4 +57,12 @@ See [cfg](https://github.com/open-switch/opx-nas-platform-s6000/tree/master/cfg)
 | `base_qos_init.xml` | Quality of service (QoS) parameters for the platform including traffic class to queue mapping, QoS/TC scheduler configuration, WRR profiles, and so on. |
 | `mac_address_alloc.xml` | MAC address allocation scheme for the Management interface and front panel ports (assuming a unique system MAC address is used as the _base_. |
 | `phy_media_default_npu_setting.xml` | Transceivers supported including optical media. |
-| `switch.xml` | Switch (NPU) configuration — **Do not modify this file for single NPU systems**. |
+| `switch.xml` | Switch (NPU) configuration — **do not modify this file for single NPU systems**. |
+
+###Configuration of platform supported statistics/counters
+NPU supported counters for a specific platform are defined in the `nas_ndi_plat_stat.c` file. Per platform functions defined in this file return the list of counters supported including:
+
+- VLAN interfaces
+- Physical interfaces/ports
+
+##PAS porting information
