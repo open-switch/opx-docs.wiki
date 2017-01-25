@@ -49,3 +49,12 @@ You have the following options when porting to a new NPU:
 
 ###NAS porting information
 See [cfg](https://github.com/open-switch/opx-nas-platform-s6000/tree/master/cfg) for example NAS porting information.
+
+##NAS configuration files
+| Configuration file | Description |
+|------|------|
+| `base_port_physical_mapping_table.xml` | Mapping of NPU ports to device front panel ports, and various characteristics of each front panel port including breakout mode, Linux interface name, and so on. |
+| `base_qos_init.xml` | Quality of service (QoS) parameters for the platform including traffic class to queue mapping, QoS/TC scheduler configuration, WRR profiles, and so on. |
+| `mac_address_alloc.xml` | MAC address allocation scheme for the Management interface and front panel ports (assuming a unique system MAC address is used as the _base_. |
+| `phy_media_default_npu_setting.xml` | Transceivers supported including optical media. |
+| `switch.xml` | Switch (NPU) configuration — **Do not modify this file for single NPU systems**. |
