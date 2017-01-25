@@ -22,8 +22,8 @@ See [platform_shutdown.sh](https://github.com/open-switch/opx-platform-config/bl
 ##SDI component portability information
 Porting the SDI component to a new hardware platform includes:
 
-- Implementing new low-level device drivers (if the new hardware platform has previously unsupported hardware modules)
 - Creating SDI configuration files for the new platform
+- Implementing new low-level device drivers (if the new hardware platform has previously unsupported hardware modules)
 
 ##NPU porting information
 OPX uses SAI API 0.9.4 currently.
@@ -40,3 +40,12 @@ You need to create a SAI initialization file (`init.xml`) which is required by t
 - Number of physical and logical ports for the NPU (logical ports corresponding to breakout modes)
 
 See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/dell/S6000/cfg/sai/init.xml) for an example of a SAI initialization file.
+
+##Using a new NPU
+You have the following options when porting to a new NPU:
+
+- Obtain a SAI implementation compatible with the current API version (0.9.4) for the particular NPU (alternatively, SAI API 0.9.6 and SAI API 1.0 will be supported in the future)
+- Develop a separate implementation of the NDI API (part of the NAS) to adapt a SAI implementation not compatible with API version 0.9.4, or a completely different vendor SDK
+
+###NAS porting information
+See [cfg](https://github.com/open-switch/opx-nas-platform-s6000/tree/master/cfg) for example NAS porting information.
