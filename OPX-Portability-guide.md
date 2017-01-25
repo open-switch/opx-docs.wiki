@@ -66,3 +66,22 @@ NPU supported counters for a specific platform are defined in the `nas_ndi_plat_
 - Physical interfaces/ports
 
 ##PAS porting information
+Create a per-platform `config.xml` file for each PAS configuration file. The PAS configuration file defines:
+
+- LED groups
+- Polling intervals
+- Types of transceivers supported for a given platform
+- Entities supported for a given platform (such as PSUs, fan trays, and so on)
+
+See [config.xml](https://github.com/open-switch/opx-platform-config/blob/master/dell/S6000/cfg/pas/config.xml) for an example of a PAS configuration file.
+
+##Temperature control
+The TC configuration file is located in the `config.json` file. The file contents are specific to a given platform — create a new file and modify the contents to the target platform.
+
+**1.** Define the speed values (in RPMs) for the fans in Fan Tray units, and fans in PSUs (if any) at various _system levels_ for both _normal_ and _reverse_ airflows. 
+
+_Normal_ refers to blowing air from the exterior towards the switch hardware, and _reverse_ airflow refers to drawing hot air from the system and exhausting it towards the exterior. A _system level_ defines the type of airflow and fan speeds for the various system fans.
+
+**2**. Define the temperature thresholds of the various sensor in the system which trigger the activation of a given _system level_.
+
+See [env-tmpctl](https://github.com/open-switch/opx-platform-config/tree/master/dell/S6000/cfg/env-tmpctl) for an example of a TC configuration file.
