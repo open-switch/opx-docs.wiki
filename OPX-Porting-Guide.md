@@ -59,7 +59,7 @@ See [cfg](https://github.com/open-switch/opx-nas-platform-s6000/tree/master/cfg)
 | `base_qos_init.xml` | Quality of service (QoS) parameters for the platform including traffic class to queue mapping, QoS/TC scheduler configuration, WRR profiles, and so on. |
 | `mac_address_alloc.xml` | MAC address allocation scheme for the Management interface and front panel ports (assuming a unique system MAC address is used as the _base_. |
 | `phy_media_default_npu_setting.xml` | Transceivers supported including optical media. |
-| `switch.xml` | Switch (NPU) configuration — **do not modify this file for single NPU systems**. |
+| `switch.xml` | Switch (NPU) configuration. |
 
 ###Platform supported statistics/counters configuration
 NPU supported counters for a specific platform are defined in the `nas_ndi_plat_stat.c` file. Per platform functions defined in this file return the list of counters supported including:
@@ -70,10 +70,11 @@ NPU supported counters for a specific platform are defined in the `nas_ndi_plat_
 ##PAS porting information
 Create a per-platform `config.xml` file for each PAS configuration file. The PAS configuration file defines:
 
+- PAS objects to register with the CPS framework
 - LED groups
 - Polling intervals
 - Types of transceivers supported for a given platform
-- Entities supported for a given platform (such as PSUs, fan trays, and so on)
+
 
 See [config.xml](https://github.com/open-switch/opx-platform-config/blob/master/dell/S6000/cfg/pas/config.xml) for an example of a PAS configuration file.
 
