@@ -93,5 +93,5 @@ The main function of this thread is to walk through the route database (radix tr
 - Lower HAL routing
   - Handles NDI layer
   - Handles NPU programming for L3 routing (separate for each NPU vendor) and any NPU routing-specific databases (hardware egress object management, and so on)
-  - HAL-lower-HAL APIs for routing has generic Rruting API definitions that each NPU vendor can use to adhere to our lower HAL
+  - HAL-lower-HAL APIs for routing has generic routing API definitions that each NPU vendor can use to adhere to our lower HAL
 - Southbound NDI interfaces with the switch abstraction layer (SAL) which SAI implementation based on open source SAI APIs and vendor SDKs
