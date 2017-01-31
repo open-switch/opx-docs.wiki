@@ -80,9 +80,6 @@ The main function of this thread is to walk through the route database (radix tr
 - Get/Set of routes, next-hop/host entries into the FIB for the Linux kernel netlink events, or applications such as special RTM which needs to program routes into NAS.
 
 ## NAS routing layers
-
-![](https://github.com/open-switch/opx-docs/blob/master/images/nas_l3_2.png)
-
 - Upper-HAL routing (NAS)
   - Handles the generic routing forwarding information base (FIB)
   - Maintains direct routes, host routes, and recursive routes and their dependencies
