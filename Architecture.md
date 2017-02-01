@@ -13,7 +13,7 @@ This information describes how the OpenSwitch OPX architecture provides an abstr
 ![](https://github.com/open-switch/opx-docs/blob/master/images/opx_components.png)
 
 ## Linux infrastructure
-The Linux infrastructure consists of a collection of services, libraries, and utilities pre-installed in an OpenSwitch generic image. Together with the Linux kernel, these components provide the foundation for the implementation of the OpenSwitch OPX NAS host-adapter software components.
+The Linux infrastructure consists of a collection of services, libraries, and utilities pre-installed in an OpenSwitch generic image. Together with the Linux kernel, these components provide the foundation for the implementation of the OpenSwitch OPX software components.
 
 ## Control plane services
 The CPS provides an object-centric framework that mediates interactions between applications, and enables user applications to interact with software components. The CPS defines two types of application roles — clients and servers.
