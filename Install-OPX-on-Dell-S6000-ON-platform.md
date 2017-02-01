@@ -41,7 +41,7 @@ To start installation, you need the IP address of the Management interface, alon
 
 **2.** Power up the switch and boot ONIE.
 
-**3.** Select `ONIE: Install` for automatic-discovery or `ONIE: Rescue` for manual installation.
+**3.** Select `ONIE: Install` for automatic-discovery or `ONIE: Uninstall OS` for manual installation.
 
 **4.** (Optional) Stop the ONIE discovery process if using manual installation.  
 
@@ -55,6 +55,10 @@ To start installation, you need the IP address of the Management interface, alon
 
     onie-nos-install https://dell-networking.bintray.com/opx-images/opx-onie-installer/1.0/onie-installer-x86_64.bin
 
+**7.** (Optional) Configure the default gateway.
+
+    route add default gw <gateway-IP>
+
 > **NOTE**: If you are using a hostname instead of an IP address, don't forget to add the DNS server. 
   
     echo "nameserver 8.8.8.8" > /etc/resolv.conf
@@ -62,9 +66,13 @@ To start installation, you need the IP address of the Management interface, alon
 The ONIE software automatically reboots the switch. You are now ready to install OPX NAS host-adapter packages.
 
 ## Install OPX package
-Before installing the OPX package, configure the IP address for the Management port (if not previously configured).
+Before installing the OPX package, configure the IP address for the Management port (if not previously configured):
 
     ifconfig eth0 <ipaddress> netmask <mask>
+
+Configure the default gateway (if not previously configured):
+ 
+    route add default gw <gateway-ip>
 
 You can use two methods to install the OPX packages:
 
