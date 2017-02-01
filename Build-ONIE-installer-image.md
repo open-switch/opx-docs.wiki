@@ -1,4 +1,4 @@
-This information describes how to build an ONIE-compatible installer image for network devices, and also build Docker images running inside the NOS.
+This information describes how to build an ONIE-compatible installer image for network devices, and also build Docker images.
 
 ## Build environment recommendations
 - Intel multi-core system
