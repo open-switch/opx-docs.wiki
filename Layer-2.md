@@ -3,7 +3,7 @@ This information describes configuring Layer 2 using Linux commands and includes
 ## VLAN bridging
 The OPX software supports Layer 2 VLAN bridging by modeling each VLAN as a separate Linux bridge instance. Each physical or LAG port that is a VLAN member is modeled by adding its corresponding Linux interface to the bridge instance. See [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates) for examples of how to create a VLAN and assign members using the CPS API.
 
-Creating a VLAN using the Linux bridge command is a two-step process — create the bridge instance, and then add a tagged member to the new bridge instance. The OPX NAS host-adapter determines the VLAN ID associated with each bridge instance using the VLAN ID of the first tagged member port assigned to the bridge instance.
+Creating a VLAN using the Linux bridge command is a two-step process — create the bridge instance, and then add a tagged member to the new bridge instance. The OPX software determines the VLAN ID associated with each bridge instance using the VLAN ID of the first tagged member port assigned to the bridge instance.
 
 > **NOTE**: The VLAN is created only after you add the first tagged member to a new bridge instance.
 
