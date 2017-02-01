@@ -61,7 +61,7 @@ To start installation, you need the IP address of the Management interface, alon
 
 The ONIE software automatically reboots the switch. You are now ready to install OPX NAS host-adapter packages.
 
-## Install OPX NAS host-adapter packages
+## Install OPX host-adapter packages
 Before installing OPX host-adapter packages, configure the IP address for the Management port (if not previously configured).
 
     ifconfig eth0 <ipaddress> netmask <mask>
