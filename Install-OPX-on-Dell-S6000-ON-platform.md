@@ -66,12 +66,12 @@ Before installing OPX host-adapter packages, configure the IP address for the Ma
 
     ifconfig eth0 <ipaddress> netmask <mask>
 
-You can use two methods to install OPX NAS host-adapter packages:
+You can use two methods to install OPX host-adapter packages:
 
 * Transfer all packages to the local device file system, and install them using regular Linux tools (`dpkg`, `apt-get`), OR
 * Install from an external/remote OPX NAS host-adapter package repository.
 
-### OPX NAS host-adapter repository
+### OPX host-adapter repository
 **1.** Configure _/etc/apt/sources.list_ to point to the external OPX host-adapter package repository.
 
     deb https://dell-networking.bintray.com/opx-apt jessie main
