@@ -8,7 +8,7 @@ Welcome to the OpenSwitch OPX documentation!
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 - [Install OPX on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-S6000-ON-platform)
-- [Build ONIE NOS installer image](https://github.com/open-switch/opx-docs/wiki/Build-ONIE-NOS-installer-image)
+- [Build ONIE installer image](https://github.com/open-switch/opx-docs/wiki/Build-ONIE-installer-image)
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
 - [OPX Porting Guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
