@@ -21,7 +21,7 @@ This information describes how to build an ONIE-compatible installer image for n
 
 ## Build installer image
 
-    cd op-onie-install
+    cd opx-onie-install
     ./build_image.sh
     
 The user name is 'admin' and the password is 'YourPaSsWoRd'.
