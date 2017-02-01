@@ -3,7 +3,7 @@ This information describes the NAS run-time processes and components.
 ![](https://github.com/open-switch/opx-docs/blob/master/images/run_time.png)
 
 ## NAS software processes
-- `opx_object_service` — Runs the CPS broker which mediates all CPS operations and events
+- `opx_cps_service` — Runs the CPS broker which mediates all CPS operations and events
 - `opx_pas_service` — PAS daemon which runs PAS functionality
 - `opx_nas_daemon` — NAS daemon which runs NAS functionality
 
@@ -23,15 +23,15 @@ Packet I/O describes control-plane packet forwarding between physical ports and 
 
 Applications receive packets from the Linux IP stack using standard sockets. Applications use tap devices to transmit packets. The packet I/O thread receives the transmitted packet from the Linux IP stack. Based on the source tap device of the packet, the transmitted packet is forwarded to the associated physical port.
 
-## OpenSwitch object library services
+## OpenSwitch control plane services
 The NAS daemon registers with the object library as a server application to provide programmability of the NPU. The NAS performs create, delete, set, and get operations for objects which model the networking functionality. The PAS daemon also registers with the OpenSwitch object library service as a server application to provide programmability for system devices.
 
 ## File system organization
 The OPX package uses a standard Linux ext4 file system. The Linux packages required for OpenSwitch software are installed on the file system as per standard package locations.
 - _/usr/bin_ — Contains binaries, libraries, and YANG models.
-- _/etc/openswitch/_ — Contains platform description files and default configuration files
+- _/etc/opx/_ — Contains platform description files and default configuration files
 
 The platform files contain hardware module descriptions that apply to the current platform — the number of physical ports, fans, and power supplies. The default configuration files contain initialization applicable to the current platform, such as the initial SAI configuration and system ACL rules applied at initialization.
 
 ## System startup
-OpenSwitch OPX uses the `system` framework to define the system startup sequence — unit definitions are stored in _/lib/systemd/system/opx-nas-init.service_.
+OpenSwitch OPX uses the `system` framework to define the system startup sequence — unit definitions are stored in _/lib/systemd/system/opx*.service_.
