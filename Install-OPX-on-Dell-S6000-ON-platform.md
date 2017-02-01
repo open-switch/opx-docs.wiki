@@ -3,7 +3,7 @@ This information describes how to install the OpenSwitch OPX on the S6000-ON ser
 ## Requirements
 - Dell ONIE-enabled device with ONIE pre-installed (supports S6000-ON series for this release)
 - OPX ONIE installer binary
-- OPX NAS host-adapter package
+- OPX package
 
 ## Prerequisites
 Verify you have connected the ONIE-enabled device correctly:
@@ -61,18 +61,18 @@ To start installation, you need the IP address of the Management interface, alon
 
 The ONIE software automatically reboots the switch. You are now ready to install OPX NAS host-adapter packages.
 
-## Install OPX host-adapter packages
-Before installing OPX host-adapter packages, configure the IP address for the Management port (if not previously configured).
+## Install OPX packages
+Before installing OPX packages, configure the IP address for the Management port (if not previously configured).
 
     ifconfig eth0 <ipaddress> netmask <mask>
 
-You can use two methods to install OPX host-adapter packages:
+You can use two methods to install the OPX packages:
 
 * Transfer all packages to the local device file system, and install them using regular Linux tools (`dpkg`, `apt-get`), OR
-* Install from an external/remote OPX NAS host-adapter package repository.
+* Install from an external/remote OPX package repository.
 
-### OPX host-adapter repository
-**1.** Configure _/etc/apt/sources.list_ to point to the external OPX host-adapter package repository.
+### OPX repository
+**1.** Configure _/etc/apt/sources.list_ to point to the external OPX package repository.
 
     deb https://dell-networking.bintray.com/opx-apt jessie main
 
