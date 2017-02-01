@@ -1,4 +1,4 @@
-This information describes how to build an ONIE-compatible network operating system (NOS) installer image for network devices, and also build Docker images running inside the NOS.
+This information describes how to build an ONIE-compatible installer image for network devices, and also build Docker images running inside the NOS.
 
 ## Build environment recommendations
 - Intel multi-core system
@@ -19,9 +19,10 @@ This information describes how to build an ONIE-compatible network operating sys
 
     git submodule update --init --recursive
 
-## Build NOS installer image
+## Build installer image
 
-    ./build_debian USERNAME PASSWORD_ENCRYPTED && ./build_image.sh
+    cd op-onie-install
+    ./build_image.sh
     
 The user name is 'admin' and the password is 'YourPaSsWoRd'.
 
