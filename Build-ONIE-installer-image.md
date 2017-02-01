@@ -9,7 +9,7 @@ This information describes how to build an ONIE-compatible installer image for n
 ## Prerequisites
 **1**. Build environment — Use the [Dockerfile] (preferred) or Debian Jessie and manually install packages appearing in the Dockerfile.
 
-**2**. Linux kernel with switch drivers — Build the [opx-linux-kernel] project and copy the output `.deb` file into the *./deps* directory.
+**2**. Linux kernel with switch drivers — Build the [opx-nas-linux](https://github.com/open-switch/opx-nas-linux) project and copy the output `.deb` file into the *./deps* directory.
 
 **3**. initramfs-tools with loop device support — Run the script to build the `.deb` file into the *./deps* directory.
 
