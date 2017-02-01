@@ -45,26 +45,26 @@ To start installation, you need the IP address of the Management interface, alon
 
 **4.** (Optional) Stop the ONIE discovery process if using manual installation.  
 
-    $ onie-discovery-stop
+    onie-discovery-stop
           
 **5.** (Optional) Configure the Management port IP address.  
 
-    $ ifconfig eth0 <ipaddress> netmask <mask>
+    ifconfig eth0 <ipaddress> netmask <mask>
 
 **6.** (Optional) Install the OPX image on the switch.  
 
-    $ onie-nos-install https://dell-networking.bintray.com/opx-images/opx-onie-installer/1.0/onie-installer-x86_64.bin
+    onie-nos-install https://dell-networking.bintray.com/opx-images/opx-onie-installer/1.0/onie-installer-x86_64.bin
 
 > **NOTE**: If you are using a hostname instead of an IP address, don't forget to add the DNS server. 
   
-    $ echo "nameserver 8.8.8.8" > /etc/resolv.conf
+    echo "nameserver 8.8.8.8" > /etc/resolv.conf
 
 The ONIE software automatically reboots the switch. You are now ready to install OPX NAS host-adapter packages.
 
 ## Install OPX NAS host-adapter packages
 Before installing OPX host-adapter packages, configure the IP address for the Management port (if not previously configured).
 
-    $ ifconfig eth0 <ipaddress> netmask <mask>
+    ifconfig eth0 <ipaddress> netmask <mask>
 
 You can use two methods to install OPX NAS host-adapter packages:
 
@@ -78,8 +78,8 @@ You can use two methods to install OPX NAS host-adapter packages:
 
 **2.** Update and install the package.
 
-    $ sudo apt-get update
-    $ sudo apt-get install opx-bcm-lkm libopx-sai-bcm-esw1 opx-platform-config-dell-s6000 opx-core
-    $ reboot
+    sudo apt-get update
+    sudo apt-get install opx-bcm-lkm libopx-sai-bcm-esw1 opx-platform-config-dell-s6000 opx-core
+    reboot
 
 **3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands) for more information.
