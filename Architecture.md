@@ -28,7 +28,7 @@ The NAS manages the high-level NPU abstraction and adaptation, and abstracts and
 The NAS enables adaptation of the low-level switch abstraction provided by the SAI for standard Linux networking APIs and interfaces, and CPS API functionality. The NAS is also responsible for providing packet I/O services using the Linux kernel IP stack.
 
 ## Switch abstraction interface
-The SAI API is based on the Open Compute Project SAI API specification (see SAIO). The NAS implementation uses the SAI API, rather than a vendor-dependent SDK API to access NPU services.
+The SAI API is based on the Open Compute Project SAI API specification. The NAS implementation uses the SAI API, rather than a vendor-dependent SDK API to access NPU services.
 
 ## Platform adaptation service
 The PAS provides a higher-level abstraction and aggregation of the functionality provided by the SDI component, and implements the object models associated with system devices. The PAS monitors system devices and reports (publishes) status changes or faults as events. It also allows user applications to retrieve current status information and set control variables of system devices.
@@ -57,7 +57,7 @@ A system device refers to a hardware component including:
 
 All hardware components except for NPUs are abstracted as system devices. The SDI API defines a low-level platform-independent abstraction for all types of system devices. Only system device drivers that implement the SDI API are hardware-specific — the API itself is hardware-independent.
 
-The implementation of the SDI API can use any appr9oach suitable for a given platform or vendor:
+The implementation of the SDI API can use any approach suitable for a given platform or vendor:
 - `sysfs` access to Linux kernel device drivers
 - User space device drivers using UIO or other methods
 - New vendor-specific kernel methods accessible through `sysfs`, netlink, or `ioctl` calls 
