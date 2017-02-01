@@ -1,4 +1,4 @@
-This information describes how the OPX NAS host-adapter uses YANG data models to define the contents of objects used to configure and retrieve information from the system using the CPS object library APIs.
+This information describes how the OPX package uses YANG data models to define the contents of objects used to configure and retrieve information from the system using the CPS object library APIs.
 
 A YANG model consists of types (typedef, groupings, and enums), containers (container, list, choice, and case), and properties (leaf and leaf-list). Each property in the YANG container is an object attribute. List containers nested in a YANG model are treated as multiple instances of embedded attributes. CPS also supports defining a separate CPS object from each nested container.
 
