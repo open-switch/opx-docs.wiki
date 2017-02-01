@@ -51,13 +51,13 @@ To start installation, you need the IP address of the Management interface, alon
 
     ifconfig eth0 <ipaddress> netmask <mask>
 
-**6.** (Optional) Install the OPX image on the switch.  
-
-    onie-nos-install https://dell-networking.bintray.com/opx-images/opx-onie-installer/1.0/onie-installer-x86_64.bin
-
-**7.** (Optional) Configure the default gateway.
+**6.** (Optional) Configure the default gateway.
 
     route add default gw <gateway-IP>
+
+**7.** (Optional) Install the OPX image on the switch.  
+
+    onie-nos-install https://dell-networking.bintray.com/opx-images/opx-onie-installer/1.0/onie-installer-x86_64.bin
 
 > **NOTE**: If you are using a hostname instead of an IP address, don't forget to add the DNS server. 
   
