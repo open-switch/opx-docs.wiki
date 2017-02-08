@@ -81,6 +81,7 @@ You can use two methods to install the OPX packages:
 
 ### OPX repository
 **1.** Configure _/etc/apt/sources.list_ to point to the external OPX package repository.
+
     deb http://dell-networking.bintray.com/opx-apt/ jessie main
     deb https://dell-networking.bintray.com/opx-apt jessie main
 
