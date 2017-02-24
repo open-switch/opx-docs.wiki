@@ -56,6 +56,17 @@ Issue the `opx_build all` command from the root directory to build all repos and
     opx-dev@077f7b30f8ef:/# cd /mnt
     opx-dev@077f7b30f8ef:/mnt# opx-build/scripts/opx_build all
 
+## Subsequent build
+The build packages (`.deb`) are generated at the root directory. This directory gets mounted when you execute `opx_run` and is accessible from Docker container through _/mnt_. For any subsequent build, inside the container copy all `.deb` files (previously built and available at _/mnt_) to _/var/cache/pbuilder/result/_.
+
+Issue the `opx_build <repo name>` command from the root directory to build the repository.
+
+    opx-dev@077f7b30f8ef:/# cd /mnt
+    opx-dev@077f7b30f8ef:/mnt# cp *.deb /var/cache/pbuilder/result/
+    opx-dev@077f7b30f8ef:/mnt# opx-build/scripts/opx_build opx-common-utils
+
+Refer the dependency order of building repositories at [opx_build](https://github.com/open-switch/opx-build/blob/master/scripts/opx_build).
+
 ## Installation
 Once all of the repositories have been built, you can install the created ONIE Debian x86_64 image. You can then install all of the build packages, along with other Debian files you downloaded earlier in the root directory.
 
