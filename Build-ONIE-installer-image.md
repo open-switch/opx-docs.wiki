@@ -7,7 +7,7 @@ This information describes how to build an ONIE-compatible installer image for n
 - Bash or csh commands
 
 ## Prerequisites
-**1**. Build environment — Use the [Dockerfile] (preferred) or Debian Jessie and manually install packages appearing in the Dockerfile.
+**1**. Build environment — Use the [Dockerfile](https://github.com/open-switch/opx-build/blob/master/scripts/opx_build_Dockerfile) (preferred) or Debian Jessie and manually install packages appearing in the Dockerfile.
 
 **2**. Linux kernel with switch drivers — Build the [opx-nas-linux](https://github.com/open-switch/opx-nas-linux) project and copy the output `.deb` file into the *./deps* directory.
 
