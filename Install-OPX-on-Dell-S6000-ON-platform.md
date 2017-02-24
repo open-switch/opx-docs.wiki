@@ -63,7 +63,7 @@ To start installation, you need the IP address of the Management interface, alon
   
     echo "nameserver 8.8.8.8" > /etc/resolv.conf
 
-The ONIE software automatically reboots the switch. You are now ready to install OPX NAS host-adapter packages.
+The ONIE software automatically reboots the switch. You are now ready to install the OPX package.
 
 ## Install OPX package
 Before installing the OPX package, configure the IP address for the Management port (if not previously configured):
