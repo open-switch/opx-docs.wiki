@@ -57,7 +57,7 @@ Issue the `opx_build all` command from the root directory to build all repos and
     opx-dev@077f7b30f8ef:/mnt# opx-build/scripts/opx_build all
 
 ## Subsequent build
-The build packages (`.deb`) are generated at the root directory. This directory gets mounted when you execute `opx_run` and is accessible from Docker container through _/mnt_. For any subsequent build, inside the container copy all `.deb` files (previously built and available at _/mnt_) to _/var/cache/pbuilder/result/_.
+The build packages (`.deb`) are generated at the root directory. This directory gets mounted when you execute `opx_run` and is accessible from the Docker container through _/mnt_. For any subsequent build, inside the container copy all `.deb` files (previously built and available at _/mnt_) to _/var/cache/pbuilder/result/_.
 
 Issue the `opx_build <repo name>` command from the root directory to build the repository.
 
