@@ -88,7 +88,7 @@ You can use two methods to install the OPX packages:
 **2.** Update and install the package.
 
     sudo apt-get update
-    sudo apt-get install opx-bcm-lkm libopx-sai-bcm-esw1 opx-platform-config-dell-s6000 opx-core
+    sudo apt-get install opx-dell-s6000
     reboot
 
 **3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands) for more information.
