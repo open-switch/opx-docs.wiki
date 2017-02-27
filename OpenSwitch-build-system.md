@@ -65,7 +65,7 @@ Issue the `opx_build <repo name>` command from the root directory to build the r
     opx-dev@077f7b30f8ef:/mnt# cp *.deb /var/cache/pbuilder/result/
     opx-dev@077f7b30f8ef:/mnt# opx-build/scripts/opx_build opx-common-utils
 
-You can defer the dependency order of building repositories at [opx_build](https://github.com/open-switch/opx-build/blob/master/scripts/opx_build).
+You can refer the dependency order of building repositories at [opx_build](https://github.com/open-switch/opx-build/blob/master/scripts/opx_build).
 
 ## Installation
 Once all of the repositories have been built, you can install the created ONIE Debian x86_64 image. You can then install all of the build packages, along with other Debian files you downloaded earlier in the root directory.
