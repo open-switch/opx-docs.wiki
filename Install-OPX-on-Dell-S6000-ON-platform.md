@@ -57,7 +57,7 @@ To start installation, you need the IP address of the Management interface, alon
 
 **7.** (Optional) Install the OPX image on the switch.  
 
-    onie-nos-install https://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
+    onie-nos-install http://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
 
 > **NOTE**: If you are using a hostname instead of an IP address, don't forget to add the DNS server. 
   
