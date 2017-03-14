@@ -26,6 +26,7 @@ This information provides a list of all OpenSwitch OPX repositories which are ma
 | [opx-nas-platform-s6000](https://github.com/open-switch/opx-nas-platform-s6000) | Deprecated |
 | [opx-nas-platform-vm](https://github.com/open-switch/opx-nas-platform-vm) | Deprecated |
 | [opx-nas-qos](https://github.com/open-switch/opx-nas-qos) | QoS functionality |
+| [opx-onie-installer](https://github.com/open-switch/opx-onie-installer) | ONIE installation information |
 | [opx-pas](https://github.com/open-switch/opx-pas) | PAS daemon implementation |
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
 | [opx-sai-api](https://github.com/open-switch/opx-sai-api) | SAI API function definitions |
