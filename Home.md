@@ -40,5 +40,4 @@ Welcome to the OpenSwitch OPX documentation!
 
 ### OpenSwitch
 
-- [openswitch.net](http://www.openswitch.net)
 - [How to contribute to OpenSwitch](http://openswitch.net/documents/dev/contribute-code)
