@@ -39,8 +39,8 @@ You need to create a SAI initialization file (`init.xml`) which is required by t
 
 - Port LED information
 - Logical port description
-- NPU traffic scheduler configuration
 - Number of lanes per port (correspond to logical ports in breakout modes)
+- NPU traffic scheduler configuration
 - Number of physical and logical ports for the NPU (logical ports corresponding to breakout modes)
 
 See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for an example of a SAI initialization file.
