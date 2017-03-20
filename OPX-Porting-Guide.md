@@ -1,4 +1,5 @@
-# NOTE — Contents are preliminary and a work-in-progress
+# OPX Porting Guide
+> **NOTE**: Contents are preliminary and a work-in-progress.
 
 OPX code is developed to be portable to various hardware platforms. Only a very small amount of code is platform-specific — most platform-specific capabilities are defined in configuration files located at system initialization time.
 
