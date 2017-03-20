@@ -10,6 +10,6 @@ QoS support includes:
 - Egress port-level shaping
 - CoPP support for configuring CPU rate-limits
 
-> **NOTE**: OpenSwitch does not support QoS configurations using Linux commands - use the `dell-base-qos.yang` model.
+> **NOTE**: OpenSwitch does not support QoS configurations using Linux commands — use the `dell-base-qos.yang` model.
 
 See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples) for information on how to use `dell-base-qos.yang` and the CPS API for QoS applications.
