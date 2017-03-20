@@ -1,4 +1,4 @@
-#NOTE — Contents are preliminary and a work-in-progress
+# NOTE — Contents are preliminary and a work-in-progress
 
 OPX code is developed to be portable to various hardware platforms. Only a very small amount of code is platform-specific — most platform-specific capabilities are defined in configuration files located at system initialization time.
 
@@ -14,25 +14,25 @@ All platform configuration files are stored in [opx-platform-config](https://git
 
 * a directory for the HW device independent configuration files (NAS, PAS, temperature control), for example [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx). The directory name follows the convention: VENDOR_NAME/PLATFORM_NAME/etc/opx.
 
-##Platform scripts
+## Platform scripts
 These scripts are called at platform initialization time and shutdown. The scripts can be adapted for new platforms and are optional depending on how developers decide to initialize or shutdown a given hardware platform.
 
-###Platform initialization script
+### Platform initialization script
 The platform initialization script is executed once at startup — it needs to be included in the `systemd` startup configuration. It can perform various tasks, such as CPLD initialization or SMBus controller initialization — depending on the platform. See [opx_platform_init.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/bin/opx_platform_init.sh) for an example of a platform initialization script. Add the platform initialization script to the systemd platform initialization service, for instance: [opx-platform-init.service](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-hw/lib/systemd/system/opx-platform-init.service).
 
-###Platform shutdown script
+### Platform shutdown script
 See [opx_platform_shutdown.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/lib/systemd/system-shutdown/opx_platform_shutdown.sh) for an example of a platform shutdown script.
 
-##SDI component portability information
+## SDI component portability information
 Porting the SDI component to a new hardware platform includes:
 
 - Creating SDI configuration files for the new platform
 - Implementing new low-level device drivers (if the new hardware platform has previously unsupported hardware modules)
 
-##NPU porting information
+## NPU porting information
 OPX uses SAI API 0.9.4 currently.
 
-##SAI portability — using a compatible Broadcom NPU
+## SAI portability — using a compatible Broadcom NPU
 A Broadcom-compatible SAI binary (SAI API 0.9.4 compatible) is available in binary form. Its current version supports Trident-II, Maverick, and Tomahawk Broadcom chipsets.
 
 You need to create a SAI initialization file (`init.xml`) which is required by the OPX SAI BCM implementation. This file contains parameter definitions including:
@@ -45,16 +45,16 @@ You need to create a SAI initialization file (`init.xml`) which is required by t
 
 See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for an example of a SAI initialization file.
 
-##Using a new NPU
+## Using a new NPU
 You have the following options when porting to a new NPU:
 
 - Obtain a SAI implementation compatible with the current API version (0.9.4) for the particular NPU (alternatively, SAI API 0.9.6 and SAI API 1.0 will be supported in the future)
 - Develop a separate implementation of the NDI API (part of the NAS) to adapt a SAI implementation not compatible with API version 0.9.4, or a completely different vendor SDK
 
-###NAS porting information
+### NAS porting information
 See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx) for an example of NAS configuration.
 
-##NAS configuration files
+## NAS configuration files
 | Configuration file | Description |
 |------|------|
 | `base_port_physical_mapping_table.xml` | Mapping of NPU ports to device front panel ports, and various characteristics of each front panel port including breakout mode, Linux interface name, and so on. |
@@ -63,13 +63,13 @@ See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree
 | `phy_media_default_npu_setting.xml` | Transceivers supported including optical media. |
 | `switch.xml` | Switch (NPU) configuration. |
 
-###Platform supported statistics/counters configuration
+### Platform supported statistics/counters configuration
 NPU supported counters for a specific platform are defined in the `nas_ndi_plat_stat.c` file. Per platform functions defined in this file return the list of counters supported including:
 
 - VLAN interfaces
 - Physical interfaces/ports
 
-##PAS porting information
+## PAS porting information
 Create a per-platform `config.xml` file for each PAS configuration file. The PAS configuration file defines:
 
 - PAS objects to register with the CPS framework
@@ -80,7 +80,7 @@ Create a per-platform `config.xml` file for each PAS configuration file. The PAS
 
 See [config.xml](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/pas/config.xml) for an example of a PAS configuration file.
 
-##Temperature control
+## Temperature control
 The TC configuration file is located in the `config.json` file. The file contents are specific to a given platform — create a new file and modify the contents to the target platform.
 
 **1.** Define the speed values (in RPMs) for the fans in Fan Tray units, and fans in PSUs (if any) at various _system levels_ for both _normal_ and _reverse_ airflows. _Normal_ refers to blowing air from the exterior towards the switch hardware, and _reverse_ airflow refers to drawing hot air from the system and exhausting it towards the exterior. A _system level_ defines the type of airflow and fan speeds for the various system fans.
