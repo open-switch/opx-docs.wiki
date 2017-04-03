@@ -1,2 +1,2 @@
 - Installation
-- Build repo
+- Build ONIE image
