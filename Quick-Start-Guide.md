@@ -1,1 +1,0 @@
-# Welcome to the OpenSwitch OPX Quick Start Guide
