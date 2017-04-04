@@ -1,4 +1,4 @@
-This information describes how to install the OpenSwitch OPX on the S6000-ON series.
+This information describes how to install the OpenSwitch OPX Base on the S6000-ON series.
 
 ## Requirements
 - Dell ONIE-enabled device with ONIE pre-installed (supports S6000-ON series for this release)
