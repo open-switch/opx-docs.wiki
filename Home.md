@@ -6,10 +6,10 @@
 - [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
 
 ## Administer
-- [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
-- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
+- [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
+- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 
 ## Develop
 - [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
