@@ -24,11 +24,11 @@
   - [Access control lists (ACLs)](https://github.com/open-switch/opx-docs/wiki/Access-control-lists-(ACLs))
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
 - [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
-- [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
-- [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
-- [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
-- [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
-- [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
+  - [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
+  - [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
+  - [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
+  - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
+  - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 - [OPX Base Porting Guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
 ## Contribute
