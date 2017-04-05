@@ -10,7 +10,7 @@ The configuration for the temperature control (TC) component (architecturally) i
 
 All platform configuration files are stored in [opx-platform-config](https://github.com/open-switch/opx-platform-config). For each new platform, you must create two directories in the opx-platform-config repository:
 
-* Directory for the hardware device-dependent configuration files (mainly SAI, SDI, system startup and shutdown), for example [dell/s6000-hw](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-hw). The directory name follows the convention: VENDOR_NAME/PLATFORM_NAME-hw (for example, _dell/s6000-hw_).
+* Directory for the hardware device-dependent configuration files (mainly SAI, SDI, system startup and shutdown), for example [dell/s6000-hw](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-hw). The directory name follows the convention: VENDOR_NAME/PLATFORM_NAME-hw (for example _dell/s6000-hw_).
 
 * Directory for the hardware device-independent configuration files (NAS, PAS, temperature control), for example [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx). The directory name follows the convention: VENDOR_NAME/PLATFORM_NAME/etc/opx.
 
@@ -18,7 +18,7 @@ All platform configuration files are stored in [opx-platform-config](https://git
 These scripts are called at platform initialization time and shutdown. The scripts can be adapted for new platforms and are optional depending on how developers decide to initialize or shutdown a given hardware platform.
 
 ### Platform initialization script
-The platform initialization script is executed once at startup — it needs to be included in the `systemd` startup configuration. It can perform various tasks, such as CPLD initialization or SMBus controller initialization — depending on the platform. See [opx_platform_init.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/bin/opx_platform_init.sh) for an example of a platform initialization script. Add the platform initialization script to the systemd platform initialization service, for instance: [opx-platform-init.service](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-hw/lib/systemd/system/opx-platform-init.service).
+The platform initialization script is executed once at startup — it needs to be included in the `systemd` startup configuration. It can perform various tasks, such as CPLD initialization or SMBus controller initialization — depending on the platform. See [opx_platform_init.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/bin/opx_platform_init.sh) for an example of a platform initialization script. Add the platform initialization script to the `systemd` platform initialization service (for example [opx-platform-init.service](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-hw/lib/systemd/system/opx-platform-init.service)).
 
 ### Platform shutdown script
 See [opx_platform_shutdown.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/lib/systemd/system-shutdown/opx_platform_shutdown.sh) for an example of a platform shutdown script.
