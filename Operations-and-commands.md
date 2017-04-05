@@ -1,4 +1,4 @@
-This information describes the standard Linux Debian distribution operation and commands for the OPX package.
+This information describes the standard Linux Debian distribution operation and commands for the OPX Base package.
 
 ## Log into switch
 The default _admin_ username is part of the Linux `sudo` group for executing privilege commands. The default password is _admin_ but you must change the password the first-time you log into the device. Before continuing, verify you have connected to the serial console on the device.
@@ -59,7 +59,7 @@ Use the `service _servicename_ status` command to check the status of the servic
       CGroup: /system.slice/snmpd.service
               └─3416 /usr/sbin/snmpd -Lsd -Lf /dev/null -u snmp -g snmp -I -smux..
 
-## OPX utility commands
+## OPX Base utility commands
 
 #### View interface statistics and transceiver information
 
