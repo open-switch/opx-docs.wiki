@@ -31,5 +31,5 @@
 
 ## Contribute
 - [Contribute to OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
-- [Report bugs](https://github.com/open-switch/opx-docs/wiki/Reporting-bugs)
+- [Report OPX Base bugs](https://github.com/open-switch/opx-docs/wiki/Report-OPX-Base-bugs)
 - [Contribute to OpenSwitch](http://openswitch.net/documents/dev/contribute-code)
