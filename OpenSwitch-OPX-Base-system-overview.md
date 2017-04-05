@@ -24,4 +24,4 @@ The repository structure is organized around the main architecture components:
 - Infrastructure
 
 ## Limitations
-Only the Dell S6000-ON series is currently supported in this release, and other platforms may be supported in the future. OpenSwitch software uses an earlier version of the SAI specification. The OpenSwitch implementation will be compliant to the future SAI API v1.0 when available.
+> Only the Dell S6000-ON series is currently supported in this release, and other platforms may be supported in the future. OpenSwitch software uses an earlier version of the SAI specification. The OpenSwitch implementation will be compliant to the future SAI API v1.0 when available.
