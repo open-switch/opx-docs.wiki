@@ -13,7 +13,7 @@
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
   - [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
-- [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
+  - [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
 - [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2)
