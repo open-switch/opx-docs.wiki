@@ -7,13 +7,13 @@
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
 
 ## Develop
-- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
-- [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
+- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
   - [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
+- [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
 - [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2)
