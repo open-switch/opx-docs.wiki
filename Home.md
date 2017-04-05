@@ -1,17 +1,15 @@
 **Welcome to the OpenSwitch OPX Base Documentation!**
 
-## User
+## Use/Administer
 - [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
+- [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 - [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
 
-## Administer
+## Develop
+- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
-- [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
-- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
-
-## Develop
 - [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
