@@ -30,6 +30,6 @@
 - [OPX Base Porting Guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
 ## Contribute
-- [Contribute to OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contributing-to-OpenSwitch-OPX-Base)
+- [Contribute to OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Reporting-bugs)
 - [Contribute to OpenSwitch](http://openswitch.net/documents/dev/contribute-code)
