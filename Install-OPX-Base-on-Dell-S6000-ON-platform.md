@@ -3,7 +3,7 @@ This information describes how to install OpenSwitch OPX Base on the S6000-ON se
 ## Requirements
 - Dell ONIE-enabled device with ONIE pre-installed (supports S6000-ON series for this release)
 - OPX ONIE installer binary
-- OPX package
+- OPX Base package
 
 ## Prerequisites
 Verify you have connected the ONIE-enabled device correctly:
@@ -16,28 +16,28 @@ Verify you have connected the ONIE-enabled device correctly:
 
 See the _Getting Started Guide_ shipped with your specific device to locate the Console and Management ports.
 
-## Install generic OPX image
+## Install generic OPX Base image
 
 When you power up the ONIE-enabled device, the boot menu displays with the software pre-loaded on your system:
 
-* **Install OS** — Installs an OPX image offering both zero touch through DHCP or manual installation.
+* **Install OS** — Installs an OPX Base image offering both zero touch through DHCP or manual installation.
 * **Rescue** — Provides access to troubleshoot or re-install an ONIE image.
 * **Uninstall OS** — Deletes the contents of all disk partitions except ONIE.
 * **Update ONIE** — Installs a new ONIE image.
 * **Embed ONIE** — Formats an empty disk and installs ONIE.
 * **Diag ONIE** — Runs system diagnostics.
 
-> **NOTE**: If you have a current OS installed on your ONIE-enabled device, use the **Uninstall OS** option before starting installation of the OPX image.
+> **NOTE**: If you have a current OS installed on your ONIE-enabled device, use the **Uninstall OS** option before starting installation of the OPX Base image.
 
 ### Automatic installation
-You can automatically (zero-touch) install an OPX image using the ONIE discovery process (see [Software Image Discovery](https://github.com/opencomputeproject/onie/wiki/Design-Spec-SW-Image-Discovery)). Before you start installation, ensure that the image file follows the naming convention required for ONIE auto-discovery. The image filename must start with the keyword "onie-installer".
+You can automatically (zero-touch) install an OPX Base image using the ONIE discovery process (see [Software Image Discovery](https://github.com/opencomputeproject/onie/wiki/Design-Spec-SW-Image-Discovery)). Before you start installation, ensure that the image file follows the naming convention required for ONIE auto-discovery. The image filename must start with the keyword "onie-installer".
 
 ### Manual installation
-If the DHCP server not available, there are a number of other ways to install the OPX image. This information describes how to install an OPX image over a network. 
+If the DHCP server not available, there are a number of other ways to install the OPX Base image. This information describes how to install an OPX Base image over a network. 
 
 To start installation, you need the IP address of the Management interface, along with the IP address and path of the ONIE image. If an IP address for the Management interface is not found when the switch boots, 192.168.3.10 is automatically assigned by default.
 
-**1.** Store the OPX image on an HTTP/TFTP/FTP server.
+**1.** Store the OPX Base image on an HTTP/TFTP/FTP server.
 
 **2.** Power up the switch and boot ONIE.
 
@@ -55,7 +55,7 @@ To start installation, you need the IP address of the Management interface, alon
 
     route add default gw <gateway-IP>
 
-**7.** (Optional) Install the OPX image on the switch.  
+**7.** (Optional) Install the OPX Base image on the switch.  
 
     onie-nos-install http://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
 
@@ -65,8 +65,8 @@ To start installation, you need the IP address of the Management interface, alon
 
 The ONIE software automatically reboots the switch. You are now ready to install the OPX package.
 
-## Install OPX package
-Before installing the OPX package, configure the IP address for the Management port (if not previously configured):
+## Install OPX Base package
+Before installing the OPX Base package, configure the IP address for the Management port (if not previously configured):
 
     ifconfig eth0 <ipaddress> netmask <mask>
 
@@ -74,12 +74,12 @@ Configure the default gateway (if not previously configured):
  
     route add default gw <gateway-ip>
 
-You can use two methods to install the OPX packages:
+You can use two methods to install the OPX Base packages:
 
 * Transfer all packages to the local device file system, and install them using regular Linux tools (`dpkg`, `apt-get`), OR
-* Install from an external/remote OPX package repository.
+* Install from an external/remote OPX Base package repository.
 
-### OPX repository
+### OPX Base repository
 **1.** Configure _/etc/apt/sources.list_ to point to the external OPX package repository.
 
     deb http://dl.bintray.com/open-switch/opx-apt jessie main
