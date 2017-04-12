@@ -63,7 +63,7 @@ To start installation, you need the IP address of the Management interface, alon
   
     echo "nameserver 8.8.8.8" > /etc/resolv.conf
 
-The ONIE software automatically reboots the switch. You are now ready to install the OPX package.
+The ONIE software automatically reboots the switch. You are now ready to install the OPX Base package.
 
 ## Install OPX Base package
 Before installing the OPX Base package, configure the IP address for the Management port (if not previously configured):
