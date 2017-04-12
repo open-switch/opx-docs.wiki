@@ -30,7 +30,7 @@ Porting the SDI component to a new hardware platform includes:
 - Implementing new low-level device drivers (if the new hardware platform has previously unsupported hardware modules)
 
 ## NPU porting information
-OPX Base uses SAI API 0.9.4 currently.
+OPX Base currently uses SAI API 0.9.4.
 
 ## SAI portability — using a compatible Broadcom NPU
 A Broadcom-compatible SAI binary (SAI API 0.9.4 compatible) is available in binary form. Its current version supports Trident-II, Maverick, and Tomahawk Broadcom chipsets.
