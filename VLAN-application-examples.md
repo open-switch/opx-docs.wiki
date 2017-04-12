@@ -52,7 +52,7 @@ See [create_vlan.py](https://github.com/open-switch/opx-docs/blob/master/example
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
 
-> **NOTE**: OPX allocates an `ifindex` for each VLAN created. Further CPS set and get operations can use `ifindex` as the key.
+> **NOTE**: OPX Base allocates an `ifindex` for each VLAN created. Further CPS set and get operations can use `ifindex` as the key.
 
 #### Verify VLAN creation using Linux
 
