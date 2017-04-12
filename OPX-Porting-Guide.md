@@ -1,6 +1,6 @@
-# NOTE: Contents are preliminary and a work-in-progress
+# Contents are preliminary and a work-in-progress
 
-OPX code is developed to be portable to various hardware platforms. Only a very small amount of code is platform-specific — most platform-specific capabilities are defined in configuration files located at system initialization time.
+OPX Base code is developed to be portable to various hardware platforms. Only a very small amount of code is platform-specific — most platform-specific capabilities are defined in configuration files located at system initialization time.
 
 The switch abstraction interface (SAI) and system device interface (SDI) components contain network processing unit (NPU) and system device-specific codes. The existing components can be reused on platforms that share the same NPU and/or system devices.
 
@@ -30,7 +30,7 @@ Porting the SDI component to a new hardware platform includes:
 - Implementing new low-level device drivers (if the new hardware platform has previously unsupported hardware modules)
 
 ## NPU porting information
-OPX uses SAI API 0.9.4 currently.
+OPX Base uses SAI API 0.9.4 currently.
 
 ## SAI portability — using a compatible Broadcom NPU
 A Broadcom-compatible SAI binary (SAI API 0.9.4 compatible) is available in binary form. Its current version supports Trident-II, Maverick, and Tomahawk Broadcom chipsets.
@@ -76,7 +76,6 @@ Create a per-platform `config.xml` file for each PAS configuration file. The PAS
 - LED groups
 - Polling intervals
 - Types of transceivers supported for a given platform
-
 
 See [config.xml](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/pas/config.xml) for an example of a PAS configuration file.
 
