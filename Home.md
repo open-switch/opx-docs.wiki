@@ -7,8 +7,11 @@
 
 ## Administrators
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
+- L2/L3 administration
+- Change password
+- Install applications
 
-## Developer
+## Developers
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
