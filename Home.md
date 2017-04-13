@@ -3,11 +3,11 @@
 
 ## Users
 - [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
+- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - Run virtual machine
 
 ## Administrators
 - [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
-- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - L2/L3 administration
 - Change password
 - Install applications
