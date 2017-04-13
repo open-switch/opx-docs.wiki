@@ -1,3 +1,4 @@
+![](https://github.com/open-switch/opx-docs/blob/master/images/opx_logo.png)
 **Welcome to the OpenSwitch OPX Base Documentation!**
 
 ## Use/Administer
