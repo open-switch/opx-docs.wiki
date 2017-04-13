@@ -3,7 +3,6 @@
 
 ## Users
 - [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
-- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - Run virtual machine
 
 ## Administrators
@@ -16,6 +15,7 @@
 ## Developers
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
+- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2)
