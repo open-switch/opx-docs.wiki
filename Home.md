@@ -3,7 +3,7 @@
 
 ## Users
 - [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
-- Create virtual machine
+- Run virtual machine
 
 ## Administrators
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
