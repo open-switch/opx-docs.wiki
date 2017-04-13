@@ -7,11 +7,11 @@
 
 ## Administrators
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
-- [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - L2/L3 administration
 - Change password
 - Install applications
+- [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 
 ## Developers
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
