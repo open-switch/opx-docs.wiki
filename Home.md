@@ -1,13 +1,16 @@
 **Welcome to the OpenSwitch OPX Base Documentation!**
 
+## Overview
 - [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 
 ## Users
 - [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
-- [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
+- Create virtual machine
 
 ## Administrators
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
+- [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
+- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - L2/L3 administration
 - Change password
 - Install applications
@@ -15,7 +18,6 @@
 ## Developers
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
-- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2)
