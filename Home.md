@@ -6,7 +6,7 @@
 - Run virtual machine
 
 ## Administrators
-- [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands)
+- [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - L2/L3 administration
 - Change password
