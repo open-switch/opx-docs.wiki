@@ -1,18 +1,18 @@
 ## Welcome to OpenSwitch OPX Base
 - [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 
-## Users
+## Use
 - [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
 - Run virtual machine
 
-## Administrators
+## Administrate
 - [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
 - L2/L3 administration
 - Change password
 - Install applications
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 
-## Developers
+## Develop
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
@@ -25,7 +25,7 @@
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
 - [OPX Base Porting Guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
-## Programmers
+## Program
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
   - [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
@@ -37,7 +37,7 @@
   - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
-## Contributors
+## Contribute
 - [Contribute to OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 - [Contribute to OpenSwitch](http://openswitch.net/documents/dev/contribute-code)
