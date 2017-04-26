@@ -1,1 +1,1 @@
-OpenSwitch OPX provides a number of configurable bootstrap operation workflows that extend beyond simply loading an configuration and boot image.
+OpenSwitch OPX provides a number of configurable bootstrap operation workflows that extend beyond loading a configuration and boot image.
