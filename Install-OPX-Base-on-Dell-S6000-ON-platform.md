@@ -5,7 +5,7 @@ This information describes how to install OpenSwitch OPX Base on the S6000-ON se
 - OPX ONIE installer binary
 - OPX Base package
 
-## Prerequisites
+## Before you start
 Verify you have connected the ONIE-enabled device correctly:
 
 **1**. Connect a serial cable/terminal emulator to the system Console port and set at 115200, 8 data bits, and no parity.
