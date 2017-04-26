@@ -2,6 +2,6 @@ Zero-touch provisioning (ZTP) allows you to provision new ONIE-enabled devices i
 
 ONIE-enabled devices use information that you configure on a dynamic host configuration protocol (DHCP) server to locate the necessary software image and configuration files on the network or to find the script to execute. If you do not configure the DHCP server to provide this information, the ONIE-enabled device boots with the software image and default configuration.
 
-## Features
+ZTP features include:
 - Image and file system validation and standardization
 - Connectivity validation and topology based auto-provisioning for multiple ONIE-enabled devices 
