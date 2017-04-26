@@ -4,3 +4,5 @@ Zero-touch provisioning (ZTP) allows network devices to be quickly deployed in l
 - Image and file system validation and standardization
 - Automated configuration file generation and application
 - Connectivity validation and topology based auto-provisioning
+
+## How does it work?
