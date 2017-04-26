@@ -8,3 +8,8 @@ ONIE-enabled devices use information that you configure on a dynamic host config
 - Image and file system validation and standardization
 - Advanced scripting capabilities for tailoring the boot configuration
 - Connectivity validation and topology based auto-provisioning for multiple ONIE-enabled devices 
+
+## How does it work?
+Once the ONIE-enabled device is powered on, it uses standard network protocols to fetch everything it needs for provisioning. It can send a DHCP query to get the proper IP address for connectivity and management, then use bootp/tftp to get the right ONIE image, then another TFTP request to get the right configuration file based on the application profile.
+
+Once the network administrator sets up the IP address scheme via the DHCP server, and the OS and configuration files on the TFTP server, they can effectively roll out tens, hundreds, and thousands of ONIE-enabled switches in this way — all fully customizable and without the time-consuming and error prone manual configuration process.
