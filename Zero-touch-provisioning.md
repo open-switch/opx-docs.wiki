@@ -1,1 +1,1 @@
-## Zero-touch provisioning
+OpenSwitch OPX provides a number of configurable bootstrap operation workflows that extend beyond simply loading an configuration and boot image.
