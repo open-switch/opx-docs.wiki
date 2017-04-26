@@ -5,4 +5,10 @@ Zero-touch provisioning (ZTP) allows network devices to be quickly deployed in l
 - Automated configuration file generation and application
 - Connectivity validation and topology based auto-provisioning
 
-## How does it work?
+## Before you start
+
+**1**. Ensure that the switch has access to the following resources:
+  - DHCP server which contains the path to the software image location and configuration files on the network
+  - Access to the FTP server on which the software image and configuration files are stored
+
+**2**. 
