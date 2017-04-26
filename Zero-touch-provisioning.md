@@ -5,3 +5,4 @@ ONIE-enabled devices use information that you configure on a dynamic host config
 ## Features
 - Image and file system validation and standardization
 - Connectivity validation and topology based auto-provisioning
+- Provisions a complete rack containing multiple ONIE-enabled devices 
