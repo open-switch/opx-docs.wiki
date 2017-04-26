@@ -1,4 +1,4 @@
-Zero-touch provisioning (ZTP) allows you to provision new switches in your network automatically (without manual intervention) for quick deployment in large-scale environments. OpenSwitch OPX provides a number of configurable bootstrap operation workflows that extend beyond loading a configuration and an ONIE boot image.
+Zero-touch provisioning (ZTP) allows you to provision new switches or routers in your network automatically (without manual intervention) for quick deployment in large-scale environments. When you physically connect a switch or router to the network and boot it with a default factory configuration, it attempts to upgrade the software automatically and automatically install a configuration file from the network. 
 
 ## Features
 - Image and file system validation and standardization
