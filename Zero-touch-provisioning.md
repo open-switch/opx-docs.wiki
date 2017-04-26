@@ -6,4 +6,5 @@ ONIE-enabled devices use information that you configure on a dynamic host config
 - Quick deployment in large-scale environments
 - Automation solution to reduce errors and save time
 - Image and file system validation and standardization
+- Advanced scripting capabilities for tailoring the boot configuration
 - Connectivity validation and topology based auto-provisioning for multiple ONIE-enabled devices 
