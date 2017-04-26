@@ -10,6 +10,6 @@ Zero-touch provisioning (ZTP) allows network devices to be quickly deployed in l
 Ensure that the switch has access to the following resources:
 
 - DHCP server which contains the path to the software image location and configuration files on the network
-- Access to the FTP server on which the software image and configuration files are stored
+- Access to the HTTP/TFTP/FTP server on which the software image and configuration files are stored
 
 ## Configure ZTP
