@@ -13,6 +13,7 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-docs](https://github.com/open-switch/opx-docs) | OPX Base documentation |
 | [opx-logging](https://github.com/open-switch/opx-logging) | Log functions — syslog |
 | [opx-manifest](https://github.com/open-switch/opx-manifest) | Manifest files |
+| [opx-mlnx-sdi-sys](https://github.com/open-switch/opx-mlnx-sdi-sys) | SDI entity abstraction layer for Mellanox platforms |
 | [opx-nas-acl](https://github.com/open-switch/opx-nas-acl) | ACL implementation |
 | [opx-nas-common](https://github.com/open-switch/opx-nas-common) | Common utilities used by NAS modules |
 | [opx-nas-daemon](https://github.com/open-switch/opx-nas-daemon) | Main NAS daemon source file and packet I/O implementation |
