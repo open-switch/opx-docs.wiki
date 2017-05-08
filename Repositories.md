@@ -23,6 +23,7 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-nas-linux](https://github.com/open-switch/opx-nas-linux) | Linux native API mediation layer |
 | [opx-nas-ndi](https://github.com/open-switch/opx-nas-ndi) | NDI implementation — middleware to access the SAI API |
 | [opx-nas-ndi-api](https://github.com/open-switch/opx-nas-ndi-api) | NDI API definitions |
+| [opx-nas-ndi-sai-1.0](https://github.com/open-switch/opx-nas-ndi-sai-1.0) | NDI implementation supporting SAI 1.0 |
 | [opx-nas-platform-s6000](https://github.com/open-switch/opx-nas-platform-s6000) | Deprecated |
 | [opx-nas-platform-vm](https://github.com/open-switch/opx-nas-platform-vm) | Deprecated |
 | [opx-nas-qos](https://github.com/open-switch/opx-nas-qos) | QoS functionality |
