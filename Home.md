@@ -41,4 +41,4 @@
 ## Contribute
 - [Contribute to OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
-- [OpenSwitch participation](http://www.openswitch.net/participate)
+- [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
