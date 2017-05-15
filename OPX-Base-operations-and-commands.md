@@ -61,6 +61,8 @@ Use the `service _servicename_ status` command to check the status of the servic
 
 ## OPX Base utility commands
 
+**Note**: Use `source etc/opx/opx-environment.sh` before using any of these commands.
+
 #### View interface statistics and transceiver information
 
     $ opx-ethtool
