@@ -1,5 +1,8 @@
 This information describes the programmability features using the CPS infrastructure. Also included is an introduction to basic concepts, YANG data modeling used for programming and the structure of applications, and using template applications and examples.
 
+* [Control plane services](#anchor)
+* [Client and server applications](#anchor)
+
 ##  Control plane services
 The CPS supports the definition of a well-defined, data-centric application programming interface (API) that allows custom applications to interact with CPS services. Applications can also use the CPS API to communicate with one another.
 
