@@ -44,5 +44,5 @@
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
 ### Resources
-- Join the conversation at [chat.openswitch.net](https://chat.openswitch.net/home)
+- Join the RocketChat conversation at [chat.openswitch.net](https://chat.openswitch.net/home)
 - Join the mailing list at [ops-dev@lists.openswitch.net](ops-dev@lists.openswitch.net)
