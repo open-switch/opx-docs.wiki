@@ -17,7 +17,7 @@ After modifying the interfaces file, restart the networking service:
     $ service networking restart
 
 ## Manage system services
-Use the `service _servicename_ status` command to check the status of the service. The command output indicates if the service is up and running or inactive. You can also use the `systemctl` command to check the service status.
+Use the `service <servicename> status` command to check the status of the service. The command output indicates if the service is up and running or inactive. You can also use the `systemctl` command to check the service status.
 
     $ service snmpd status
       snmpd.service - LSB: SNMP agents
