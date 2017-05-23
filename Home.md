@@ -3,6 +3,7 @@
 
 ### Use
 - [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
+- [Hardware compatibility list](https://wiki.openswitch.net/users:hcl)
 - Run virtual machine
 
 ### Administrate
