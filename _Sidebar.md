@@ -1,16 +1,11 @@
-**Home**
-
-[OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
-
-**Use**
-
-[Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
-
-**Administrate**
-
-* [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
-* [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
-**Develop**
+* **Home**
+  * [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
+* **Use**
+  *[Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
+* **Administrate**
+  * [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
+  * [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
+* **Develop**
   * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
   * [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
@@ -23,7 +18,7 @@
     * [QoS](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
   * [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
-* Program
+* **Program**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
     * [Network adaptation service](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
     * [System device interface](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
