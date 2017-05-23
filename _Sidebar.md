@@ -30,8 +30,8 @@
     * [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
     * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 * **Contribute**
-  * [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
-  * [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
+  * [To OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
+  * [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
   * [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 * **Join**
   * [RocketChat](https://chat.openswitch.net/home)
