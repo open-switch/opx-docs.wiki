@@ -80,10 +80,10 @@ You can use two methods to install the OPX Base packages:
 * Install from an external/remote OPX Base package repository.
 
 ### OPX Base repository
-> **1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
+**1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
 
->     deb http://dl.bintray.com/open-switch/opx-apt jessie main
->     deb https://dell-networking.bintray.com/opx-apt jessie main
+    deb http://dl.bintray.com/open-switch/opx-apt jessie main
+    deb https://dell-networking.bintray.com/opx-apt jessie main
 
 **2.** Update and install the package.
 
