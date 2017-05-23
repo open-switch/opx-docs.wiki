@@ -1,11 +1,11 @@
 * **Home**
 * [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 * **Use**
-  * [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
-* Administrate
+  [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
+* **Administrate**
   * [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
   * [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
-* Develop
+* **Develop**
   * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
   * [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
@@ -29,10 +29,10 @@
     * [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
     * [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
     * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
-* Contribute
+* **Contribute**
   * [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
   * [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
   * [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
-* Resources
+* **Join**
   * [Join RocketChat](https://chat.openswitch.net/home)
   * [Join mailing list](https://github.com/open-switch/opx-docs/wiki/ops-dev@lists.openswitch.net)
