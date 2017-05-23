@@ -41,9 +41,8 @@ Welcome to OpenSwitch OPX Base!
 **Contribute**
 - [Contribute to OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
 - [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
-
-**Report issues**
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
 Join the conversation at [chat.openswitch.net](https://chat.openswitch.net/home)
+
 Join the mailing list at [ops-dev@lists.openswitch.net](ops-dev@lists.openswitch.net)
