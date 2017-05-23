@@ -34,5 +34,5 @@
   * [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
   * [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 * **Join**
-  * [Join RocketChat](https://chat.openswitch.net/home)
-  * [Join mailing list](https://github.com/open-switch/opx-docs/wiki/ops-dev@lists.openswitch.net)
+  * [RocketChat](https://chat.openswitch.net/home)
+  * [Mailing list](https://github.com/open-switch/opx-docs/wiki/ops-dev@lists.openswitch.net)
