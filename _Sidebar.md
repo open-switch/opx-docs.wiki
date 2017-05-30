@@ -15,11 +15,11 @@
 * **Program**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   * [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
-    * [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
-    * [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
-    * [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
-    * [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
-    * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
+  * [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
+  * [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
+  * [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
+  * [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
+  * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 * **Contribute**
   * [OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
   * [OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
