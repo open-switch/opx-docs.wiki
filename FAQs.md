@@ -27,9 +27,6 @@
 **A**: SAI defines the common API supported by multiple ASIC vendors. The SAI implementation depends on each individual vendor's SDK, which may not be open-sourced itself. Depending on the vendor's license model, OPX Base may or may not be allowed to open source the SAI implementation.
 
 ***
-
-
-***
 ### Q: Which hardware platforms are you running OPX Base on?
 **A**: The current release of OPX Base supports Dell S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
 
