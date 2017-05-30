@@ -9,7 +9,7 @@ This information describes how the OpenSwitch OPX Base architecture provides an 
 - System device interface (SDI)
 - Platform description infrastructure
 - Application and tools
-- Run-time
+- Run-time processes and components
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/opx_components.png)
 
