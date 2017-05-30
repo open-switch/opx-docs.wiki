@@ -9,7 +9,7 @@
 ***
 
 ### Q: How do I build an ONIE installer image?
-**A**: The build process is fully automated (see [OpenSwitch ONIE installer](https://github.com/open-switch/opx-onie-installer/blob/master/README.md) and [opx-build](https://github.com/open-switch/opx-build) for complete information.
+**A**: The build process is fully automated (see [OpenSwitch ONIE installer](https://github.com/open-switch/opx-onie-installer/blob/master/README.md) and [opx-build](https://github.com/open-switch/opx-build) for complete information).
 
 ***
 
