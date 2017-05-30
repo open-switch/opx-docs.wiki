@@ -26,8 +26,12 @@
 **A**: The current release of OPX Base supports S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
 
 ***
-### Q: Who are the current network companies you are currently working with for future OPX Base development?
+### Q: Who are the current network companies you are currently working with for future development?
 **A**: We're currently working with IP Infusion, Big Switch Networks, Cumulus Networks, and Pluribus Networks for future software releases. 
+
+***
+### Q: Who are the ASIC vendors you are currently working with for future development?
+**A**: We're currently working with Broadcom, Barefoot Networks, Cavium, and Innovium just to name a few.
 
 ***
 
