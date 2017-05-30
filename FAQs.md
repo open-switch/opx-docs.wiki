@@ -26,6 +26,10 @@
 **A**: The current release of OPX Base supports S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
 
 ***
+### Q: Who are the current network companies you are currently working with for future OPX Base development?
+**A**: We're currently working with IP Infusion, Big Switch Networks, Cumulus Networks, and Pluribus Networks for future software releases. 
+
+***
 
 ### Q: Why are certain SAI implementations only distributed in binary form?
 **A**: SAI defines the common API supported by multiple ASIC vendors. The SAI implementation depends on each individual vendor's SDK, which may not be open-sourced itself. Depending on the vendor's license model, OPX Base may or may not be allowed to open source the SAI implementation.
