@@ -22,13 +22,13 @@
 **A**: OPX Base is fully open-sourced at GitHub, and distributed under an Apache license. It is maintained as multiple repositories, instead of a single large repo for manageability reasons (see [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories) for a complete listing).
 
 ***
+### Q: Which hardware platforms are you running OPX Base on?
+**A**: The current release of OPX Base supports Dell S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
+
+***
 
 ### Q: Why are certain SAI implementations only distributed in binary form?
 **A**: SAI defines the common API supported by multiple ASIC vendors. The SAI implementation depends on each individual vendor's SDK, which may not be open-sourced itself. Depending on the vendor's license model, OPX Base may or may not be allowed to open source the SAI implementation.
-
-***
-### Q: Which hardware platforms are you running OPX Base on?
-**A**: The current release of OPX Base supports Dell S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
 
 ***
 ### Q: What is your testing strategy for multiple ASIC vendors to check in the code?
