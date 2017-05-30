@@ -43,16 +43,16 @@
 **A**: We do recommend using the vendor drivers that currently exist in Linux today, but we don't recommend system vendors or ODM platforms to provide kernel-level modules or kernel modifications. 
 
 ***
-### Q: Does OPX Base support ToR as well as modular switches?
-**A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, OPX Base does not currently support fabric in this release.
-
-***
 ### Q: Which open networking solutions and companies are you working with for future development?
 **A**: Dell EMC OS10 Enterprise and OPEN Editions, Big Switch Networks, Cumulus Networks, IP Infusion, and Pluribus Networks just to name a few.
 
 ***
 ### Q: How can I port OPX Base to a new device?
 **A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
+
+***
+### Q: Does OPX Base support ToR as well as modular switches?
+**A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, OPX Base does not currently support fabric in this release.
 
 ***
 ### Q: How can I contribute to OPX Base?
