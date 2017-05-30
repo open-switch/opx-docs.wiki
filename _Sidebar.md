@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/open-switch/opx-docs/wiki)
-* [[FAQs]]
 * [OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
+* [[FAQs]]
 * [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
 * **Administrate**
   * [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
