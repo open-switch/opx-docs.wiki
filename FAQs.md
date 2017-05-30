@@ -9,7 +9,7 @@
 ***
 
 ### Q: Is OPX Base a Linux distribution?
-**A**: No. OPX Base is Linux-based but not a distribution by itself. OPX Base runs on Debian Jessie and has also been ported to Ubuntu (as a snap).
+**A**: OPX Base is Linux-based but not a distribution by itself. OPX Base runs on Debian Jessie and has also been ported to Ubuntu (as a snap).
 
 ***
 
