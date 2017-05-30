@@ -3,10 +3,10 @@ This information describes how the OpenSwitch OPX Base architecture provides an 
 ## Components
 - Linux infrastructure
 - Control plane services (CPS)
-- Network adaptation services (NAS)
+- [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
 - Switch abstraction interface (SAI)
 - Platform adaptation service (PAS)
-- System device interface (SDI)
+- [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
 - Platform description infrastructure
 - Application and tools
 
