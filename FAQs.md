@@ -55,9 +55,5 @@
 **A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
 
 ***
-### Q: Which management, orchestration, and automation solutions are you working with for future development?
-**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Docker, Nagios, NEC, Open Network Operating System (ONOS), Open Daylight (ODL), Perl, Puppet Labs, Python, Ubuntu, and many more.
-
-***
 ### Q: How can I contribute to OPX Base?
 **A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
