@@ -31,10 +31,6 @@
 **A**: The current release of OPX Base supports Dell S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
 
 ***
-### Q: How can I port OPX Base to a new device?
-**A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
-
-***
 ### Q: How can I contribute to OPX Base?
 **A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
 
@@ -46,3 +42,6 @@
 ### Q: Does OPX Base support ToR as well as modular switches?
 **A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, we don't currently have implementation of the fabric today in OpenSwitch.
 
+***
+### Q: How can I port OPX Base to a new device?
+**A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
