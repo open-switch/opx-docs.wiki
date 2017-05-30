@@ -1,5 +1,5 @@
 ### Q: What is OpenSwitch OPX Base?
-**A**: The OpenSwitch OPX Base system is an innovative operating system for network systems. It uses an unmodified Linux kernel and standard distribution to take advantage of rich ecosystem, and also provide flexibility in customizing your system according to your network needs.
+**A**: OpenSwitch OPX Base is an innovative operating system for network systems. It uses an unmodified Linux kernel and standard distribution to take advantage of rich ecosystem, and also provide flexibility in customizing your system according to your network needs.
 
 ***
 
