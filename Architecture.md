@@ -26,7 +26,7 @@ The CPS services support a publisher/subscriber model. Server application publis
 ## Network adaptation service
 The NAS manages the high-level NPU abstraction and adaptation, and abstracts and aggregates the core functionality required for networking access at Layer 1 (physical), Layer 2 (VLAN, link aggregation), Layer 3 (routing), ACL, QoS, and network monitoring.
 
-The NAS enables adaptation of the low-level switch abstraction provided by the SAI for standard Linux networking APIs and interfaces, and CPS API functionality. The NAS is also responsible for providing packet I/O services using the Linux kernel IP stack (see [Network adaptation service](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service) for more information).
+The NAS enables adaptation of the low-level switch abstraction provided by the SAI for standard Linux networking APIs and interfaces, and CPS API functionality. The NAS is also responsible for providing packet I/O services using the Linux kernel IP stack (see [Network adaptation service](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service) for complete information).
 
 ## Switch abstraction interface
 The SAI API is based on the Open Compute Project SAI API specification. The NAS implementation uses the SAI API, rather than a vendor-dependent SDK API to access NPU services.
@@ -68,7 +68,7 @@ Other approaches not mentioned are also possible, as long as the implementation 
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/oe_prodarch2.png)
 
-This example shows a simple implementation of the standard SDI function `sdi_temperature_get` using `sysfs` (see [System device interface](https://github.com/open-switch/opx-docs/wiki/System-device-interface) for more information).
+This example shows a simple implementation of the standard SDI function `sdi_temperature_get` using `sysfs` (see [System device interface](https://github.com/open-switch/opx-docs/wiki/System-device-interface) for complete information).
 
 ### Platform description infrastructure
 The platform description infrastructure describes platform-specific configuration parameters — number of ports per system, supported transceiver modules, mapping of Linux interfaces to physical ports, and number of fans and power supply units. This component also contains the platform-specific system startup configuration and scripts.
@@ -79,4 +79,4 @@ The OPX Base software provides a set of tools and commands that allow system adm
 A thermal control application is also provided to prevent damage of hardware components in case of overheating and/or fan failure.
 
 ### Run-time
-NAS run-time processes and components (see [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time) for more information).
+NAS run-time processes and components (see [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time) for complete information).
