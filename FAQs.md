@@ -42,5 +42,5 @@
 **A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
 
 ***
-###Q: Does OPX Base support ToR as well as modular switches?
+### Q: Does OPX Base support ToR as well as modular switches?
 **A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together and then talk to them all through the CPS layer (as if they were local). The S6000-ON platform supports it but we don't currently have implementation of the fabric today in OpenSwitch.
