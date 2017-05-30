@@ -40,7 +40,7 @@
 
 ***
 ### Q: Do you recommend using the Linux standard drivers and interfaces in the SDI layer or are they vendor provided?
-**A**: We do recommend using the vendor drivers that currently exist in Linux today. We don't recommend system vendors or ODM platforms to provide kernel-level modules or kernel modifications.
+**A**: We do recommend using the vendor drivers that currently exist in Linux today, but we don't recommend system vendors or ODM platforms to provide kernel-level modules or kernel modifications. 
 
 ***
 ### Q: How can I port OPX Base to a new device?
