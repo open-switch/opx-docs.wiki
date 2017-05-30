@@ -25,3 +25,24 @@
 
 ### Q: How do I get the OPX Base source code?
 **A**: OPX Base is fully open-sourced at GitHub, and distributed under an Apache license. It is maintained as multiple repositories, instead of a single large repo for manageability reasons (see [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories) for a complete listing).
+
+***
+
+### Q: Why are certain SAI implementations only distributed in binary form?
+**A**: SAI defines the common API supported by multiple ASIC vendors. The SAI implementation depends on each individual vendor's SDK, which may not be open-sourced itself. Depending on the vendor's license model, OPX Base may or may not be allowed to open source the SAI implementation.
+
+***
+### Q: Which hardware platforms and ASIC chipsets are you running OPX Base on?
+**A**: The current release of OPX Base supports Dell S6000-ON devices only. Future implementations will support various devices and platforms.
+
+***
+### Q: Does OPX Base have it's own hardware?
+**A**: OPX Base is purely a software solution.
+
+***
+### Q: How can I port OPX Base to a new device?
+**A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
+
+***
+### Q: How can I contribute to OPX Base?
+**A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
