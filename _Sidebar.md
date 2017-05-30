@@ -11,7 +11,7 @@
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
   * [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
-  * [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
+  * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 * **Program**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   * [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
