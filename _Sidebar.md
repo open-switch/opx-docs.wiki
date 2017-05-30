@@ -14,9 +14,6 @@
   * [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 * **Program**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
-    * [Network adaptation service](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
-    * [System device interface](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
-    * [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
   * [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
     * [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
     * [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
