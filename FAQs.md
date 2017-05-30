@@ -39,9 +39,10 @@
 **A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
 
 ***
+### Q: What is your testing strategy for multiple ASIC vendors to check in the code?
+**A**: We have an initial test framework which is based on Ansible test suites. ASIC vendors have the ability to take OpenSwitch itself, run it on their platforms, and run the test suite that we're building. We're currently working on testing and qualification labs for future releases.
+
+***
 ### Q: Does OPX Base support ToR as well as modular switches?
 **A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, we don't currently have implementation of the fabric today in OpenSwitch.
 
-***
-### Q: What is your testing strategy for multiple ASIC vendors to check in the code?
-**A**: We have an initial test framework which is based on Ansible test suites. ASIC vendors have the ability to take OpenSwitch itself, run it on their platforms, and run the test suite that we're building. We're currently working on testing and qualification labs for future releases.
