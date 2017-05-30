@@ -31,12 +31,12 @@
 **A**: SAI defines the common API supported by multiple ASIC vendors. The SAI implementation depends on each individual vendor's SDK, which may not be open-sourced itself. Depending on the vendor's license model, OPX Base may or may not be allowed to open source the SAI implementation.
 
 ***
-### Q: What is your testing strategy for multiple ASIC vendors to check in the code?
-**A**: We have an initial test framework which is based on Ansible test suites. ASIC vendors have the ability to use OpenSwitch itself, run it on their platforms, and run the test suite that we're building. We're currently working on testing and qualification labs for future releases.
-
-***
 ### Q: Which ASIC vendors you are working with for future development?
 **A**: We're currently working with Broadcom, Barefoot Networks, Cavium, and Innovium just to name a few.
+
+***
+### Q: What is your testing strategy for multiple ASIC vendors to check in the code?
+**A**: We have an initial test framework which is based on Ansible test suites. ASIC vendors have the ability to use OpenSwitch itself, run it on their platforms, and run the test suite that we're building. We're currently working on testing and qualification labs for future releases.
 
 ***
 ### Q: Do you recommend using the Linux standard drivers and interfaces in the SDI layer or are they vendor provided?
@@ -47,16 +47,16 @@
 **A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, OPX Base does not currently support fabric in this release.
 
 ***
-### Q: Which management, orchestration, and automation solutions are you working with for future development?
-**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Nagios, NEC, Open Network Operating System (ONOS), Open Daylight (ODL), Perl, Puppet Labs, and Python.
+### Q: Which open networking solutions and companies are you working with for future development?
+**A**: Dell EMC OS10 Enterprise and OPEN Editions, Big Switch Networks, Cumulus Networks, IP Infusion, and Pluribus Networks.
 
 ***
 ### Q: How can I port OPX Base to a new device?
 **A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
 
 ***
-### Q: Which open networking solutions and companies are you working with for future development?
-**A**: Dell EMC OS10 Enterprise and OPEN Editions, Big Switch Networks, Cumulus Networks, IP Infusion, and Pluribus Networks.
+### Q: Which management, orchestration, and automation solutions are you working with for future development?
+**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Nagios, NEC, Open Network Operating System (ONOS), Open Daylight (ODL), Perl, Puppet Labs, and Python.
 
 ***
 ### Q: How can I contribute to OPX Base?
