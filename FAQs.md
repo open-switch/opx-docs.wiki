@@ -32,7 +32,7 @@
 
 ***
 ### Q: What is your testing strategy for multiple ASIC vendors to check in the code?
-**A**: We have an initial test framework which is based on Ansible test suites. ASIC vendors have the ability to take OpenSwitch itself, run it on their platforms, and run the test suite that we're building. We're currently working on testing and qualification labs for future releases.
+**A**: We have an initial test framework which is based on Ansible test suites. ASIC vendors have the ability to use OpenSwitch itself, run it on their platforms, and run the test suite that we're building. We're currently working on testing and qualification labs for future releases.
 
 ***
 ### Q: Which ASIC vendors you are working with for future development?
