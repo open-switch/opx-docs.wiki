@@ -7,5 +7,5 @@ SAI stands for _switch abstraction interface_ and is a common API that is suppor
 ## Is OPX Base a Linux distribution?
 No. OPX Base is Linux-based but not a distribution by itself. OPX Base runs on Debian Jessie and has also been ported to Ubuntu (as a snap).
 
-** How do I get OPX Base?
+## How do I get OPX Base?
 Follow the [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system) instructions to produce an OpenSwitch image.
