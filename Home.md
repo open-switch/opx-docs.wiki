@@ -44,6 +44,6 @@
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
 ### Resources
-- Join the RocketChat conversation at [chat.openswitch.net](https://chat.openswitch.net/home)
-- Join the mailing list at [ops-dev@lists.openswitch.net](ops-dev@lists.openswitch.net)
-- View the Open Compute Project Summit 2017 [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ)
+- Join the [RocketChat conversation](https://chat.openswitch.net/home)
+- Join the [mailing list](ops-dev@lists.openswitch.net)
+- View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP 2017
