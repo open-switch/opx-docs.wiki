@@ -3,11 +3,6 @@
 
 ***
 
-### Q: What is SAI and what is the relationship between OPX Base and SAI?
-**A**: SAI stands for _switch abstraction interface_ and is a common API that is supported by many switch ASIC vendors. OPX Base uses the SAI to program multiple ASIC platforms naturally.
-
-***
-
 ### Q: Is OPX Base a Linux distribution?
 **A**: OPX Base is Linux-based but not a distribution by itself. OPX Base runs on Debian Jessie and has also been ported to Ubuntu (as a snap).
 
