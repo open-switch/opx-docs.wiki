@@ -56,4 +56,4 @@
 
 ***
 ### Q: Which management, orchestration, and automation solutions are you working with for future development?
-**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Nagios, NEC, ONOS, ODL, Perl, Puppet Labs, and Python.
+**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Nagios, NEC, Open Network Operating System (ONOS), Open Daylight (ODL), Perl, Puppet Labs, and Python.
