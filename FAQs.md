@@ -36,10 +36,6 @@
 **A**: The current release of OPX Base supports Dell S6000-ON devices only. Future implementations will support various devices and platforms.
 
 ***
-### Q: Does OPX Base have it's own hardware?
-**A**: OPX Base is purely a software solution.
-
-***
 ### Q: How can I port OPX Base to a new device?
 **A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
 
