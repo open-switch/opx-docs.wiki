@@ -48,7 +48,7 @@
 
 ***
 ### Q: Which open networking solutions and companies are you working with for future development?
-**A**: Dell EMC OS10 Enterprise and OPEN Editions, Big Switch Networks, Cumulus Networks, IP Infusion, and Pluribus Networks.
+**A**: Dell EMC OS10 Enterprise and OPEN Editions, Big Switch Networks, Cumulus Networks, IP Infusion, and Pluribus Networks just to name a few.
 
 ***
 ### Q: How can I port OPX Base to a new device?
