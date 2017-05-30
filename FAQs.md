@@ -39,6 +39,10 @@
 **A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, OPX Base does not currently support fabric in this release.
 
 ***
+### Q: Do you recommend using the Linux standard drivers and interfaces in the SDI layer or are they vendor provided?
+**A**: We do recommend you use the vendor's drivers that currently exist in Linux today. We don't recommend system vendors or ODM platforms to provide kernel-level modules or kernel modifications for that support.
+
+***
 ### Q: How can I port OPX Base to a new device?
 **A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
 
