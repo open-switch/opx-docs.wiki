@@ -15,3 +15,8 @@
 
 ### Q: How do I get OPX Base?
 **A**: Follow the [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system) instructions to produce an OpenSwitch image.
+
+***
+
+### Q: How do I get the OPX Base source code?
+**A**: OPX Base is fully open-sourced at GitHub, and distributed under an Apache license. It is maintained as multiple repositories, instead of a single large repo for manageability reasons (see [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories) for a complete listing).
