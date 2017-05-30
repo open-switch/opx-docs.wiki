@@ -14,7 +14,7 @@
 ***
 
 ### Q: How do I build an OPX Base image?
-**A**: See [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system) for complete instructions on how to produce an OpenSwitch OPX Base image.
+**A**: See [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system) for complete information on how to produce an OpenSwitch OPX Base image.
 
 ***
 
