@@ -35,6 +35,10 @@
 **A**: We have an initial test framework which is based on Ansible test suites. ASIC vendors have the ability to take OpenSwitch itself, run it on their platforms, and run the test suite that we're building. We're currently working on testing and qualification labs for future releases.
 
 ***
+### Q: Which ASIC vendors you are working with for future development?
+**A**: We're currently working with Broadcom, Barefoot Networks, Cavium, and Innovium just to name a few.
+
+***
 ### Q: Do you recommend using the Linux standard drivers and interfaces in the SDI layer or are they vendor provided?
 **A**: We do recommend using the vendor drivers that currently exist in Linux today, but we don't recommend system vendors or ODM platforms to provide kernel-level modules or kernel modifications. 
 
@@ -49,10 +53,6 @@
 ***
 ### Q: How can I contribute to OPX Base?
 **A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
-
-***
-### Q: Which ASIC vendors you are working with for future development?
-**A**: We're currently working with Broadcom, Barefoot Networks, Cavium, and Innovium just to name a few.
 
 ***
 ### Q: Which management, orchestration, and automation solutions are you working with for future development?
