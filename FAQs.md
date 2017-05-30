@@ -26,18 +26,6 @@
 **A**: The current release of OPX Base supports S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
 
 ***
-### Q: Which network companies you are working with for future development?
-**A**: We're currently working with IP Infusion, Big Switch Networks, Cumulus Networks, and Pluribus Networks for future software releases. 
-
-***
-### Q: Which ASIC vendors you are working with for future development?
-**A**: We're currently working with Broadcom, Barefoot Networks, Cavium, and Innovium just to name a few.
-
-***
-### Q: Which management, orchestration, and automation solutions are you working with for future development?
-**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Nagios, NEC, ONOS, ODL, Perl, Puppet Labs, and Python.
-
-***
 
 ### Q: Why are certain SAI implementations only distributed in binary form?
 **A**: SAI defines the common API supported by multiple ASIC vendors. The SAI implementation depends on each individual vendor's SDK, which may not be open-sourced itself. Depending on the vendor's license model, OPX Base may or may not be allowed to open source the SAI implementation.
@@ -61,3 +49,15 @@
 ***
 ### Q: How can I contribute to OPX Base?
 **A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
+
+***
+### Q: Which network companies you are working with for future development?
+**A**: We're currently working with IP Infusion, Big Switch Networks, Cumulus Networks, and Pluribus Networks for future software releases. 
+
+***
+### Q: Which ASIC vendors you are working with for future development?
+**A**: We're currently working with Broadcom, Barefoot Networks, Cavium, and Innovium just to name a few.
+
+***
+### Q: Which management, orchestration, and automation solutions are you working with for future development?
+**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Nagios, NEC, ONOS, ODL, Perl, Puppet Labs, and Python.
