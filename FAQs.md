@@ -47,13 +47,13 @@
 **A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, OPX Base does not currently support fabric in this release.
 
 ***
+### Q: Which management, orchestration, and automation solutions are you working with for future development?
+**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Nagios, NEC, Open Network Operating System (ONOS), Open Daylight (ODL), Perl, Puppet Labs, and Python.
+
+***
 ### Q: How can I port OPX Base to a new device?
 **A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
 
 ***
 ### Q: How can I contribute to OPX Base?
 **A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
-
-***
-### Q: Which management, orchestration, and automation solutions are you working with for future development?
-**A**: We're currently working with Ansible, Blue Planet, Chef, CloudBand, Nagios, NEC, Open Network Operating System (ONOS), Open Daylight (ODL), Perl, Puppet Labs, and Python.
