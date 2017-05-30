@@ -23,7 +23,7 @@
 
 ***
 ### Q: Which hardware platforms are you running OPX Base on?
-**A**: The current release of OPX Base supports Dell S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
+**A**: The current release of OPX Base supports S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
 
 ***
 
