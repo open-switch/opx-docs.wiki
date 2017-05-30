@@ -8,13 +8,13 @@
 
 ***
 
-### Q: How do I build an ONIE installer image?
-**A**: The build process is fully automated (see [OpenSwitch ONIE installer](https://github.com/open-switch/opx-onie-installer/blob/master/README.md) and [opx-build](https://github.com/open-switch/opx-build) for complete information.
+### Q: Is OPX Base a Linux distribution?
+**A**: OPX Base is Linux-based but not a distribution by itself. OPX Base runs on Debian Jessie and has also been ported to Ubuntu (as a snap).
 
 ***
 
-### Q: Is OPX Base a Linux distribution?
-**A**: OPX Base is Linux-based but not a distribution by itself. OPX Base runs on Debian Jessie and has also been ported to Ubuntu (as a snap).
+### Q: How do I build an ONIE installer image?
+**A**: The build process is fully automated (see [OpenSwitch ONIE installer](https://github.com/open-switch/opx-onie-installer/blob/master/README.md) and [opx-build](https://github.com/open-switch/opx-build) for complete information.
 
 ***
 
