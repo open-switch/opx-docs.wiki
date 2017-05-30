@@ -40,7 +40,7 @@
 
 ***
 ### Q: Does OPX Base support ToR as well as modular switches?
-**A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, future OPX Base releases will support fabric.
+**A**: OPX Base supports both ToR and modular switches using the CPS layer. The CPS layer allows you to configure a group of switches together, and then talk to them all through the CPS layer (as if they were local). Although the S6000-ON platform supports it, OPX Base does not currently support fabric in this release.
 
 ***
 ### Q: How can I port OPX Base to a new device?
