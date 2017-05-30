@@ -9,6 +9,7 @@ This information describes how the OpenSwitch OPX Base architecture provides an 
 - System device interface (SDI)
 - Platform description infrastructure
 - Application and tools
+- Run-time
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/opx_components.png)
 
@@ -76,3 +77,6 @@ The platform description infrastructure describes platform-specific configuratio
 The OPX Base software provides a set of tools and commands that allow system administrators to access hardware functionality such as physical port, transceiver information, and system inventory (see [Operation and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands) for more information).
 
 A thermal control application is also provided to prevent damage of hardware components in case of overheating and/or fan failure.
+
+### Run-time
+NAS run-time processes and components (see [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time) for more information).
