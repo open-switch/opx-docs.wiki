@@ -3,7 +3,7 @@
 
 ***
 
-### Q: What is SAI? 
+### Q: What is SAI and what is the relationship between OPX Base and SAI?
 **A**: SAI stands for _switch abstraction interface_ and is a common API that is supported by many switch ASIC vendors. OPX Base uses the SAI to program multiple ASIC platforms naturally.
 
 ***
