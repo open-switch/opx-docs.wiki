@@ -51,10 +51,6 @@
 **A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
 
 ***
-### Q: Which network companies you are working with for future development?
-**A**: We're currently working with IP Infusion, Big Switch Networks, Cumulus Networks, and Pluribus Networks for future software releases. 
-
-***
 ### Q: Which ASIC vendors you are working with for future development?
 **A**: We're currently working with Broadcom, Barefoot Networks, Cavium, and Innovium just to name a few.
 
