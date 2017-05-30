@@ -31,10 +31,6 @@
 **A**: The current release of OPX Base supports Dell S6000-ON devices only. Future implementations will support various devices, platforms, and ASIC vendors.
 
 ***
-### Q: How can I contribute to OPX Base?
-**A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
-
-***
 ### Q: What is your testing strategy for multiple ASIC vendors to check in the code?
 **A**: We have an initial test framework which is based on Ansible test suites. ASIC vendors have the ability to take OpenSwitch itself, run it on their platforms, and run the test suite that we're building. We're currently working on testing and qualification labs for future releases.
 
@@ -45,3 +41,7 @@
 ***
 ### Q: How can I port OPX Base to a new device?
 **A**: See the [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide) for complete information.
+
+***
+### Q: How can I contribute to OPX Base?
+**A**: OPX Base welcomes collaboration with the community in many different capacities. See [Contribute to OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base), [Contribute to OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing), and [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs) for complete information.
