@@ -19,5 +19,5 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - YANG — not Yang or yang
 
 ## Notes
-All notes or important information should be tagged as Blockquote to stand out and be easily noticed.
+All notes or important information should be tagged as Blockquote (>) to stand out and be easily noticed.
 > **NOTE**: This is important information.
