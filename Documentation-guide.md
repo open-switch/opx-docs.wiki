@@ -5,6 +5,7 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - Only one space after each sentence — no need to use two spaces
 - Don't leave single sentences hanging — combine with relevant information for readability
 - All _paths_ should be in italics — use underscore before and after the path
+- Don't use H1 — use H2 (##) for easy reading
 
 ## Capitalization
 - ACL — not Acl or acl
