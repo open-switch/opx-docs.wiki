@@ -1,4 +1,4 @@
-## Preliminary information
+## Preliminary information and work-in-progress
 
 We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base.
 
