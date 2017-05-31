@@ -15,5 +15,5 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - YANG — not Yang or yang
 
 ## Notes
-All notes or important information should appear with a bar on the left side to stand out from the rest of the text.
+All notes or important information should appear with a bar on the left side to stand out and be easily noticed.
 > **NOTE**: This is important information.
