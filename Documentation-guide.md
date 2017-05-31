@@ -6,9 +6,9 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - Don't leave single sentences hanging — combine with relevant information for readability
 - All _paths_ should be in italics — use underscore before and after the path
 - Don't use H1 — use H2 (## This is a title) for easy reading
-- All code should be intended with four spaces — aids readability and helps developers quickly see code
+- All code should be tagged as Code (`$ sudo`) — aids readability and helps developers quickly see code
 
-`$ sudo`
+
 
 ## Capitalization
 - ACL — not Acl or acl
