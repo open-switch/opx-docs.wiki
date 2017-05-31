@@ -42,5 +42,5 @@ Not explained here are the basics — create repositories, branches, commit chan
 - YANG — not Yang or yang
 
 ## Notes
-All notes or important information are tagged as Blockquote (>) to stand out and be easily noticed.
+All notes or important information is tagged as Blockquote (>) to stand out and be easily noticed.
 > **NOTE**: This is important information.
