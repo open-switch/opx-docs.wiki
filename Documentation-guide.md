@@ -1,4 +1,4 @@
-This guide provides information on how to contribute to the OpenSwitch OPX Base documentation. OPX Base currently uses the [open-source GitHub Markup library](https://github.com/github/markup) so you can write in Markdown, RST, Textile, or any other supported format.
+This information explains how to contribute to the OpenSwitch OPX Base documentation. OPX Base uses the [open-source GitHub Markup library](https://github.com/github/markup) so you can write in Markdown, RST, Textile, or any other supported format.
 
 ## Preferences
 - Don't use h1 — use h2 (## This is a title) for easy reading
