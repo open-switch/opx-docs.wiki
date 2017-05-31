@@ -1,3 +1,6 @@
+Virtualization software is used to test software or applications in different environments. This can potentially save money by running multiple servers virtually on one computer.
+
+##  Select virtual machine software
 We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. Go to [VirtualBox](https://www.virtualbox.org/) to download the virtual machine software, then see [Install on Linux hosts](https://www.virtualbox.org/manual/ch02.html#install-linux-host) to verify your current system meets all installation requirements.
 
 You can also use VMware Workstation Player (free version), or VMware Workstation Pro if you have a current paid license.
