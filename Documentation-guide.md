@@ -14,6 +14,7 @@ Not explained here are the basics — create repositories, branches, commit chan
 - Don't leave single sentences hanging — combine with relevant information for readability
 - All code examples are indented four spaces — automatically adds grey box around code (see example below)
 - Step numbers should appear in bold (**1**) — helps step numbers stand out
+- Think of your audience while writing — include enough information to support concepts
 - Don't bold punctuation — no reason to bold periods in steps or colons
 - All code is tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
 - Write casually and have fun — use contractions and explain in simple terms (as you would to a peer)
