@@ -23,7 +23,7 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 All notes or important information should be tagged as Blockquote (>) to stand out and be easily noticed.
 > **NOTE**: This is important information.
 
-## Format example
+## Example
 ### OPX Base repository
 **1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
 
