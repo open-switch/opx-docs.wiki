@@ -14,6 +14,7 @@ Not explained here are the basics — create repositories, branches, commit chan
 - All code examples should be indented four spaces in Code view — automatically adds grey box around code (see example below)
 - Step numbers should appear in bold (**1**) — helps step numbers stand out
 - All code should be tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
+- Write casually and have fun — use contractions and explain in simple terms (as you would to a peer)
 
 ## Example
 ### OPX Base repository
