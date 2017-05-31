@@ -4,7 +4,7 @@ Not explained here are the basics — create repositories, branches, commit chan
 
 ## Preferences
 - Don't use h1 — use h2 (## This is a title) for easy reading
-- Use h3 for step headers — aids readability (see example below)
+- Use h3 for step headings — aids readability (see example below)
 - Sentence-case titles only — aids readability and simplifies organization
 - Keep titles under five words — aids readability and simplicity
 - Write in active voice — anything ending in _ing_ or _ed_ is passive
