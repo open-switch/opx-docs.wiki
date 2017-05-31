@@ -19,3 +19,5 @@ We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base.
 **7**. Select **Dynamically allocated** for the physical hard disk, then click **Next**.
 
 **8**. Click **Browse** and select the OPX Base image file (stored on an HTTP/TFTP/FTP server), select the virtual hard disk size, then click **Create**.
+
+To be completed...
