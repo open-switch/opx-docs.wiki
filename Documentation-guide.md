@@ -6,7 +6,7 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - Only one space after each sentence — no need to use two spaces
 - All _paths_ should be in italics — use underscore before and after the path
 - Don't leave single sentences hanging — combine with relevant information for readability
-- All code examples should be indented four spaces in Code view — automatically adds grey box around code
+- All code examples should be indented four spaces in Code view — automatically adds grey box around code (see example below)
 - Step numbers should appear in bold (**1**) — helps step numbers stand out
 - All code should be tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
 
