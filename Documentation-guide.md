@@ -2,6 +2,7 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 
 ## Preferences
 - Don't use h1 — use h2 (## This is a title) for easy reading
+- Use h3 for step headers — aids readability (see example below)
 - Sentence-case titles only — aids readability and simplifies organization
 - Only one space after each sentence — no need to use two spaces
 - All _paths_ should be in italics — use underscore before and after the path
