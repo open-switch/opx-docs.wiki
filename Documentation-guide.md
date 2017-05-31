@@ -6,14 +6,15 @@ Not explained here are the basics — create repositories, branches, commit chan
 - Don't use h1 — use h2 (## This is a title) for easy reading
 - Use h3 for step headers — aids readability (see example below)
 - Sentence-case titles only — aids readability and simplifies organization
+- Keep titles under five words — aids readability and simplicity
 - Write in active voice — anything ending in _ing_ or _ed_ is passive
 - Only one space after each sentence — no need to use two spaces
 - Write in first person — explain how you would complete steps
 - All _paths_ should be in italics — use underscore before and after the path
 - Don't leave single sentences hanging — combine with relevant information for readability
-- All code examples should be indented four spaces in Code view — automatically adds grey box around code (see example below)
+- All code examples are indented four spaces in Code view — automatically adds grey box around code (see example below)
 - Step numbers should appear in bold (**1**) — helps step numbers stand out
-- All code should be tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
+- All code is tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
 - Write casually and have fun — use contractions and explain in simple terms (as you would to a peer)
 
 ## Example
@@ -39,5 +40,5 @@ Not explained here are the basics — create repositories, branches, commit chan
 - YANG — not Yang or yang
 
 ## Notes
-All notes or important information should be tagged as Blockquote (>) to stand out and be easily noticed.
+All notes or important information are tagged as Blockquote (>) to stand out and be easily noticed.
 > **NOTE**: This is important information.
