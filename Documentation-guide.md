@@ -8,7 +8,7 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - Don't use H1 — use H2 (## This is a title) for easy reading
 - All code should be intended with four spaces — aids readability and helps developers quickly see code
 
-    $ sudo
+`$ sudo`
 
 ## Capitalization
 - ACL — not Acl or acl
