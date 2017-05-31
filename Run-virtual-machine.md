@@ -1,1 +1,1 @@
-We recommend using [VirtualBox](https://www.virtualbox.org/wiki/Downloads) to virtualize or test with OPX Base.
+We recommend using [VirtualBox](https://www.virtualbox.org/wiki/Downloads) to virtualize or test OPX Base.
