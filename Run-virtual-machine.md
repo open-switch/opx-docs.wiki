@@ -21,7 +21,14 @@ We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. 
 
 You can also use VMware Workstation Player (free version), or VMware Workstation Pro if you have a current paid license.
 
-## Install VirtualBox from Debian package
+## Import OVA file into environment
 NEED STEPS FROM DEVELOPMENT
 
+## Start VM
+ADD STEPS FROM VIRTUALIZATION GUIDE
+
+## Install OPX Base
 See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
+
+## Run OPX Base environment
+NEED STEPS FROM DEVELOPMENT
