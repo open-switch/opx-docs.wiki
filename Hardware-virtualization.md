@@ -23,5 +23,5 @@ You can install OPX Base on a virtual machine, similar to installing OpenSwitch 
 
 Main differences:
 - A host machine running Linux, Windows, or Mac OS X with at least 8GB of RAM and 100GB available disk space, and Virtual Box installed. The instructions to Create Virtual Machine have been tested on Ubuntu 16.04LTS, Windows 7, and Mac OS X El Capitan.
-- The virtual machine needs to have one network interface configured for the Management interface (Network Adapter 1, eth0). This is automatically created when using the VM tool (see Create virtual machine).
+- The virtual machine needs to have one network interface configured for the Management interface (Network Adapter 1, eth0). This is automatically created when using the VM tool (see [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)).
 - Install the corresponding SDI and SAI packages that access simulated hardware instead of the OPX Base SDI and SAI packages.
