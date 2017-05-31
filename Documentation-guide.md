@@ -16,7 +16,7 @@ Not explained here are the basics — create repositories, branches, commit chan
 - Step numbers should appear in bold (**1**) — helps step numbers stand out
 - Think of your audience while writing — include enough information to support concepts
 - Don't bold punctuation — no reason to bold periods in steps or colons
-- All code is tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
+- All code within sentences (not steps) is tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
 - Write casually and have fun — use contractions and explain in simple terms (as you would to a peer)
 
 ## Example
