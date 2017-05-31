@@ -16,7 +16,7 @@ The virtualization infrastructure simulates hardware events and functionality:
 - Open virtual appliance (OVA) OPX Base file — contains a bootable ONIE image
 - Binary software image for OPX Base
 
-##  Select virtual machine software
+##  Select virtualization software
 We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. Go to [VirtualBox](https://www.virtualbox.org/) to download the virtualization software, then see [Install on Linux hosts](https://www.virtualbox.org/manual/ch02.html#install-linux-host) to verify your current system meets all installation requirements.
 
 > You can also use Workstation Pro if you have a current paid license.
