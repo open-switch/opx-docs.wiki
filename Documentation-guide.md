@@ -10,19 +10,6 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - Step numbers should appear in bold (**1**) — helps step numbers stand out
 - All code should be tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
 
-## Capitalization
-- ACL — not Acl or acl
-- API — not api
-- Linux — not linux or LINUX
-- NETCONF — not Netconf or netconf
-- QoS — not qos, Qos or QOS
-- URL — not url or Url
-- YANG — not Yang or yang
-
-## Notes
-All notes or important information should be tagged as Blockquote (>) to stand out and be easily noticed.
-> **NOTE**: This is important information.
-
 ## Example
 ### OPX Base repository
 **1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
@@ -35,3 +22,16 @@ All notes or important information should be tagged as Blockquote (>) to stand o
     sudo apt-get update
     sudo apt-get install opx-dell-s6000
     reboot
+
+## Capitalization
+- ACL — not Acl or acl
+- API — not api
+- Linux — not linux or LINUX
+- NETCONF — not Netconf or netconf
+- QoS — not qos, Qos or QOS
+- URL — not url or Url
+- YANG — not Yang or yang
+
+## Notes
+All notes or important information should be tagged as Blockquote (>) to stand out and be easily noticed.
+> **NOTE**: This is important information.
