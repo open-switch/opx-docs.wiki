@@ -21,3 +21,16 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 ## Notes
 All notes or important information should be tagged as Blockquote (>) to stand out and be easily noticed.
 > **NOTE**: This is important information.
+
+## Sample section
+### OPX Base repository
+**1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
+
+    deb http://dl.bintray.com/open-switch/opx-apt jessie main
+    deb https://dell-networking.bintray.com/opx-apt jessie main
+
+**2.** Update and install the package.
+
+    sudo apt-get update
+    sudo apt-get install opx-dell-s6000
+    reboot
