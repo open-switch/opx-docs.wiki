@@ -3,7 +3,7 @@
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
 
 ### Installation
-- [Install OPX Base on Dell S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
+- [Install OPX Base on S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
 - [Software virtualization](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
 
 ### Administration
