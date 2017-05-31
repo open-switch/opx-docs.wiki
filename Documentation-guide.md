@@ -1,12 +1,14 @@
 This information explains how to contribute to the OpenSwitch OPX Base documentation project. OPX Base uses the [open-source GitHub Markup library](https://github.com/github/markup) so you can write in Markdown, RST, Textile, or any other supported format.
 
-Not explained here are the basics — create repositories, branches, commit changes, and so on (see [Hello World](https://guides.github.com/activities/hello-world/) for basic GitHub information). Use the tips below to write effective and easy-to-read documentation which follow the OPX Base standards and styles.
+Not explained here are the basics — create repositories, branches, commit changes, and so on (see [Hello World](https://guides.github.com/activities/hello-world/) for basic GitHub information). Use the preferences below to write effective and easy-to-read documentation which follow the OPX Base standards and styles.
 
 ## Preferences
 - Don't use h1 — use h2 (## This is a title) for easy reading
 - Use h3 for step headers — aids readability (see example below)
 - Sentence-case titles only — aids readability and simplifies organization
+- Write in active voice — anything ending in _ing_ or _ed_ is passive
 - Only one space after each sentence — no need to use two spaces
+- Write in first person — explain how you would complete steps
 - All _paths_ should be in italics — use underscore before and after the path
 - Don't leave single sentences hanging — combine with relevant information for readability
 - All code examples should be indented four spaces in Code view — automatically adds grey box around code (see example below)
