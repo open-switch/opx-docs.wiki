@@ -12,7 +12,7 @@
   * [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
   * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
-* **Programability**
+* **Programmability**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   * [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
   * [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
