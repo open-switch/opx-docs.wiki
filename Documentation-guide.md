@@ -4,7 +4,7 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - Sentence-case titles
 - Only one space after each sentence — no need to use two spaces
 - Don't leave single sentences hanging — combine with relevant information for readability
-- All paths should be in italics — use underscore before and after the path
+- All _paths_ should be in italics — use underscore before and after the path
 
 ## Capitalization
 - ACL — not Acl or acl
