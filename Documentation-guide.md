@@ -7,9 +7,9 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - All _paths_ should be in italics — use underscore before and after the path
 - Don't use h1 — use h2 (## This is a title) for easy reading
 - All code should be tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
-- All code examples should be 
+- All code examples should be indented four spaces
 
-
+    $ cd opx-onie-installer
 
 ## Capitalization
 - ACL — not Acl or acl
