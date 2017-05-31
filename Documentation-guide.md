@@ -13,3 +13,7 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 - QoS — not qos, Qos or QOS
 - URL — not url or Url
 - YANG — not Yang or yang
+
+## Notes and important information
+All notes or important information should appear with a bar on the left side to stand out from the rest of the text.
+> **NOTE**: This is important information.
