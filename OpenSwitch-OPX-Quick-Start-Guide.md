@@ -1,2 +1,0 @@
-- Installation
-- Build ONIE image
