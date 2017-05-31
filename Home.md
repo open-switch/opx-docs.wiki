@@ -4,7 +4,7 @@
 
 ### Installation
 - [Install OPX Base on S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform)
-- [Run VM](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
+- [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
 
 ### Administration
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
