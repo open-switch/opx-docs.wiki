@@ -2,5 +2,14 @@ This guide provides information on how to contribute to the OpenSwitch OPX Base 
 
 ## Preferences
 - Sentence-case titles
-- One space after each sentence
+- Only one space after each sentence — no need to use two spaces
 - Don't leave single sentences hanging — combine with relevant information for readability
+
+## Capitalization
+- ACL — not Acl or acl
+- API — not api
+- Linux — not linux or LINUX
+- NETCONF — not Netconf or netconf
+- QoS — not qos, Qos or QOS
+- URL — not url or Url
+- YANG — not Yang or yang
