@@ -41,11 +41,11 @@
 
 ### Contribute
 - [To OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
+- [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
 - [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
 ### Resources
-- [[Documentation guide]]
 - Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
 - Join the [mailing list](ops-dev@lists.openswitch.net)
 - View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
