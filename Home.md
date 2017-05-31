@@ -26,7 +26,6 @@
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
 - [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
 - [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
-- [[Documentation guide]]
 
 ### Programmability
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
@@ -46,6 +45,7 @@
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
 ### Resources
+- [[Documentation guide]]
 - Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
 - Join the [mailing list](ops-dev@lists.openswitch.net)
 - View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
