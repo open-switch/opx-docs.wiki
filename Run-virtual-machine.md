@@ -1,4 +1,4 @@
-We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. See [Install on Linux hosts](https://www.virtualbox.org/manual/ch02.html#install-linux-host) before you start to meet all requirements.
+We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. See [Install on Linux hosts](https://www.virtualbox.org/manual/ch02.html#install-linux-host) before you start to verify your current system meets all requirements.
 
 ## Install VirtualBox from a Debian/Ubuntu package
 NEED STEPS FROM DEVELOPMENT
