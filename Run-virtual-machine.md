@@ -1,3 +1,5 @@
-## NOTE: Contents are preliminary and a work-in-progress
+We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base.
 
-We recommend using [VirtualBox](https://www.virtualbox.org/wiki/Downloads) using Oracle VM VirtualBox Manager to virtualize or test OPX Base.
+**1**. Go to [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download the software.
+
+**2**. Install the software according to your platform.
