@@ -20,4 +20,6 @@ We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base.
 
 **8**. Click **Browse** and select the OPX Base image file (stored on an HTTP/TFTP/FTP server), select the virtual hard disk size, then click **Create**.
 
+See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
+
 To be completed...
