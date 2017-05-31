@@ -7,7 +7,7 @@
 - [Software virtualization](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
 
 ### Administration
-- [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
+- [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
 - L2/L3 administration
 - Change password
 - Install applications
