@@ -30,5 +30,13 @@ The virtualization infrastructure simulates hardware events and functionality:
 
     sudo lvm.exe delete vm1
 
+**6**. (Optional) Power off the VM session.
+
+    sudo lvm.exe poweroff vm1
+
+**7**. (Optional) Delete all existing VM instances.
+
+    sudo lvm.exe cleanVms
+
 
 See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
