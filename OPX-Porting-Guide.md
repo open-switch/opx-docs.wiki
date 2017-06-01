@@ -18,10 +18,10 @@ All platform configuration files are stored in [opx-platform-config](https://git
 These scripts are called at platform initialization time and shutdown. The scripts can be adapted for new platforms and are optional depending on how developers decide to initialize or shutdown a given hardware platform.
 
 ### Platform initialization script
-The platform initialization script is executed once at startup — it needs to be included in the `systemd` startup configuration. It can perform various tasks, such as CPLD initialization or SMBus controller initialization — depending on the platform. See [opx_platform_init.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/bin/opx_platform_init.sh) for a platform initialization script example. Add the platform initialization script to the `systemd` platform initialization service (such as [opx-platform-init.service](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-hw/lib/systemd/system/opx-platform-init.service)).
+The platform initialization script is executed once at startup — it must be included in the `systemd` startup configuration. It can perform various tasks, such as CPLD initialization or SMBus controller initialization (depending on the platform). See [opx_platform_init.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/bin/opx_platform_init.sh) for a platform initialization script example. Add the platform initialization script to the `systemd` platform initialization service (such as [opx-platform-init.service](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-hw/lib/systemd/system/opx-platform-init.service)).
 
 ### Platform shutdown script
-See [opx_platform_shutdown.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/lib/systemd/system-shutdown/opx_platform_shutdown.sh) for an example of a platform shutdown script.
+See [opx_platform_shutdown.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/lib/systemd/system-shutdown/opx_platform_shutdown.sh) for a platform shutdown script example.
 
 ## SDI component portability information
 Porting the SDI component to a new hardware platform includes:
@@ -35,7 +35,7 @@ OPX Base currently uses SAI API 0.9.4.
 ## SAI portability — using a compatible Broadcom NPU
 A Broadcom-compatible SAI binary (SAI API 0.9.4 compatible) is available in binary form. Its current version supports Trident-II, Maverick, and Tomahawk Broadcom chipsets.
 
-You need to create a SAI initialization file (`init.xml`) which is required by the OPX SAI BCM implementation. This file contains parameter definitions including:
+You need to create an SAI initialization file (`init.xml`) which is required by the OPX SAI BCM implementation. This file contains parameter definitions including:
 
 - Port LED information
 - Logical port description
@@ -46,13 +46,14 @@ You need to create a SAI initialization file (`init.xml`) which is required by t
 See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for an SAI initialization file example.
 
 ## Using a new NPU
-You have the following options when porting to a new NPU:
+You have these options when porting to a new NPU:
 
 - Obtain a SAI implementation compatible with the current API version (0.9.4) for the particular NPU (alternatively, SAI API 0.9.6 and SAI API 1.0 will be supported in the future)
 - Develop a separate implementation of the NDI API (part of the NAS) to adapt a SAI implementation not compatible with API version 0.9.4, or a completely different vendor SDK
 
 ### NAS porting information
-See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx) for an example of NAS configuration.
+See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx) for an 
+ NAS configuration example.
 
 ## NAS configuration files
 | Configuration file | Description |
@@ -64,10 +65,7 @@ See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree
 | `switch.xml` | Switch (NPU) configuration. |
 
 ### Platform supported statistics/counters configuration
-NPU supported counters for a specific platform are defined in the `nas_ndi_plat_stat.c` file. Per platform functions defined in this file return the list of counters supported including:
-
-- VLAN interfaces
-- Physical interfaces/ports
+NPU supported counters for a specific platform are defined in the `nas_ndi_plat_stat.c` file. Per platform functions defined in this file return the list of counters supported including VLAN interfaces and physical interfaces/ports.
 
 ## PAS porting information
 Create a per-platform `config.xml` file for each PAS configuration file. The PAS configuration file defines:
@@ -82,8 +80,8 @@ See [config.xml](https://github.com/open-switch/opx-platform-config/tree/master/
 ## Temperature control
 The TC configuration file is located in the `config.json` file. The file contents are specific to a given platform — create a new file and modify the contents to the target platform.
 
-**1.** Define the speed values (in RPMs) for the fans in Fan Tray units, and fans in PSUs (if any) at various _system levels_ for both _normal_ and _reverse_ airflows. _Normal_ refers to blowing air from the exterior towards the switch hardware, and _reverse_ airflow refers to drawing hot air from the system and exhausting it towards the exterior. A _system level_ defines the type of airflow and fan speeds for the various system fans.
+**1.** Define the speed values (in RPMs) for the fans in the Fan Tray units, and fans in the PSUs (if any) at various _system levels_ for both _normal_ and _reverse_ airflows. _Normal_ refers to blowing air from the exterior towards the switch hardware, and _reverse_ airflow refers to drawing hot air from the system and exhausting it towards the exterior. A _system level_ defines the type of airflow and fan speeds for the various system fans.
 
-**2**. Define the temperature thresholds of the various sensor in the system which trigger the activation of a given _system level_.
+**2**. Define the temperature thresholds of the various sensors in the system which trigger the activation of a given _system level_.
 
 See [env-tmpctl](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/env-tmpctl) for a TC configuration file example.
