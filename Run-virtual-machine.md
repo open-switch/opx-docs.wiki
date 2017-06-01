@@ -8,7 +8,7 @@ The virtualization infrastructure simulates hardware events and functionality:
 - Power supply unit (PSU) and fan tray events (removal/insertion)
 - Small form factor (SFF) device events (removal/insertion)
 
-##  Setup and run VM instance
+##  Setup VM instance
 
 **1**. Add `opx-apt` to the Debian source, update, then install in `opx-dell-vm`.
 
@@ -17,6 +17,18 @@ The virtualization infrastructure simulates hardware events and functionality:
     sudo apt-get install -y --force-yes opx-dell-vm
 
 **2**. Verify the installed directory is added to the PATH, then verify `VT-x` is enabled in the BIOS for all CPUs.
+
+**3**. Copy the executable to a local directory, then create an instance.
+
+    sudo lvm.exe create vm1 --gui 
+
+**4**. (Optional) Restart the instance.
+
+    sudo lvm.exe restart vm1
+
+**5**. (Optional) Delete the instance.
+
+  sudo lvm.exe delete vm1
 
 
 See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
