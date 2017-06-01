@@ -46,7 +46,7 @@ Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed dir
 
 **1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
-**2**. Initialize Vagrant and decompress the tgz file.
+**2**. Initialize Vagrant and decompress the `tgz` file.
 
     vagrant init
     tar xvzf opx_vagrant_1_1.tgz
