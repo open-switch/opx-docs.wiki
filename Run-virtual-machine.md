@@ -59,3 +59,9 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 **4**. Connect to the Vagrant box.
 
     vagrant ssh
+
+## Install OPX Base
+
+    echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
+    sudo apt-get update
+    sudo apt-get install -y --force-yes opx-dell-vm
