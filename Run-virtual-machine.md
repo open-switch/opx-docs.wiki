@@ -22,19 +22,19 @@ The virtualization infrastructure simulates hardware events and functionality:
 
     sudo lvm.exe create <vm-name> --gui 
 
-#### Restart a VM instance
+#### Restart VM instance
 
     sudo lvm.exe restart <vm-name>
 
-#### Delete a VM instance
+#### Delete VM instance
 
     sudo lvm.exe delete <vm-name>
 
-#### Power off a VM session
+#### Power off VM session
 
     sudo lvm.exe poweroff <vm-name>
 
-#### Delete all existing VM instances
+#### Delete existing VM instances
 
     sudo lvm.exe cleanVms
 
