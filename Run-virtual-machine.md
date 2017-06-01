@@ -19,19 +19,11 @@ The virtualization infrastructure simulates hardware events and functionality:
 ##  Select virtualization software
 We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. Go to [VirtualBox](https://www.virtualbox.org/) to download the virtualization software, then see [Install on Linux hosts](https://www.virtualbox.org/manual/ch02.html#install-linux-host) to verify your current system meets all installation requirements.
 
-> You can also use Workstation Pro if you have a current paid license.
+> **NOTE**: You can also use Workstation Pro if you have a current paid license.
 
-## Import OVA file into environment
-NEED STEPS FROM DEVELOPMENT
+## Run OPX VM instance
+The OPX VML tool allows you to setup and run an OPX virtual machine instance.
+**1**. Install [VirtualBox](https://www.virtualbox.org) and insure the installed directory is added to the PATH.
+**2**. Ensure `VT-x` is enabled in the BIOS for all CPUs.
 
-## Start VM
-ADD STEPS FROM VIRTUALIZATION GUIDE
-
-## Install OPX Base
 See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
-
-## Run OPX Base environment
-NEED STEPS FROM DEVELOPMENT
-
-## Sample node configurations
-NEED INFO
