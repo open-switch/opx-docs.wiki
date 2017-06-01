@@ -18,7 +18,7 @@ The virtualization infrastructure simulates hardware events and functionality:
 
 **2**. Verify the installed directory is added to the PATH, then verify `VT-x` is enabled in the BIOS for all CPUs.
 
-**3**. Copy the executable to a local directory, then create an instance.
+### Create VM instance
 
     sudo lvm.exe create <vm-name> --gui 
 
