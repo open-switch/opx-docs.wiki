@@ -3,7 +3,9 @@ You can use virtualization software to evaluate and test OPX Base. A virtual mac
 The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX VM instance. Here's what you need to do:
 
 **1**. Install VirtualBox on the platform of your choice.
+
 **2**. Install Vagrant.
+
 **3**. Install OPX Base.
 
 ## All host platforms
@@ -47,7 +49,7 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
     lvm.exe poweroff <vm-name>
 
-## Connect to Vagrant box
+## Install Vagrant
 
 **1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
