@@ -7,7 +7,6 @@ Here's what you need to do:
 - Install VirtualBox on the platform of your choice
 - Create virtual machine with VirtualBox
 - Create virtual environment with Vagrant
-- Install OPX Base
 
 ## All host platforms
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
@@ -66,6 +65,3 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 **4**. Connect to the Vagrant box via SSH.
 
     vagrant ssh
-
-## Install OPX Base
-See [Install OPX Base on S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete information.
