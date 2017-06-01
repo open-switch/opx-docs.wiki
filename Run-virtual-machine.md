@@ -33,7 +33,7 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
     lvm create <vm-name> --gui 
 
-You can use a URL to get specific .iso and .bin files:
+You can use a URL to get specific `.iso` and `.bin` files:
 
     lvm create vm1 --iso http://dell-networking.bintray.com/opx-images/onie-kvm_x86_64-r0.iso --bin  https://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
 
