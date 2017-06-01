@@ -43,7 +43,7 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
     lvm.exe poweroff <vm-name>
 
-## Setup OPX Vagrant box
+## Connect to Vagrant box
 
 **1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
