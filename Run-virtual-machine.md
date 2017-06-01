@@ -3,6 +3,7 @@ You can use virtualization software to evaluate and test OPX Base. A virtual mac
 Here's what you need to do:
 
 - Install VirtualBox on the platform of your choice
+- Create virtual machine
 - Install Vagrant
 - Install OPX Base
 
