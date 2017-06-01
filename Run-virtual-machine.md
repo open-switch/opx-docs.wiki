@@ -59,7 +59,7 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
     vagrant init
     tar xvzf opx_vagrant_1_1.tgz
 
-**3**. Create and initialize the Vagrant box.
+**3**. Create and initialize the Vagrant box — ignore the shared folder warning.
 
     vagrant up
 
