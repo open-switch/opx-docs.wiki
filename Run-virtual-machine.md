@@ -12,10 +12,7 @@ The virtualization infrastructure simulates hardware events and functionality:
 The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX Base VM instance.
 
 ### Prerequisite — all host platforms
-
-**1**. Install [VirtualBox](https://www.virtualbox.org/).
-
-**2**. Ensure the installed directory is added to the PATH, and `VT-x` is enabled in the BIOS for all CPUs.
+Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
 
 ### Prerequisite — Microsoft Windows only
 **1**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
