@@ -1,6 +1,6 @@
 You can use virtualization software to evaluate and test OPX Base. A virtual machine (VM) uses the same software binaries as those executed on S6000-ON devices. The only exceptions are the hardware abstraction layer components — the system device interface (SDI) and switch abstraction interface (SAI) implementations.
 
-The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX VM instance. Once you have setup and started an OPX VM instance, you can then connect to a Vagrant box and install OPX Base in the `opx-dell-vm` repository.
+The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX VM instance. Once you have setup and started an OPX VM instance, you can then connect to a Vagrant box and install OPX Base.
 
 ## All host platforms
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
