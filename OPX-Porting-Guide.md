@@ -43,7 +43,7 @@ You need to create a SAI initialization file (`init.xml`) which is required by t
 - NPU traffic scheduler configuration
 - Number of physical and logical ports for the NPU (logical ports corresponding to breakout modes)
 
-See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for an example of a SAI initialization file.
+See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for an SAI initialization file example.
 
 ## Using a new NPU
 You have the following options when porting to a new NPU:
@@ -77,7 +77,7 @@ Create a per-platform `config.xml` file for each PAS configuration file. The PAS
 - Polling intervals
 - Types of transceivers supported for a given platform
 
-See [config.xml](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/pas/config.xml) for an example of a PAS configuration file.
+See [config.xml](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/pas/config.xml) for a PAS configuration file example.
 
 ## Temperature control
 The TC configuration file is located in the `config.json` file. The file contents are specific to a given platform — create a new file and modify the contents to the target platform.
@@ -86,4 +86,4 @@ The TC configuration file is located in the `config.json` file. The file content
 
 **2**. Define the temperature thresholds of the various sensor in the system which trigger the activation of a given _system level_.
 
-See [env-tmpctl](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/env-tmpctl) for an example of a TC configuration file.
+See [env-tmpctl](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/env-tmpctl) for a TC configuration file example.
