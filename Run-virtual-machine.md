@@ -8,16 +8,15 @@ The virtualization infrastructure simulates hardware events and functionality:
 - Power supply unit (PSU) and fan tray events (removal/insertion)
 - Small form factor (SFF) device events (removal/insertion)
 
-##  Select virtualization software
-We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. Go to [VirtualBox](https://www.virtualbox.org/) to download the virtualization software, then see [Install on Linux hosts](https://www.virtualbox.org/manual/ch02.html#install-linux-host) to verify your current system meets all installation requirements.
+##  Setup and run VM instance
 
-> **NOTE**: You can also use Workstation Pro if you have a current paid license.
+**1**. Add `opx-apt` to the Debian source, update, then install in `opx-dell-vm`.
 
-## Run OPX VM instance
-The OPX VML tool allows you to setup and run an OPX virtual machine instance.
+    echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
+    sudo apt-get update
+    sudo apt-get install -y --force-yes opx-dell-vm
 
-**1**. Download and install [VirtualBox](https://www.virtualbox.org) and verify the installed directory is added to the PATH.
+**2**. Verify the installed directory is added to the PATH, then verify `VT-x` is enabled in the BIOS for all CPUs.
 
-**2**. Verify `VT-x` is enabled in the BIOS for all CPUs.
 
 See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
