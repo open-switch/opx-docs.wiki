@@ -64,8 +64,10 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
     vagrant ssh
 
-**5**. Install OPX Base.
+## Install OPX Base
 
     echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
     sudo apt-get update
     sudo apt-get install -y --force-yes opx-dell-vm
+
+See [Install OPX Base on S6000-ON platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete information.
