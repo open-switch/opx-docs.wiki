@@ -8,7 +8,7 @@ The virtualization infrastructure simulates hardware events and functionality:
 - Power supply unit (PSU) and fan tray events (removal/insertion)
 - Small form factor (SFF) device events (removal/insertion)
 
-##  Setup and run VM instance
+##  Setup VM instance
 
 **1**. Add `opx-apt` to _/etc/apt/sources.list_, update, then install in `opx-dell-vm`.
 
