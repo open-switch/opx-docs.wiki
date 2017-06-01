@@ -17,11 +17,9 @@ Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed dir
 ### Prerequisite — Microsoft Windows only
 **1**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
 
-**2**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
-
 > **NOTE**: OpenSSH is only required to connect to the VM — there is no need to run an SSH server.
 
-**3**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
+**2**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
 
 ## Create VM
 All host files work identical for Windows, Linux, and Mac OS X. Use the examples to create, delete, restart, delete all instance, or restart a session. Use `lvm.exe --help` to view available options. 
