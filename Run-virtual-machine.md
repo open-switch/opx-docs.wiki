@@ -8,35 +8,43 @@ The virtualization infrastructure simulates hardware events and functionality:
 - Power supply unit (PSU) and fan tray events (removal/insertion)
 - Small form factor (SFF) device events (removal/insertion)
 
-##  Setup VM instance
+## VM setup
+The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX Base VM instance.
 
-**1**. Add `opx-apt` to _/etc/apt/sources.list_, update, then install in `opx-dell-vm`.
+### Prerequisite — all host platforms
+Install [VirtualBox](https://www.virtualbox.org/) and ensure the installed directory is added to the PATH.
 
-    echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
-    sudo apt-get update
-    sudo apt-get install -y --force-yes opx-dell-vm
+### Prerequisite — Microsoft Windows only
+**1**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
 
-**2**. Verify the installed directory is added to the PATH, then verify `VT-x` is enabled in the BIOS for all CPUs.
+**2**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
 
-#### Create VM instance
+## Create VM
+
+**1**. Download the OPX VM for your specific host platform:
+
+  * [vm.exe](https://dell-networking.bintray.com/sonic-images/VM-tools/1.0/vm.exe) — Windows host
+  * [lvm](https://dell-networking.bintray.com/sonic-images/VM-tools/1.0/lvm) — Linux (Ubuntu) host
+  * [mvm](https://dell-networking.bintray.com/sonic-images/VM-tools/1.0/mvm) — Mac OS X host
+
+**2**. Copy the host-specific executable to a local directory.
+
+#### Create VM instance — Linux
 
     sudo lvm.exe create <vm-name> --gui 
 
-#### Restart VM instance
+#### Restart VM instance — Linux
 
     sudo lvm.exe restart <vm-name>
 
-#### Delete VM instance
+#### Delete VM instance — Linux
 
     sudo lvm.exe delete <vm-name>
 
-#### Power off VM session
+#### Power off VM session — Linux
 
     sudo lvm.exe poweroff <vm-name>
 
-#### Delete VM instances
+#### Delete VM instances — Linux
 
     sudo lvm.exe cleanVms
-
-## Install OPX Base
-See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
