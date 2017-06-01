@@ -50,4 +50,19 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
     lvm.exe poweroff <vm-name>
 
-## Run Vagrant
+## Setup OPX Vagrant box
+
+**1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
+
+**2**. Run the Vagrant initialization file, decompress the file, then optionally delete the tgz file.
+
+    vagrant init
+    tar xvzf opx_vagrant_1_1.tgz
+
+**3**. Create and initialize the Vagrant box.
+
+    vagrant up
+
+**4**. Connect to the Vagrant box.
+
+    vagrant ssh
