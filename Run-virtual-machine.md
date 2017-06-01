@@ -12,12 +12,19 @@ The virtualization infrastructure simulates hardware events and functionality:
 The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX Base VM instance.
 
 ### Prerequisite — all host platforms
-Install [VirtualBox](https://www.virtualbox.org/) and ensure the installed directory is added to the PATH.
+
+**1**. Install [VirtualBox](https://www.virtualbox.org/).
+
+**2**. Ensure the installed directory is added to the PATH, and `VT-x` is enabled in the BIOS for all CPUs.
 
 ### Prerequisite — Microsoft Windows only
 **1**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
 
-**2**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
+**2**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
+
+> **NOTE**: OpenSSH is only required to connect to the VM — there is no need to run an ssh server.
+
+**3**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
 
 ## Create VM
 All host files work identical for Windows, Linux, and Mac OS X. Use the examples to create, delete, restart, delete all instance, or restart a session. Use `lvm.exe --help` to view available options. 
