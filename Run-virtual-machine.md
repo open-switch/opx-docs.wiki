@@ -10,7 +10,7 @@ The virtualization infrastructure simulates hardware events and functionality:
 
 ##  Setup and run VM instance
 
-**1**. Add `opx-apt` to the Debian source, update, then install in `opx-dell-vm`.
+**1**. Add `opx-apt` to _/etc/apt/sources.list_, update, then install in `opx-dell-vm`.
 
     echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
     sudo apt-get update
@@ -20,19 +20,19 @@ The virtualization infrastructure simulates hardware events and functionality:
 
 **3**. Copy the executable to a local directory, then create an instance.
 
-    sudo lvm.exe create vm1 --gui 
+    sudo lvm.exe create <vm-name> --gui 
 
 **4**. (Optional) Restart the instance.
 
-    sudo lvm.exe restart vm1
+    sudo lvm.exe restart <vm-name>
 
 **5**. (Optional) Delete the instance.
 
-    sudo lvm.exe delete vm1
+    sudo lvm.exe delete <vm-name>
 
 **6**. (Optional) Power off the VM session.
 
-    sudo lvm.exe poweroff vm1
+    sudo lvm.exe poweroff <vm-name>
 
 **7**. (Optional) Delete all existing VM instances.
 
