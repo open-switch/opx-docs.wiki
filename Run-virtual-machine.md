@@ -1,4 +1,6 @@
-You can use virtualization software to evaluate and test OPX Base. A virtual machine (VM) uses the same software binaries as those executed on S6000-ON devices. The only exceptions are the hardware abstraction layer components — the system device interface (SDI) and switch abstraction interface (SAI) implementations. The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX VM instance. 
+You can use virtualization software to evaluate and test OPX Base. A virtual machine (VM) uses the same software binaries as those executed on S6000-ON devices. The only exceptions are the hardware abstraction layer components — the system device interface (SDI) and switch abstraction interface (SAI) implementations. 
+
+The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX VM instance. 
 
 Here's what you need to do:
 
