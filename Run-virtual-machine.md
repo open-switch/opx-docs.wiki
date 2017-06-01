@@ -22,7 +22,7 @@ The OPX VM executable is an automated tool that allows for rapid setup and runni
 
 **2**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
 
-> **NOTE**: OpenSSH is only required to connect to the VM — there is no need to run an ssh server.
+> **NOTE**: OpenSSH is only required to connect to the VM — there is no need to run an SSH server.
 
 **3**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
 
