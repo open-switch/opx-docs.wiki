@@ -52,15 +52,16 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
-**2**. Initialize Vagrant and decompress the `tgz` file.
+**2**. Initialize Vagrant, then decompress the `tgz` file.
 
-    vagrant init tar xvzf opx_vagrant_1_1.tgz
+    vagrant init 
+    tar xvzf opx_vagrant_1_1.tgz
 
 **3**. Create and configure a Vagrant box — ignore the shared folder warning.
 
     vagrant up
 
-**4**. Connect to the Vagrant box.
+**4**. Connect to the Vagrant box via SSH.
 
     vagrant ssh
 
