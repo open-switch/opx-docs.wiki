@@ -3,8 +3,8 @@ You can use virtualization software to evaluate and test OPX Base. A virtual mac
 Here's what you need to do:
 
 - Install VirtualBox on the platform of your choice
-- Create virtual machine
-- Install Vagrant
+- Create virtual machine with VirtualBox
+- Create virtual environment with Vagrant
 - Install OPX Base
 
 ## All host platforms
@@ -48,14 +48,13 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
     lvm.exe poweroff <vm-name>
 
-## Install Vagrant
+## Create virtual environment
 
 **1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
 **2**. Initialize Vagrant and decompress the `tgz` file.
 
-    vagrant init
-    tar xvzf opx_vagrant_1_1.tgz
+    vagrant init tar xvzf opx_vagrant_1_1.tgz
 
 **3**. Create and configure a Vagrant box — ignore the shared folder warning.
 
