@@ -60,7 +60,7 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
     vagrant ssh
 
-## Install OPX Base
+**5**. Install OPX Base.
 
     echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
     sudo apt-get update
