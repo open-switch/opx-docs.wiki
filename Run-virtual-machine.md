@@ -30,6 +30,7 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 **2**. Copy the host-specific executable to a local directory.
 
 #### Create VM instance — Linux
+Creates a new VM with a GUI terminal session:
 
     lvm create <vm-name> --gui 
 
