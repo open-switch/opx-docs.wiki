@@ -29,22 +29,24 @@ Install [VirtualBox](https://www.virtualbox.org/) and ensure the installed direc
 
 **2**. Copy the host-specific executable to a local directory.
 
+All executables work identical for Windows, Linux, and Mac OS X. Use the examples to create, delete, restart, delete all instance, or restart a session. Use the `lvm.exe --help` command to view available options. 
+
 #### Create VM instance — Linux
 
-    sudo lvm.exe create <vm-name> --gui 
-
-#### Restart VM instance — Linux
-
-    sudo lvm.exe restart <vm-name>
+    lvm.exe create <vm-name> --gui 
 
 #### Delete VM instance — Linux
 
-    sudo lvm.exe delete <vm-name>
+    lvm.exe delete <vm-name>
 
-#### Power off VM session — Linux
+#### Restart VM instance — Linux
 
-    sudo lvm.exe poweroff <vm-name>
+    lvm.exe restart <vm-name>
 
 #### Delete VM instances — Linux
 
-    sudo lvm.exe cleanVms
+    lvm.exe cleanVms
+
+#### Power off VM session — Linux
+
+    lvm.exe poweroff <vm-name>
