@@ -24,9 +24,9 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **1**. Download the OPX VM for your specific host platform:
 
-  * [vm.exe](https://dell-networking.bintray.com/sonic-images/VM-tools/1.0/vm.exe) — Windows host
-  * [lvm](https://dell-networking.bintray.com/sonic-images/VM-tools/1.0/lvm) — Linux (Ubuntu) host
-  * [mvm](https://dell-networking.bintray.com/sonic-images/VM-tools/1.0/mvm) — Mac OS X host
+  * [vm.exe](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/vm.exe) — Windows host
+  * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux (Ubuntu) host
+  * [mvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/mvm) — Mac OS X host
 
 **2**. Copy the host-specific executable to a local directory.
 
@@ -49,3 +49,5 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 #### Power off VM session — Linux
 
     lvm.exe poweroff <vm-name>
+
+## Run Vagrant
