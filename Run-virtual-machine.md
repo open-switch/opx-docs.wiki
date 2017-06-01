@@ -24,7 +24,7 @@ We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. 
 ## Run OPX VM instance
 The OPX VML tool allows you to setup and run an OPX virtual machine instance.
 
-**1**. Install [VirtualBox](https://www.virtualbox.org) and insure the installed directory is added to the PATH.
+**1**. Download and install [VirtualBox](https://www.virtualbox.org) and insure the installed directory is added to the PATH.
 
 **2**. Ensure `VT-x` is enabled in the BIOS for all CPUs.
 
