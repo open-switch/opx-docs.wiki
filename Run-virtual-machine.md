@@ -34,7 +34,7 @@ The virtualization infrastructure simulates hardware events and functionality:
 
     lvm.exe poweroff <vm-name>
 
-#### Delete existing VM instances
+#### Delete VM instances
 
     lvm.exe cleanVms
 
