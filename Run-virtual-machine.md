@@ -8,14 +8,6 @@ The virtualization infrastructure simulates hardware events and functionality:
 - Power supply unit (PSU) and fan tray events (removal/insertion)
 - Small form factor (SFF) device events (removal/insertion)
 
-## Requirements
-- Workstation or laptop with a minimum of 4 GB RAM and at least 64 GB disk space available — additional RAM may be required to run more than one VM (each one uses 2 GB RAM and 16 GB disk space at run-time)
-- Windows or Linux for the host system and VirtualBox 5.0.x or higher (or VMware Workstation 12 or higher) for the environment
-- 64-bit x86 CPU with 1.3 GHz or faster core speed (dual-core recommended)
-- Ethernet network interface connected to your network
-- Open virtual appliance (OVA) OPX Base file — contains a bootable ONIE image
-- Binary software image for OPX Base
-
 ##  Select virtualization software
 We recommend using Oracle VM VirtualBox Manager to virtualize or test OPX Base. Go to [VirtualBox](https://www.virtualbox.org/) to download the virtualization software, then see [Install on Linux hosts](https://www.virtualbox.org/manual/ch02.html#install-linux-host) to verify your current system meets all installation requirements.
 
