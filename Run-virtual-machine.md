@@ -58,10 +58,10 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
     vagrant init 
     tar xvzf opx_vagrant_1_1.tgz
 
-**3**. Create and configure a Vagrant box — ignore the shared folder warning.
+**3**. Boot the Vagrant box environment — ignore the shared folder warning.
 
     vagrant up
 
-**4**. Connect to the Vagrant box via SSH.
+**4**. Verify the Vagrant box is running.
 
     vagrant ssh
