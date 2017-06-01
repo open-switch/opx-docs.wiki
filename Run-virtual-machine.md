@@ -20,23 +20,23 @@ The virtualization infrastructure simulates hardware events and functionality:
 
 #### Create VM instance
 
-    sudo lvm.exe create <vm-name> --gui 
+    lvm.exe create <vm-name> --gui 
 
 #### Restart VM instance
 
-    sudo lvm.exe restart <vm-name>
+    lvm.exe restart <vm-name>
 
 #### Delete VM instance
 
-    sudo lvm.exe delete <vm-name>
+    lvm.exe delete <vm-name>
 
 #### Power off VM session
 
-    sudo lvm.exe poweroff <vm-name>
+    lvm.exe poweroff <vm-name>
 
 #### Delete existing VM instances
 
-    sudo lvm.exe cleanVms
+    lvm.exe cleanVms
 
 ## Install OPX Base
 See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
