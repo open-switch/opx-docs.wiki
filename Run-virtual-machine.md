@@ -18,6 +18,6 @@ The OPX VML tool allows you to setup and run an OPX virtual machine instance.
 
 **1**. Download and install [VirtualBox](https://www.virtualbox.org) and verify the installed directory is added to the PATH.
 
-**2**. Ensure `VT-x` is enabled in the BIOS for all CPUs.
+**2**. Verify `VT-x` is enabled in the BIOS for all CPUs.
 
 See [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete installation information.
