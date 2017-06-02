@@ -50,7 +50,7 @@ Use local copies of files:
 
     vm.exe restart <vm-name>
 
-#### Delete VM instances
+#### Delete all VM instances
 
     vm.exe cleanVms
 
