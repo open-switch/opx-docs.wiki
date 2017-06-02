@@ -29,7 +29,7 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **2**. Copy the host-specific executable to a local directory.
 
-#### Create VM instance
+#### Create VM instance — Windows
 Create new VM with GUI terminal session:
 
     vm.exe create <vm-name> --gui 
@@ -42,19 +42,19 @@ Use local file copies:
 
     vm.exe create vm1 --iso c:\temp\onie-kvm_x86_64-r0.iso --bin c:\opx-onie-installer_1.1_amd64.bin
 
-#### Delete VM instance
+#### Delete VM instance — Windows
 
     vm.exe delete <vm-name>
 
-#### Restart VM instance
+#### Restart VM instance — Windows
 
     vm.exe restart <vm-name>
 
-#### Delete all VM instances
+#### Delete all VM instances — Windows
 
     vm.exe cleanVms
 
-#### Power off VM session
+#### Power off VM session — Windows
 
     vm.exe poweroff <vm-name>
 
