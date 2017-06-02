@@ -74,6 +74,6 @@ Use local copies of files:
 
     vagrant up
 
-**5**. Verify the environment is running.
+**5**. Verify the environment is running and access the shell.
 
     vagrant ssh
