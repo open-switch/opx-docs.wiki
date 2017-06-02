@@ -21,13 +21,13 @@ Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed dir
 ## Create virtual machine
 All host files work identical for Windows, Linux, and Mac OS X. Use the examples to create, delete, restart, delete all instances, or restart a session. Use the `--help` option with all commands to view available options. 
 
-**1**. Download the OPX VM for your specific host platform:
+1. Download the OPX VM for your specific host platform:
 
   * [vm.exe](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/vm.exe) — Windows host
   * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux (Ubuntu) host
   * [mvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/mvm) — Mac OS X host
 
-**2**. Copy the host-specific executable to a local directory.
+1. Copy the host-specific executable to a local directory.
 
 #### Create VM instance — Linux
 Create new VM with GUI terminal session:
