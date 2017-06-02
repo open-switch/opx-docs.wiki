@@ -62,7 +62,7 @@ Use local copies of files:
 
 **1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
-**2**. Initialize Vagrant.
+**2**. Initialize the Vagrant environment.
 
     vagrant init 
 
