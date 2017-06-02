@@ -12,22 +12,22 @@ Here's what you need to do:
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
 
 ## Microsoft Windows only
-1. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
+**1**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
 
 > **NOTE**: OpenSSH is only required to connect to the VM — no need to run an SSH server.
 
-1. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
+**2**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
 
 ## Create virtual machine
 All host files work identical for Windows, Linux, and Mac OS X. Use the examples to create, delete, restart, delete all instances, or restart a session. Use the `--help` option with all commands to view available options. 
 
-1. Download the OPX VM for your specific host platform:
+**1**. Download the OPX VM for your specific host platform:
 
-    * [vm.exe](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/vm.exe) — Windows host
-    * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux (Ubuntu) host
-    * [mvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/mvm) — Mac OS X host
+  * [vm.exe](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/vm.exe) — Windows host
+  * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux (Ubuntu) host
+  * [mvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/mvm) — Mac OS X host
 
-1. Copy the host-specific executable to a local directory.
+**2**. Copy the host-specific executable to a local directory.
 
 #### Create VM instance — Linux
 Create new VM with GUI terminal session:
@@ -60,20 +60,20 @@ Use local copies of files:
 
 ## Create virtual environment
 
-1. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
+**1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
-1. Initialize Vagrant.
+**2**. Initialize Vagrant.
 
-      vagrant init 
+    vagrant init 
 
-1. Decompress the `.tgz` file.
+**3**. Decompress the `.tgz` file.
 
     tar xvzf opx_vagrant_1_1.tgz
 
-1. Boot the Vagrant environment — ignore the shared folder warning.
+**4**. Boot the Vagrant environment — ignore the shared folder warning.
 
     vagrant up
 
-1. Verify the environment is running.
+**5**. Verify the environment is running.
 
     vagrant ssh
