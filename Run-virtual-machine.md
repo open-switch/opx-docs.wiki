@@ -23,40 +23,40 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **1**. Download the OPX VM for your specific host platform:
 
-  * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux host (Ubuntu 16.04 LTS)
   * [vm.exe](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/vm.exe) — Windows host (Windows 7)
+  * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux host (Ubuntu 16.04 LTS)
   * [mvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/mvm) — Mac OS X host (Mac OS Sierra 10.12.3 only)
 
 **2**. Copy the host-specific executable to a local directory.
 
-#### Create VM instance — Linux
+#### Create VM instance
 Create new VM with GUI terminal session:
 
-    lvm create <vm-name> --gui 
+    vm.exe create <vm-name> --gui 
 
 Get specific `.iso` and `.bin` files:
 
-    lvm create vm1 --iso http://dell-networking.bintray.com/opx-images/onie-kvm_x86_64-r0.iso --bin  https://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
+    vm.exe create vm1 --iso http://dell-networking.bintray.com/opx-images/onie-kvm_x86_64-r0.iso --bin  https://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
 
 Use local copies of files:
 
-    lvm create vm1 --iso c:\temp\onie-kvm_x86_64-r0.iso --bin c:\opx-onie-installer_1.1_amd64.bin
+    vm.exe create vm1 --iso c:\temp\onie-kvm_x86_64-r0.iso --bin c:\opx-onie-installer_1.1_amd64.bin
 
-#### Delete VM instance — Linux
+#### Delete VM instance
 
-    lvm delete <vm-name>
+    vm.exe delete <vm-name>
 
-#### Restart VM instance — Linux
+#### Restart VM instance
 
-    lvm restart <vm-name>
+    vm.exe restart <vm-name>
 
-#### Delete VM instances — Linux
+#### Delete VM instances
 
-    lvm cleanVms
+    vm.exe cleanVms
 
-#### Power off VM session — Linux
+#### Power off VM session
 
-    lvm poweroff <vm-name>
+    vm.exe poweroff <vm-name>
 
 ## Connect to Vagrant box
 
