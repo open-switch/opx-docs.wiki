@@ -12,11 +12,11 @@ Here's what you need to do:
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
 
 ## Microsoft Windows only
-**1**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
+1. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
 
 > **NOTE**: OpenSSH is only required to connect to the VM — no need to run an SSH server.
 
-**2**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
+1. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
 
 ## Create virtual machine
 All host files work identical for Windows, Linux, and Mac OS X. Use the examples to create, delete, restart, delete all instances, or restart a session. Use the `--help` option with all commands to view available options. 
@@ -60,20 +60,20 @@ Use local copies of files:
 
 ## Create virtual environment
 
-**1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
+1. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
-**2**. Initialize Vagrant.
+1. Initialize Vagrant.
 
     vagrant init 
 
-**3**. Decompress the `.tgz` file.
+1. Decompress the `.tgz` file.
 
     tar xvzf opx_vagrant_1_1.tgz
 
-**4**. Boot the Vagrant environment — ignore the shared folder warning.
+1. Boot the Vagrant environment — ignore the shared folder warning.
 
     vagrant up
 
-**5**. Verify the environment is running.
+1. Verify the environment is running.
 
     vagrant ssh
