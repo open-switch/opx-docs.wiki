@@ -74,6 +74,6 @@ Use local copies of files:
 
     vagrant up
 
-**5**. Connect to the Vagrant box via SSH.
+**5**. Connect to the Vagrant box via SSH and access the shell.
 
     vagrant ssh
