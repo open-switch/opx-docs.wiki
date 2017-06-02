@@ -19,7 +19,7 @@ Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed dir
 **2**. Install [pscp](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and ensure the installed directory is added to the PATH.
 
 ## Create virtual machine
-All host files work identical for Windows, Linux, and Mac OS X. Use the examples to create, delete, restart, delete all instances, or restart a session. Use the `--help` option with all commands to view available options. 
+All host files work identical for Windows, Linux, and Mac OS X. Use the examples to create, delete, restart, delete all instances, or restart a session. Use the `--help` option with commands to view available options. 
 
 **1**. Download the OPX VM for your specific host platform:
 
