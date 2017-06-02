@@ -64,7 +64,7 @@ Use local copies of files:
 
 1. Initialize Vagrant.
 
-    vagrant init 
+      vagrant init 
 
 1. Decompress the `.tgz` file.
 
