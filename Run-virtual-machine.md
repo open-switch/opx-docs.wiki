@@ -6,7 +6,7 @@ Here's what you need to do:
 
 - Install VirtualBox on the platform of your choice
 - Create virtual machine with VirtualBox
-- Create virtual environment and connect to Vagrant box
+- Connect to Vagrant box
 
 ## All host platforms
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
@@ -58,7 +58,7 @@ Use local copies of files:
 
     lvm poweroff <vm-name>
 
-## Create virtual environment
+## Connect to Vagrant box
 
 **1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
 
@@ -70,10 +70,10 @@ Use local copies of files:
 
     tar xvzf opx_vagrant_1_1.tgz
 
-**4**. Boot the Vagrant environment — ignore the shared folder warning.
+**4**. Initialize the Vagrant box — ignore the shared folder warning.
 
     vagrant up
 
-**5**. Verify the environment is running and access the shell.
+**5**. Connect to the Vagrant box via SSH.
 
     vagrant ssh
