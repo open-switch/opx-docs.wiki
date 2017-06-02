@@ -70,7 +70,7 @@ Use local copies of files:
 
     tar xvzf opx_vagrant_1_1.tgz
 
-**4**. Initialize the Vagrant box — ignore the shared folder warning.
+**4**. Create and configure the Vagrant box — ignore the shared folder warning.
 
     vagrant up
 
