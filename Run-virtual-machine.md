@@ -6,7 +6,7 @@ Here's what you need to do:
 
 - Install VirtualBox on the platform of your choice
 - Create virtual machine with VirtualBox
-- Create virtual environment with Vagrant
+- Create virtual environment and connect to Vagrant box
 
 ## All host platforms
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
