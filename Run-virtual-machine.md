@@ -66,7 +66,7 @@ Use local copies of files:
 
     vagrant init 
 
-**3**. Decompress the `.tgz` file.
+**3**. Decompress the `.tgz` file which contains the Vagrant box and configuration file.
 
     tar xvzf opx_vagrant_1_1.tgz
 
