@@ -23,9 +23,9 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **1**. Download the OPX VM for your specific host platform:
 
-  * [vm.exe](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/vm.exe) — Windows host
-  * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux (Ubuntu) host
-  * [mvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/mvm) — Mac OS X host
+  * [vm.exe](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/vm.exe) — Windows host (Windows 7)
+  * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux (Ubuntu) host (Ubuntu 16.04LTS)
+  * [mvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/mvm) — Mac OS X host (Mac OS Sierra 10.12.3 only)
 
 **2**. Copy the host-specific executable to a local directory.
 
