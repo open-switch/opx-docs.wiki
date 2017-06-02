@@ -5,7 +5,7 @@ The OPX VM executable is an automated tool that allows for rapid setup and runni
 Here's what you need to do:
 
 - Install VirtualBox on the platform of your choice
-- Create virtual machine with VirtualBox
+- Create virtual machine
 - Connect to Vagrant box
 
 ## All host platforms
