@@ -38,7 +38,7 @@ Get specific `.iso` and `.bin` files:
 
     vm.exe create vm1 --iso http://dell-networking.bintray.com/opx-images/onie-kvm_x86_64-r0.iso --bin  https://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
 
-Use local copies of files:
+Use local file copies:
 
     vm.exe create vm1 --iso c:\temp\onie-kvm_x86_64-r0.iso --bin c:\opx-onie-installer_1.1_amd64.bin
 
