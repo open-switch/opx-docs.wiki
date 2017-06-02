@@ -66,14 +66,10 @@ To start installation, you need the IP address of the Management interface, alon
 The ONIE software automatically reboots the switch. You are now ready to install the OPX Base package.
 
 ## Install OPX Base package
-Before installing the OPX Base package, configure the IP address for the Management port (if not previously configured):
+**1**. Before installing the OPX Base package, configure the IP address for the Management port (above).
 
-    ifconfig eth0 <ipaddress> netmask <mask>
-
-Configure the default gateway (if not previously configured):
+**2**. Configure the default gateway (above).
  
-    route add default gw <gateway-ip>
-
 You can use two methods to install the OPX Base packages:
 
 * Transfer all packages to the local device file system, and install them using regular Linux tools (`dpkg`, `apt-get`), OR
