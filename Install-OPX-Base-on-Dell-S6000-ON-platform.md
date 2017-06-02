@@ -91,4 +91,4 @@ You can use two methods to install the OPX Base packages:
     sudo apt-get install opx-dell-s6000
     reboot
 
-**3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands) for more information.
+**3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
