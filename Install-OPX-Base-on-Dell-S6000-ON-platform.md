@@ -72,7 +72,7 @@ The ONIE software automatically reboots the switch. You are now ready to install
 
 **2**. Configure the default gateway (if not configured).
 
-    route add default gw <_gateway-IP_>
+    route add default gw <gateway-IP>
  
 You can use two methods to install the OPX Base packages:
 
