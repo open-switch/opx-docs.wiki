@@ -9,6 +9,6 @@ The following capabilities will be included in release 1. New feature contributi
 - Self-test script for installation
 - Beacon LED support
 - Provision bare metal switches using DHCP
-- System alarm support
+- System alarms with threshold support
 - Quagga support
 - CPS configuration scripts to support VLAN, LAG, LLDP, QoS, ACLs, L3 static routes, port fanout, and CoPP
