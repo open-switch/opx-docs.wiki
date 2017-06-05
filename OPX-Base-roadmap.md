@@ -10,5 +10,3 @@ The following capabilities will be included in release 1. New feature contributi
 - System alarm support
 - Quagga support
 - CPS configuration scripts to support VLAN, LAG, QoS, ACLs, L3 static routes, port fanout, and CoPP
-
-(c) 2017 Dell EMC
