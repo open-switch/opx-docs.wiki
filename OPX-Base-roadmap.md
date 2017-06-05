@@ -11,8 +11,9 @@ The following features are included in release 1. New feature contributions will
   - Monitoring — sFlow, port, VLAN stats
 - YANG object modeling support
 - Client and server application support for object events
-- Digital optics monitoring — system and port LED and beacon LED
-- System alarms with threshold support
+- System and port LED support
+- Beacon LED support
+- Digital optics monitoring including system alarms with thresholds
 - Quagga support
 - Hardware and software virtualization support
 - Vendor-specific hardware support
