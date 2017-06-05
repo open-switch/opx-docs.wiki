@@ -16,9 +16,9 @@ The following features are included in release 1. New feature contributions will
 - Digital optics monitoring
 - Self-test script for installation
 - Beacon LED support
-- Provision bare metal switches using DHCP
 - System alarms with threshold support
 - Quagga support
 - Hardware and software virtualization support
 - Zero-touch provisioning support
 - Vendor-specific hardware support
+- Bare metal switch provisioning support using DHCP
