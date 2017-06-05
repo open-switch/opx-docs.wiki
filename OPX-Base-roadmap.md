@@ -12,9 +12,7 @@ The following features are included in release 1. New feature contributions will
 - YANG object modeling support
 - Client and server application support for object events
 - System and port LED support
-- Show packages installed
 - Digital optics monitoring
-- Self-test script for installation
 - Beacon LED support
 - System alarms with threshold support
 - Quagga support
