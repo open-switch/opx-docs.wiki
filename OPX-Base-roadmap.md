@@ -11,6 +11,6 @@ The following features are included in release 1. New feature contributions will
 - Provision bare metal switches using DHCP
 - System alarms with threshold support
 - Quagga support
-- Client application subscribe to events support
-- Server application publish event support
-- CPS API scripts to support VLAN, IP addressing, routing, ACLs, MAC address table, and event applications
+- CPS API scripts to support VLAN, IP addressing, routing, ACLs, MAC address table, and event configuration
+- YANG object modeling support
+- Client and server application support for object events
