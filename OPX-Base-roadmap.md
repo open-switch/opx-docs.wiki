@@ -1,4 +1,4 @@
-The following capabilities will be included in release 1. New feature contributions will be aligned to the roadmap.
+The following features are included in release 1. New feature contributions will be aligned to the roadmap.
 
 ## Release 1
 - Hardware support: Z9100-ON, S3048-ON, S4048-ON, S6010-ON
