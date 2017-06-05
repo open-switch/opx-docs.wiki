@@ -8,7 +8,8 @@ The following features are included in release 1. New feature contributions will
   - Layer 3 routing — ECMP, IPv4, IPv6, unicast
   - ACLs — NPU
   - QoS — 802.1p, DSCP, WRED, CoPP
-  - Monitoring — sFlow, port, VLAN stats- System and port LED support
+  - Monitoring — sFlow, port, VLAN stats
+- System and port LED support
 - Show packages installed
 - Digital optics monitoring
 - Self-test script for installation
