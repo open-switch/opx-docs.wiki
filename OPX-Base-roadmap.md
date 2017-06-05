@@ -13,4 +13,4 @@ The following features are included in release 1. New feature contributions will
 - Quagga support
 - Client application subscribe to events support
 - Server application publish event support
-- CPS configuration scripts to support VLAN, LAG, LLDP, QoS, ACLs, L3 static routes, port fanout, and CoPP
+- CPS API scripts to support VLAN, IP addressing, routing, ACLs, MAC address table, and event applications
