@@ -20,3 +20,4 @@ The following features are included in release 1. New feature contributions will
 - System alarms with threshold support
 - Quagga support
 - Hardware and software virtualization support
+- Zero-touch provisioning support
