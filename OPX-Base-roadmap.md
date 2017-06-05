@@ -2,7 +2,6 @@ The following features are included in release 1. New feature contributions will
 
 ## Release 1
 - Dell EMC Networking support: Z9100-ON, S3048-ON, S4048-ON, S6010-ON
-- Vendor-specific hardware support
 - CPS API network configuration:
   - Interfaces — PHY, VLAN, LAG, fanout
   - Layer 2 bridging — LLDP, MAC, STP, VLAN
@@ -18,3 +17,4 @@ The following features are included in release 1. New feature contributions will
 - Quagga support
 - Hardware and software virtualization support
 - Bare metal switch provisioning support using DHCP
+- Vendor-specific hardware support
