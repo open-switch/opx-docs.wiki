@@ -1,4 +1,4 @@
-The following features are included in release 1. New feature contributions will be aligned to the roadmap.
+The following features are included in release 1. New feature contributions will be aligned to the roadmap or included in future releases.
 
 ## Release 1
 - Dell EMC Networking support: Z9100-ON, S3048-ON, S4048-ON, S6010-ON
