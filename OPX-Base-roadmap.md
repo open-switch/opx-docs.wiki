@@ -2,7 +2,6 @@ The following features are included in release 1. New feature contributions will
 
 ## Release 1
 - Hardware support: Z9100-ON, S3048-ON, S4048-ON, S6010-ON
-- Download and build source code from scratch
 - CPS API networking configuration:
   - Interfaces — PHY, VLAN, LAG, fanout
   - Layer 2 bridging — LLDP, MAC, STP, VLAN
