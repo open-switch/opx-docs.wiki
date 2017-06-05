@@ -2,7 +2,7 @@ The following features are included in release 1. New feature contributions will
 
 ## Release 1
 - Dell EMC Networking support: Z9100-ON, S3048-ON, S4048-ON, S6010-ON
-- CPS API networking configuration:
+- CPS API network configuration:
   - Interfaces — PHY, VLAN, LAG, fanout
   - Layer 2 bridging — LLDP, MAC, STP, VLAN
   - Layer 3 routing — ECMP, IPv4, IPv6, unicast
