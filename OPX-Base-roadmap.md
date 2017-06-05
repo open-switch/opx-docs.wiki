@@ -9,6 +9,8 @@ The following features are included in release 1. New feature contributions will
   - ACLs — NPU
   - QoS — 802.1p, DSCP, WRED, CoPP
   - Monitoring — sFlow, port, VLAN stats
+- YANG object modeling support
+- Client and server application support for object events
 - System and port LED support
 - Show packages installed
 - Digital optics monitoring
@@ -17,6 +19,4 @@ The following features are included in release 1. New feature contributions will
 - Provision bare metal switches using DHCP
 - System alarms with threshold support
 - Quagga support
-- YANG object modeling support
-- Client and server application support for object events
 - Hardware and software virtualization support
