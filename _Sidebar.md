@@ -1,5 +1,5 @@
 * [**Home**](https://github.com/open-switch/opx-docs/wiki)
-* [OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
+* [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 * [[FAQs]]
 * [Roadmap](https://github.com/open-switch/opx-docs/wiki/OPX-Base-roadmap)
 * **Installation**
