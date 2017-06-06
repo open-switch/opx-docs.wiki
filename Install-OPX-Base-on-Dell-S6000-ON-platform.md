@@ -45,34 +45,34 @@ To start installation, you need the IP address of the Management interface, alon
 
 **4.** (Optional) Stop the ONIE discovery process if using manual installation.  
 
-    onie-discovery-stop
+    $ onie-discovery-stop
           
 **5.** (Optional) Configure the Management port IP address.  
 
-    ifconfig eth0 <ipaddress> netmask <mask>
+    $ ifconfig eth0 <ipaddress> netmask <mask>
 
 **6.** (Optional) Configure the default gateway.
 
-    route add default gw <gateway-IP>
+    $ route add default gw <gateway-IP>
 
 **7.** (Optional) Install the OPX Base image on the switch.  
 
-    onie-nos-install http://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
+    $ onie-nos-install http://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
 
 > **NOTE**: If you are using a hostname instead of an IP address, don't forget to add the DNS server. 
   
-    echo "nameserver 8.8.8.8" > /etc/resolv.conf
+    $ echo "nameserver 8.8.8.8" > /etc/resolv.conf
 
 The ONIE software automatically reboots the switch. You are now ready to install the OPX Base package.
 
 ## Install OPX Base package
 **1**. Before installing the OPX Base package, configure the IP address for the Management port (if not configured).
 
-    ifconfig eth0 <ipaddress> netmask <mask>
+    $ ifconfig eth0 <ipaddress> netmask <mask>
 
 **2**. Configure the default gateway (if not configured).
 
-    route add default gw <gateway-IP>
+    $ route add default gw <gateway-IP>
  
 You can use two methods to install the OPX Base packages:
 
@@ -82,13 +82,13 @@ You can use two methods to install the OPX Base packages:
 ### OPX Base repository
 **1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
 
-    deb http://dl.bintray.com/open-switch/opx-apt jessie main
-    deb https://dell-networking.bintray.com/opx-apt jessie main
+    $ deb http://dl.bintray.com/open-switch/opx-apt jessie main
+    $ deb https://dell-networking.bintray.com/opx-apt jessie main
 
 **2.** Update and install the package.
 
-    sudo apt-get update
-    sudo apt-get install opx-dell-s6000
-    reboot
+    $ sudo apt-get update
+    $ sudo apt-get install opx-dell-s6000
+    $ reboot
 
 **3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
