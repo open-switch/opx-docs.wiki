@@ -18,7 +18,7 @@ A routing table entry consists of a destination IP address prefix and at least o
     3.3.3.0/24 dev e101-003-0  proto kernel  scope link  src 3.3.3.1
     11.10.10.0/24 dev e101-003-0  scope link
 
-#### Configure static routing with next-hop
+### Configure static routing with next-hop
 
     $ ip route add 30.30.30.0/24 via 3.3.3.3
 
@@ -27,7 +27,7 @@ A routing table entry consists of a destination IP address prefix and at least o
     3.3.3.0/24 dev e101-003-0   proto kernel  scope link  src 3.3.3.1
     30.30.30.0/24 via 3.3.3.3 dev e101-003-0
 
-#### Delete static route
+### Delete static route
 
     $ ip route delete 11.10.10.0/24
 
@@ -46,7 +46,7 @@ You can add, delete, or modify the IPv6 routes and next-hops in the IPv6 routing
     3::/64 dev e101-003-0  proto kernel  metric 256
     5::/64 via 3::3 dev e101-003-0  metric 1024
 
-#### Debug and troubleshoot IPv6 routing
+### Debug and troubleshoot IPv6 routing
 
     $ ip monitor
     30.30.30.0/24 via 3.3.3.3 dev e00-3
@@ -56,14 +56,14 @@ You can add, delete, or modify the IPv6 routes and next-hops in the IPv6 routing
 ## ARP and neighbor tables
 OPX uses ARP and neighbor table entries to resolve adjacencies by using the host IP address-to-MAC address binding. In Linux, the ARP table is used for IPv4 routing, and the neighbor table is used for IPv6 routing.
 
-####  Configure and view kernel ARP table entries
+###  Configure and view kernel ARP table entries
 
     $ arp -n
     Address HWtype HWaddress Flags Mask Iface 3.3.3.4 ether 90:b1:1c:f4:9d:44 C
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/arp_table_entry.png)
 
-#### Configure IPv6 address
+### Configure IPv6 address
 
     $ ifconfig e101-003-0 inet6 add 3::1/64
 
@@ -79,12 +79,12 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
     collisions:0 txqueuelen:500
     RX bytes:46451 (45.3 KiB)  TX bytes:25650 (25.0 KiB)
 
-#### Display IPv6 neighbor table
+### View IPv6 neighbor table
 
     $ ip -6 neighbor show
     3::3 dev e101-003-0  lladdr 90:b1:1c:f4:9d:44 router REACHABLE
 
-#### Ping IPv6 neighbor
+### Ping IPv6 neighbor
 
     $ ping6 3::3 
     PING 3::3(3::3) 56 data bytes 
@@ -98,7 +98,7 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
 ## Equal cost multi-path (ECMP)
 The Linux networking stack supports ECMP by adding multiple next-hops to the route.
 
-#### Configure ECMP route
+### Configure ECMP route
 
     $ ip route add 40.40.40.0/24 nexthop via 3.3.3.6 nexthop via 4.4.4.7
 
@@ -116,17 +116,17 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/ipv4_routing_topology.png)
 
-#### Configure IP address on R1
+### Configure IP address on R1
 
     $ ip addr add 10.1.1.1/24 dev e101-007-0
     $ ip addr add 11.1.1.1/24 dev e101-001-0
 
-#### Configure IP address on R2
+### Configure IP address on R2
 
     $ ip addr add 10.1.1.2/24 dev e101-007-0
     $ ip addr add 12.1.1.1/24 dev e101-001-0
 
-#### Verify IP address configuration on R1
+### Verify IP address configuration on R1
 
     $ ip addr show e101-007-0
     16: e101-007-0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group
@@ -146,7 +146,7 @@ When you configure an IP address, use any Linux utility command such as `ip addr
        inet6 fe80::76e6:e2ff:fef6:af81/64 scope link
           valid_lft forever preferred_lft forever
 
-#### Verify IP address configuration on R2
+### Verify IP address configuration on R2
 
     $ ip addr show e101-007-0
     16: e101-007-0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group
@@ -166,12 +166,12 @@ When you configure an IP address, use any Linux utility command such as `ip addr
        inet6 fe80::76e6:e2ff:fef6:ba81/64 scope link
           valid_lft forever preferred_lft forever
 
-#### Enable interfaces on R1 and R2
+### Enable interfaces on R1 and R2
 
     $ ip link set dev e101-007-0 up
     $ ip link set dev e101-001-0 up
 
-#### Configure static route on server on R1
+### Configure static route on server on R1
 
     $ ip route add 12.1.1.0/24 via 10.1.1.2
 
@@ -179,18 +179,18 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 
     $ ip route add 11.1.1.0/24 via 10.1.1.1
 
-#### Ping neighbor route and server (Server 2) from R1
+### Ping neighbor route and server (Server 2) from R1
 
     $ ping 11.1.1.2
 
-#### View ARP table on R1
+### View ARP table on R1
 
     $ arp -n
     Address      HWtype  HWaddress           Flags Mask      Iface
     11.1.1.2     ether   00:00:00:1d:9a:bd   C               e101-001-0
     10.1.1.2     ether   74:e6:e2:f6:ba:87   C               e101-007-0
 
-#### View ARP table on R2
+### View ARP table on R2
 
     $ arp -n
     Address      HWtype  HWaddress           Flags Mask      Iface
