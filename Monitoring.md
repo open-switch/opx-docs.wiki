@@ -41,7 +41,7 @@ Use the `base-show-stats` and `base-ethtool` commands to display statistical inf
 | `opx-show-stats clear [iface_name]` | Deletes port statistics for all (or a specified) Linux interfaces. The `base-show-stats` command does not support deleting VLAN statistics. |
 | `opx-ethtool [-v | -e | -s | -S]` | Retrieves statistics and media information from a Linux interface with maps to a physical port. The command output is a subset of the sonic-show-stats command for the same physical port interface (-v — Version information, -e — EEPROM media information, -s — Port speed, duples, and auto-negotation settings, and -S — Port statistics |
 
-#### View statistics for Linux interface e101-001-0
+### View statistics for Linux interface e101-001-0
 
     $ opx-show-stats if_stat e101-001-0
 
@@ -55,7 +55,7 @@ Use the `base-show-stats` and `base-ethtool` commands to display statistical inf
     opx-stats/interface/ether-in/pkts-64-octets = 0
     opx-stats/interface/ether-in/pkts-512-to-1023-octets = 0
 
-#### View statistics for VLAN Linux bridge interface Br1
+### View statistics for VLAN Linux bridge interface Br1
 
     $ opx-show-stats vlan_stat br1
 
@@ -66,12 +66,12 @@ Use the `base-show-stats` and `base-ethtool` commands to display statistical inf
     opx-stats/vlan/out-octets:  55146334258
     opx-stats/vlan/out-pkts:  67419926
 
-#### Delete statistics for port that maps to e101-001-0
+### Delete statistics for port that maps to e101-001-0
 
     $ opx-show-stats clear e101-001-0
     Success
 
-#### View port statistics
+### View port statistics
 
     $ opx-ethtool -S e101-001-0
     Statistics for interface e101-001-0
@@ -87,7 +87,7 @@ Use the `base-show-stats` and `base-ethtool` commands to display statistical inf
         rx_discards: 0
         rx_mcast_packets: 35445
 
-#### View media (transceiver) statistics for e101-001-0
+### View media (transceiver) statistics for e101-001-0
 
     $ opx-ethtool -e e101-001-0
     Show media info for e101-001-0
