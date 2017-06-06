@@ -16,5 +16,5 @@ The following features are included in release 1. New feature contributions will
 - Digital optics monitoring including system alarms with thresholds
 - Quagga support
 - Hardware and software virtualization support
-- Bare metal switch provisioning support using DHCP
-- Vendor-specific hardware support
+- Bare metal switch provisioning using DHCP
+- Vendor-specific ASIC support
