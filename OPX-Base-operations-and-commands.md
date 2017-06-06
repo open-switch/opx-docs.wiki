@@ -63,6 +63,14 @@ Use the `service <servicename> status` command to check the status of the servic
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
+#### Fan-out native 40G ports to 4x10G interfaces
+
+    $ opx-config-fanout
+
+#### Configure set and get values for different switching entities
+
+    $ opx-config-switch
+
 #### View interface statistics and transceiver information
 
     $ opx-ethtool
@@ -71,14 +79,10 @@ Use the `service <servicename> status` command to check the status of the servic
 
     $ opx-show-stats
 
-#### Fan-out native 40G ports to 4x10G interfaces
+#### View temperature and signal strength
 
-    $ opx-config-fanout
+    $ opx-show-transceivers
 
 #### Run NPU diagnostic commands for Broadcom NPU platforms (using the Broadcom shell)
 
     $ opx-switch-shell
-
-#### Configure set and get values for different switching entities
-
-    $ opx-config-switch
