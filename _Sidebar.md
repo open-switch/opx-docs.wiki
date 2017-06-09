@@ -30,4 +30,4 @@
   * [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 * **Join**
   * [Rocket.Chat](https://chat.openswitch.net/home)
-  * [Mailing list](https://github.com/open-switch/opx-docs/wiki/ops-dev@lists.openswitch.net)
+  * [Mailing list](mailto:ops-dev@lists.openswitch.net)
