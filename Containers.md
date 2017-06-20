@@ -1,7 +1,7 @@
 Containers let you package application code/binary as well as its dependencies such as file system, registry, and network. Advantages include consistency across development, test, and production.
 
 ## Orchestration tools
-Using containers in production requires management and infrastructure features:
+Using containers in production requires management and infrastructure features including:
 - Container cluster deployment and management
 - Scheduling and automation
 - Service discovery and networking
