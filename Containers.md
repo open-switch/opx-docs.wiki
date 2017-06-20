@@ -8,10 +8,6 @@ Using containers in production requires management and infrastructure features:
 - Service discovery and networking
 - Monitoring and logging
 
-The technologies that provide these services are known as _container orchestrators_. There are two major open source container orchestration technologies: Docker Swarm and Kubernetes.
-
-### Docker Swarm
-
-### Kubernetes
+The technologies that provide these services are known as _container orchestrators_. There are two major open source container orchestration technologies: [Docker Swarm](https://docs.docker.com/engine/swarm/) and [Kubernetes](https://kubernetes.io/).
 
 Additional technologies are available including [Ansible](https://www.ansible.com/) for configuration management and provisioning, [Grafana](https://www.grafana.com) for monitoring and analytics, and [Kibana](https://www.elastic.co/products/kibana) for analytics and visualization. Only Kubernetes is tightly bound to containers.
