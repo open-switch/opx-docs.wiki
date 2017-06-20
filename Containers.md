@@ -1,7 +1,7 @@
 The abstraction of the operating system layer provided by containers allows the efficient implementation of an immutable infrastructure. Containers let you package application code/binary as well as its dependencies, such as file system, registry, and network. Advantages include consistency across development, test, and production.
 
 ## Orchestration tools
-Using containers at scale in product requires management and infrastructure features:
+Using containers at scale in production requires management and infrastructure features:
 - Container cluster deployment and management
 - Scheduling and automation
 - Container placement and management
