@@ -4,7 +4,6 @@ Containers let you package application code/binary as well as its dependencies s
 Using containers in production requires management and infrastructure features:
 - Container cluster deployment and management
 - Scheduling and automation
-- Container placement and management
 - Service discovery and networking
 - Monitoring and logging
 
