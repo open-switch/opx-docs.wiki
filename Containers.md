@@ -12,4 +12,6 @@ The technologies that provide these services are known as _container orchestrato
 - [Docker Swarm](https://docs.docker.com/engine/swarm/) — cluster management integrated with the Docker Engine including scaling, load balancing, and service discovery
 - [Kubernetes](https://kubernetes.io/) — automated deployment, scaling, and management of containerized applications
 
-Additional technologies are available including [Ansible](https://www.ansible.com/) for configuration management and provisioning, [Grafana](https://www.grafana.com) for monitoring and analytics, and [Kibana](https://www.elastic.co/products/kibana) for analytics and visualization. Only Kubernetes is tightly bound to containers.
+Additional technologies are available including [Ansible](https://www.ansible.com/) for configuration management and provisioning, [Grafana](https://www.grafana.com) for monitoring and analytics, and [Kibana](https://www.elastic.co/products/kibana) for analytics and visualization. 
+
+> **NOTE**: Only Kubernetes is tightly bound to containers.
