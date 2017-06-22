@@ -55,8 +55,8 @@ See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/ve
 ## Using a new NPU
 You have these options when porting to a new NPU:
 
-- Obtain a SAI implementation compatible with the current API version (0.9.4) for the particular NPU (alternatively, SAI API 0.9.6 and SAI API 1.0 will be supported in the future)
-- Develop a separate implementation of the NDI API (part of the NAS) to adapt a SAI implementation not compatible with API version 0.9.4, or a completely different vendor SDK
+- Obtain or implement a SAI implementation compatible with the current API version (0.9.4) for the particular NPU (alternatively, SAI API 0.9.6 and SAI API 1.0 will be supported in the future)
+- Develop a separate implementation of the NDI API (part of the NAS) to adapt a SAI implementation not compatible with the current SAI API version. 
 
 ### NAS porting information
 See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx) for an 
