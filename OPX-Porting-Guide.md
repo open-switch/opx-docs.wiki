@@ -67,7 +67,7 @@ See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree
 |------|------|
 | `base_port_physical_mapping_table.xml` | Mapping of NPU ports to device front panel ports, and various characteristics of each front panel port including breakout mode, speed, default Linux interface name, HW NPU ports and so on. The mapping from Front Panel port to HW ports is based on the Hardware layout and front Panel ports connectivity to the NPU's Ports. |
 | `base_qos_init.xml` | Quality of service (QoS) parameters for the platform including traffic class to queue mapping, QoS/TC scheduler configuration, WRR profiles, and so on. |
-| `mac_address_alloc.xml` | MAC address allocation scheme for the Management interface and front panel ports (assuming a unique system MAC address is used as the _base_. |
+| `mac_address_alloc.xml` | MAC address allocation scheme for the Management interface and front panel ports (assuming a unique system MAC address is used as the _base_ value). |
 | `phy_media_default_npu_setting.xml` | Transceivers supported including optical media. |
 | `switch.xml` | Switch (NPU) configuration. |
 
