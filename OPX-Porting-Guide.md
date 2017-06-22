@@ -27,8 +27,13 @@ See [opx_platform_shutdown.sh](https://github.com/open-switch/opx-platform-confi
 Porting the SDI component to a new hardware platform includes:
 
 - Implementing new low-level device drivers for the new platform. 
-The per-platform SDI component must implement the abstract [SDI API](https://github.com/open-switchopx-sdi-api)  
+The per-platform SDI component must implement the abstract [SDI API](https://github.com/open-switch/opx-sdi-api)  
 - Creating SDI configuration files for the new platform, as needed.
+
+The SDI API defines:
+- Entities – represent physical entities that can be replaced or represented as a single unit – Power Supply Units (PSU), Fan Trays, System Board
+- Resources - represent hardware devices that an entity aggregates
+Note. Entities and resources are defined in the file sdi_entity.h - [SDI API](https://github.com/open-switch/opx-sdi-api)
 
 Examples of SDI implementations are:
 - [Mellanox SDI](https://github.com/open-switch/opx-mlnx-sdi-sys)
