@@ -24,11 +24,10 @@ The platform initialization script is executed once at startup — it must be in
 See [opx_platform_shutdown.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/lib/systemd/system-shutdown/opx_platform_shutdown.sh) for a platform shutdown script example.
 
 ## SDI component portability information
-Porting the SDI component to a new hardware platform includes:
+Porting the SDI component to a new hardware platform requires:
 
-- Implementing new low-level device drivers for the new platform. 
-The per-platform SDI component must implement the abstract [SDI API](https://github.com/open-switch/opx-sdi-api)  
-- Creating SDI configuration files for the new platform, as needed.
+- Implementing low-level device drivers for the new platform - these drivers must implement the [SDI API](https://github.com/open-switch/opx-sdi-api).  
+- Creating SDI configuration files for the new platform, as needed - depends on the SDI implementation.
 
 The SDI API defines:
 - Entities – represent physical entities that can be replaced or represented as a single unit – Power Supply Units (PSU), Fan Trays, System Board
@@ -54,7 +53,7 @@ You need to create an SAI initialization file (`init.xml`) which is required by 
 - NPU traffic scheduler configuration
 - Number of physical and logical ports for the NPU (logical ports corresponding to breakout modes)
 
-See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for an SAI initialization file example.
+See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for a SAI initialization file example.
 
 
 ## Using a new NPU
