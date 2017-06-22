@@ -1,12 +1,12 @@
 # Preliminary contents and work-in-progress
 
-OPX Base code is developed to be portable to various hardware platforms. Only a very small amount of code is platform-specific — most platform-specific capabilities are defined in configuration files located at system initialization time.
+OPX Base code is developed to be portable to various hardware platforms. Except for the SAI and SDI components, only a very small amount of code is platform-specific — most platform-specific capabilities are defined in configuration files located at system initialization time.
 
-The switch abstraction interface (SAI) and system device interface (SDI) components contain network processing unit (NPU) and system device-specific codes. The existing components can be reused on platforms that share the same NPU and/or system devices.
+The switch abstraction interface (SAI) and system device interface (SDI) components contain network processing unit (NPU) and system device-specific components. The SAI and SDI implementations are device and/or platform specific.
 
 The code for network adaptation services (NAS) and the platform adaptation service (PAS) components are hardware-independent. Porting the NAS and PAS components to a new platform involves creating new configuration and initialization script files for that specific platform.
 
-The configuration for the temperature control (TC) component (architecturally) is in the software layer above the PAS — it also needs to be adapted to the thermal characteristics of new platforms.
+The configuration for the temperature control (TC) component (architecturally) is in the software layer above the PAS — it also needs to be adapted to the thermal characteristics of new platforms. Some platform may not require a temperature control component - in the case that an external micro-controller performs the cooling algorithm. 
 
 All platform configuration files are stored in [opx-platform-config](https://github.com/open-switch/opx-platform-config). For each new platform, you must create two directories in the `opx-platform-config` repository:
 
@@ -26,8 +26,14 @@ See [opx_platform_shutdown.sh](https://github.com/open-switch/opx-platform-confi
 ## SDI component portability information
 Porting the SDI component to a new hardware platform includes:
 
-- Creating SDI configuration files for the new platform
-- Implementing new low-level device drivers (if the new hardware platform has previously unsupported hardware modules)
+- Implementing new low-level device drivers for the new platform. 
+The per-platform SDI component must implement the abstract [SDI API](https://github.com/open-switchopx-sdi-api)  
+- Creating SDI configuration files for the new platform, as needed.
+
+Examples of SDI implementations are:
+- [Mellanox SDI](https://github.com/open-switch/opx-mlnx-sdi-sys)
+- [SDI-VM](https://github.com/open-switch/opx-sdi-sys-vm) used for the OPX simulator
+- Dell SDI Implementation - made of three cooperating sub-components: [SDI-Sys](https://github.com/open-switch/opx-sdi-sys), [SDI-Framework](https://github.com/open-switch/opx-sdi-framework), [SDI-Drivers](https://github.com/open-switch/opx-sdi-device-drivers) 
 
 ## NPU porting information
 OPX Base currently uses SAI API 0.9.4.
@@ -44,6 +50,7 @@ You need to create an SAI initialization file (`init.xml`) which is required by 
 - Number of physical and logical ports for the NPU (logical ports corresponding to breakout modes)
 
 See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for an SAI initialization file example.
+
 
 ## Using a new NPU
 You have these options when porting to a new NPU:
