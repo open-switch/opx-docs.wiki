@@ -73,7 +73,7 @@ See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree
 | `base_qos_init.xml` | Quality of service (QoS) parameters for the platform including traffic class to queue mapping, QoS/TC scheduler configuration, WRR profiles, and so on. |
 | `mac_address_alloc.xml` | MAC address allocation scheme for the Management interface and front panel ports (assuming a unique system MAC address is used as the _base_ value). |
 | `phy_media_default_npu_setting.xml` | Transceivers supported including optical media. |
-| `switch.xml` | Switch (NPU) configuration. |
+| `switch.xml` | Switch (NPU) configuration. This file defines default switch configuration such as L2 , L3 and ARP table size based on NPU's capability. |
 
 ### Platform supported statistics/counters configuration
 NPU supported counters for a specific platform are defined in the `nas_ndi_plat_stat.c` file. Per platform functions defined in this file return the list of counters supported including VLAN interfaces and physical interfaces/ports.
