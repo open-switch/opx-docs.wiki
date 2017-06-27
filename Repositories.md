@@ -4,7 +4,7 @@ This information provides a list of all OPX Base repositories which are mapped t
 
 | Respository | Description |
 |------------|-------------|
-| [opx-alms](https://github.com/open-switch/opx-alms) | Alarm definitions |
+| [[opx-alms]] | Alarm definitions |
 | [opx-base-model](https://github.com/open-switch/opx-base-model) | YANG model definitions |
 | [opx-build](https://github.com/open-switch/opx-build) | OPX image build information |
 | [opx-common-utils](https://github.com/open-switch/opx-common-utils) | Common utilities and OS wrapper |
