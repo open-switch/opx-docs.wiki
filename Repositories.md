@@ -12,7 +12,7 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-core](https://github.com/open-switch/opx-core) | OPX core files |
 | [opx-cps](https://github.com/open-switch/opx-cps) | CPS object library |
 | [opx-db-sql](https://github.com/open-switch/opx-db-sql) | SQL database implementation |
-| [[opx-dell-buildimage]] | Linux build for kernel configuration |
+| [[opx-dell-buildimage]] | Image build for kernel configuration |
 | [[opx-dell-linux-kernel]] | Linux build for kernel configuration |
 | [opx-docs](https://github.com/open-switch/opx-docs) | OPX Base documentation |
 | [opx-logging](https://github.com/open-switch/opx-logging) | Log functions — syslog |
