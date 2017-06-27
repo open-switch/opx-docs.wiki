@@ -33,7 +33,7 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-onie-installer](https://github.com/open-switch/opx-onie-installer) | OpenSwitch ONIE installer |
 | [opx-pas](https://github.com/open-switch/opx-pas) | PAS daemon implementation |
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
-| [opx-platform-tools](https://github.com/open-switch/opx-platform-tools) | Platform tools |
+| [[opx-platform-tools]] | Platform tools |
 | [opx-sai-api](https://github.com/open-switch/opx-sai-api) | SAI API function definitions |
 | [[opx-sai-bcm]] | Broadcom SAI API function definitions |
 | [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Common code used for SAI implementation |
