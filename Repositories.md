@@ -6,6 +6,7 @@ This information provides a list of all OPX Base repositories which are mapped t
 |------------|-------------|
 | [[opx-alms]] | Alarm definitions |
 | [opx-base-model](https://github.com/open-switch/opx-base-model) | YANG model definitions |
+| [[opx-bcm-lkm]] | Build tools for BCM KLM |
 | [opx-build](https://github.com/open-switch/opx-build) | OPX image build information |
 | [opx-common-utils](https://github.com/open-switch/opx-common-utils) | Common utilities and OS wrapper |
 | [opx-core](https://github.com/open-switch/opx-core) | OPX core files |
