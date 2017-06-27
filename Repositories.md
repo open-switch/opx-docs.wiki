@@ -33,16 +33,16 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
 | [opx-platform-tools](https://github.com/open-switch/opx-platform-tools) | Platform tools |
 | [opx-sai-api](https://github.com/open-switch/opx-sai-api) | SAI API function definitions |
-| [opx-sai-bcm](https://github.com/open-switch/opx-sai-bcm) | Broadcom SAI API function definitions |
+| [[opx-sai-bcm]] | Broadcom SAI API function definitions |
 | [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Common code used for the SAI implementation |
 | [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Common utilities used for the SAI implementation |
 | [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for the OpenSwitch simulator/virtual machine |
 | [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | SDI API function definitions — implemented by the SDI system module |
 | [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Low-level system device drivers |
 | [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Middleware module — mediation between SDI higher level implementation and device drivers |
-| [opx-sdi-simple](https://github.com/open-switch/opx-sdi-simple) | Simple SDI device aggregation |
+| [[opx-sdi-simple]] | Simple SDI device aggregation |
 | [opx-sdi-sys](https://github.com/open-switch/opx-sdi-sys) | High-level SDI device aggregation functionality |
 | [opx-sdi-sys-vm](https://github.com/open-switch/opx-sdi-sys-vm) | SDI implementation for the OpenSwitch simulator/virtual machine |
 | [opx-test](https://github.com/open-switch/opx-test) | Basic check on PAS, NAS, and CPS |
 | [opx-tmpctrl](https://github.com/open-switch/opx-tmpctl) | Temperature control implementation |
-| [opx-udrvr-ethernet](https://github.com/open-switch/opx-udrvr-ethernet) | Device drivers for S3000/S4000/S9100 |
+| [[opx-udrvr-ethernet]] | Device drivers for S3000/S4000/S9100 |
