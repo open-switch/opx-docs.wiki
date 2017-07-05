@@ -101,7 +101,7 @@ You can optionally purchase an OPX enhancement binary which allows you to obtain
 
 **2**. Locate the product name with the entitlement ID and order number.
 
-**3**. Check that the service tag of the purchased device displays in the _Assigned to:_ field on the Products page for Point of Sale systems only. If the field is empty, continue to the next step.
+**3**. Check that the service tag of the purchased device displays in the _Assigned to:_ field on the Products page for Point of Sale systems only. If the _Assigned to:_ field is empty, continue to the next step.
 
 **4**. Click **Key Available for Download**.
 
@@ -109,4 +109,11 @@ You can optionally purchase an OPX enhancement binary which allows you to obtain
 
 > A license.zip file will automatically download. You can discard the downloaded file as it is not required.
 
-See [Licence FAQ](https://www.dell.com/support/software/us/en/19/DEFAULT/QUICKSTARTGUIDE) or [My Account](http://www.dell.com/support/contents/us/en/19/ARTICLE/ESUPPORT-ORDER-SUPPORT/MY-ACCOUNT) for more information about DDL.
+**6**. Select the **Available Downloads** tab, then select the OPX_EP_<release_number>.bin.
+
+**7**. Install the enhancement package binary.
+
+    $ sudo apt-get install OPX_EP_<release_number>.bin
+    $ reboot
+
+See [My Account](http://www.dell.com/support/contents/us/en/19/ARTICLE/ESUPPORT-ORDER-SUPPORT/MY-ACCOUNT) for more information about DDL.
