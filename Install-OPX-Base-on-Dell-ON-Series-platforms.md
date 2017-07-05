@@ -105,17 +105,8 @@ You can optionally purchase and install an OPX enhancement package binary which 
 
 **4**. Click **Key Available for Download**.
 
-**5**. Enter the 7-digit service code to bind the support package to your switch.
+**5**. Enter the 7-digit service code to bind the support package to your switch, then click **Submit**.
 
-**6**. Select how you would like to receive the license key — by email or downloaded locally, then click **Submit**.
-
-**7**. Save the `license.zip` file locally or to a remote server.
-
-**8**. Open the zip file and locate the license in the _/Dell_ folder, then copy it to the `oe-support-package` repo.
-
-**9**. Install the license file.
-
-    $ sudo apt-get install /oe-support-package/OPX_EP_2.0.0.bin
-    $ reboot
+> A support package will automatically download. You can discard the downloaded file.
 
 See [Licence FAQ](https://www.dell.com/support/software/us/en/19/DEFAULT/QUICKSTARTGUIDE) or [My Account](http://www.dell.com/support/contents/us/en/19/ARTICLE/ESUPPORT-ORDER-SUPPORT/MY-ACCOUNT) for more information about DDL.
