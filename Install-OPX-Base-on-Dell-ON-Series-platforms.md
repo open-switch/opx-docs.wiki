@@ -94,5 +94,5 @@ You can use two methods to install the OPX Base packages:
 
 **3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
 
-## OPX enhancement package
+## Install OPX enhancement package
 You can optionally install an OPX enhancement package binary which enables support from Dell EMC.
