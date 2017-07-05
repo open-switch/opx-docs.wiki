@@ -24,4 +24,4 @@ The repository structure is organized around the main architecture components:
 - Infrastructure
 
 ## Limitations
-The S6000-ON/S6010-ON, S4048-ON/S4048T-ON and Z9100-ON series are currently supported in this release. Additional platforms may be supported in the future. OpenSwitch software uses an earlier version of the SAI specification. The OpenSwitch implementation will be compliant to the future SAI API v1.0 when available.
+The S6000-ON/S6010-ON, S4048-ON/S4048T-ON and Z9100-ON series are currently supported in this release — additional platforms may be supported in the future. OpenSwitch software uses an earlier version of the SAI specification. The OpenSwitch implementation will be compliant to the future SAI API v1.0 when available.
