@@ -1,4 +1,4 @@
-This information describes how to install OpenSwitch OPX Base on Dell EMC ON-Series platforms.
+This information describes how to install OpenSwitch OPX Base on Dell EMC S6000-ON/S6010-ON, S4048-ON/S4048T, and Z9100-ON platforms.
 
 ## Requirements
 - Dell ONIE-enabled device with ONIE pre-installed
