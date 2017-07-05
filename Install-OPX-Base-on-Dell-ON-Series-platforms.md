@@ -109,7 +109,7 @@ You can optionally install an OPX enhancement package binary which allows you to
 
 **6**. Click **Submit**.
 
-**7**. Save the `license.zip` file locally or to a remote workstation.
+**7**. Save the `license.zip` file locally or to a remote server.
 
 **8**. Open the zip file and locate the license file in the Dell folder.
 
