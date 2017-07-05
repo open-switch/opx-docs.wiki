@@ -105,4 +105,8 @@ You can optionally install an OPX enhancement package binary which allows you to
 
 **4**. Click **Available for Download**.
 
-**5**. Select how you would like to receive the license key.
+**5**. Select how you would like to receive the license key — by email or downloaded locally.
+
+**6**. Click **Submit**.
+
+**7**. Save the `license.zip` file locally or to a remote workstation.
