@@ -95,7 +95,7 @@ You can use two methods to install the OPX Base packages:
 **3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
 
 ## Install OPX enhancement package
-You can optionally install an OPX enhancement package binary which allows you to obtain Dell EMC support for your ON-Series switch. 
+You can optionally purchase and install an OPX enhancement package binary which allows you to obtain Dell EMC support for your ON-Series switch. 
 
 Purchase of the OPX enhancement package allows you to download software images posted within the first 90 days of ownership. To extend the software entitlement, you must have a Dell EMC ProSupport or ProSupport Plus contract on your hardware.
 
