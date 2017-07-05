@@ -115,6 +115,7 @@ You can optionally install an OPX enhancement package binary which allows you to
 
 **9**. Install the license file.
 
-    $ license install {ftp: | http: | localfs: | scp: | sftp: | tftp: | usb: | filepath/filename}
+    $ sudo apt-get install {ftp: | http: | localfs: | scp: | sftp: | tftp: | usb: | filepath/filename}
+    $ reboot
 
 See [licence FAQ](https://www.dell.com/support/software/us/en/19/DEFAULT/QUICKSTARTGUIDE) or [My Account](http://www.dell.com/support/contents/us/en/19/ARTICLE/ESUPPORT-ORDER-SUPPORT/MY-ACCOUNT) for more information about DDL.
