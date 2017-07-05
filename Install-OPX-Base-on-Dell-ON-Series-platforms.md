@@ -115,8 +115,10 @@ You can optionally install an OPX enhancement package binary which allows you to
 
 ### Install license file
 
-**1**. Log into OPX Base.
+**1**. Log into OPX Base (see [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands).
 
-**2**. Install the license file from the workstation in EXEC mode.
+**2**. Install the license file in EXEC mode.
+
+    license install {ftp: | http: | localfs: | scp: | sftp: | tftp: | usb: | _filepath/filename_
 
 See the [licence FAQ](https://www.dell.com/support/software/us/en/19/DEFAULT/QUICKSTARTGUIDE) or [My Account](http://www.dell.com/support/contents/us/en/19/ARTICLE/ESUPPORT-ORDER-SUPPORT/MY-ACCOUNT) for more information about DDL.
