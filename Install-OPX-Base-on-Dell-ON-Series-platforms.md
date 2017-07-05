@@ -109,7 +109,7 @@ You can optionally purchase an OPX enhancement binary which allows you to obtain
 
 > A license.zip file will automatically download. You can discard the downloaded file as it is not required.
 
-**6**. Select the **Available Downloads** tab, select the `OPX_EP_<release_number>.bin`, then click **Download**.
+**6**. Select the **Available Downloads** tab, select `OPX_EP_<release_number>.bin`, then click **Download**.
 
 **7**. Save the file locally or to a remote server.
 
