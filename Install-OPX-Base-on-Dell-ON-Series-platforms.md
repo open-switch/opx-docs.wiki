@@ -111,7 +111,7 @@ You can optionally purchase and install an OPX enhancement package binary which 
 
 **7**. Save the `license.zip` file locally or to a remote server.
 
-**8**. Open the zip file and locate the license in the Dell folder, then copy it to the `oe-support-package` repo.
+**8**. Open the zip file and locate the license in the _/Dell_ folder, then copy it to the `oe-support-package` repo.
 
 **9**. Install the license file.
 
