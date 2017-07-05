@@ -111,4 +111,12 @@ You can optionally install an OPX enhancement package binary which allows you to
 
 **7**. Save the `license.zip` file locally or to a remote workstation.
 
+**8**. Open the zip file and locate the license file in the Dell folder.
+
+### Install license file
+
+**1**. Log into OPX Base.
+
+**2**. Install the license file from the workstation in EXEC mode.
+
 See the [licence FAQ](https://www.dell.com/support/software/us/en/19/DEFAULT/QUICKSTARTGUIDE) or [My Account](http://www.dell.com/support/contents/us/en/19/ARTICLE/ESUPPORT-ORDER-SUPPORT/MY-ACCOUNT) for more information about DDL.
