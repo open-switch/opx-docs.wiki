@@ -4,7 +4,7 @@ This information describes how to install OpenSwitch OPX Base on Dell EMC ON-Ser
 - Dell ONIE-enabled device with ONIE pre-installed
 - OPX ONIE installer binary
 - OPX Base package
-- OPX enhancement package
+- OPX enhancement package (optional support)
 
 ## Before you start
 Verify you have connected the ONIE-enabled device correctly:
