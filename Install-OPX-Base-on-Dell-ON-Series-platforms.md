@@ -107,6 +107,6 @@ You can optionally purchase and install an OPX enhancement binary which allows y
 
 **5**. Enter the 7-digit service tag in the _Bind to:_ field to bind the enhancement package to your switch, then click **Submit**.
 
-> A support package will automatically download. You can discard the downloaded file.
+> A support binary will automatically download. You can discard the downloaded file.
 
 See [Licence FAQ](https://www.dell.com/support/software/us/en/19/DEFAULT/QUICKSTARTGUIDE) or [My Account](http://www.dell.com/support/contents/us/en/19/ARTICLE/ESUPPORT-ORDER-SUPPORT/MY-ACCOUNT) for more information about DDL.
