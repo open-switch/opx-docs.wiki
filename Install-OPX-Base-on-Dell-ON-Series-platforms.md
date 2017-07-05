@@ -94,28 +94,3 @@ You can use two methods to install the OPX Base packages:
 
 **3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
 
-## Install Dell EMC OPX enhancement package
-You can optionally purchase an OPX enhancement binary which allows you to obtain Dell EMC support. 
-
-**1**. Sign into the Dell Digital Locker ([DDL](https://www.dell.com/support/software/us/en/19/)) using your account credentials.
-
-**2**. Locate the product name with the entitlement ID and order number.
-
-**3**. Check that the service tag of the purchased device displays in the _Assigned to:_ field on the Products page. If the _Assigned to:_ field is empty, continue to the next step.
-
-**4**. Click **Key Available for Download**.
-
-**5**. Enter the 7-digit service tag in the _Bind to:_ field to bind the enhancement package to your switch, then click **Submit**.
-
-> A license.zip file will automatically download. You can discard the downloaded file as it is not required.
-
-**6**. Select the **Available Downloads** tab, select `OPX_EP_<release_number>.bin`, then click **Download**.
-
-**7**. Save the file locally or to a remote server.
-
-**8**. Install the enhancement package binary.
-
-    $ sudo apt-get install OPX_EP_<release_number>.bin
-    $ reboot
-
-See [My Account](http://www.dell.com/support/contents/us/en/19/ARTICLE/ESUPPORT-ORDER-SUPPORT/MY-ACCOUNT) for more information about DDL.
