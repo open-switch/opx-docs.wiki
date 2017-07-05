@@ -1,7 +1,7 @@
 This information describes how to install OpenSwitch OPX Base on Dell EMC ON-Series platforms.
 
 ## Requirements
-- Dell ONIE-enabled device with ONIE pre-installed (supports S6000-ON series for this release)
+- Dell ONIE-enabled device with ONIE pre-installed
 - OPX ONIE installer binary
 - OPX Base package
 - OPX enhancement package
