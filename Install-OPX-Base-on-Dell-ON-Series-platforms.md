@@ -96,3 +96,5 @@ You can use two methods to install the OPX Base packages:
 
 ## Install OPX enhancement package
 You can optionally install an OPX enhancement package binary which allows you to get Dell EMC support for your ON-Series switch. Purchase of the OPX enhancement package allows you to download software images posted within the first 90 days of ownership. To extend the software entitlement, you must have a Dell EMC ProSupport or ProSupport Plus contract on your hardware.
+
+**1**. Sign into the Dell digital locker ([DDL](https://www.dell.com/support/software/us/en/19/)) using your account credentials.
