@@ -105,7 +105,7 @@ You can optionally purchase and install an OPX enhancement binary which allows y
 
 **4**. Click **Key Available for Download**.
 
-**5**. Enter the 7-digit service tag in the _Bind to:_ field to connect the support package to your switch, then click **Submit**.
+**5**. Enter the 7-digit service tag in the _Bind to:_ field to bind the enhancement package to your switch, then click **Submit**.
 
 > A support package will automatically download. You can discard the downloaded file.
 
