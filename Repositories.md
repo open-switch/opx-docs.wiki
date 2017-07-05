@@ -4,7 +4,7 @@ This information provides a list of all OPX Base repositories which are mapped t
 
 | Respository | Description |
 |------------|-------------|
-| [[oe-support-package]] | Support package for OE platforms |
+| [[oe-support-package]] | Support package for Open Edition platforms |
 | [[opx-alms]] | Alarm definitions |
 | [opx-base-model](https://github.com/open-switch/opx-base-model) | YANG model definitions |
 | [[opx-bcm-lkm]] | Build tools for BCM KLM |
