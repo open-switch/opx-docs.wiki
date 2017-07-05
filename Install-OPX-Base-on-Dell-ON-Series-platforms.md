@@ -115,7 +115,7 @@ You can optionally install an OPX enhancement package binary which allows you to
 
 ### Install license file
 
-**1**. Log into OPX Base (see [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands).
+**1**. Log into OPX Base (see [OPX Base operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)).
 
 **2**. Install the license file in EXEC mode.
 
