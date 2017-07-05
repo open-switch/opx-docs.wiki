@@ -4,7 +4,7 @@ This information describes how to install OpenSwitch OPX Base on Dell EMC S3048-
 - Dell ONIE-enabled device with ONIE pre-installed
 - OPX ONIE installer binary
 - OPX Base package
-- (Optional) OPX enhancement package
+- (Optional) Dell EMC OPX enhancement package
 
 ## Before you start
 Verify you have connected the ONIE-enabled device correctly:
