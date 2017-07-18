@@ -7,7 +7,7 @@
   * [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
   * [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
   * [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
-* **Development**
+* **Configuration**
   * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
   * [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
@@ -15,7 +15,7 @@
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
   * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
-* **Programmability**
+* **Development**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   * [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
   * [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
