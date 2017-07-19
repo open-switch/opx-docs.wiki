@@ -23,8 +23,8 @@
   - [Access control lists (ACLs)](https://github.com/open-switch/opx-docs/wiki/Access-control-lists-(ACLs))
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
 - [[Containers]]
-- [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
-- [OPX porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
+- [Zero-touch provisioning (ZTP)](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
+- [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
 ### Develop
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
