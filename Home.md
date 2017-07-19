@@ -5,6 +5,7 @@
 
 ### Installation Guide
 - [Install OPX Base on ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
+- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
@@ -12,7 +13,6 @@
 ### Configuration Guide
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch Base build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-base-build-system)
-- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2)
