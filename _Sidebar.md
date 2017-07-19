@@ -10,7 +10,7 @@
 * **Build**
   * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
   * [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
-  * [OPX Base Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
+  * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 * **Configure**
   * [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
