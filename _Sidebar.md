@@ -2,15 +2,15 @@
 * [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 * [[FAQs]]
 * [Roadmap](https://github.com/open-switch/opx-docs/wiki/OPX-Base-roadmap)
-* **Installation & Administration**
+* **Installation**
   * [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
+  * [OPX Base Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
   * [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
   * [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
   * [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 * **Configuration**
   * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
   * [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
-  * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
   * [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
