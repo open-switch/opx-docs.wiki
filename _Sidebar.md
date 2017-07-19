@@ -16,7 +16,7 @@
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
   * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
-* **Development**
+* **Developer**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   * [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
   * [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
