@@ -3,13 +3,13 @@
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
 - [[OPX Base roadmap]]
 
-### Installation
+### Installation Guide
 - [Install OPX Base on ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
 - [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 
-### Configuration
+### Configuration Guide
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch Base build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-base-build-system)
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
@@ -24,7 +24,7 @@
 - [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
 - [OPX porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
-### Developers
+### Developers Guide
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
   - [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
