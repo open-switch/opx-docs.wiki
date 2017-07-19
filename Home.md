@@ -3,16 +3,18 @@
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
 - [[OPX Base roadmap]]
 
-### Installation Guide
+### Installation
 - [Install OPX Base on ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
-- [OPX Base Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 - [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
 - [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 
-### Configuration Guide
+### Build
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OpenSwitch Base build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-base-build-system)
+- [OPX Base Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
+
+### Configuration
 - [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2)
@@ -36,13 +38,13 @@
   - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
-### Contribute To
-- [OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
-- [Documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
-- [OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
+### Contribute
+- [To OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
+- [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
+- [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
-### Additional Resources
+### Resources
 - Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
 - Join the [mailing list](mailto:ops-dev@lists.openswitch.net)
 - View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
