@@ -46,3 +46,4 @@
 - Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
 - Join the [mailing list](mailto:ops-dev@lists.openswitch.net)
 - View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
+- OpenSwitch OPX Installation Guide [PDF]
