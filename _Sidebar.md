@@ -2,7 +2,7 @@
 * [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 * [[FAQs]]
 * [Roadmap](https://github.com/open-switch/opx-docs/wiki/OPX-Base-roadmap)
-* **Installation**
+* **Install**
   * [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
   * [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
   * [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands)
@@ -11,12 +11,12 @@
   * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
   * [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
   * [OPX Base Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
-* **Configuration**
+* **Configure**
   * [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
   * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
-* **Development**
+* **Develop**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   * [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
   * [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
