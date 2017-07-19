@@ -36,13 +36,13 @@
   - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
-### Contribute
+### Contribute To
 - [To OPX  Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
 - [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
 - [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
-### Resources
+### Additional Resources
 - Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
 - Join the [mailing list](mailto:ops-dev@lists.openswitch.net)
 - View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
