@@ -47,4 +47,4 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-sdi-sys-vm](https://github.com/open-switch/opx-sdi-sys-vm) | SDI implementation for the OpenSwitch simulator/virtual machine |
 | [opx-test](https://github.com/open-switch/opx-test) | Basic PAS, NAS, and CPS check |
 | [opx-tmpctrl](https://github.com/open-switch/opx-tmpctl) | Temperature control implementation |
-| [[opx-udrvr-ethernet]] | Device drivers for S3000-ON, S4000-ON, and S9100-ON series hardware |
+| [[opx-udrvr-ethernet]] | Device drivers for S3000-ON, S4000-ON, and Z9100-ON series hardware |
