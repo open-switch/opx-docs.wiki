@@ -4,17 +4,14 @@ This information provides a list of all OPX Base repositories which are mapped t
 
 | Respository | Description |
 |------------|-------------|
-| [[oe-support-package]] | Support package for OPX platforms |
 | [[opx-alms]] | Alarm definitions |
 | [opx-base-model](https://github.com/open-switch/opx-base-model) | YANG model definitions |
-| [[opx-bcm-lkm]] | Build tools for BCM KLM |
 | [opx-build](https://github.com/open-switch/opx-build) | OPX image build information |
 | [opx-common-utils](https://github.com/open-switch/opx-common-utils) | Common utilities and OS wrapper |
 | [opx-core](https://github.com/open-switch/opx-core) | OPX core files |
 | [opx-cps](https://github.com/open-switch/opx-cps) | CPS object library |
 | [opx-db-sql](https://github.com/open-switch/opx-db-sql) | SQL database implementation |
 | [[opx-dell-buildimage]] | Image build for kernel configuration |
-| [[opx-dell-linux-kernel]] | Linux build for kernel configuration |
 | [opx-docs](https://github.com/open-switch/opx-docs) | OPX Base documentation |
 | [opx-logging](https://github.com/open-switch/opx-logging) | Log functions — syslog |
 | [opx-manifest](https://github.com/open-switch/opx-manifest) | Manifest files |
@@ -33,9 +30,7 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-onie-installer](https://github.com/open-switch/opx-onie-installer) | OpenSwitch ONIE installer |
 | [opx-pas](https://github.com/open-switch/opx-pas) | PAS daemon implementation |
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
-| [[opx-platform-tools]] | Platform tools |
 | [opx-sai-api](https://github.com/open-switch/opx-sai-api) | SAI API function definitions |
-| [[opx-sai-bcm]] | Broadcom SAI API function definitions |
 | [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Common code used for SAI implementation |
 | [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Common utilities used for SAI implementation |
 | [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for OpenSwitch simulator/virtual machine |
@@ -48,4 +43,3 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-test](https://github.com/open-switch/opx-test) | Basic PAS, NAS, and CPS check |
 | [opx-tmpctrl](https://github.com/open-switch/opx-tmpctl) | Temperature control implementation |
 | [[opx-tools]] | OPX tools |
-| [[opx-udrvr-ethernet]] | Device drivers for S3000-ON, S4000-ON, and Z9100-ON series hardware |
