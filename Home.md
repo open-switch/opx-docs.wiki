@@ -10,8 +10,8 @@
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 
 ### Build
-- [[Build ONIE installer image]]
-- [[OpenSwitch Base build system]]
+- Build ONIE installer image
+- OpenSwitch Base build system
 - [OPX Base Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 
 ### Configure
