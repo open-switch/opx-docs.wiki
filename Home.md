@@ -50,4 +50,4 @@
 - View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
 - Read the OpenSwitch OPX documentation in PDF format:
   - [OpenSwitch OPX Installation Guide Release 2.1.0](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_installation_guide_71917.pdf)
-  - [OpenSwitch OPX Administration, Configuration, and Development Guides]
+  - [OpenSwitch OPX Administration, Configuration, and Development Guides](https://archive.openswitch.net/docs/)
