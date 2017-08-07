@@ -7,6 +7,7 @@ We're following basic GitHub flow. If you have no idea what we're talking about,
 ## Guide for performing commits
 
 **1**. Isolate each commit to one component/bugfix/issue/feature
+
 **2**. Use a standard commit message format:
 
     [component/folder touched]: Description intent of your changes
