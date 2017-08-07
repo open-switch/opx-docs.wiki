@@ -1,4 +1,4 @@
-The NAS L2 STG module provides STG related services of the NPU (accessed through SAI interfaces), requested by the CPS Layer/third-party Applications/Kernel.
+The NAS L2 STG module provides STG-related services of the NPU (accessed through SAI interfaces), requested by the CPS layer/third-party applications/kernel.
 
 ## Services 
 - Create/delete STG instance in the NPU
