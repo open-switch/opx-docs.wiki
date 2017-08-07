@@ -4,7 +4,7 @@ All contributors must sign a contribution license agreement before contributions
 
 We're following basic GitHub flow. If you have no idea what we're talking about, check out [GitHub's official guide](https://guides.github.com/introduction/flow/). Note that merge is only performed by the repository maintainer.
 
-## Guide for performing commits
+## Performing commits
 
 **1**. Isolate each commit to a single component/bugfix/issue/feature.
 
