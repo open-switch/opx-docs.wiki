@@ -1,6 +1,6 @@
 The NAS L2 STG module provides STG related services of the NPU (accessed through SAI interfaces), requested by the CPS Layer/third-party Applications/Kernel.
 
-This module facilitates the following services: 
+## NAS L2 STG services 
 - Create/delete STG instance in the NPU
 - Associate/delete list of VLANs to a STG instance
 - Update STP port state (disabled/ blocking, listening, learning, forwarding) of a port within STG instance 
