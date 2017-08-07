@@ -54,7 +54,7 @@ See [create_vlan.py](https://github.com/open-switch/opx-docs/blob/master/example
 
 > **NOTE**: OPX Base allocates an `ifindex` for each VLAN created. Further CPS set and get operations can use `ifindex` as the key.
 
-#### Verify VLAN creation using Linux
+### Verify VLAN creation using Linux
 
     $ brctl show
     bridge   name             bridge   id                        STP   enabled             interfaces
@@ -96,7 +96,7 @@ See [create_vlan.py](https://github.com/open-switch/opx-docs/blob/master/example
 
 See [add_vlan_port.py](https://github.com/open-switch/opx-docs/blob/master/examples/add_vlan_port.py) to view the Python application example.
 
-#### Verify VLAN port addition using CPS get
+### Verify VLAN port addition using CPS get
 
     # cps_get_oid.py dell-opx-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
 
@@ -117,7 +117,7 @@ See [add_vlan_port.py](https://github.com/open-switch/opx-docs/blob/master/examp
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
 
-#### Verify VLAN port addition using Linux
+### Verify VLAN port addition using Linux
 
     $ brctl show
     bridge name   bridge id            STP     enabled interfaces
@@ -162,7 +162,7 @@ See [add_vlan_port.py](https://github.com/open-switch/opx-docs/blob/master/examp
 
 See [delete_ports_vlan.py](https://github.com/open-switch/opx-docs/blob/master/examples/delete_ports_vlan.py) to view the Python application example.
 
-#### Verify VLAN port deletion using CPS get
+### Verify VLAN port deletion using CPS get
 
     # cps_get_oid.py dell-base-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
 
@@ -183,7 +183,7 @@ See [delete_ports_vlan.py](https://github.com/open-switch/opx-docs/blob/master/e
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
 
-#### Verify VLAN port deletion using Linux
+### Verify VLAN port deletion using Linux
 
     $ brctl show
     bridge name bridge id STP enabled interfaces
@@ -221,7 +221,7 @@ See [delete_ports_vlan.py](https://github.com/open-switch/opx-docs/blob/master/e
 
 See [delete_vlan.py](https://github.com/open-switch/opx-docs/blob/master/examples/delete_vlan.py) to view the Python application example.
 
-#### Verify VLAN using CPS get
+### Verify VLAN using CPS get
 
     # cps_get_oid.py dell-base-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
 
@@ -233,6 +233,6 @@ See [delete_vlan.py](https://github.com/open-switch/opx-docs/blob/master/example
     dell-if/if/interfaces/interface/learning-mode = 1
     if/interfaces/interface/enabled = 0
 
-#### Verify VLAN deletion using Linux
+### Verify VLAN deletion using Linux
 
     $ brctl show br100
