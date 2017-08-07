@@ -15,7 +15,7 @@ We're following basic GitHub flow. If you have no idea what we're talking about,
 
     Signed-off-by: Your Name your@email.com
 
-For example:
+### Example
 
     swss-common: Stabilize the ConsumerTable
 
