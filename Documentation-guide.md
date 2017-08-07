@@ -25,7 +25,7 @@ Not explained here are the basics — create repositories, branches, commit chan
     deb http://dl.bintray.com/open-switch/opx-apt jessie main
     deb https://dell-networking.bintray.com/opx-apt jessie main
 
-**2.** Update and upgrade the pre-installed OPX Base package.
+**2.** Upgrade the pre-installed OPX Base package.
 
     sudo apt-get update
     sudo apt-get upgrade
