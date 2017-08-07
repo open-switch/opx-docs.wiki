@@ -36,7 +36,7 @@
 
 See [create_mac_table_entry.py](https://github.com/open-switch/opx-docs/blob/master/examples/create_mac_table_entry.py) to view the Python application example, or see [create_mac_table_entry.c](https://github.com/open-switch/opx-docs/blob/master/examples/create_mac_table_entry.c) to view the C application example.
 
-#### Verify MAC address table entry creation using CPS get
+### Verify MAC address table entry creation using CPS get
 
     # cps_get_oid.py base-mac/query
 
