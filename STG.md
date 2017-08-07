@@ -11,7 +11,7 @@ The NAS L2 STG module provides STG-related services of the NPU (accessed through
 
 ## NAS L2 STG module
 
-This STG module mostly works as a pass-through module to configure/retrieval of STG-related attributes. There is a limited sanity check made within this module on the parameters passed from CPS layer. The NAS L2 STG module maintains a limited software cache. This module would instantiate default spanning tree group (STG 0) during the initialization.
+This module mostly works as a pass-through module to configure/retrieval of STG-related attributes. There is a limited sanity check made within this module on the parameters passed from CPS layer. The NAS L2 STG module maintains a limited software cache. This module would instantiate default spanning tree group (STG 0) during the initialization.
 
 This STG module listens to kernel Netlink message and call corresponding SAI API to program the NPU. User can create bridge and associate VLANs with it.
 
