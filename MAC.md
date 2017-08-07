@@ -14,6 +14,8 @@ The NAS Layer 2 media access control (MAC) module provides L2 FDB-related servic
   - Implement the functionality (dynamic/sticky) and facilitate to execute different actions for learning limit violation (station move/no station move) 
   - Recover from Learning limit and station move violation error state for normal operation
 
+## Module interfaces with netlink message
+
 The following shows the module interfaces with netlink message (interface and FDB related) to communicate to the kernel.
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/nas_mac.png)
