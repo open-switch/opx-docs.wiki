@@ -34,7 +34,7 @@
 
 See [create_vlan.py](https://github.com/open-switch/opx-docs/blob/master/examples/create_vlan.py) to view the Python application example.
 
-#### Verify VLAN creation using CPS get
+### Verify VLAN creation using CPS get
 
     # cps_get_oid.py dell-opx-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
 
