@@ -175,7 +175,7 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 
     $ ip route add 12.1.1.0/24 via 10.1.1.2
 
-#### Configure static route on server on R2
+### Configure static route on server on R2
 
     $ ip route add 11.1.1.0/24 via 10.1.1.1
 
