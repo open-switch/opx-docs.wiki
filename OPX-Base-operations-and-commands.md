@@ -67,7 +67,11 @@ Use the `service <servicename> status` command to check the status of the servic
 
     $ opx-config-fanout
 
-### Configure set and get values for different switching entities
+### Toggle port LED
+
+    $ opx-chassis-beacon
+
+### Set and get values for different switching entities
 
     $ opx-config-switch
 
@@ -75,14 +79,38 @@ Use the `service <servicename> status` command to check the status of the servic
 
     $ opx-ethtool
 
+### Enable logging
+
+    $ opx_logging_cli
+
+### View current alarms
+
+    $ opx-show-alms
+
+### View environmental system components information
+
+    $ ops-show-env
+
+### View detailed OPX package information
+
+    $ opx-show-packages
+
 ### View detailed statistics of a physical port
 
     $ opx-show-stats
+
+### View system status information
+
+    $ opx-show-system-status
 
 ### View temperature and signal strength
 
     $ opx-show-transceivers
 
-### Run NPU diagnostic commands for Broadcom NPU platforms (using the Broadcom shell)
+### View software version information
 
-    $ opx-switch-shell
+    $ opx-show-version
+
+### Enable SAI-specific logs
+
+    $ opx-switch-log
