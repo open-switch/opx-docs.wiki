@@ -43,11 +43,11 @@ To start installation, you need the IP address of the Management interface, alon
 
 **3.** Select `ONIE: Install` for automatic-discovery or `ONIE: Uninstall OS` for manual installation.
 
-**4.** (Optional) Stop the ONIE discovery process if using manual installation.  
+**4.** Stop the ONIE discovery process if using manual installation.  
 
     $ onie-discovery-stop
           
-**5.** (Optional) Configure the Management port IP address.  
+**5.** Configure the Management port IP address.  
 
     $ ifconfig eth0 <ipaddress> netmask <mask>
 
@@ -55,9 +55,9 @@ To start installation, you need the IP address of the Management interface, alon
 
     $ route add default gw <gateway-IP>
 
-**7.** (Optional) Install the OPX Base image on the switch.  
+**7.** Install the OPX Base image on the switch.  
 
-    $ onie-nos-install http://dell-networking.bintray.com/opx-images/opx-onie-installer_1.1_amd64.bin
+    $ onie-nos-install https://archive.openswitch.net/installers/2.1.0/PKGS_OPX-2.1.0.0-installer-x86_64.bin
 
 > **NOTE**: If you are using a hostname instead of an IP address, don't forget to add the DNS server. 
   
