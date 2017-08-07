@@ -9,23 +9,22 @@ We're following basic GitHub flow. If you have no idea what we're talking about,
 * Isolate each commit to one component/bugfix/issue/feature
 * Use a standard commit message format:
 
->     [component/folder touched]: Description intent of your changes
->
->     [List of changes]
->
-> 	  Signed-off-by: Your Name your@email.com
+    [component/folder touched]: Description intent of your changes
+
+    [List of changes]
+
+    Signed-off-by: Your Name your@email.com
 
 For example:
 
->     swss-common: Stabilize the ConsumerTable
->
->     * Fixing autoreconf
->     * Fixing unit-tests by adding checkers and initialize the DB before start
->     * Adding the ability to select from multiple channels
->     * Health-Monitor - The idea of the patch is that if something went wrong with the notification channel,
->       we will have the option to know about it (Query the LLEN table length).
->
->       Signed-off-by: user@dev.null
+    swss-common: Stabilize the ConsumerTable
+
+    * Fixing autoreconf
+    * Fixing unit-tests by adding checkers and initialize the DB before start
+    * Adding the ability to select from multiple channels
+    * Health-Monitor - The idea of the patch is that if something went wrong with the notification channel, we will have the option to know about it (Query the LLEN table length).
+
+    Signed-off-by: user@dev.null
 
 * Each developer should fork this repository and [add the team as a Contributor](https://help.github.com/articles/adding-collaborators-to-a-personal-repository)
 * Push your changes to your private fork and do "pull-request" to this repository
