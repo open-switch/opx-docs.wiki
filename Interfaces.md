@@ -61,7 +61,7 @@ Use the `opx-config-fanout` command to fan-out a 40GbE port (true), or disable t
 
     opx-config-fanout <Linux-interface> [true | false]
 
-Example
+### Example
 
     $ opx-config-fanout e101-005-0 true
     Key: 1.20.1310766.1310754.1310755.1310756.1310757.
