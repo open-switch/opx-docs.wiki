@@ -85,7 +85,7 @@ See [route_create.py](https://github.com/open-switch/opx-docs/blob/master/exampl
 
 See [route_delete.py](https://github.com/open-switch/opx-docs/blob/master/examples/route_delete.py) to view the Python application example.
 
-####  Verify route deletion using Linux
+###  Verify route deletion using Linux
 
     $ ip route
     1.1.1.0/24 dev e101-001-0 proto kernel scope link src 1.1.1.1
