@@ -26,7 +26,7 @@ Use the `service <servicename> status` command to check the status of the servic
       CGroup: /system.slice/snmpd.service
               └─930 /usr/sbin/snmpd -Lsd -Lf /dev/null -u snmp -g snmp -I -smux ...  
 
-#### Stop service
+### Stop service
 
     $ service snmpd stop
     $ service snmpd status
@@ -35,7 +35,7 @@ Use the `service <servicename> status` command to check the status of the servic
       Active: inactive (dead) since Wed 2016-02-17 05:00:27 UTC; 3s ago
       Process: 3370 ExecStop=/etc/init.d/snmpd stop (code=exited, status=0/SUCCESS)
 
-#### Start service
+### Start service
 
     $ service snmpd start
     $ service snmpd status
@@ -47,7 +47,7 @@ Use the `service <servicename> status` command to check the status of the servic
       CGroup: /system.slice/snmpd.service
               └─3399 /usr/sbin/snmpd -Lsd -Lf /dev/null -u snmp -g snmp -I -smux...
 
-#### Restart service
+### Restart service
 
     $ service snmpd restart
     $ service snmpd status
@@ -63,26 +63,26 @@ Use the `service <servicename> status` command to check the status of the servic
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
-#### Fan-out native 40G ports to 4x10G interfaces
+### Fan-out native 40G ports to 4x10G interfaces
 
     $ opx-config-fanout
 
-#### Configure set and get values for different switching entities
+### Configure set and get values for different switching entities
 
     $ opx-config-switch
 
-#### View interface statistics and transceiver information
+### View interface statistics and transceiver information
 
     $ opx-ethtool
 
-#### View detailed statistics of a physical port
+### View detailed statistics of a physical port
 
     $ opx-show-stats
 
-#### View temperature and signal strength
+### View temperature and signal strength
 
     $ opx-show-transceivers
 
-#### Run NPU diagnostic commands for Broadcom NPU platforms (using the Broadcom shell)
+### Run NPU diagnostic commands for Broadcom NPU platforms (using the Broadcom shell)
 
     $ opx-switch-shell
