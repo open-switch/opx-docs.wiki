@@ -1,6 +1,6 @@
 The system device interface (SDI) API provides an abstraction of all hardware devices that realize a switching platform — except for network processors. This allows the upper software layers to be independent of lower level hardware details. The platform abstraction service (PAS) component is the main user of the SDI API. The SDI is implemented as a library and the PAS provides process context for execution.
 
-The SDI API defines the following:
+### SDI API definitions
 
 - **Entities** — aggregate resources into higher-level abstractions
 - **Resources** — hardware devices that an entity aggregates
