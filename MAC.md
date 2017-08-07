@@ -20,6 +20,7 @@ The following shows the module interfaces with netlink message (interface and FD
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/nas_mac.png)
 
+## L2 FDB-related services
 The NAS L2 MAC module provides L2 FDB-related services — it registers the callback handler for the MAC learn/age notification from SAI. This needs to maintain a software cache for L2 FDB table for handling the various pieces of functionality it provides. There will be separate tables maintained for static/learned FDB entries.
 
 This design maintains the features/tables of the kernel as much as possibly close to the Dell offering. This depends on the availability and capability of the L2 features available in the kernel.
