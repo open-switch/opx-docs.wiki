@@ -65,31 +65,17 @@ To start installation, you need the IP address of the Management interface, alon
 
 The ONIE software automatically reboots the switch. You are now ready to install the OPX Base package.
 
-## Install OPX Base package
-**1**. Before installing the OPX Base package, configure the IP address for the Management port (if not configured).
-
-    $ ifconfig eth0 <ipaddress> netmask <mask>
-
-**2**. Configure the default gateway (if not configured).
-
-    $ route add default gw <gateway-IP>
- 
-You can use two methods to install the OPX Base packages:
-
-* Transfer all packages to the local device file system, and install them using regular Linux tools (`dpkg`, `apt-get`), OR
-* Install from an external/remote OPX Base package repository.
-
 ### OPX Base repository
-**1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
+**1.** (Optional) Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
 
     $ deb http://dl.bintray.com/open-switch/opx-apt jessie main
     $ deb https://dell-networking.bintray.com/opx-apt jessie main
 
-**2.** Update and install the package.
+**2.** (Optional) Update and install the package.
 
     $ sudo apt-get update
-    $ sudo apt-get install opx-dell-s6000
-    $ reboot
+    $ sudo apt-get upgrade
+    $ sudo reboot
 
-**3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
+**3.** (Optional) Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
 
