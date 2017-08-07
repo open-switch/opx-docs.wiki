@@ -1,6 +1,6 @@
 The NAS Layer 2 media access control (MAC) module provides L2 FDB-related services and port security features requested by the applications. 
 
-The NAS L2 module facilitates the following services:
+## NAS L2 module facilitated services
 
 - Manage the MAC address table
   - Configure the aging time for dynamic FDB entries 
