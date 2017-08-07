@@ -19,8 +19,7 @@ Not explained here are the basics — create repositories, branches, commit chan
 - All code within sentences (not steps) is tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
 - Write casually and have fun — use contractions and explain in simple terms (as you would to a peer)
 
-## Example
-### OPX Base repository
+## OPX Base repository example
 **1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
 
     deb http://dl.bintray.com/open-switch/opx-apt jessie main
