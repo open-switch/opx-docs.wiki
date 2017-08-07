@@ -82,13 +82,13 @@ See [configure_ip_address.py](https://github.com/open-switch/opx-docs/blob/maste
 
 See [delete_ip_address.py](https://github.com/open-switch/opx-docs/blob/master/examples/delete_ip_address.py) to view the Python application example.
 
-#### Verify IP address deletion using CPS get
+### Verify IP address deletion using CPS get
 
     # cps_get_oid.py 'base-ip/ipv4/address'
 
 The return indicates that e101-001-0 has no IP address.
 
-#### Verify IP address deletion using Linux
+### Verify IP address deletion using Linux
 
     $ ip addr show e101-001-0
     16: e101-001-0: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN group default qlen 500
