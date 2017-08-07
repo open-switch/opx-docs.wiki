@@ -5,8 +5,7 @@ The design of the NAS module for LAG should consider both Dell Networking OS off
 ## Compliance to standards
 LAG complies to the IEEE 802.3ad (prior 2008) standard (see [802.1AX-2008](http://standards.ieee.org/findstds/standard/802.1AX-2008.html) for more information).
 
-## Network diagram
-The following shows the top level view for the LAG functionality in the NAS layer.
+## Top-level view for LAG functionality in NAS layer
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/nas_lag2.png)
 
