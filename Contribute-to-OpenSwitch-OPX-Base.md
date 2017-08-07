@@ -4,7 +4,7 @@ All contributors must sign a contribution license agreement before contributions
 
 We're following basic GitHub flow. If you have no idea what we're talking about, check out [GitHub's official guide](https://guides.github.com/introduction/flow/). Note that merge is only performed by the repository maintainer.
 
-Guide for performing commits:
+## Guide for performing commits
 
 * Isolate each commit to one component/bugfix/issue/feature
 * Use a standard commit message format:
@@ -32,4 +32,4 @@ For example:
 * Use a pull request to do code review
 * Use issues to keep track of what is going on
 
-For more information on contributing to the OpenSwitch project, see [Contributor onboarding](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing).
+See [Contributor onboarding](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing) for more information on contributing to the OpenSwitch project.
