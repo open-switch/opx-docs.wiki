@@ -82,11 +82,11 @@ Add a Linux bond interface to a VLAN domain — bond1 is a Linux interface that 
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/add_linux_bond_interface.png)
 
-#### Remove port member from VLAN — remove member from bridge instance
+### Remove port member from VLAN — remove member from bridge instance
 
     $ brctl delif br200 e101-001-0.100
 
-#### Delete VLAN — delete bridge instance
+### Delete VLAN — delete bridge instance
 
     $ brctl delbr br200
 
@@ -105,7 +105,7 @@ See the `dell-base-stp.yang` model for the supported STP parameters. See [CPS ap
 
 Linux STP does not support spanning-tree groups. You can enable spanning-tree independently in each bridge instance using Linux. The software treats STP enabled in a bridge instance as a separate spanning-tree group for each VLAN. If a Linux bridge contains only untagged ports, the software does not support STP on the bridge.
 
-#### Enable STP in Linux bridge
+### Enable STP in Linux bridge
 Create a VLAN in the Linux bridge, and then enable STP on the bridge.
 
     $ brctl stp br100 on
@@ -134,7 +134,7 @@ Create a VLAN in the Linux bridge, and then enable STP on the bridge.
     designated cost           0                    hold timer                 0.00
     flags
 
-#### Disable STP in Linux bridge
+### Disable STP in Linux bridge
 
     $ brctl stp br100 off
 
