@@ -25,11 +25,11 @@ Not explained here are the basics — create repositories, branches, commit chan
     deb http://dl.bintray.com/open-switch/opx-apt jessie main
     deb https://dell-networking.bintray.com/opx-apt jessie main
 
-**2.** Update and install the package.
+**2.** Update and upgrade the pre-installed OPX Base package.
 
     sudo apt-get update
-    sudo apt-get install opx-dell-s6000
-    reboot
+    sudo apt-get upgrade
+    sudo reboot
 
 ## Capitalization
 - ACL — not Acl or acl
