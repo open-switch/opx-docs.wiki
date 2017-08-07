@@ -25,7 +25,9 @@ SAI routing performs the functionality of interfacing with the NPU/SDK and hardw
 
 NAS routing also performs L3 FIB functionality related to recursive-resolution, equal-cost-multiple-path (ECMP), failover, configuration, and objects collection via the CPS interface for clearing of hardware tables, and show and debug functions.
 
-The NAS routing thread receives routes and next-hop information from the CPS event service. Following is the list of CPS object attribute messages: 
+The NAS routing thread receives routes and next-hop information from the CPS event service. 
+
+### CPS object attribute messages list 
 
 - Route add
 - Route delete
@@ -33,7 +35,9 @@ The NAS routing thread receives routes and next-hop information from the CPS eve
 - Next-hop delete
 - Clear routes
 
-The NAS routing thread receives ARP resolution information from ARP/NDP netlink messages via the CPS event service. Following is a list of CPS object attributes: 
+The NAS routing thread receives ARP resolution information from ARP/NDP netlink messages via the CPS event service. 
+
+### CPS object attributes list
 
 - ARP resolved 
 - ARP resolving 
