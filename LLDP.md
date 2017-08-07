@@ -6,7 +6,7 @@ TLVs fall into either basic management TLVs or organizationally-defined TLVs.
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/nas_lldp.png)
 
-## Compliance to standards
+## Standards compliance
 LLDP complies to the IEEE 802.1AB (2005) standard.
 
 ## Design overview
