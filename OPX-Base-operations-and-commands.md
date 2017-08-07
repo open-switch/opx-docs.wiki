@@ -67,7 +67,7 @@ Use the `service <servicename> status` command to check the status of the servic
 
     $ opx-config-fanout
 
-### Toggle port LED
+### Toggle interface port LED
 
     $ opx-chassis-beacon
 
