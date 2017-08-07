@@ -46,7 +46,7 @@ For certain routes, the next-hop given by the netlink database interface may hav
 
 For each route entry, if the next-hop does not directly map to an ARP table node, the NAS routing thread performs a lookup of the next-hop IP address in the unicast route database to find the best route. If the next-hop of the best route maps to an ARP node, recursive resolution is successful else the next-hop IP address of the best route is looked up recursively to maximum recursive depth (or until a resolved ARP entry is found).
 
-The NAS routing module has few logical sub-task functions: 
+## NAS routing module logical sub-task functions
 
 - Route resolution sub-task which handles loose next-hops and explicit next-hops (host routes with L2 information and port information from ARP information)
 - ARP/NDP management subtask
