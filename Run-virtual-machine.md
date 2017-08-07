@@ -42,19 +42,19 @@ Use local file copies:
 
     vm.exe create vm1 --iso c:\temp\onie-kvm_x86_64-r0.iso --bin c:\opx-onie-installer_1.1_amd64.bin
 
-#### Delete VM instance
+### Delete VM instance
 
     vm.exe delete <vm-name>
 
-#### Restart VM instance
+### Restart VM instance
 
     vm.exe restart <vm-name>
 
-#### Delete all VM instances
+### Delete all VM instances
 
     vm.exe cleanVms
 
-#### Power off VM session
+### Power off VM session
 
     vm.exe poweroff <vm-name>
 
