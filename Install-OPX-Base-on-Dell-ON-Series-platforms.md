@@ -66,15 +66,22 @@ To start installation, you need the IP address of the Management interface, alon
 The ONIE software automatically reboots the switch. You are now ready to install the OPX Base package.
 
 ### OPX Base repository
-**1.** Configure `/etc/apt/sources.list` to point to the external OPX Base package repository.
 
-    deb http://dl.bintray.com/open-switch/opx-apt jessie main
-    deb https://dell-networking.bintray.com/opx-apt jessie main
+**1.** Add the OPX package repositories
+
+```bash
+curl -fsSL https://bintray.com/user/downloadSubjectPublicKey?username=dell-networking | sudo apt-key add -                                                                                                  
+curl -fsSL https://bintray.com/user/downloadSubjectPublicKey?username=open-switch | sudo apt-key add -
+echo "deb http://dell-networking.bintray.com/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
+echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
+sudo apt-get update
+```
 
 **2.** (Optional) Upgrade the pre-installed OPX Base package.
 
-    $ sudo apt-get update
-    $ sudo apt-get upgrade
-    $ sudo reboot
+```bash
+sudo apt-get upgrade
+sudo reboot
+```
 
-**3.** Log into the switch with **admin** as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
+**3.** Log into the switch with `admin` as the default username and password. See [Operations and commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations-and-commands) for more information.
