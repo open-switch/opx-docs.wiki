@@ -15,7 +15,7 @@
 - [OPX Base Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 
 ### Configure
-- [CPS API network configuration](https://github.com/open-switch/opx-docs/wiki/CPS-API-network-configuration)
+- [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2)
   - [Layer 3](https://github.com/open-switch/opx-docs/wiki/Layer-3)
