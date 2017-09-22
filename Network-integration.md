@@ -1,4 +1,4 @@
-The network adaptation service (NAS) handles the networking functionality. The NAS daemon listens to netlink events for Layer 2 and Layer 3 configurations, and programs the NPU. You have two available methods for network configuration — using the CPS object library APIs or Linux commands (Linux native APIs).
+You have two available methods for network configuration — using the CPS object library APIs or Linux commands (Linux native APIs). The network adaptation service (NAS) handles the networking functionality. The NAS daemon listens to netlink events for Layer 2 and Layer 3 configurations, and programs the NPU. 
 
 ## Using CPS APIs
 - [Access control lists](https://github.com/open-switch/opx-docs/wiki/Access-control-lists-(ACLs)) — Physical port (NPU)
