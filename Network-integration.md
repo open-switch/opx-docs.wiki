@@ -8,6 +8,7 @@ The network adaptation service (NAS) handles the networking functionality. The N
 - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces) — Physical, link aggregation, virtual local area network (VLAN), fanout (4x10G) using scripts
 - [Layer 2 bridging](https://github.com/open-switch/opx-docs/wiki/Layer-2) — Link layer discovery protocol (LLDP), spanning-tree protocol (STP), VLAN
 - [Layer 3 routing](https://github.com/open-switch/opx-docs/wiki/Layer-3) — Equal cost multi-path (ECMP), IPv4, IPv6, unicast
+- [Monitoring](https://github.com/open-switch/opx-docs/wiki/Monitoring) — OPX Base commands for monitoring
 
 ## Unavailable features using Linux commands
 - Fanout interface configuration
