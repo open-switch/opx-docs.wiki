@@ -13,4 +13,4 @@ The network adaptation service (NAS) handles the networking functionality. The N
 - Fanout interface configuration
 - Layer 2 MAC address table configuration
 - QoS and ACL configuration
-- Port monitoring, sFlow configuration, and port and VLAN statistics (see [Monitoring](https://github.com/open-switch/opx-docs/wiki/Monitoring) for OPX Base monitoring commands)
+- Port monitoring, sFlow configuration, and port and VLAN statistics (see [Monitoring](https://github.com/open-switch/opx-docs/wiki/Monitoring) for OPX Base commands)
