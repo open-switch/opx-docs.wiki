@@ -9,7 +9,7 @@
   * [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 * **Build**
   * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
-  * OpenSwitch build system
+  * [OpenSwitch build system](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-build-system)
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 * **Configure**
   * [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
