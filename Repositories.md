@@ -29,7 +29,6 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-onie-installer](https://github.com/open-switch/opx-onie-installer) | OpenSwitch ONIE installer |
 | [opx-pas](https://github.com/open-switch/opx-pas) | PAS daemon implementation |
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
-| [opx-sai-api](https://github.com/open-switch/opx-sai-api) | SAI API function definitions |
 | [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Common code used for SAI implementation |
 | [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Common utilities used for SAI implementation |
 | [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for OpenSwitch simulator/virtual machine |
