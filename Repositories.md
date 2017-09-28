@@ -40,4 +40,4 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-sdi-sys-vm](https://github.com/open-switch/opx-sdi-sys-vm) | SDI implementation for the OpenSwitch simulator/virtual machine |
 | [opx-test](https://github.com/open-switch/opx-test) | Basic PAS, NAS, and CPS check |
 | [opx-tmpctrl](https://github.com/open-switch/opx-tmpctl) | Temperature control implementation |
-| [[opx-tools]] | OPX tools |
+| [opx-tools](https://github.com/open-switch/opx-tools) | OPX tools |
