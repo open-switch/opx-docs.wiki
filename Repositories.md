@@ -35,7 +35,6 @@ This information provides a list of all OPX Base repositories which are mapped t
 | [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | SDI API function definitions implemented by the SDI system module |
 | [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Low-level system device drivers |
 | [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Mediation layer between SDI higher-level implementation and device drivers |
-| [[opx-sdi-simple]] | Simple SDI device aggregation |
 | [opx-sdi-sys](https://github.com/open-switch/opx-sdi-sys) | High-level SDI device aggregation functionality |
 | [opx-sdi-sys-vm](https://github.com/open-switch/opx-sdi-sys-vm) | SDI implementation for the OpenSwitch simulator/virtual machine |
 | [opx-test](https://github.com/open-switch/opx-test) | Basic PAS, NAS, and CPS check |
