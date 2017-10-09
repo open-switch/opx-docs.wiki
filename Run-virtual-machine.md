@@ -23,9 +23,9 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **1**. Download the OPX VM for your specific host platform:
 
-  * [vm.exe](https://archive.openswitch.net/vm-tools/2.2.0/vm.exe) — Windows host (Windows 7)
-  * [lvm](https://archive.openswitch.net/vm-tools/2.2.0/lvm) — Linux host (Ubuntu 16.04 LTS)
-  * [mvm](https://archive.openswitch.net/vm-tools/2.2.0/mvm) — Mac OS X host (Mac OS Sierra 10.12.3 only)
+  * [vm.exe](https://archive.openswitch.net/vm-tools/2.2.0/vm.exe) — standalone executable for Windows host (Windows 7 and 10)
+  * [lvm](https://archive.openswitch.net/vm-tools/2.2.0/lvm) — standalone executable for Linux host (tested Ubuntu 16.04 LTS)
+  * [mvm](https://archive.openswitch.net/vm-tools/2.2.0/mvm) — standalone executable for Mac OS X host (Mac OS Sierra)
 
 **2**. Copy the host-specific executable to a local directory.
 
