@@ -23,9 +23,9 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **1**. Download the OPX VM for your specific host platform:
 
-  * [vm.exe](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/vm.exe) — Windows host (Windows 7)
-  * [lvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/lvm) — Linux host (Ubuntu 16.04 LTS)
-  * [mvm](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/mvm) — Mac OS X host (Mac OS Sierra 10.12.3 only)
+  * [vm.exe](https://archive.openswitch.net/vm-tools/2.2.0/vm.exe) — Windows host (Windows 7)
+  * [lvm](https://archive.openswitch.net/vm-tools/2.2.0/lvm) — Linux host (Ubuntu 16.04 LTS)
+  * [mvm](https://archive.openswitch.net/vm-tools/2.2.0/mvm) — Mac OS X host (Mac OS Sierra 10.12.3 only)
 
 **2**. Copy the host-specific executable to a local directory.
 
@@ -60,7 +60,7 @@ Use local file copies:
 
 ## Connect to Vagrant box
 
-**1**. Copy the [OPX Vagrant](http://dell-networking.bintray.com/opx-images/opx-vm-tools/2.1.1/opx_vagrant.tgz) package to the desired directory.
+**1**. Copy the [OPX Vagrant](https://archive.openswitch.net/vm-tools/2.2.0/opx_vagrant.tgz) package to the desired directory.
 
 **2**. Initialize the Vagrant environment.
 
