@@ -51,4 +51,5 @@
 - Read the [OpenSwitch OPX Installation Guide Release 2.1.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_installation_guide_71917.pdf)
 - View the [OpenSwitch OPX Administration, Configuration, and Developers Guide PDFs](https://archive.openswitch.net/docs/)
 
-### OPX ecosystem (under development)
+### OPX ecosystem
+- Under development
