@@ -2,7 +2,7 @@ Networking solutions are based on an open ecosystem, enabling organizations to c
 
 ## Integration
 
-Ansible modules enable IT administrators to configure and main statement of network platforms while running OpenSwitch OPX. Using Ansible to provision and manage your switches allows you to rapidly deploy new devices, change network configurations, and track running network device configurations against known baselines.
+Ansible modules enable IT administrators to configure and maintain statement of network platforms while running OpenSwitch OPX. Using Ansible to provision and manage your switches allows you to rapidly deploy new devices, change network configurations, and track running network device configurations against known baselines.
 
 ## Benefits
 
