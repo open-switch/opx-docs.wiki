@@ -52,4 +52,4 @@
 - View the [OpenSwitch OPX Administration, Configuration, and Developers Guide PDFs](https://archive.openswitch.net/docs/)
 
 ### OPX ecosystem
-- Ansible and Metaswitch (under development - check back for details)
+- [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
