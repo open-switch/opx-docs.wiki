@@ -8,6 +8,6 @@ Ansible modules enable IT administrators to configure and maintain statement of 
 
 Ansible modules allow organizations to use open source tools to minimize costly engineering overhead, and help reduce the time and effort required to design, provision, and manage networks:
 
-* Agentless — no new software to install on your switches
-* Powerful — end-to-end configuration automation from bare metal switches
-* Flexible — full support of Ansible model for networking commands, configuration, and facts
+* **Agentless** — no new software to install on your switches
+* **Powerful** — end-to-end configuration automation from bare metal switches
+* **Flexible** — full support of Ansible model for networking commands, configuration, and facts
