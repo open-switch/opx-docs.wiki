@@ -1,4 +1,4 @@
-Networking solutions are based on an open ecosystem, enabling organizations to chose from industry-standard network applications, network operation system, and network hardware. These open networking solutions enable IT managers to build an application-agnostic infrastructure, and simplify data center management with standard automation tools like Ansible and standards-based platforms.
+Networking solutions are based on an open ecosystem, enabling organizations to chose from industry-standard network applications, network operating systems, and network hardware. These open networking solutions enable IT managers to build an application-agnostic infrastructure, and simplify data center management with standard automation tools like Ansible and standards-based platforms.
 
 ## Integration
 
