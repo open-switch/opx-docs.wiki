@@ -3,14 +3,6 @@ Ansible is a helpful tool that allows you to create groups of machines, describe
 
 No other client software is installed on the node machines. Ansible uses SSH to connect to the nodes, and only needs to be installed a a control machine (the machine from which you run commands). It is a simple solution to a complicated problem.
 
-## Features
-
-* Provisioning
-* Configuration management
-* Application deployment
-* Security and compliance
-* Orchestration
-
 ## Benefits
 
 Ansible modules allow organizations to use open source tools to minimize costly engineering overhead, and help reduce the time and effort required to design, provision, and manage networks:
@@ -20,15 +12,4 @@ Ansible modules allow organizations to use open source tools to minimize costly 
 * **Powerful and flexible** — powerful features that can enable you to model even the most complex IT workflows including end-to-end configuration automation from bare metal switches
 * **Efficient** — no extra software on your server means more resources for your applications
 
-## Ansible Terms
-
-- **Control machine** — machine where Ansible is installed (responsible for running provisioning on servers you are managing)
-- **Inventory** — initialization file that contains information about the servers you are managing
-- **Playbook** — entry point for Ansible provisioning where the automation is defined through tasks using YAML format
-- **Task** — block that defines a single procedure to be run (such as installing a package)
-- **Module** — typically abstracts a system task (such as dealing with packages or creating and changing files)
-- **Role** — pre-defined way of organizing playbooks and other files to facilitate sharing and reusing ports of provisioning
-- **Facts** — global variables containing information about the system (such as network interfaces or operating systems)
-- **Handlers** — triggers service status changes (such as restarting or stopping a service) 
-
-See [Ansible playbooks](https://github.com/open-switch/opx-docs/wiki/ansible-playbooks) to learn how OpenSwitch OPX uses playbooks.
+See [Ansible](https://www.ansible.com/get-started) to learn how to get started with Ansible.
