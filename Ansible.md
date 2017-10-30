@@ -1,5 +1,7 @@
 # Ansible
-Networking solutions are based on an open ecosystem, enabling organizations to chose from industry-standard network applications, network operating systems, and network hardware. These open networking solutions enable IT managers to build an application-agnostic infrastructure, and simplify data center management with standard automation tools like Ansible and standards-based platforms.
+Ansible is a helpful tool that allows you to create groups of machines, describe how these machines should be configured, or what actions should be taken on them. Ansible issues all commands from a central location to perform these task.
+
+No other client software is installed on the node machines. Ansible uses SSH to connect to the nodes, and only needs to be installed a a control machine (the machine from which you run commands). It is a simple solution to a complicated problem.
 
 ## Integration
 
