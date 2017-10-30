@@ -53,4 +53,5 @@
 
 ### OPX ecosystem
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
+  - [Ansible playbooks](https://github.com/open-switch/opx-docs/wiki/ansible-playbooks)
 - Metaswitch (under development - check back)
