@@ -1,7 +1,7 @@
 # Puppet
 Puppet is a configuration management tool used for deploying, configuring, and managing servers.
 
-## Functions
+## Features
 
 * Defines distinct configurations for each host, and continuously check and confirm if the required configuration is in place and not altered on the host
 * Dynamic scaling up and scaling down of machines
