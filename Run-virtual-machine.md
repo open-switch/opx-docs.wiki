@@ -94,8 +94,6 @@ By default, the VM is configured with a single adapter which corresponds to eth0
 
 - Verify that a *80-dn-virt-intf.rules* file is present on your device (in */etc/udev/rules.d*)
 
-See [rules.d](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-vm/lib/udev/rules.d) for more information.
-
-The udev rules rename eth<N> devices, N > 0 to e101-00N-0 - interface names for simulated NPU ports.
+See [rules.d](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-vm/lib/udev/rules.d) for more information. The udev rules rename eth<N> devices, N > 0 to e101-00N-0 - interface names for simulated NPU ports.
 
 If this file is not present, copy the file provided above and reboot. After the reboot, the command 'ip link show' should only show eth0. There should not be other interfaces named eth<N> (eth1, eth2, and so on).  
