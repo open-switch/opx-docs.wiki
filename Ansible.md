@@ -12,4 +12,4 @@ Ansible modules allow organizations to use open source tools to minimize costly 
 * **Powerful and flexible** — powerful features that can enable you to model even the most complex IT workflows including end-to-end configuration automation from bare metal switches
 * **Efficient** — no extra software on your server means more resources for your applications
 
-See [Ansible Network Automation](https://www.ansible.com/network-automation) for more information.
+See [Ansible Network Automation](https://www.ansible.com/network-automation) and [Ansible docs](http://docs.ansible.com/ansible/list_of_network_modules.html) for more information.
