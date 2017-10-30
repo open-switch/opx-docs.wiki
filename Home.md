@@ -38,12 +38,6 @@
   - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
-### Contribute
-- [To OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
-- [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
-- [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
-- [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
-
 ### DevOps
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
   - [Ansible playbooks](https://github.com/open-switch/opx-docs/wiki/ansible-playbooks)
@@ -53,6 +47,12 @@
 
 ### OPX ecosystem
 - Metaswitch (under development - check back)
+
+### Contribute
+- [To OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
+- [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
+- [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
+- [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
 ### Resources
 - Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
