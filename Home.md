@@ -51,10 +51,12 @@
 - Read the [OpenSwitch OPX Installation Guide Release 2.1.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_installation_guide_71917.pdf)
 - View the [OpenSwitch OPX Administration, Configuration, and Developers Guide PDFs](https://archive.openswitch.net/docs/)
 
-### OPX ecosystem
+### DevOps
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
   - [Ansible playbooks](https://github.com/open-switch/opx-docs/wiki/ansible-playbooks)
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
 - [SaltStack](https://github.com/open-switch/opx-docs/wiki/saltstack)
+
+### OPX ecosystem
 - Metaswitch (under development - check back)
