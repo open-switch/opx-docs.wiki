@@ -12,6 +12,6 @@ No other client software is installed on the node machines. Ansible uses SSH to 
 * Orchestration
 
 ## Resources
-* [Ansible Network Automation](https://www.ansible.com/network-automation)
-* [Ansible docs](http://docs.ansible.com/ansible/list_of_network_modules.html)
 * [Ansible playbooks](http://docs.ansible.com/ansible/latest/playbooks.html)
+* [Ansible docs](http://docs.ansible.com/ansible/list_of_network_modules.html)
+* [Sample OPX playbook](https://github.com/open-switch/opx-docs/wiki/sample-opx-playbook) - under development
