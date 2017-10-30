@@ -54,6 +54,6 @@
 ### OPX ecosystem
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
   - [Ansible playbooks](https://github.com/open-switch/opx-docs/wiki/ansible-playbooks)
-- [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
+- [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
 - Metaswitch (under development - check back)
