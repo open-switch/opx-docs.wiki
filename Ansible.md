@@ -30,3 +30,5 @@ Ansible modules allow organizations to use open source tools to minimize costly 
 - **Role** — a pre-defined way of organizing playbooks and other files to facilitate sharing and reusing ports of provisioning
 - **Facts** — global variables containing information about the system (such as network interfaces or operating systems)
 - **Handlers** — triggers service status changes (such as restarting or stopping a service) 
+
+See [Ansible playbooks](https://github.com/open-switch/opx-docs/wiki/ansible-playbooks) to learn how to write playbooks.
