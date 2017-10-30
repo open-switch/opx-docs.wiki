@@ -46,7 +46,6 @@
 
 ### DevOps
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
-  - [Ansible playbooks](https://github.com/open-switch/opx-docs/wiki/ansible-playbooks)
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
 - [SaltStack](https://github.com/open-switch/opx-docs/wiki/saltstack)
