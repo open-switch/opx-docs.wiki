@@ -44,13 +44,6 @@
 - [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
-### Resources
-- Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
-- Join the [mailing list](mailto:ops-dev@lists.openswitch.net)
-- View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
-- Read the [OpenSwitch OPX Installation Guide Release 2.1.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_installation_guide_71917.pdf)
-- View the [OpenSwitch OPX Administration, Configuration, and Developers Guide PDFs](https://archive.openswitch.net/docs/)
-
 ### DevOps
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
   - [Ansible playbooks](https://github.com/open-switch/opx-docs/wiki/ansible-playbooks)
@@ -60,3 +53,10 @@
 
 ### OPX ecosystem
 - Metaswitch (under development - check back)
+
+### Resources
+- Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
+- Join the [mailing list](mailto:ops-dev@lists.openswitch.net)
+- View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
+- Read the [OpenSwitch OPX Installation Guide Release 2.1.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_installation_guide_71917.pdf)
+- View the [OpenSwitch OPX Administration, Configuration, and Developers Guide PDFs](https://archive.openswitch.net/docs/)
