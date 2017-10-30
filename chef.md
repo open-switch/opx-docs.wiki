@@ -7,4 +7,4 @@ Chef is an automation tool that provides a way to define infrastructure as code 
 * Application deployment
 * Configurations managed across your network
 
-See [Chef](https://www.chef.io/) for more information.
+See [Chef](https://www.chef.io/) and [Chef docs](https://docs.chef.io/) for more information.
