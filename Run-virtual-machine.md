@@ -7,6 +7,7 @@ Here's what you need to do:
 - Install VirtualBox on the platform of your choice
 - Create virtual machine
 - Connect to Vagrant box
+- Setup network adapters
 
 ## All host platforms
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
@@ -80,3 +81,22 @@ Use local copies of the files:
 **5**. Connect to the Vagrant box via SSH and access the shell.
 
     vagrant ssh
+
+## Setup VM network adapters
+
+By default, the VM is configured with a single adapter, which corresponds to eth0 (management port).
+Configure supplementary virtual network adapters for data plane networking.
+
+- Use N+1 Virtual Network Adapters for the VM: N for the simulated NPU ports and one for the management port (eth0). 'eth0' corresponds to the first adapter attached to the VM, e101-001-0 to the second adapter and so forth, e101-00N-1 to adapter N+1.
+
+- Use the same type of network adapter for the Virtual Network Adapters. Intel PRO/1000 MT Desktop (82540EM) is recommended for Virtual Box. Otherwise, the PCI enumeration for interfaces may cause the "standard" interface naming to be off (e.g. eth0 assigned to adapter 2 rather than 1).
+
+- Set the VM network adapters in "promiscuous" mode (Virtual Box) OPX code reassigns the MAC addresses of e101-00N-0 based on the MAC address of eth0. 
+
+- Verify that a 80-dn-virt-intf.rules is present on your devices, in /etc/udev/rules.d
+
+Refer to:
+
+https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-vm/lib/udev/rules.d
+
+The udev rules rename eth<N> devices, N > 0 to e101-00N-0 - interface names for simulated NPU ports.
