@@ -22,7 +22,7 @@ Ansible modules allow organizations to use open source tools to minimize costly 
 
 ## Ansible Terms
 
-- **Control machine** — machine where Ansible is installed. This control machine is responsible for running provisioning on servers you are managing.
+- **Control machine** — machine where Ansible is installed (responsible for running provisioning on servers you are managing)
 - **Inventory** — an initialization file that contains information about the servers you are managing
 - **Playbook** — entry point for Ansible provisioning where the automation is defined through tasks using YAML format
 - **Task** — a block that defines a single procedure to be run (such as installing a package)
