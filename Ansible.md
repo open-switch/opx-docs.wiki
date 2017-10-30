@@ -13,13 +13,13 @@ Ansible modules allow organizations to use open source tools to minimize costly 
 * **Powerful** — end-to-end configuration automation from bare metal switches
 * **Flexible** — full support of Ansible model for networking commands, configuration, and facts
 
-### Terminology
+## Terminology
 
-- Control machine — machine where Ansible is installed. This control machine is responsible for running provisioning on servers you are managing.
-- Inventory — an initialization file that contains information about the servers you are managing
-- Playbook — entry point for Ansible provisioning where the automation is defined through tasks using YAML format
-- Task — a block that defines a single procedure to be run (such as installing a package)
-- Module — typically abstracts a system task (such as dealing with packages or creating and changing files)
-- Role — a pre-defined way of organizing playbooks and other files to facilitate sharing and reusing ports of provisioning
-- Facts — global variables containing information about the system (such as network interfaces or operating systems)
-- Handlers — triggers service status changes (such as restarting or stopping a service) 
+- **Control machine** — machine where Ansible is installed. This control machine is responsible for running provisioning on servers you are managing.
+- **Inventory** — an initialization file that contains information about the servers you are managing
+- **Playbook** — entry point for Ansible provisioning where the automation is defined through tasks using YAML format
+- **Task** — a block that defines a single procedure to be run (such as installing a package)
+- **Module** — typically abstracts a system task (such as dealing with packages or creating and changing files)
+- **Role** — a pre-defined way of organizing playbooks and other files to facilitate sharing and reusing ports of provisioning
+- **Facts** — global variables containing information about the system (such as network interfaces or operating systems)
+- **Handlers** — triggers service status changes (such as restarting or stopping a service) 
