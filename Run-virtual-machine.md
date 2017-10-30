@@ -90,7 +90,7 @@ By default, the VM is configured with a single adapter which corresponds to eth0
 
 - Use the same type of network adapter for the virtual network adapters. Intel PRO/1000 MT Desktop (82540EM) is recommended for VirtualBox. The PCI enumeration for interfaces may otherwise cause the "standard" interface naming to be off (for example, eth0 assigned to adapter 2 rather than 1).
 
-- Set the VM network adapters in promiscuous mode (VirtualBox) - use the *Allow All* option in the advanced adapter settings. The OPX code reassigns the MAC addresses of e101-00N-0 based on the MAC address of eth0. 
+- Set the VM network adapters in promiscuous mode (VirtualBox) — use the *Allow All* option in the advanced adapter settings. The OPX code reassigns the MAC addresses of e101-00N-0 based on the MAC address of eth0. 
 
 - Verify that a `80-dn-virt-intf.rules` file is present on your device (in */etc/udev/rules.d*)
 
