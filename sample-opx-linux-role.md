@@ -1,6 +1,6 @@
 # Sample Linux role for OpenSwitch OPX
 
-This sample role facilitates the configuration of various networking features supported using Linux commands in OPX. This role currently supports lldp, ipv4/v6 unicast routing, arp and neighbor table updates, STP, and ECMP configurations.
+This sample role facilitates the configuration of various networking features supported using Linux commands in OPX. This role currently supports LLDP, IPv4/IPv6 unicast routing, ARP and neighbor table updates, STP, and ECMP configurations.
 
 The ansible-role-opx-system role requires an SSH connection for connectivity to an OPX device. You can use any of the built-in Dell EMC Networking OS connection variables.
 
@@ -124,5 +124,3 @@ It writes a simple playbook that only references the *ansible-role-opx-system* r
 #### Run
 
     ansible-playbook -i hosts leaf.yaml
-
-(c) 2017 Dell EMC
