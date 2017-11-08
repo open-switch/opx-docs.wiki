@@ -10,7 +10,7 @@ The opx-system role requires an SSH connection for connectivity to an OPX device
 ansible-galaxy install open-switch.ansible-role-opx-system
 ```
 
-## Role Variables
+## Role variables
 
 - Role is abstracted using the *ansible_net_os_name* variable that needs the value "openswitch"
 - Any role variable with a corresponding state variable set to absent negates the configuration of that variable
@@ -46,31 +46,23 @@ ansible-galaxy install open-switch.ansible-role-opx-system
 | `opx_stp.bridge` | string (required)       | Specifies the bridge name    |
 | `opx_stp.state` | string: present,absent | Enables/disables STP on a bridge; if unspecified, the value is set to *present* by default |
 
-```
-Note: Asterisk (*) denotes the default value if none is specified. 
-```
+> **NOTE**: Asterisk (*) denotes the default value if none is specified. 
 
-Connection Variables
+Connection variables
 --------------------
 
-Ansible Dell EMC Networking roles require the following connection information to establish 
-communication with the nodes in your inventory. This information can exist in
-the Ansible group_vars or host_vars directories, or in the playbook itself.
+Ansible Dell EMC Networking roles require connection information to establish communication with the nodes in your inventory. This information can exist in the Ansible *group_vars* or *host_vars* directories, or in the playbook itself.
 
+| Key | Required | Choices    | Description                              |
+|--|--|--|--|
+| `host` | yes      |            | Specifies the hostname or address for connecting to the remote device over the specified *transport* (destination address for the transport) |
+| `port` | no       |            | Specifies the port used to build the connection to the remote device; if unspecified, the value defaults to 22 |
+| `username` | no       |            | Configures the username that authenticates the CLI login for the connection to the remote device; if value is unspecified, the ANSIBLE_NET_USERNAME environment variable value is used |
+| `password` | no       |            | Specifies the password that authenticates the connection to the remote device; if value is unspecified, the ANSIBLE_NET_PASSWORD environment variable value is used |
+| `authorize` | no       | yes, no*   | Instructs the module to enter privileged mode on the remote device before sending any commands; if value is unspecified, the ANSIBLE_NET_AUTHORIZE environment variable value is used and the device attempts to execute all commands in non-privileged mode |
+| `auth_pass` | no       |            | Specifies the password to use if required to enter privileged mode on the remote device; if *authorize* is set to no, this key is not applicable; if value is unspecified, the ANSIBLE_NET_AUTH_PASS environment variable value is used |
 
-
-|         Key | Required | Choices    | Description                              |
-| ----------: | -------- | ---------- | ---------------------------------------- |
-|        host | yes      |            | Hostname or address for connecting to the remote device over the specified ``transport``. The value of this key is the destination address for the transport. |
-|        port | no       |            | Port used to build the connection to the remote device. If the value of this key does not specify the value, the value defaults to 22. |
-|    username | no       |            | Configures the username that authenticates the connection to the remote device. The value of this key authenticates the CLI login. If this key does not specify a value, the value of environment variable ANSIBLE_NET_USERNAME is used instead. |
-|    password | no       |            | Specifies the password that authenticates the connection to the remote device. If this key does not specify the value, the value of environment variable ANSIBLE_NET_PASSWORD is used instead. |
-|   authorize | no       | yes, no*   | Instructs the module to enter privileged mode on the remote device before sending any commands. If this key does not specify the value, the value of environment variable ANSIBLE_NET_AUTHORIZE is used instead. If not specified, the device attempts to execute all commands in non-privileged mode.|
-|   auth_pass | no       |            | Specifies the password to use if required to enter privileged mode on the remote device. If ``authorize`` is set to no, then this key is not applicable. If this key does not specify the value, the value of environment variable ANSIBLE_NET_AUTH_PASS is used instead. |
-
-
-```
-Note: Asterisk (*) denotes the default value if none is specified.
+> **NOTE**: Asterisk (*) denotes the default value if none is specified.
 ```
 
 Dependencies
