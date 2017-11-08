@@ -18,7 +18,7 @@ ansible-galaxy install open-switch.ansible-role-opx-system
 - Variables and values are case-sensitive
 
 | Key        | Type                      | Description                                             | 
-|--|--|--|--|
+|--|--|--|
 | `opx_lldp` | dictionary        | Configures LLDP parameters (see `opx_lldp.*`)         |
 | `opx_lldp.tx-interval` | integer         | Configures the LLDP transmit-delay         |
 | `opx_lldp.tx-hold` | integer         | Configures the LLDP transmit-hold         |
