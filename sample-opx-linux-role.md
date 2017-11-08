@@ -2,7 +2,7 @@
 
 This sample role facilitates the configuration of various networking features supported using Linux commands in OPX. This role currently supports lldp, ipv4/v6 unicast routing, arp and neighbor table updates, STP, and ECMP configurations.
 
-The opx-system role requires an SSH connection for connectivity to an OPX device. You can use any of the built-in Dell EMC Networking OS connection variables.
+The ansible-role-opx-system role requires an SSH connection for connectivity to an OPX device. You can use any of the built-in Dell EMC Networking OS connection variables.
 
 ## Installation
 
@@ -48,8 +48,7 @@ ansible-galaxy install open-switch.ansible-role-opx-system
 
 > **NOTE**: Asterisk (*) denotes the default value if none is specified. 
 
-Connection variables
---------------------
+## Connection variables
 
 Ansible Dell EMC Networking roles require connection information to establish communication with the nodes in your inventory. This information can exist in the Ansible *group_vars* or *host_vars* directories, or in the playbook itself.
 
@@ -63,28 +62,22 @@ Ansible Dell EMC Networking roles require connection information to establish co
 | `auth_pass` | no       |            | Specifies the password to use if required to enter privileged mode on the remote device; if *authorize* is set to no, this key is not applicable; if value is unspecified, the ANSIBLE_NET_AUTH_PASS environment variable value is used |
 
 > **NOTE**: Asterisk (*) denotes the default value if none is specified.
-```
 
-Dependencies
-------------
+## Dependencies
 
-The ansible-role-opx-system role is built on modules included in the core Ansible code.
-These modules were added in Ansible version 2.4.0.
+The *ansible-role-opx-system* role is built on modules included in the core Ansible code. These modules were added in Ansible version 2.4.0.
 
-Example Playbook
-----------------
+## Example playbook
 
-The following example uses the open-switch.ansible-role-opx-system role to setup lldp, IPv4/IPv6 static routes, ARP and Neighbor table static entries, ecmp and stp.
-The example creates a ``hosts`` file with the switch details and corresponding variables. The hosts file should define the variable `` ansible_net_os_name `` with ``openswitch``. 
-It writes a simple playbook that only references the ansible-role-opx-system role. 
-By including the role, you automatically get access to all of the tasks to configure linux features. 
+This example uses the *ansible-role-opx-system* role to setup lldp, IPv4/IPv6 static routes, ARP and neighbor table static entries, ecmp and stp. The example creates a *hosts* file with the switch details and corresponding variables. The hosts file should define the *ansible_net_os_name* with `openswitch`. 
 
+It writes a simple playbook that only references the *ansible-role-opx-system* role. By including the role, you automatically get access to all of the tasks to configure Linux features. 
 
-Sample ``hosts`` file:
+#### Sample hosts file
  
     leaf1 ansible_host= <ip_address> ansible_net_os_name="openswitch" ansible_ssh_user=<login> ansible_ssh_pass=<pwd> 
     
-Sample ``host_vars/leaf1``:
+#### Sample host_vars/leaf1
 
     opx_lldp:
         tx-interval: 30
@@ -122,13 +115,14 @@ Sample ``host_vars/leaf1``:
         - bridge: br100
           state: absent
  
-Simple playbook to setup system, ``leaf.yaml``:
+#### Simple playbook to setup system - leaf.yaml
 
     - hosts: leaf1
       roles:
          - { role: open-switch.ansible-role-opx-system, when: ansible_net_os_name is defined and ansible_net_os_name == "openswitch" }
 
-
-Then run with:
+#### Run
 
     ansible-playbook -i hosts leaf.yaml
+
+(c) 2017 Dell EMC
