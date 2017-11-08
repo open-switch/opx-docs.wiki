@@ -46,7 +46,7 @@
 
 ### DevOps
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
-  - [Sample OPX playbook](https://github.com/open-switch/opx-docs/wiki/sample-opx-playbook)
+  - [Sample Linux role for OpenSwitch OPX](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
 - [SaltStack](https://github.com/open-switch/opx-docs/wiki/saltstack)
