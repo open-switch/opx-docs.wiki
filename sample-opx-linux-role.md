@@ -46,7 +46,7 @@ ansible-galaxy install open-switch.ansible-role-opx-system
 | `opx_stp.bridge` | string (required)       | Specifies the bridge name    |
 | `opx_stp.state` | string: present,absent | Enables/disables STP on a bridge; if unspecified, the value is set to *present* by default |
 
-> **NOTE**: Asterisk (*) denotes the default value if none is specified. 
+> **NOTE**: Asterisk (\*) denotes the default value if none is specified. 
 
 ## Connection variables
 
