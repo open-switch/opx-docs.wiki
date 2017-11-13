@@ -78,7 +78,7 @@ When *dellos_cfg_generate* is set to true, the variable generates the configurat
       transport: cli
     build_dir: ../temp/opx
 	  
-    dellos_qos:
+    opx_qos:
       policy_map:
        - name: testpolicy
          type: qos
