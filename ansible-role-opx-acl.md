@@ -80,7 +80,7 @@ The *ansible-role-opx-acl* role is built on modules included in the core Ansible
 Example playbook
 ----------------
 
-This example uses the *ansible-role-opx-acl* role to configure different types of ACLs (standard and extended) for both IPv4 and IPv6 and assigns the access-class to the line terminals. The example creates a *hosts* file with the switch details and corresponding variables. The hosts file should define the *ansible_net_os_name* variable with the corresponding Dell EMC networking OS name. 
+This example uses the *ansible-role-opx-acl* role to configure different types of ACLs (standard and extended) for both IPv4 and IPv6 and assigns the access-class to the line terminals. The example creates a *hosts* file with the switch details and corresponding variables. The hosts file should define the *ansible_net_os_name* variable with the corresponding OS name. 
 
 When *dellos_cfg_generate* is set to true, it generates the configuration commands as a .part file in the *build_dir* path. By default it is set to false. It writes a simple playbook that only references the *ansible-role-opx-acl* role. 
 
