@@ -90,7 +90,7 @@ This example uses the *ansible-role-opx-qos* role to configure the policy-map cl
 
     - hosts: leaf1
       roles:
-         - Dell-Networking.dellos-qos
+         - Dell-Networking.ansible-role-opx-qos
 
 **Run**
 
