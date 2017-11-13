@@ -1,12 +1,12 @@
 ansible-role-opx-qos
 ====================
 
-This role facilitates the configuration quality of service (QoS) attributes like policy-map and class-map. This role is abstracted for dellos10. The QoS role requires an SSH connection for connectivity to a Dell EMC Networking device. You can use any of the built-in Dell EMC Networking OS connection variables, or the *provider* dictionary.
+This role facilitates the configuration quality of service (QoS) attributes like policy-map and class-map. This role is abstracted for dellos10. The QoS role requires an SSH connection for connectivity to an OpenSwitch OPX device. You can use any of the built-in Dell EMC Networking OS connection variables, or the *provider* dictionary.
 
 Installation
 ------------
 
-    ansible-galaxy install Dell-Networking.ansible-role-opx-qos
+    ansible-galaxy install open-switch.ansible-role-opx-qos
 
 Role variables
 --------------
@@ -90,7 +90,7 @@ This example uses the *ansible-role-opx-qos* role to configure the policy-map cl
 
     - hosts: leaf1
       roles:
-         - Dell-Networking.ansible-role-opx-qos
+         - open-switch.ansible-role-opx-qos
 
 **Run**
 
