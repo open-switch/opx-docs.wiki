@@ -65,12 +65,12 @@ Ansible OpenSwitch OPX roles require connection information to establish communi
 | ``port``        | no       |            | Specifies the port used to build the connection to the remote device; if unspecified, the value defaults to 22 |
 | ``username``    | no       |            | Specifies the username that authenticates the CLI login for connection to the remote device; if value is unspecified, the ANSIBLE_NET_USERNAME environment variable value is used |
 | ``password``    | no       |            | Specifies the password that authenticates the connection to the remote device; if value is unspecified, the ANSIBLE_NET_PASSWORD environment variable value is used |
-| ``authorize``   | no       | yes, no_*_   | Instructs the module to enter privileged mode on the remote device before sending any commands; if value is unspecified, the ANSIBLE_NET_AUTHORIZE environment variable value is used, and the device attempts to execute all commands in non-privileged mode |
+| ``authorize``   | no       | yes, no\*   | Instructs the module to enter privileged mode on the remote device before sending any commands; if value is unspecified, the ANSIBLE_NET_AUTHORIZE environment variable value is used, and the device attempts to execute all commands in non-privileged mode |
 | ``auth_pass``   | no       |            | Specifies the password to use if required to enter privileged mode on the remote device; if ``authorize`` is set to no, this key is not applicable; if value is unspecified, the ANSIBLE_NET_AUTH_PASS environment variable value is used |
-| ``transport``   | yes      | cli_*_       | Specifies the transport connection to use when connecting to the remote device; key supports connectivity to the device over CLI (SSH)  |
+| ``transport``   | yes      | cli\*       | Specifies the transport connection to use when connecting to the remote device; key supports connectivity to the device over CLI (SSH)  |
 | ``provider``    | no       |            | Passes all connection arguments as a dictionary object; all constraints (such as required or choices) must be met either by individual arguments or values in this dictionary |
 
-> **NOTE**: Asterisk (_*_) denotes the default value if none is specified.
+> **NOTE**: Asterisk (\*) denotes the default value if none is specified.
 
 Dependencies
 ------------
