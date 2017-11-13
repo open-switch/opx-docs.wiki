@@ -2,7 +2,7 @@
 
 This sample role facilitates the configuration of various networking features supported using Linux commands in OPX. This role currently supports LLDP, IPv4/IPv6 unicast routing, ARP and neighbor table updates, STP, and ECMP configurations.
 
-The ansible-role-opx-system role requires an SSH connection for connectivity to an OPX device. You can use any of the built-in Dell EMC Networking OS connection variables.
+The ansible-role-opx-system role requires an SSH connection for connectivity to an OpenSwitch OPX device. You can use any of the built-in OS connection variables.
 
 ## Installation
 
@@ -50,7 +50,7 @@ ansible-galaxy install open-switch.ansible-role-opx-system
 
 ## Connection variables
 
-Ansible Dell EMC Networking roles require connection information to establish communication with the nodes in your inventory. This information can exist in the Ansible *group_vars* or *host_vars* directories, or in the playbook itself.
+Ansible OpenSwitch OPX roles require connection information to establish communication with the nodes in your inventory. This information can exist in the Ansible *group_vars* or *host_vars* directories, or in the playbook itself.
 
 | Key | Required | Choices    | Description                              |
 |--|--|--|--|
@@ -69,7 +69,7 @@ The *ansible-role-opx-system* role is built on modules included in the core Ansi
 
 ## Example playbook
 
-This example uses the *ansible-role-opx-system* role to setup lldp, IPv4/IPv6 static routes, ARP and neighbor table static entries, ecmp and stp. The example creates a *hosts* file with the switch details and corresponding variables. The hosts file should define the *ansible_net_os_name* with `openswitch`. 
+This example uses the *ansible-role-opx-system* role to setup lldp, IPv4/IPv6 static routes, ARP and neighbor table static entries, ECMP and STP. The example creates a *hosts* file with the switch details and corresponding variables. The hosts file should define the *ansible_net_os_name* with `openswitch`. 
 
 It writes a simple playbook that only references the *ansible-role-opx-system* role. By including the role, you automatically get access to all of the tasks to configure Linux features. 
 
