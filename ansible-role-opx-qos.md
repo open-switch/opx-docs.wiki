@@ -76,7 +76,7 @@ When *dellos_cfg_generate* is set to true, the variable generates the configurat
       authorize: yes
       auth_pass: xxxxx 
       transport: cli
-    build_dir: ../temp/dellos10
+    build_dir: ../temp/opx
 	  
     dellos_qos:
       policy_map:
