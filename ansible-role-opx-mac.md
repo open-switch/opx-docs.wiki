@@ -26,6 +26,7 @@ Role variables
 | ``type`` | string (required): mac        | Configures the L2 (MAC) type | dellos9, dellos10 |
 | ``name`` | string (required)           | Configures the name | dellos9, dellos10 |
 | ``description`` | string           | Configures the description  | dellos9, dellos10 |
+| ``state`` | string: absent,present\*       | Deletes the MAC address if set to absent | dellos9, dellos10 |
 
 > **NOTE**: Asterisk (\*) denotes the default value if none is specified. 
 
@@ -74,14 +75,10 @@ When *dellos_cfg_generate* is set to true, it generates the configuration comman
       auth_pass: xxxxx 
       transport: cli
     build_dir: ../temp/opx
-    dellos_acl:
-      - type: ipv4
+    opx_acl:
+      - type: mac
         name: ssh-only
-        description: ipv4acl
-        extended: true
-        remark:
-          - number: 5
-            description: "ipv4remark"
+        description: mac
         entries:
           - number: 5
             permit: true
@@ -92,17 +89,6 @@ When *dellos_cfg_generate* is set to true, it generates the configuration comman
             dest_condition: eq 22
             other_options: count
             state: present
-        stage_ingress:
-          - name: fortyGigE 1/28
-            state: present
-        stage_egress:
-          - name: fortyGigE 1/28
-            state: present
-        lineterminal:
-          - line: vty 1
-            state: present
-          - line: vty 2
-            state: absent
         state: present
             
 **Simple playbook to setup system - leaf.yaml**
