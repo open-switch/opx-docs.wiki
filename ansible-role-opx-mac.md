@@ -19,11 +19,11 @@ Role variables
 - Setting an empty value for any variable negates the corresponding configuration
 - Variables and values are case-sensitive
 
-**ansible-role-opx-acl keys**
+**ansible-role-opx-mac keys**
 
 | Key        | Type                      | Description                                             | Support               |
 |------------|---------------------------|---------------------------------------------------------|-----------------------|
-| ``type`` | string (required): ipv4,ipv6,mac        | Configures the L2 (MAC) type | dellos9, dellos10 |
+| ``type`` | string (required): mac        | Configures the L2 (MAC) type | dellos9, dellos10 |
 | ``name`` | string (required)           | Configures the name | dellos9, dellos10 |
 | ``description`` | string           | Configures the description  | dellos9, dellos10 |
 
