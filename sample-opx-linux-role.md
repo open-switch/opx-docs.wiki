@@ -1,4 +1,4 @@
-# Sample Linux role for OpenSwitch OPX
+# ansible-role-opx-system role
 
 This sample role facilitates the configuration of various networking features supported using Linux commands in OPX. This role currently supports LLDP, IPv4/IPv6 unicast routing, ARP and neighbor table updates, STP, and ECMP configurations.
 
