@@ -1,7 +1,7 @@
 ansible-role-opx-mac
 ====================
 
-This role facilitates the configuration of an media access control (MAC). It describes an example MAC role and how to use the Ansible generic CPS. This role is abstracted for dellos9 and dellos10.
+This role facilitates the configuration of media access control (MAC). It describes an example MAC role and how to use the Ansible generic CPS. This role is abstracted for dellos9 and dellos10.
 
 The ansible-role-opx-mac role requires an SSH connection for connectivity to an OpenSwitch OPX device. You can use any of the built-in OS connection variables or the *provider* dictionary.
 
