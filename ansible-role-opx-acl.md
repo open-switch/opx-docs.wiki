@@ -3,7 +3,7 @@ ansible-role-opx-acl
 
 This role facilitates the configuration of an access-control list (ACL). It supports the configuration of different types of ACLs (standard and extended) for both IPv4 and IPv6, and assigns the access-class to the line terminals. This role is abstracted for dellos9 and dellos10.
 
-The ansible-role-opx-acl role requires an SSH connection for connectivity to a Dell EMC Networking device. You can use any of the built-in OS connection variables or the *provider* dictionary.
+The ansible-role-opx-acl role requires an SSH connection for connectivity to an OpenSwitch OPX device. You can use any of the built-in OS connection variables or the *provider* dictionary.
 
 Installation
 ------------
@@ -57,7 +57,7 @@ Role variables
 Connection variables
 --------------------
 
-Ansible Dell EMC Networking roles require connection information to establish communication with the nodes in inventory. This information can exist in the Ansible *group_vars* or *host_vars* directories, or in the playbook itself.
+Ansible OpenSwitch OPX roles require connection information to establish communication with the nodes in inventory. This information can exist in the Ansible *group_vars* or *host_vars* directories, or in the playbook itself.
 
 | Key         | Required | Choices    | Description                                           |
 |-------------|----------|------------|-------------------------------------------------------|
