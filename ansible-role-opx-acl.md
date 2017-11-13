@@ -1,5 +1,5 @@
-ACL role
-========
+ansible-role-opx-acl
+====================
 
 This role facilitates the configuration of an access-control list (ACL). It supports the configuration of different types of ACLs (standard and extended) for both IPv4 and IPv6, and assigns the access-class to the line terminals. This role is abstracted for dellos9 and dellos10.
 
