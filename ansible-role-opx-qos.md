@@ -58,7 +58,9 @@ The *ansible-role-opx-qos* role is built on modules included in the core Ansible
 Example playbook
 ----------------
 
-This example uses the *ansible-role-opx-qos* role to configure the policy-map class-map. It creates a *hosts* file with the switch details and corresponding variables. The hosts file should define the *ansible_net_os_name* variable with corresponding OS name. When *dellos_cfg_generate* is set to true, the variable generates the configuration commands as a .part file in *build_dir* path. By default, the variable is set to false. It writes a simple playbook that only references the *ansible-role-opx-qos* role. By including the role, you automatically get access to all of the tasks to configure QoS features. 
+This example uses the *ansible-role-opx-qos* role to configure the policy-map class-map. It creates a *hosts* file with the switch details and corresponding variables. The hosts file should define the *ansible_net_os_name* variable with corresponding OS name. 
+
+When *dellos_cfg_generate* is set to true, the variable generates the configuration commands as a .part file in *build_dir* path. By default, the variable is set to false. It writes a simple playbook that only references the *ansible-role-opx-qos* role. By including the role, you automatically get access to all of the tasks to configure QoS features. 
 
 **Sample hosts file**
  
