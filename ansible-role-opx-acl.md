@@ -98,8 +98,8 @@ When *dellos_cfg_generate* is set to true, it generates the configuration comman
       authorize: yes
       auth_pass: xxxxx 
       transport: cli
-    build_dir: ../temp/dellos9
-    dellos_acl:
+    build_dir: ../temp/opx
+    opx_acl:
       - type: ipv4
         name: ssh-only
         description: ipv4acl
