@@ -47,7 +47,7 @@
 ### DevOps
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
   - [ansible-role-opx-acl](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-acl)
-  - [ansible-role-opx-mac]
+  - [ansible-role-opx-mac](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-mac)
   - [ansible-role-opx-qos](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos)
   - [ansible-role-opx-system](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
