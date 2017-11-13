@@ -109,7 +109,7 @@ When *dellos_cfg_generate* is set to true, it generates the configuration comman
 
     - hosts: leaf1
       roles:
-         - open-switch.ansible-role-opx-mac
+         - { role: open-switch.ansible-role-opx-mac, when: ansible_net_os_name is defined and ansible_net_os_name == "openswitch" }
 
 **Run**
 
