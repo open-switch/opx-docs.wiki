@@ -8,7 +8,7 @@ The ansible-role-opx-acl role requires an SSH connection for connectivity to a D
 Installation
 ------------
 
-    ansible-galaxy install Dell-Networking.ansible-role-opx-acl
+    ansible-galaxy install open-switch.ansible-role-opx-acl
 
 Role variables
 --------------
@@ -134,7 +134,7 @@ When *dellos_cfg_generate* is set to true, it generates the configuration comman
 
     - hosts: leaf1
       roles:
-         - Dell-Networking.dellos-acl
+         - open-switch.ansible-role-opx-acl
 
 **Run**
 
