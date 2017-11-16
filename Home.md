@@ -58,7 +58,7 @@
 - Metaswitch (under development - check back)
 
 ### Resources
-- Join the [Rocket.Chat conversation](https://chat.openswitch.net/home)
+- Join the [Rocket.Chat conversation](https://chat.openswitch.net)
 - Join the [mailing list](mailto:ops-dev@lists.openswitch.net)
 - View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
 - Read the [OpenSwitch OPX Installation Guide Release 2.1.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_installation_guide_71917.pdf)
