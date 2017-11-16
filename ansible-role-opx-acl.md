@@ -15,14 +15,14 @@ Role variables
 
 | Key        | Type                      | Description                                             |
 |------------|---------------------------|---------------------------------------------------------|
-| ``opx_acl`` | list        | Configuration to create/delete of ACL table/entry. (see ``opx_acl.*``)       |
+| ``opx_acl`` | list        | Configuration to create/delete of ACL table/entry (see ``opx_acl.*``)       |
 | ``opx_acl.operation`` | string: create,delete | Specifies whether to add or remove an an ACL table or entry; if unspecified, the value is set to *create* by default  |
-| ``opx_acl.acl_tbl_attr_data`` | dictionary | Configures attibutes to be set in CPS for ACL table. For complete attributes, refer to the yang model of ACL table. (see ``acl_tbl_attr_data.*``) |
+| ``opx_acl.acl_tbl_attr_data`` | dictionary | Configures attibutes to be set in CPS for ACL table (see ``acl_tbl_attr_data.*``); see also the YANG model of the ACL table  |
 | ``acl_tbl_attr_data.name`` | string          | Configures the ACL table name         |
 | ``acl_tbl_attr_data.stage`` | integer          | Configures 1 if INGRESS, 2 if EGRESS         |
 | ``acl_tbl_attr_data.priority`` | integer          | Configures the priority for the ACL table         |
-| ``acl_tbl_attr_data.allowed-match-fields`` | list of integer          | Configures the ACL table. Refer the ACL yang model for the values to be specified         |
-| ``opx_acl.acl_entries`` | list | Configures attibutes to be set in CPS for ACL entries operation. For complete attributes, refer to the yang model of ACL entry. (see ``acl_entries.*``) |
+| ``acl_tbl_attr_data.allowed-match-fields`` | list of integer          | Configures the ACL table; see the ACL YANG model for the values to be specified         |
+| ``opx_acl.acl_entries`` | list | Configures attibutes to be set in CPS for ACL entries operation (see ``acl_entries.*``); see also the YANG model of the ACL entry  |
 | ``acl_entries.name`` | string         | Configures the ACL entry name         |
 | ``acl_entries.priority`` | integer         | Configures the priority of the ACL entry         |
 
