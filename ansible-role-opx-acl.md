@@ -8,7 +8,7 @@ Installation
 Role variables
 --------------
 
-- Role is abstracted using the *ansible_net_os_name* variable that needs the value "openswitch".
+- Role is abstracted using the *ansible_net_os_name* variable that needs the "openswitch" value
 - Variables and values are case-sensitive
 
 **ansible-role-opx-acl keys**
