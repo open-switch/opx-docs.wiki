@@ -80,5 +80,3 @@ It writes a simple playbook that only references the *ansible-role-opx-acl* role
 **Run**
 
     ansible-playbook -i hosts leaf.yaml
-
-(c) 2017 Dell EMC
