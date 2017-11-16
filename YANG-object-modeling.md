@@ -4,7 +4,8 @@ A YANG model consists of types (typedef, groupings, and enums), containers (cont
 
 Using YANG-modeled data, the CPS object library YANG parser generates:
 
-- C/C++ header file containing:◦YANG model name
+- C/C++ header file containing:
+  - YANG model name
   - Type definitions extracted from the model
   - Enumerations found in the model
   - Enumeration of any YANG container or properties (leaf, leaf-list, container, list, and so on) found in the model
