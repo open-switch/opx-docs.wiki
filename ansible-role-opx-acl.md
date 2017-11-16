@@ -1,6 +1,4 @@
-This sample role facilitates the configuration of ACL table/entries supported using CPS API in OPX. 
-
-The ansible-role-opx-acl role requires an SSH connection for connectivity to a OPX device. 
+This sample role facilitates the configuration of ACL table/entries supported using the CPS API in OPX. The ansible-role-opx-acl role requires an SSH connection for connectivity to an OPX device. 
 
 Installation
 ------------
