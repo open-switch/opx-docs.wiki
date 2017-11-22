@@ -32,9 +32,8 @@ Once you sign in, you should be back at the Gerrit homepage and see your name in
 
 8. Open `~/.gitconfig` on your machine, then add your username information (substituting `me` with your GitHub username).
 
-    ``[review "review.openswitch.net"]``
-
-        ``username = me``
+    ``[review "review.openswitch.net"]
+        username = me``
 
 Congratulations! You are now ready to submit your first review!
 
