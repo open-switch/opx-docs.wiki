@@ -85,4 +85,4 @@ For a review to be merged, three checks must pass.
 
 The `Code-Review` and `Verified` checks may show `+1` instead of +2`. If `Code-Review` shows `+1`, it indicates that someone outside of the maintainers' group has approved your review. If `Verified` shows `+1`, it indicates that your review has passed the initial tests. 
 
-`Verified +2` will only appear after someone gives you a `Code-Review +2`.
+> **TIP**: `Verified +2` will only appear after someone gives you a `Code-Review +2`.
