@@ -35,6 +35,7 @@ Once you sign in, you should be back at the Gerrit homepage and see your name in
 ```
     [review "review.openswitch.net"]
         username = me
+```
 
 Congratulations! You are now ready to submit your first review!
 
