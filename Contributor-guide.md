@@ -24,7 +24,7 @@ Once you sign in, you should be back at the Gerrit homepage and see your name in
 
 4. Select **SSH Public Keys** from the left side.
 
-5. Click **Add Key...** and paste your public SSH key. If you are unsure how to add your publish SSH key, click **How to Generate an SSH Key** for help.
+5. Click **Add Key...** and paste your public SSH key. If you are unsure how to add your public SSH key, click **How to Generate an SSH Key** for help.
 
 6. Select **Agreements** from the left side.
 
