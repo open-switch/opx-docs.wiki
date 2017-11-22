@@ -38,3 +38,49 @@ Once you sign in, you should be back at the Gerrit homepage and see your name in
 Congratulations! You are now ready to submit your first review!
 
 ## Open your first review
+If you are working with multiple repositories and have cloned the code with `repo`, continue reading. If you have cloned a single repository using `git`, skip to the next section.
+
+> **TIP**: Use `git commit -s` to sign your commits.
+
+### Using repo
+
+Prerequisite: [repo](https://source.android.com/setup/downloading#installing-repo)
+
+After cloning the code with `repo init && repo sync`, you are ready to start working.
+
+**1**. Enter the respository you want to work on, and run `repo start master`. Substitute `master` with the topic of your work (topic is normally just `master` or something like `documentation`).
+
+**2**. After committing your changes, run `repo upload` to submit your changes. If successful, you will see a link to your review.
+
+### Using Git
+
+Prerequisite: [git-review](https://docs.openstack.org/infra/git-review/)
+
+After closing the code with `git clone`, you are ready to start working.
+
+**1**. Enter the repository you want to work on.
+
+**2**. Initialize `git-review` by running `git review -s` (this step is only needed once).
+
+**3**. After committing your changes, run `git review` to upload your changes. As with `repo`, you will see a link to your review.
+
+## Working on a code review
+After your review is uploaded, it's time to do the review part!
+
+### Update review
+- If someone suggests changes, **do not create a new commit** (this creates a new review)
+- To update your review, amend the commit with `git commit --amend`
+- When you run `git review` again, your existing review is updated with the new changes
+
+### Review checks
+For a review to be merged, three checks must pass.
+
+1. **Code-Review** — A maintainer of the project must give your review a `Code-Review +2`
+
+2. **Verified** — Automated tests must pass in order for Zuul (the job runner) to give your review a `Verified +2`
+
+3. **Workflow** — You (the uploader) must check `Workflow +1` yourself. This indicates that you believe the review to be ready. You can give your review a `Workflow -1` to indicate your view is still in progress.
+
+The `Code-Review` and `Verified` checks may show `+1` instead of +2`. If `Code-Review` shows `+1`, it indicates that someone outside of the maintainers' group has approved your review. If `Verified` shows `+1`, it indicates that your review has passed the initial tests. 
+
+`Verified +2` will only appear after someone gives you a `Code-Review +2`.
