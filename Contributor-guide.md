@@ -8,7 +8,7 @@ You need to log into Gerrit, then prepare your account to get ready to submit yo
 
 **1**. Navigate to [Gerritt](https://review.openswitch.net/).
 
-**2**. Click **Sign In** from the top right.
+**2**. Click **Sign In** in the top right.
 
 **3**. Follow the prompts to sign in with your GitHub account (if you don't have one already, you'll need to create a GitHub account).
 
