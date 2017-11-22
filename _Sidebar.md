@@ -2,6 +2,7 @@
 * [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 * [[FAQs]]
 * [Roadmap](https://github.com/open-switch/opx-docs/wiki/OPX-Base-roadmap)
+* [Contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 * **Install**
   * [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
   * [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
