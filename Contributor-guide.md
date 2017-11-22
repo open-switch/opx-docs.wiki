@@ -1,5 +1,5 @@
 # OpenSwitch Contributor Guide
-You've decided you'd like to contribute to the OpenSwitch project. This information describes how to setup an account and open your first view.
+You've decided you'd like to contribute to the OpenSwitch project. This information describes how to setup an account and open your first review.
 
 ## Create your account
 You need to log into Gerrit, then prepare your account to get ready to submit your first review!
