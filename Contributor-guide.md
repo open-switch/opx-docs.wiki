@@ -12,7 +12,7 @@ You need to log into Gerrit, then prepare your account to get ready to submit yo
 
 **3**. Follow the prompts to sign in with your GitHub account (if you don't have one already, you'll need to create a GitHub account).
 
-Once you sign in, you should be back at the Gerrit homepage and see your name in the top right. Let's prepare your account next.
+Once you sign in, you should be back at the Gerrit homepage and see your name in the top right. 
 
 ### Prepare your account
 
