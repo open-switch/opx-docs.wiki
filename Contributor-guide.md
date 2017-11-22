@@ -67,7 +67,7 @@ After closing the code with `git clone`, you are ready to start working.
 ## Working on a code review
 After your review is uploaded, it's time to do the review part!
 
-### Update review
+### Update review details
 - If someone suggests changes, **do not create a new commit** (this creates a new review)
 - To update your review, amend the commit with `git commit --amend`
 - When you run `git review` again, your existing review is updated with the new changes
