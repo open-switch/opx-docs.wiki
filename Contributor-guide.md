@@ -83,6 +83,6 @@ For a review to be merged, three checks must pass.
 
 3. **Workflow** — You (the uploader) must check `Workflow +1` yourself. This indicates that you believe the review to be ready. You can give your review a `Workflow -1` to indicate your view is still in progress.
 
-The `Code-Review` and `Verified` checks may show `+1` instead of +2`. If `Code-Review` shows `+1`, it indicates that someone outside of the maintainers' group has approved your review. If `Verified` shows `+1`, it indicates that your review has passed the initial tests. 
+The `Code-Review` and `Verified` checks may show `+1` instead of `+2`. If `Code-Review` shows `+1`, it indicates that someone outside of the maintainers' group has approved your review. If `Verified` shows `+1`, it indicates that your review has passed the initial tests. 
 
 > **TIP**: `Verified +2` will only appear after someone gives you a `Code-Review +2`.
