@@ -43,7 +43,7 @@ Prerequisite: [repo](https://source.android.com/setup/downloading#installing-rep
 
 After cloning the code with `repo init && repo sync`, you are ready to start working.
 
-1. Enter the respository you want to work on, and run `repo start master`. Substitute `master` with the topic of your work (topic is normally just `master` or something like `documentation`).
+1. Enter the repository you want to work on, and run `repo start master`. Substitute `master` with the topic of your work (topic is normally just `master` or something like `documentation`).
 1. After committing your changes, run `repo upload` to submit your changes. If successful, you will see a link to your review.
 
 ### Using Git
