@@ -106,7 +106,7 @@ Use true to enable 4x10G fan-out on a 40GbE port; use false to disable 4x10G fan
 
 ### View interface statistics and transceiver information
 
-You can display statistics and media information from a Linux interface which maps to a physical port. The output is a subset of the `opx-show-stats` output for the same physical port interface. 
+Display statistics and media information from a Linux interface which maps to a physical port. The output is a subset of the `opx-show-stats` output for the same physical port interface. 
 
     opx-ethtool [-v | -e | -s | -S]
 
@@ -251,15 +251,15 @@ Options:
 
 ### View detailed statistics of a physical port
 
-You can display port statistics for all or a specified Linux interface which maps to physical ports. Enter a filter_list value to display specified statistics. 
+Display port statistics for all or a specified Linux interface which maps to physical ports. Enter a filter_list value to display specified statistics. 
 
     opx-show-stats if_stat [iface_name] {filter_list}
 
-You can display statistics from all or a specified VLAN. Enter a filter_list value to display specified statistics.
+Display statistics from all or a specified VLAN. Enter a filter_list value to display specified statistics.
 
     opx-show-stats vlan_stat [vlan_ifname] {filter_list}
 
-You can clear port statistics for all or a specified Linux interface — command does not support deleting VLAN statistics.
+Clear port statistics for all or a specified Linux interface — command does not support deleting VLAN statistics.
 
     opx-show-stats clear [iface_name]
 
