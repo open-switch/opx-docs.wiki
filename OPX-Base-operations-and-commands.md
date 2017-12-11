@@ -65,7 +65,28 @@ Use the `service <servicename> status` command to check the status of the servic
 
 ### Fan-out native 40G ports to 4x10G interfaces
 
-    $ opx-config-fanout
+    $ opx-config-fanout _portID_ [true | false]
+
+    $ opx-config-fanout e101-005-0 true
+    Key: 1.20.1310766.1310754.1310755.1310756.1310757.
+    base-port/physical/unit-id = 0
+    base-port/physical/phy-media = 1
+    base-port/physical/front-panel-number = 0
+    base-port/physical/loopback = 0
+    base-port/physical/hardware-port-id = 45
+    base-port/physical/npu-id = 0
+    base-port/physical/fanout-mode = 4
+    base-port/physical/breakout-capabilities  =  4,2
+    base-port/physical/port-id = 45
+    base-port/physical/slot-id = 0
+    Deleting.. e101-005-0
+    Completed...
+
+    Creating interface e101-005-1
+    Creating interface e101-005-2
+    Creating interface e101-005-3
+    Creating interface e101-005-4
+    Successfully created interfaces...
 
 ### Toggle interface port LED
 
