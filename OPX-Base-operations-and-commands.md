@@ -73,7 +73,7 @@ Use true to enable 4x10G fan-out on a 40GbE port; use false to disable 4x10G fan
 
     opx-config-fanout portID [true | false]
 
-#### Example
+#### Fan-out e101-005-0 port
 
     $ opx-config-fanout e101-005-0 true
     Key: 1.20.1310766.1310754.1310755.1310756.1310757.
