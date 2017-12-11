@@ -65,7 +65,10 @@ Use the `service <servicename> status` command to check the status of the servic
 
 ### Fan-out native 40G ports to 4x10G interfaces
 
-    $ opx-config-fanout _portID_ [true | false]
+    $ opx-config-fanout portID [true | false]
+
+- true enables 4x10G fan-out on a 40 GbE port
+- false disables 4x10G fan-out on a 40 GbE port
 
     $ opx-config-fanout e101-005-0 true
     Key: 1.20.1310766.1310754.1310755.1310756.1310757.
