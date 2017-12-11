@@ -126,7 +126,93 @@ Use true to enable 4x10G fan-out on a 40GbE port; use false to disable 4x10G fan
 
 ### View detailed statistics of a physical port
 
-    $ opx-show-stats
+You can display port statistics for all or a specified Linux interface which maps to physical ports. Enter a filter_list value to display specified statistics. 
+
+    opx-show-stats if_stat [iface_name] {filter_list}
+
+#### Clear port stats
+
+    $ opx-show-stats clear e101-001-0
+    Success 
+
+#### View e101-001-0 port stats
+
+    $ opx-show-stats if_stat e101-001-0
+    Key:
+    base-stats/interface/ip/in-discards = 0
+    base-stats/interface/ether-octets = 13442942147
+    base-stats/interface/ether-out/pkts-64-octets = 0
+    base-stats/interface/ether-collisions = 0
+    base-stats/interface/ether-in/pkts-4096-to-9216-octets = 0
+    base-stats/interface/ether-in/pkts-1024-to-1518-octets = 0
+    base-stats/interface/ipv6-out-mcast-pkts = 0
+    base-stats/interface/if/in-octets = 0
+    base-stats/interface/ether-jabbers = 0
+    base-stats/interface/if-out-multicast-pkts = 36295
+    base-stats/interface/ether-out/pkts-256-to-511-octets = 0
+    base-stats/interface/if-out-errors = 0
+    base-stats/interface/ether-rx-no-errors = 0
+    base-stats/interface/ether/pkts-512-to-1023-octets = 0
+    base-stats/interface/ether/pkts-64-octets = 0
+    base-stats/interface/ether/pkts-1024-to-1518-octets = 13125220
+    base-stats/interface/ipv6/out-discards = 0
+    base-stats/interface/if/out-octets = 13442942147
+    base-stats/interface/ether-in/pkts-256-to-511-octets = 0
+    base-stats/interface/if/out-ucast-pkts = 13125220
+    base-stats/interface/ether-fragments = 0
+    base-stats/interface/ether-crc-align-errors = 0
+    base-stats/interface/ipv6-in-mcast-pkts = 0
+    base-stats/interface/ether-out/pkts-65-to-127-octets = 34014
+    base-stats/interface/if-out-broadcast-pkts = 0
+    base-stats/interface/ether-drop-events = 0
+    base-stats/interface/if/in-ucast-pkts = 0
+    base-stats/interface/ether-out/pkts-128-to-255-octets = 2281
+    base-stats/interface/ether-in/pkts-2048-to-4095-octets = 0
+    base-stats/interface/ether-tx-oversize-pkts = 0
+    base-stats/interface/ether/pkts-256-to-511-octets = 0
+    base-stats/interface/ether-multicast-pkts = 36295
+    base-stats/interface/ether-out/pkts-4096-to-9216-octets = 0
+    base-stats/interface/ether/pkts-128-to-255-octets = 2281
+    base-stats/interface/ether-in/pkts-128-to-255-octets = 0
+    base-stats/interface/time-stamp = 1455586392
+    base-stats/interface/ip-in-receives = 0
+    base-stats/interface/ether-rx-oversize-pkts = 0
+    base-stats/interface/ether-oversize-pkts = 0
+    base-stats/interface/ether-out/pkts-1024-to-1518-octets = 13125220
+    base-stats/interface/if-in-errors = 0
+    base-stats/interface/ether-out/pkts-512-to-1023-octets = 0
+    base-stats/interface/if/in-non-ucast-pkts = 0
+    base-stats/interface/ether-in/pkts-65-to-127-octets = 0
+    base-stats/interface/ether/pkts-65-to-127-octets = 34014
+    base-stats/interface/if/in-discards = 0
+    base-stats/interface/ipv6-in-receives = 0
+    base-stats/interface/if/out-non-ucast-pkts = 36295
+    base-stats/interface/ipv6/in-discards = 0
+    base-stats/interface/ether-tx-no-errors = 13161515
+    base-stats/interface/ether-broadcast-pkts = 0
+    base-stats/interface/if-in-broadcast-pkts = 0
+    base-stats/interface/if/out-discards = 0
+    base-stats/interface/ether-out/pkts-1519-to-2047-octets = 0
+    base-stats/interface/ether-out/pkts-2048-to-4095-octets = 0
+    base-stats/interface/ether-pkts = 13161515
+    base-stats/interface/ether-in/pkts-1519-to-2047-octets = 0
+    base-stats/interface/ether/pkts-4096-to-9216-octets = 0
+    base-stats/interface/ether-undersize-pkts = 0
+    base-stats/interface/if-in-unknown-protos = 0
+    base-stats/interface/if-out-qlen = 0
+    base-stats/interface/if-in-multicast-pkts = 0
+    base-stats/interface/ether-in/pkts-64-octets = 0
+    base-stats/interface/ether-in/pkts-512-to-1023-octets = 0 
+
+#### View VLAN stats
+
+    $ opx-show-stats vlan_stat br1
+    Key:
+    base-stats/vlan/time-stamp:  1455586573
+    base-stats/vlan/in-octets:  16381983058
+    base-stats/vlan/in-pkts:  16101053
+    base-stats/vlan/out-octets:  55146334258
+    base-stats/vlan/out-pkts:  67419926 
 
 ### View system status information
 
