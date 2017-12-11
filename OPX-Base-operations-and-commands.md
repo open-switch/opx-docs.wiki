@@ -110,7 +110,128 @@ You can display statistics and media information from a Linux interface which ma
 
     opx-ethtool [-v | -e | -s | -S]
 
+Options:
 
+* -v — Displays version information
+* -e — Displays media information from EEPROM
+* -s — Displays port speed, duplex, and auto-negotiation settings
+* -S — Displays port statistics
+
+#### View port stats
+
+    $ opx-ethtool -S e101-001-0
+    Statistics for interface e101-001-0
+      Ether statistics:
+        rx_bytes: 9185614848
+        rx_no_errors: 0
+        tx_no_errors: 9003181
+        tx_total_collision: 0
+        rx_undersize_packets: 0
+        rx_jabbers: 0
+        rx_fragments: 0
+        rx_align_errors: 0
+        rx_discards: 0
+        rx_mcast_packets: 35445
+        rx_bcast_packets: 0
+        rx_oversize_packets: 0
+        tx_oversize_packets: 0
+        rx_64_byte_packets: 0
+        rx_65_to_127_byte_packets: 0
+        rx_128_to_255_byte_packets: 0
+        rx_256_to_511_byte_packets: 0
+        rx_512_to_1023_byte_packets: 0
+        rx_1024_to_1518_byte_packets: 0
+        rx_1519_to_2047_byte_packets: 0
+        rx_2048_to_4095_byte_packets: 0
+        rx_4096_to_9216_byte_packets: 0
+        tx_64_byte_packets: 0
+        tx_65_to_127_byte_packets: 33217
+        tx_128_to_255_byte_packets: 2228
+        tx_256_to_511_byte_packets: 0
+        tx_512_to_1023_byte_packets: 0
+        tx_1024_to_1518_byte_packets: 8967736
+        tx_1519_to_2047_byte_packets: 0
+        tx_2048_to_4095_byte_packets: 0
+        tx_4096_to_9216_byte_packets: 0
+
+#### View transceiver stats
+
+    $ opx-ethtool -e e101-001-0
+    Show media info for e101-001-0
+    if_index is 17
+    Key: 2.19.1245389.1245248.1245249.1245250.
+    base-pas/media/rate-identifier = 0
+    base-pas/media/oper-status = 0
+    base-pas/media/category = 3
+    base-pas/media/voltage-state = 1
+    base-pas/media/bias-low-warning-threshold =
+    base-pas/media/vendor-pn = 568400002
+    base-pas/media/current-temperature = ??
+    base-pas/media/insertion-cnt = 0
+    base-pas/media/voltage-low-warning-threshold =
+    base-pas/media/cc_ext = 162
+    base-pas/media/length-om2 = 0
+    base-pas/media/length-om3 = 0
+    base-pas/media/rx-power-low-alarm-threshold =
+    base-pas/media/length-om1 = 0
+    base-pas/media/vendor-id = AP
+    base-pas/media/media-category/sfp-plus/br-max = 0
+    base-pas/media/connector = 33
+    base-pas/media/ext-transceiver = 0
+    base-pas/media/vendor-Specific = ffffffffffffff00000000000000000000000000000000000000000000000000
+    base-pas/media/media-category/sfp-plus/br-min = 0
+    base-pas/media/encoding = 0
+    base-pas/media/tx-power-high-warning-threshold =
+    base-pas/media/vendor-name = Amphenol
+    base-pas/media/rx-power-low-warning-threshold =
+    base-pas/media/slot = 1
+    base-pas/media/port = 1
+    base-pas/media/vendor-rev = 4700
+    base-pas/media/slot = 1
+    base-pas/media/port = 1
+    base-pas/media/tx-power-low-alarm-threshold =
+    base-pas/media/bias-low-alarm-threshold =
+    base-pas/media/capability = 6
+    base-pas/media/media-category/sfp-plus/sff-8472-compliance = 0
+    base-pas/media/diag-mon-type = 0
+    base-pas/media/temp-state = 1
+    base-pas/media/type = 43
+    base-pas/media/media-category/qsfp-plus/wavelength-tolerance = 0
+    base-pas/media/ext-identifier = 0
+    base-pas/media/temp-low-warning-threshold =
+    base-pas/media/voltage-high-warning-threshold =
+    base-pas/media/temp-high-alarm-threshold =
+    base-pas/media/length-sfm = 0
+    base-pas/media/rate-select-state = 0
+    base-pas/media/rx-power-measurement-type = 0
+    base-pas/media/wavelength = 0
+    base-pas/media/cc_base = 54
+    base-pas/media/temp-low-alarm-threshold =
+    base-pas/media/tx-power-low-warning-threshold =
+    base-pas/media/insertion-timestamp = 0
+    base-pas/media/current-voltage =
+    base-pas/media/bias-high-alarm-threshold =
+    base-pas/media/high-power-mode = 1
+    base-pas/media/br-nominal = 0
+    base-pas/media/options = 0
+    base-pas/media/rx-power-high-warning-threshold =
+    base-pas/media/date-code = 3131303632322000
+    base-pas/media/present = 1
+    base-pas/media/transceiver = 0000000000000000205c
+    base-pas/media/length-cable = 2
+    base-pas/media/voltage-high-alarm-threshold =
+    base-pas/media/identifier = 12
+    base-pas/media/voltage-low-alarm-threshold =
+    base-pas/media/dell-qualified = 0
+    base-pas/media/length-sfm-km = 0
+    base-pas/media/rx-power-high-alarm-threshold =
+    base-pas/media/admin-status = 0
+    base-pas/media/serial-number = APF11240020140
+    base-pas/media/tx-power-high-alarm-threshold =
+    base-pas/media/temp-high-warning-threshold =
+    base-pas/media/bias-high-warning-threshold =
+    base-pas/media/enhanced-options = 0
+    base-pas/media/media-category/qsfp-plus/max-case-temp = 70 
 
 ### Enable logging
 
@@ -138,7 +259,7 @@ You can display statistics from all or a specified VLAN. Enter a filter_list val
 
     opx-show-stats vlan_stat [vlan_ifname] {filter_list}
 
-You can delete or clear port statistics for all or a specified Linux interface — command does not support deleting VLAN statistics.
+You can clear port statistics for all or a specified Linux interface — command does not support deleting VLAN statistics.
 
     opx-show-stats clear [iface_name]
 
