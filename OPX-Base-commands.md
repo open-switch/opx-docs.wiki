@@ -213,7 +213,7 @@ Options:
 
 Enables logging which is maintained in the `var/log/syslog` file. You must restart the module after changing logging levels.
 
-    opx_logging_cli [show-id | show all module-id {log-level value} | enable | disable]
+    opx_logging_cli [show all module-id {log-level value} | enable | disable]
 
 Options:
 
