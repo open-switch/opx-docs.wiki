@@ -270,7 +270,7 @@ Options:
 
 ### Enable CLI logging
 
-Enables logging which is maintained in the var/log/syslog file. You must restart the device after changing logging levels.
+Enables logging which is maintained in the `var/log/syslog` file. You must restart the module after changing logging levels.
 
     opx_logging_cli [show-id | show all module-id {log-level value} | enable | disable]
 
