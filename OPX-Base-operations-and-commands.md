@@ -419,23 +419,38 @@ Display information about environmental system components, such as temperature, 
 			Operating status:			Up
 			Temperature (degrees C):	        46
 
-### View detailed OPX package information
+### View OPX package information
 
+Display detailed information on OPX packages including name, original and current version, if the package was altered since installation, and a short package description. 
+
+    opx-show-packages
+
+#### Display package information
+ 
     $ opx-show-packages
+    Name                  Original Version  Current Version  Altered  Description                                                  
+    =======================================================================================
 
-### View detailed statistics of a physical port
+    libopx-nas-l3-1       2.2.0              2.2.0           No       This package contains 
+    base layer 3 functionality for the OpenSwitch software
+
+    libopx-nas-l2-1       1.12.0             1.12.0          No       This package contains 
+    L2 Network abstraction features 
+
+### View port and VLAN statistics
 
 Display port statistics for all or a specified Linux interface which maps to physical ports. Enter a filter_list value to display specified statistics. 
 
-    opx-show-stats if_stat [iface_name] {filter_list}
+    opx-show-stats [if_stat iface_name filter_list | vlan_stat vlan_ifindex filter_list | clear iface_name vlan_ifindex]
 
-Display statistics from all or a specified VLAN. Enter a filter_list value to display specified statistics.
+Options:
 
-    opx-show-stats vlan_stat [vlan_ifname] {filter_list}
-
-Clear port statistics for all or a specified Linux interface — command does not support deleting VLAN statistics.
-
-    opx-show-stats clear [iface_name]
+* if_stat — Statistics for all or specified port interfaces
+* iface_name — Physical port (such as e101-001-0)
+* filter_list — Filter to retrieve stats (no filters are applied by default)
+* vlan_stat — Stats for all or a specified VLAN interface
+* vlan_ifindex — VLAN ID using the interface index
+* clear — Clears stats for all or a specified port or VLAN
 
 #### View e101-001-0 port stats
 
