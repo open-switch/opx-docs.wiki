@@ -1,5 +1,7 @@
 # OPX Base commands
 
+These commands are available for Linux management of the OPX Base package.
+
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
 ## opx-config-fanout
