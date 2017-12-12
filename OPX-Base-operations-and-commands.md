@@ -147,10 +147,10 @@ Display statistics and media information from a Linux interface which maps to a 
 
 Options:
 
-* `-v` — Displays version information
-* `-e` — Displays transceiver statistics
-* `-s` — Displays port speed, duplex, and auto-negotiation settings
-* `-S` — Displays port statistics
+* `-v` — Display version information
+* `-e` — Display transceiver statistics
+* `-s` — Display port speed, duplex, and auto-negotiation settings
+* `-S` — Display port statistics
 
 #### View port stats
 
