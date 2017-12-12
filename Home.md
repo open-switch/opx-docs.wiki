@@ -7,8 +7,8 @@
 ### Install
 - [Install OPX Base on ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
 - [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
-- [OPX Base operations](https://github.com/open-switch/opx-docs/wiki/OPX-Base-operations)
-- [OPX Base Linux commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-Linux-commands)
+- [OPX Base package operation](https://github.com/open-switch/opx-docs/wiki/OPX-Base-package-operation)
+- [OPX Base commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-Linux-commands)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 
 ### Build
