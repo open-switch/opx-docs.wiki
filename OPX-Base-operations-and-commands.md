@@ -280,7 +280,7 @@ Options:
 * `show` — Display current logging status for all or specific module IDs and logging levels
 * `enable` — Enable logging status for all or specific module IDs and logging levels
 * `disable` — Disable logging status for all or specific module IDs and logging levels
-* `log-level _value_` — Set logging levels (`debug`, `info`, `notice`, `warning`, `error`, `critical`, `alert`, `emerg`)
+* `log-level value` — Set logging levels (`debug`, `info`, `notice`, `warning`, `error`, `critical`, `alert`, `emerg`)
 
 #### Enable all logging
 
