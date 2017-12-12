@@ -96,11 +96,48 @@ This command allows you to fan-out a 40GbE port or disable the fanned-out 4x10G 
 
 ### Toggle interface port LED
 
-    $ opx-chassis-beacon
+Easily identify each time a beacon is sent to check for pending packets on the interface.
+
+    opx-chassis-beacon [on | off]
+
+#### Enable beacon LED
+
+    $ opx-chassis-beacon on
 
 ### Set and get values for different switching entities
 
-    $ opx-config-switch
+Reconfigure MAC age-timer and set switch values, and display current switch values.
+
+    opx-config-switch [set | show]
+
+#### Set switch values
+
+    $ opx-config-switch set switch-id=0 mac-age-timer=1900
+    Success
+
+#### Show switch values
+
+    $ opx-config-switch show
+    Key: 2.2.0966121.
+    base-switch/switching-entities/switch-count = 1
+    Key: 1.30.1966121.1966082.1966085.
+    base-switch/switching-entities/switching-entity/bridge-table-size = 163840
+    base-switch/switching-entities/switching-entity/acl-table-max-priority = 11
+    base-switch/switching-entities/switching-entity/acl-entry-min-priority = 0
+    base-switch/switching-entities/switching-entity/acl-table-min-priority = 0
+    base-switch/switching-entities/switching-entity/ecmp-hash-fields  =  8,9,5,3,10,4,2,1,7,6
+    base-switch/switching-entities/switching-entity/npu-identifiers  =  0
+    base-switch/switching-entities/switching-entity/mac-age-timer = 1800
+    base-switch/switching-entities/switching-entity/lag-hash-algorithm = 2
+    base-switch/switching-entities/switching-entity/switch-id = 0
+    base-switch/switching-entities/switching-entity/temperature = 45
+    base-switch/switching-entities/switching-entity/switch-mode = 2
+    base-switch/switching-entities/switching-entity/lag-hash-fields  =  8,9,5,3,10,4,2,1,7,6
+    base-switch/switching-entities/switching-entity/max-ecmp-entry-per-group = 64
+    base-switch/switching-entities/switching-entity/ecmp-hash-algorithm = 2
+    base-switch/switching-entities/switching-entity/acl-entry-max-priority = 2147483647
+    base-switch/switching-entities/switching-entity/default-mac-address = 90:b1:1c:f4:aa:81
+    base-switch/switching-entities/switching-entity/max-mtu = 9216
 
 ### View interface statistics and transceiver information
 
