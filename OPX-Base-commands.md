@@ -217,7 +217,6 @@ Enables logging which is maintained in the `var/log/syslog` file. You must resta
 
 Options:
 
-* `show-id` — Display module IDs and current logging levels
 * `show` — Display current logging status for all or specific module IDs and logging levels
 * `enable` — Enable logging status for all or specific module IDs and logging levels
 * `disable` — Disable logging status for all or specific module IDs and logging levels
