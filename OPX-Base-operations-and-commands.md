@@ -597,8 +597,8 @@ Enable SAI-specific logging by module name and level.
 
 Options:
 
-* `module_name` — SAI module (WRED, FDB, ROUTE, VLAN, HOST_INTERFACE, ACL, MIRROR, QOS_QUEUE, SCHEDULER_GROUP, PORT, VIRTUAL_ROUTER, NEXT_HOP_GROUP, SWITCH, POLICER, NEIGHBOR, UNSPECIFIED, SAMPLEPACKET, QOS_MAPS, ALL, STP, LAG, ROUTER_INTERFACE, NEXT_HOP, SCHEDULER)
-* `level_name` — SAI logging level (debug, info, notice, warning, critical, error)
+* `module_name` — SAI module (`WRED`, `FDB`, `ROUTE`, `VLAN`, `HOST_INTERFACE`, `ACL`, `MIRROR`, `QOS_QUEUE`, `SCHEDULER_GROUP`, `PORT`, `VIRTUAL_ROUTER`, `NEXT_HOP_GROUP`, `SWITCH`, `POLICER`, `NEIGHBOR`, `UNSPECIFIED`, `SAMPLEPACKET`, `QOS_MAPS`, `ALL`, `STP`, `LAG`, `ROUTER_INTERFACE`, `NEXT_HOP`, `SCHEDULER`)
+* `level_name` — SAI logging level (`debug`, `info`, `notice`, `warning`, `critical`, `error`)
 
 #### Enable WRED debug log
 
