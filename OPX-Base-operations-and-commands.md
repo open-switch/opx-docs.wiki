@@ -67,7 +67,7 @@ Use the `service <servicename> status` command to check the status of the servic
 
 Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports (if supported by the NPU). Each 4x10G port is represented by a Linux interface with a fan-out field in the interface name that identifies the 4x10G port.
 
-This command allows you to fan-out a 40GbE port or disable the fanned-out 4x10G configuration, then return the physical port to 40G operation. Use `true` to enable 4x10G fan-out on a 40GbE port, or use `false` to disable 4x10G fan-out on a 40GbE port.
+You can fan-out a 40GbE port or disable the fanned-out 4x10G configuration, then return the physical port to 40G operation. Use `true` to enable 4x10G fan-out on a 40GbE port, or use `false` to disable 4x10G fan-out on a 40GbE port.
 
     opx-config-fanout portID [true | false]
 
