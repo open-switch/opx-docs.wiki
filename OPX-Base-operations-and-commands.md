@@ -445,12 +445,12 @@ Display port statistics for all or a specified Linux interface which maps to phy
 
 Options:
 
-* if_stat — Statistics for all or specified port interfaces
-* iface_name — Physical port (such as e101-001-0)
-* filter_list — Filter to retrieve stats (no filters are applied by default)
-* vlan_stat — Stats for all or a specified VLAN interface
-* vlan_ifindex — VLAN ID using the interface index
-* clear — Clears stats for all or a specified port or VLAN
+* `if_stat` — Statistics for all or specified port interfaces
+* `iface_name` — Physical port (such as e101-001-0)
+* `filter_list` — Filter to retrieve stats (no filters are applied by default)
+* `vlan_stat` — Stats for all or a specified VLAN interface
+* `vlan_ifindex` — VLAN ID using the interface index
+* `clear` — Clears stats for all or a specified port or VLAN
 
 #### View e101-001-0 port stats
 
