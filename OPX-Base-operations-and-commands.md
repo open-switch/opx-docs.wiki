@@ -538,16 +538,68 @@ Options:
 
 ### View system status information
 
+Display system status information including failed services and corrupted packages.
+
+    opx-show-system-status
+
+#### View system status
+
     $ opx-show-system-status
+    System State:  running
+    No Failed Service
+    No Modified Package
 
 ### View temperature and signal strength
 
-    $ opx-show-transceivers
+Display information about the transceiver types present.
+
+    opx-show-transceivers [summary]
+
+#### View transceiver summary
+
+    $ opx-show-transceivers summary
+    Front Panel Port  Media Type      Part Number     Serial Number DellQualified
+    1             QSFP 40GBASE SR4    AFBR-79E4Z-D-FT1 7503832L005V    Yes
+    2             QSFP 40GBASE SR4    AFBR-79EQDZ-FT1  482943B200GW    Yes
+    3             QSFP 40GBASE CR4 3M 616750003        CN0FC6KV35D6864 Yes
+    4             Not Present
+    5             Not Present
+    ...
+    32            Not Present
 
 ### View software version information
 
+Display OPX software version information.
+
+    opx-show-version
+
+#### View OPX version
+
     $ opx-show-version
+    OS_NAME="OPX"
+    OS_VERSION="2.2.0"
+    PLATFORM="S6000-ON"
+    ARCHITECTURE="x86_64"
+    INTERNAL_BUILD_ID="OpenSwitch Blue Print 1.0.0"
+    BUILD_VERSION="2.2.0(27)"
+    BUILD_DATE="2017-07-25T16:28:19-0700"
+    INSTALL_DATE="2017-07-08T06:24:18+0000"
+    SYSTEM_UPTIME= 21 minutes
+    SYSTEM_STATE= degraded
+    UPGRADED_PACKAGES=no
+    ALTERED_PACKAGES=no
 
-### Enable SAI-specific logs
+### Enable SAI logs
 
-    $ opx-switch-log
+Enable SAI-specific logging by module name and level.
+
+    opx-switch-log set [module_name] [level_name]
+
+Options:
+
+* `module_name` — SAI module (WRED, FDB, ROUTE, VLAN, HOST_INTERFACE, ACL, MIRROR, QOS_QUEUE, SCHEDULER_GROUP, PORT, VIRTUAL_ROUTER, NEXT_HOP_GROUP, SWITCH, POLICER, NEIGHBOR, UNSPECIFIED, SAMPLEPACKET, QOS_MAPS, ALL, STP, LAG, ROUTER_INTERFACE, NEXT_HOP, SCHEDULER)
+* `level_name` — SAI logging level (debug, info, notice, warning, critical, error)
+
+#### Enable WRED debug log
+
+    $ opx-switch-log set wred debug
