@@ -2,7 +2,7 @@
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
-## Fan-out native 40G ports to 4x10G interfaces
+## opx-config-fanout
 
 Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports (if supported by the NPU). Each 4x10G port is represented by a Linux interface with a fan-out field in the interface name that identifies the 4x10G port.
 
@@ -33,7 +33,7 @@ You can fan-out a 40GbE port or disable the fanned-out 4x10G configuration, then
     Creating interface e101-005-4
     Successfully created interfaces...
 
-## Toggle interface port LED
+## opx-chassis-beacon
 
 Easily identify each time a beacon is sent to check for pending packets on the interface.
 
@@ -43,7 +43,7 @@ Easily identify each time a beacon is sent to check for pending packets on the i
 
     $ opx-chassis-beacon on
 
-## Set and get values for different switching entities
+## opx-config-switch
 
 Reconfigure MAC age-timer and set switch values, and display current switch values.
 
@@ -78,7 +78,7 @@ Reconfigure MAC age-timer and set switch values, and display current switch valu
     base-switch/switching-entities/switching-entity/default-mac-address = 90:b1:1c:f4:aa:81
     base-switch/switching-entities/switching-entity/max-mtu = 9216
 
-## View interface statistics and transceiver information
+## opx-ethtool
 
 Display statistics and media information from a Linux interface which maps to a physical port. The output is a subset of the `opx-show-stats` output for the same physical port interface. 
 
@@ -207,7 +207,7 @@ Options:
     base-pas/media/enhanced-options = 0
     base-pas/media/media-category/qsfp-plus/max-case-temp = 70 
 
-## Enable CLI logging
+## opx_logging_cli
 
 Enables logging which is maintained in the `var/log/syslog` file. You must restart the module after changing logging levels.
 
@@ -229,7 +229,7 @@ Options:
 
     $ opx_logging_cli enable L3_SERVICES
 
-## View current alarms
+## opx-show-alms
 
 Display information about current alarms present in OPX.
 
@@ -241,7 +241,7 @@ Display information about current alarms present in OPX.
     2017-07-13 13:31:12.170129 Fan tray 1 absent
     2017-07-13 13:34:09.012345 Temperature sensor NPU sensor warning
 
-## View system components information
+## opx-show-env
 
 Display information about environmental system components, such as temperature, fan, and voltage.
 
@@ -358,13 +358,13 @@ Display information about environmental system components, such as temperature, 
 			Operating status:			Up
 			Temperature (degrees C):	        46
 
-## View OPX package information
+## opx-show-packages
 
 Display detailed information on OPX packages including name, original and current version, if the package was altered since installation, and a short package description. 
 
     opx-show-packages
 
-### Display package information
+### View package information
  
     $ opx-show-packages
     Name                  Original Version  Current Version  Altered  Description                                                  
@@ -376,7 +376,7 @@ Display detailed information on OPX packages including name, original and curren
     libopx-nas-l2-1       1.12.0             1.12.0          No       This package contains 
     L2 Network abstraction features 
 
-## View port and VLAN statistics
+## opx-show-stats
 
 Display port statistics for all or a specified Linux interface which maps to physical ports. Enter a filter_list value to display specified statistics. 
 
@@ -475,7 +475,7 @@ Options:
     $ opx-show-stats clear e101-001-0
     Success 
 
-## View system status information
+## opx-show-system-status
 
 Display system status information including failed services and corrupted packages.
 
@@ -488,7 +488,7 @@ Display system status information including failed services and corrupted packag
     No Failed Service
     No Modified Package
 
-## View temperature and signal strength
+## opx-show-transceivers
 
 Display information about the transceiver types present.
 
@@ -506,7 +506,7 @@ Display information about the transceiver types present.
     ...
     32            Not Present
 
-## View software version information
+## opx-show-version
 
 Display OPX software version information.
 
@@ -528,7 +528,7 @@ Display OPX software version information.
     UPGRADED_PACKAGES=no
     ALTERED_PACKAGES=no
 
-## Enable SAI logs
+## opx-switch-log
 
 Enable SAI-specific logging by module name and level.
 
