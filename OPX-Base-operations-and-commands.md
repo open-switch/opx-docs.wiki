@@ -1,4 +1,4 @@
-This information describes the standard Linux Debian distribution operation and commands for the OPX Base package.
+This information describes the standard Linux Debian distribution operation and commands for the OPX Base package. See [OPX Base Linux commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-Linux-commands) for specific Linux command information.
 
 ## Log into switch
 The default _admin_ username is part of the Linux `sudo` group for executing privilege commands. The default password is _admin_ but you must change the password the first-time you log into the device. Before continuing, verify you have connected to the serial console on the device.
