@@ -302,7 +302,7 @@ Display information about current alarms present in OPX.
     2017-07-13 13:31:12.170129 Fan tray 1 absent
     2017-07-13 13:34:09.012345 Temperature sensor NPU sensor warning
 
-### View environmental system components information
+### View system components information
 
 Display information about environmental system components, such as temperature, fan, and voltage.
 
