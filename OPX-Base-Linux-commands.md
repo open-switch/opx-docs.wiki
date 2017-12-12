@@ -1,4 +1,4 @@
-# OPX Base utility commands
+# OPX Base Linux commands
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
