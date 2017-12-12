@@ -148,7 +148,7 @@ Display statistics and media information from a Linux interface which maps to a 
 Options:
 
 * -v — Displays version information
-* -e — Displays media information from EEPROM
+* -e — Displays transceiver statistics
 * -s — Displays port speed, duplex, and auto-negotiation settings
 * -S — Displays port statistics
 
@@ -268,9 +268,31 @@ Options:
     base-pas/media/enhanced-options = 0
     base-pas/media/media-category/qsfp-plus/max-case-temp = 70 
 
-### Enable logging
+### Enable CLI logging
 
-    $ opx_logging_cli
+Enables logging which is maintained in the var/log/syslog file. You must restart the device after changing logging levels.
+
+    opx_logging_cli [show-id | show all module-id {log-level value} | enable | disable]
+
+Options:
+
+* show-id — Display module IDs and current logging levels
+
+* show — Display current logging status for all or specific module IDs and logging levels
+
+* enable — Enable logging status for all or specific module IDs and logging levels
+
+* disable — Disable logging status for all or specific module IDs and logging levels
+
+* log-level _value_ — Set logging levels (debug, info, notice, warning, error, critical, alert, emerg)
+
+#### Enable all logging
+
+    $ opx_logging_cli enable all
+
+#### Enable L3 services logging
+
+    $ opx_logging_cli enable L3_SERVICES
 
 ### View current alarms
 
