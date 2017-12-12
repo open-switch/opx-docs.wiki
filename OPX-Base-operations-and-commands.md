@@ -313,111 +313,111 @@ Display information about environmental system components, such as temperature, 
     $ opx-show-env
 
     Node
-		Vendor name:				                Dell
-		Service tag: 				                69Y8VS1
-		PPID: 							CN-08YWFG-28298-3AR-0087-A00
+		Vendor name:				        Dell
+		Service tag: 				        69Y8VS1
+		PPID: 						CN-08YWFG-28298-3AR-0087-A00
 		Platform name:
-		Product name: 						S6000
+		Product name: 					S6000
 		Hardware version:
-		Number of MAC addresses: 		                129
-		Base MAC address: 				        90:b1:1c:f4:a8:30
-		Operating status: 				        Fail
+		Number of MAC addresses: 		        129
+		Base MAC address: 				90:b1:1c:f4:a8:30
+		Operating status: 				Fail
     Power supplies
 		Slot 1
-			Present: 					Yes
+			Present: 				Yes
 			Vendor name:
 			Service tag:
-			PPID:						CN0T9FNW282983AR020
+			PPID:					CN0T9FNW282983AR020
 			Platform name:
-			Product name:					CN0T9FNW282983AR020
+			Product name:				CN0T9FNW282983AR020
 			Hardware version:
-			Operating status:				Up
-			Input:						AC
-			Fan airflow:					Normal
+			Operating status:			Up
+			Input:					AC
+			Fan airflow:				Normal
 		Slot 2
-			Present: 					Yes
+			Present: 				Yes
 			Vendor name:
 			Service tag:
 			PPID:	
 			Platform name:
 			Product name:
 			Hardware version:
-			Operating status:				Up
-			Input:						Invalid
-			Fan airflow:					Invalid
+			Operating status:			Up
+			Input:					Invalid
+			Fan airflow:				Invalid
     Fan trays
 		Slot 1
-			Present: 					Yes
+			Present: 				Yes
 			Vendor name:
 			Service tag:
-			PPID:						CN0MGDH8282983AR028
+			PPID:					CN0MGDH8282983AR028
 			Platform name:
-			Product name:					CN0MGDH8282983AR028
+			Product name:				CN0MGDH8282983AR028
 			Hardware version:
-			Operating status:				Up
-			Fan airflow:					Reverse
+			Operating status:			Up
+			Fan airflow:				Reverse
 		Slot 2
-			Present: 					Yes
+			Present: 				Yes
 			Vendor name:
 			Service tag:
-			PPID:						CN0MGDH8282983AR028
+			PPID:					CN0MGDH8282983AR028
 			Platform name:
-			Product name:					CN0MGDH8282983AR028
+			Product name:				CN0MGDH8282983AR028
 			Hardware version:
-			Operating status:				Up
-			Fan airflow:					Reverse
+			Operating status:			Up
+			Fan airflow:				Reverse
 		Slot 3
-			Present: 					Yes
+			Present: 				Yes
 			Vendor name:
 			Service tag:
-			PPID:						CN0MGDH8282983AR028
+			PPID:					CN0MGDH8282983AR028
 			Platform name:
-			Product name:					CN0MGDH8282983AR028
+			Product name:				CN0MGDH8282983AR028
 			Hardware version:
-			Operating status:				Up
-			Fan airflow:					Reverse
+			Operating status:			Up
+			Fan airflow:				Reverse
     Fans
 		Fan 1, PSU slot 1
-			Operating status:				Up
-			Speed (RPM):					6720
-			Speed (%):					37
+			Operating status:			Up
+			Speed (RPM):				6720
+			Speed (%):				37
 		Fan 1, Fan tray slot 1
-			Operating status:				Up
-			Speed (RPM):					6916
-			Speed (%):					38
+			Operating status:			Up
+			Speed (RPM):				6916
+			Speed (%):				38
 		Fan 2, Fan tray slot 1
-			Operating status:				Up
-			Speed (RPM):					6803
-			Speed (%):					37
+			Operating status:			Up
+			Speed (RPM):				6803
+			Speed (%):				37
 		Fan 1, Fan tray slot 2
-			Operating status:				Up
-			Speed (RPM):					7188
-			Speed (%):					39
+			Operating status:			Up
+			Speed (RPM):				7188
+			Speed (%):				39
 		Fan 2, Fan tray slot 2
-			Operating status:				Up
-			Speed (RPM):					7175
-			Speed (%):					39
+			Operating status:			Up
+			Speed (RPM):				7175
+			Speed (%):				39
 		Fan 1, Fan tray slot 3
-			Operating status:				Up
-			Speed (RPM):					7201
-			Speed (%):					40
+			Operating status:			Up
+			Speed (RPM):				7201
+			Speed (%):				40
 		Fan 2, Fan tray slot 3
-			Operating status:				Up
-			Speed (RPM):					6698
-			Speed (%):					37
+			Operating status:			Up
+			Speed (RPM):				6698
+			Speed (%):				37
     Temperature sensors
 		Sensor T2 temp sensor, Card slot 1
-			Operating status:				Up
-			Temperature (degrees C):	33
+			Operating status:			Up
+			Temperature (degrees C):	        33
 		Sensor system-NIC temp sensor, Card slot 1
-			Operating status:				Up
-			Temperature (degrees C):	25
+			Operating status:			Up
+			Temperature (degrees C):	        25
 		Sensor Ambient temp sensor, Card slot 1
-			Operating status:				Up
-			Temperature (degrees C):	27
+			Operating status:			Up
+			Temperature (degrees C):	        27
 	Sensor NPU temp sensor, Card slot 1
-			Operating status:				Up
-			Temperature (degrees C):	46
+			Operating status:			Up
+			Temperature (degrees C):	        46
 
 ### View detailed OPX package information
 
