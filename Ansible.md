@@ -1,14 +1,18 @@
 # Ansible
-Ansible is a helpful tool that allows you to create groups of machines, describe how these machines should be configured, or what actions should be taken on them. Ansible issues all commands from a central location to perform these task.
+Dell EMC networking solutions are based on an open ecosystem, enabling organizations to chose from industry-standard network applications, network operating systems, and network hardware. These Open Networking solutions enable IT managers to build an application-agnostic infrastructure and simplify data center management with standard automation tools, like Ansible and standards-based open platforms.
 
-No other client software is installed on the node machines. Ansible uses SSH to connect to the nodes, and only needs to be installed a a control machine (the machine from which you run commands). It is a simple solution to a complicated problem.
+## Integrated solution
+The Ansible modules for Dell EMC Networking solutions enables IT administrators to configure and maintain the state of network platforms running OS10, OS9, and OS6. Working with Ansible reinforces our Dell EMC's message of creating a more efficient and agile infrastructure through network automation.
 
-## Features
+Using Ansible to provision and manage your Dell EMC switches allows you to rapidly deploy new devices, change network configurations, and track running network device configurations against a known baseline both for Dell EMC as well as third-party OSes.
 
-* Provisioning
-* Configuration management
-* Application deployment
-* Security and compliance
-* Orchestration
+## Solution benefits
+The Ansible modules for Dell EMC networking solutions allow organizations to use open-source tools (such as Ansible) to minimize costly engineering overhead and help reduce the time and effort required to design, provision, and manage networks:
+
+* Agentless — no new software to install on your switches
+* Powerful — end-to-end automation of configuration from bare metal switches using the Dell EMC Open Automation framework
+* Easy — Dell EMC Networking modules ship with the Ansible distribution (nothing extra to install anywhere)
+* Best practice — leverages CLI user authentication to centralize and monitor session management
+* Flexible — full support of Ansible model for Networking command, configuration, and facts
 
 See [Ansible playbooks](http://docs.ansible.com/ansible/latest/playbooks.html) and [Ansible docs](http://docs.ansible.com/ansible/list_of_network_modules.html) for more information.
