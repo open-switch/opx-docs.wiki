@@ -39,7 +39,7 @@ The PAS object API allows user applications to:
 - Get and set fan speed values
 - Read power levels reported by PSUs
 - Get system inventory and EEPROM information
-- Set transceiver module state (Tx laster on/off) and get module information
+- Set transceiver module state (Tx laser on/off) and get module information
 
 The PAS detects:
 - Common field replaceable units (FRUs) such as PSUs and fans, and insertion and removal events
