@@ -1,5 +1,5 @@
 # Ansible
-Dell EMC networking solutions are based on an open ecosystem, enabling organizations to chose from industry-standard network applications, network operating systems, and network hardware. These Open Networking solutions enable IT managers to build an application-agnostic infrastructure and simplify data center management with standard automation tools, like Ansible and standards-based open platforms.
+Dell EMC Networking solutions are based on an open ecosystem, enabling organizations to chose from industry-standard network applications, network operating systems, and network hardware. These Open Networking solutions enable IT managers to build an application-agnostic infrastructure and simplify data center management with standard automation tools, like Ansible and standards-based open platforms.
 
 ## Integrated solution
 The Ansible modules for Dell EMC Networking solutions enables IT administrators to configure and maintain the state of network platforms running OS10, OS9, and OS6. Working with Ansible reinforces our Dell EMC's message of creating a more efficient and agile infrastructure through network automation.
