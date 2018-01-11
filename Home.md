@@ -41,7 +41,7 @@
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
 ### Contribute
-- [To OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
+- [To OpenSwitch OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
 - [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
 - [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
 - [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
