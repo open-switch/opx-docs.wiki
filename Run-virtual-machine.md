@@ -64,6 +64,8 @@ Use local copies of the files:
 
 ## Connect to Vagrant box
 
+Vagrant boxes for various OPX release are available on [app.vagrantup.com](https://app.vagrantup.com). Please search for the keyword _opx_ and select _virtualbox_ as provider.
+
 **1**. Copy the [OPX Vagrant](https://archive.openswitch.net/vm-tools/2.2.0/opx_vagrant.tgz) package to the desired directory.
 
 **2**. Initialize the Vagrant environment.
