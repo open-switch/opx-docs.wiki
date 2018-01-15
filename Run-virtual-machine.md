@@ -68,24 +68,6 @@ Vagrant boxes for various OPX release are available on [app.vagrantup.com](https
 
 > **NOTE**: All official OpenSwitch OPX boxes are labeled as opx/\<version>\.
 
-**1**. Copy the [OPX Vagrant](https://archive.openswitch.net/vm-tools/2.2.0/opx_vagrant.tgz) package to the desired directory.
-
-**2**. Initialize the Vagrant environment.
-
-    vagrant init 
-
-**3**. Decompress the `.tgz` file which contains the Vagrant box and configuration file.
-
-    tar xvzf opx_vagrant_1_1.tgz
-
-**4**. Create and configure the Vagrant box — ignore the shared folder warning.
-
-    vagrant up
-
-**5**. Connect to the Vagrant box via SSH and access the shell.
-
-    vagrant ssh
-
 ## Setup VM network adapters
 
 By default, the VM is configured with a single adapter which corresponds to eth0 (Management port). Configure supplementary virtual network adapters for data plane networking.
