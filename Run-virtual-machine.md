@@ -66,7 +66,7 @@ Use local copies of the files:
 
 Vagrant boxes for various OPX release are available on [app.vagrantup.com](https://app.vagrantup.com). Please search for the keyword _opx_ and select _virtualbox_ as provider.
 
-> **NOTE**: All official OpenSwitch OPX boxes are labeled as opx/<version>.
+> **NOTE**: All official OpenSwitch OPX boxes are labeled as opx/\<version>\.
 
 **1**. Copy the [OPX Vagrant](https://archive.openswitch.net/vm-tools/2.2.0/opx_vagrant.tgz) package to the desired directory.
 
