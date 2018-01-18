@@ -1,6 +1,6 @@
 # OpenSwitch Contributor Guide
 
-You've decided you'd like to contribute to the OpenSwitch project. This information describes how to setup an account and open your first review.
+You've decided to contribute to the OpenSwitch project. This information describes how to setup an account and open your first review.
 
 ## Create your account
 
