@@ -18,7 +18,7 @@
 - Vendor-specific ASIC support
 
 ## Release 2.2.0
-- Added Dell EMC Networking support: Z9100-ON, S4148F-ON, S4128T-ON, S4148FE-ON, and S4148T-ON
+- Added Dell EMC Networking support: Z9100-ON, S4148F-ON, S4148FE-ON, S4148T-ON, S4128F-ON, S4128T-ON
 - IPv6 enhancements:
   - Enable error message generation for IPv6 packets with unreachable destinations
   - Enable IPv6 duplicate address discovery (DAD) to determine if an autoconfigured IPv6 link-local address is unique before assigning it to an interface
