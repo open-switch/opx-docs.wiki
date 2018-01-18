@@ -1,5 +1,3 @@
-The following features are included in release 2.1.0. New feature contributions will be aligned to the roadmap or included in future releases.
-
 ## Release 2.1.0
 - Dell EMC Networking support: S3048-ON, S4048-ON/S4048T-ON, S6000-ON/S6010-ON
 - CPS API network configuration:
