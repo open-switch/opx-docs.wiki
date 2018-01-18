@@ -1,7 +1,7 @@
 ## Welcome to OpenSwitch OPX Base Wiki!
 - [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
-- [[OPX Base roadmap]]
+- [[Release roadmap]](https://github.com/open-switch/opx-docs/wiki/OPX-Base-roadmap)
 
 ### Install
 - [Install OPX Base on ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
