@@ -18,7 +18,7 @@
 - Vendor-specific ASIC support
 
 ## Release 2.2.0
-- Added support for Dell EMC Networking Z9100-ON, S4148F-ON, S4128T-ON, S4148FE-ON, and S4148T-ON switches
+- Added Dell EMC Networking support: Z9100-ON, S4148F-ON, S4128T-ON, S4148FE-ON, and S4148T-ON
 - Switch port profiles or the S4148F-ON, S4148FE-ON, and S4148T-ON switches — determines the set of front-panel ports to be enabled and the supported breakout modes on those enabled ports. Change the port profile on a switch to customize uplink and the availability of front-panel data ports. 
 - IGMP snooping — Internet group management protocol (IGMP) snooping uses information in IGMP packets to generate a forwarding table that associates ports with multicast groups. Incoming multicast frames are then forwarded only to interested receivers. To optimize bandwidth use, multicast packets are addressed with multicast MAC addresses that represent a group of devices instead of one unique device.
 - IPv6 enhancements:
