@@ -19,10 +19,10 @@
 
 ## Release 2.2.0
 - Added Dell EMC Networking support: Z9100-ON, S4148F-ON, S4148FE-ON, S4148T-ON, S4128F-ON, S4128T-ON
+- Switch port profiles or the S4148F-ON, S4148FE-ON, and S4148T-ON — determines the set of front panel ports to be enabled and the supported breakout modes on those enabled ports. Change the port profile on a switch to customize uplink and the availability of front panel data ports.
 - IPv6 enhancements:
   - Enable error message generation for IPv6 packets with unreachable destinations
   - Enable IPv6 duplicate address discovery (DAD) to determine if an autoconfigured IPv6 link-local address is unique before assigning it to an interface
   - Enable processing hop-by-hop options in IPv6 packet headers
 - IGMP snooping — Internet group management protocol (IGMP) snooping uses information in IGMP packets to generate a forwarding table that associates ports with multicast groups. Incoming multicast frames are then forwarded only to interested receivers. To optimize bandwidth use, multicast packets are addressed with multicast MAC addresses that represent a group of devices instead of one unique device.
 - Management virtual routing and forwarding (VRF) — to segregate management protocol instances from the data plane, assign a front-panel port to the management VRF and configure the port to act as a host interface.
-- Switch port profiles or the S4148F-ON, S4148FE-ON, and S4148T-ON — determines the set of front panel ports to be enabled and the supported breakout modes on those enabled ports. Change the port profile on a switch to customize uplink and the availability of front panel data ports.
