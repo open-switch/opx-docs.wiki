@@ -2,6 +2,7 @@
 - [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
 - [OPX Base roadmap](https://github.com/open-switch/opx-docs/wiki/OPX-Base-roadmap)
+- [OpenSwitch OPX contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 
 ### Install
 - [Install OPX Base on ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
@@ -40,7 +41,6 @@
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
 ### Contribute
-- [OpenSwitch OPX Contributor Guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 - [To OpenSwitch OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
 - [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
 - [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
