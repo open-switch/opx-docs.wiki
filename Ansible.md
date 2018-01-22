@@ -15,4 +15,11 @@ The Ansible modules for Dell EMC Networking solutions allow organizations to use
 * **Best practice** — leverages CLI user authentication to centralize and monitor session management
 * **Flexible** — full support of Ansible model for Networking command, configuration, and facts
 
+## Ansible OPX roles
+
+* [OPX ACL role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-acl)
+* [OPX MAC role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-mac)
+* [OPX QoS role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos)
+* [OPX System role](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
+
 See [Ansible playbooks](http://docs.ansible.com/ansible/latest/playbooks.html) and [Ansible docs](http://docs.ansible.com/ansible/list_of_network_modules.html) for more information.
