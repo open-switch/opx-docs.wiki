@@ -17,9 +17,9 @@ The Ansible modules for Dell EMC Networking solutions allow organizations to use
 
 ## Ansible OPX roles
 
-* [OPX ACL role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-acl)
-* [OPX MAC role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-mac)
-* [OPX QoS role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos)
-* [OPX System role](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
+* [OPX ACL role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-acl) — configuration of ACL table/entries supported using the CPS API in OpenSwitch OPX
+* [OPX MAC role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-mac) — configuration of the media access control (MAC) table supported using the CPS API in OpenSwitch OPX
+* [OPX QoS role](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos) — configuration of quality of service (QoS) parameters using the CPS API in OpenSwitch OPX
+* [OPX System role](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role) — configuration of various networking features supported using Linux commands in OpenSwitch OPX
 
 See [Ansible playbooks](http://docs.ansible.com/ansible/latest/playbooks.html) and [Ansible docs](http://docs.ansible.com/ansible/list_of_network_modules.html) for more information.
