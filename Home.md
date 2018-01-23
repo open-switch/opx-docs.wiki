@@ -69,5 +69,5 @@
 - View the [OpenSwitch OPX Administration, Configuration, and Developer Guides Release 2.1.0 PDFs](http://archive.openswitch.net/docs/2.1.0/)
 
 ### Operations
-- [[Continuous Integration|operations-continuous-integration]]
+- [[Continuous Integration]]
 - [[Continuous Delivery|operations-continuous-delivery]]
