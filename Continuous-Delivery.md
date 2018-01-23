@@ -22,6 +22,10 @@ Event Two:
 
 > Note: To tag a repository correctly, use `gbp buildpackage --git-tag`. Then push the new tag to Gerrit.
 
+Once a package has entered testing, it can be manually promoted to stable. When installers are released, a snapshot is taken of the stable distribution.
+
+![Package Promotion](https://i.imgur.com/YsSrroV.jpg)
+
 ### opx-build
 
 Event One:
