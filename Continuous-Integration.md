@@ -24,9 +24,9 @@ The CI process begins when a review is opened by a developer.
 
 ### Other Repositories
 
-* `opx-build`
+* [`opx-build`](https://github.com/open-switch/opx-build)
     - Check job: build all packages and run smoketest
     - Gate job: build all packages and run smoketest
-* `opx-test`
+* [`opx-test`](https://github.com/open-switch/opx-test)
     - Check job: run smoketest
     - Gate job: run smoketest
