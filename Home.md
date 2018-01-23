@@ -70,4 +70,4 @@
 
 ### Operations
 - [[Continuous Integration]]
-- [[Continuous Delivery|operations-continuous-delivery]]
+- [[Continuous Delivery]]
