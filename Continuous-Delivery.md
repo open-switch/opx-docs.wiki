@@ -1,6 +1,6 @@
 The OpenSwitch CD system uses [Concourse](https://concourse.k8s.openswitch.net/beta/dashboard).
 
-[Bintray](https://bintray.com/open-switch/) is currently used for publishing OpenSwitch packages. We are in the process of switching to [deb.openswitch.net](http://deb.openswitch.net). In the meanwhile, packages will be published to both.
+> Note: [Bintray](https://bintray.com/open-switch/) is currently used for publishing OpenSwitch packages. We are in the process of switching to [deb.openswitch.net](http://deb.openswitch.net). In the meanwhile, packages will be published to both.
 
 The CD process can be triggered by multiple events:
 
