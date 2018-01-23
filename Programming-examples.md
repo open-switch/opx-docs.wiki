@@ -8,7 +8,9 @@ This information contains links which describe how to write Python and C/C++ app
 - [ACL application examples](https://github.com/open-switch/opx-docs/wiki/ACL-application-examples)
 - [MAC address table application examples](https://github.com/open-switch/opx-docs/wiki/MAC-address-table-application-examples)
 - [Event application examples](https://github.com/open-switch/opx-docs/wiki/Event-application-examples)
+- Port profile example
 
 ## C/C++ examples
 - [MAC address table application examples](https://github.com/open-switch/opx-docs/wiki/MAC-address-table-application-examples)
 - [Event application examples](https://github.com/open-switch/opx-docs/wiki/Event-application-examples)
+- Port profile example
