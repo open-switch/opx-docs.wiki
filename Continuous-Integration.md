@@ -27,3 +27,6 @@ The check/gate jobs vary per repository. What follows is an overview. Please see
 * `opx-build`
     - Check job: build all packages and run smoketest
     - Gate job: build all packages and run smoketest
+* `opx-test`
+    - Check job: run smoketest
+    - Gate job: run smoketest
