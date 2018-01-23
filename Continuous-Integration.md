@@ -1,6 +1,6 @@
 The CI process begins when a review is opened by a developer.
 
-* Developer opens review
+* Developer opens review or updates existing review
 * Zuul CI runs check job
     - On success, Zuul CI adds `Verified +1` tag to review
 * Zuul CI waits until review has following labels:
