@@ -1,11 +1,11 @@
-> **NOTE**: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this document will grow.
+> **NOTE**: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this content will expand.
 
 The OpenSwitch CD system uses [Concourse](https://concourse.k8s.openswitch.net/beta/dashboard).
 
 The CD processes can be triggered by multiple events:
 
-1. Zuul CI submits review to master branch of repository
-1. Core reviewer pushes tag to repository
+1. Zuul CI submits review to master branch of repository.
+1. Core reviewer pushes tag to repository.
 
 Not all repositories are triggered by all events.
 
