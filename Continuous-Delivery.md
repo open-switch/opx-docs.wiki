@@ -1,3 +1,5 @@
+> Note: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this document will grow.
+
 The OpenSwitch CD system uses [Concourse](https://concourse.k8s.openswitch.net/beta/dashboard).
 
 > Note: [Bintray](https://bintray.com/open-switch/) is currently used for publishing OpenSwitch packages. We are in the process of switching to [deb.openswitch.net](http://deb.openswitch.net). In the meanwhile, packages will be published to both.
