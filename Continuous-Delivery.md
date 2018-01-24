@@ -2,9 +2,7 @@
 
 The OpenSwitch CD system uses [Concourse](https://concourse.k8s.openswitch.net/beta/dashboard).
 
-> Note: [Bintray](https://bintray.com/open-switch/) is currently used for publishing OpenSwitch packages. We are in the process of switching to [deb.openswitch.net](http://deb.openswitch.net). In the meanwhile, packages will be published to both.
-
-The CD process can be triggered by multiple events:
+The CD processes can be triggered by multiple events:
 
 1. Zuul CI submits review to master branch of repository
 1. Core reviewer pushes tag to repository
@@ -12,6 +10,10 @@ The CD process can be triggered by multiple events:
 Not all repositories are triggered by all events.
 
 ### Debian Package Repositories
+
+Debian packages are published to [Bintray](https://bintray.com/open-switch/opx-apt).
+
+> Note: We are in the process of switching to [deb.openswitch.net](http://deb.openswitch.net). In the meanwhile, packages will continue to be published to Bintray.
 
 Event One:
 
