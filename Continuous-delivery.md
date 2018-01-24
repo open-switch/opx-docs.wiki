@@ -1,40 +1,38 @@
 > **NOTE**: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this content will expand.
 
-The OpenSwitch CD system uses [Concourse](https://concourse.k8s.openswitch.net/beta/dashboard).
+The OpenSwitch CD system uses [Concourse](https://concourse.k8s.openswitch.net/beta/dashboard). The CD processes can be triggered by multiple events:
 
-The CD processes can be triggered by multiple events:
-
-1. Zuul CI submits review to master branch of repository.
-1. Core reviewer pushes tag to repository.
+* Zuul CI submits review to master branch of repository
+* Core reviewer pushes tag to repository
 
 Not all repositories are triggered by all events.
 
-### Debian Package Repositories
+### Debian package repositories
 
 Debian packages are published to [Bintray](https://bintray.com/open-switch/opx-apt).
 
-> Note: We are in the process of switching to [deb.openswitch.net](http://deb.openswitch.net). In the meanwhile, packages will continue to be published to Bintray.
+> **NOTE**: We are in the process of switching to [deb.openswitch.net](http://deb.openswitch.net). Packages will continue to be published to Bintray.
 
-Event One:
+### Event one
 
-* Zuul CI submits review to master branch of repository
-* Concourse CD bumps version with date and git commit sha
-* Concourse CD builds and publishes package to unstable distribution on Bintray/deb.openswitch.net
+* Zuul CI submits the review to the master branch of the repository
+* Concourse CD bumps the version with the date and git commit sha
+* Concourse CD builds and publishes the package to unstable distribution on Bintray/deb.openswitch.net
 
-Event Two:
+### Event two
 
-* Core reviewer pushes tag to repository
-* Concourse CD builds and publishes package to testing distribution on Bintray/deb.openswitch.net
+* Core reviewer pushes the tag to the repository
+* Concourse CD builds and publishes the package to testing distribution on Bintray/deb.openswitch.net
 
-> Note: To tag a repository correctly, use `gbp buildpackage --git-tag`. Then push the new tag to Gerrit.
+> **NOTE**: To tag a repository correctly, use `gbp buildpackage --git-tag`, then push the new tag to Gerrit.
 
 Once a package has entered testing, it can be manually promoted to stable. When installers are released, a snapshot is taken of the stable distribution.
 
 ![Package Promotion](https://i.imgur.com/YsSrroV.jpg)
 
-### opx-build
+## opx-build
 
-Event One:
+### Event one
 
-* Zuul CI submits review to master branch of repository
-* Concourse CD builds docker image `opxhub/build` and publishes to Docker Hub.
+* Zuul CI submits a review to the master branch of the repository
+* Concourse CD builds Docker image `opxhub/build` and publishes the image to the Docker Hub
