@@ -169,7 +169,7 @@ The bridge interface is operationally up when at least one of its member interfa
              collisions:0 txqueuelen:0
              RX bytes:0 (0.0 B)  TX bytes:738 (738.0 B)
 
-## Port profiles
+## Switch port profile
 A port profile determines the enabled front-panel ports and supported breakout modes on Ethernet and unified ports. Change the port profile on a switch to customize uplink and unified port operation, and the availability of front-panel data ports.
 
 To set a port profile, do a CPS API set on the switch profile attribute of the base-switch/switching-entities/switching-entity-object.
