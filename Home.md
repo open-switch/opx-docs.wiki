@@ -40,6 +40,10 @@
   - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
+### Operations
+- [Continuous integration](https://github.com/open-switch/opx-docs/wiki/Continuous-integration)
+- [Continuous delivery](https://github.com/open-switch/opx-docs/wiki/Continuous-delivery)
+
 ### Contribute
 - [To OpenSwitch OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
 - [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
@@ -55,10 +59,6 @@
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
 - [SaltStack](https://github.com/open-switch/opx-docs/wiki/saltstack)
-
-### Operations
-- [Continuous integration](https://github.com/open-switch/opx-docs/wiki/Continuous-integration)
-- [Continuous delivery](https://github.com/open-switch/opx-docs/wiki/Continuous-delivery)
 
 ### OPX ecosystem
 - Metaswitch (under development)
