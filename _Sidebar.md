@@ -26,6 +26,9 @@
   * [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
   * [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
+* **Operations**
+  * [Continuous integration](https://github.com/open-switch/opx-docs/wiki/Continuous-integration)
+  * [Continuous delivery](https://github.com/open-switch/opx-docs/wiki/Continuous-delivery)
 * **Contribute**
   * [OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
   * [Documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
