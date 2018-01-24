@@ -12,7 +12,7 @@ All platform configuration files are stored in [opx-platform-config](https://git
 
 * Directory for the hardware device-dependent configuration files (mainly SAI, SDI, system startup and shutdown), such as [dell/s6000-hw](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-hw). The directory name follows the convention `VENDOR_NAME/PLATFORM_NAME-hw (dell/s6000-hw)`.
 
-* Directory for the hardware device-independent configuration files (NAS, PAS, temperature control), such as [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx). The directory name follows the convention: VENDOR_NAME/PLATFORM_NAME/etc/opx.
+* Directory for the hardware device-independent configuration files (NAS, PAS, temperature control), such as [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx). The directory name follows the convention `VENDOR_NAME/PLATFORM_NAME/etc/opx`.
 
 ## Platform scripts
 These scripts are called at platform initialization time and shutdown. The scripts can be adapted for new platforms and are optional depending on how developers decide to initialize or shutdown a given hardware platform.
