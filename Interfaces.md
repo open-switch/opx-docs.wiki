@@ -215,9 +215,7 @@ To set a port profile, do a CPS API set on the switch profile attribute of the b
     elif [ $# -eq 2 ]; then
         if [ $2 = '--list' ]; then
             # Show available profiles
-
             cps_get_oid.py -qua observed base-switch/switching-entities/switching-entity switch-id=$1 | grep 'supported-profiles' | sed 's/^.* = //'
-
         else       
             # Set profile to take effect on next boot
             cps_set_oid.py -oper set -db -qua target -commit-event base-switch/switching-entities/switching-entity switch-id=$1 switch-profile=$2 >& /dev/null
