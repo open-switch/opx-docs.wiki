@@ -72,7 +72,7 @@ Vagrant boxes for various OPX releases are available on [app.vagrantup.com](http
 
 By default, the VM is configured with a single adapter which corresponds to eth0 (Management port). Configure supplementary virtual network adapters for data plane networking.
 
-- Use N+1 Virtual Network Adapters for the VM — N for the simulated NPU ports and one for the management port (eth0). 'eth0' corresponds to the first adapter attached to the VM, e101-001-0 to the second adapter and so on, e101-00N-1 to adapter N+1.
+- Use N+1 Virtual Network Adapters for the VM — N for the simulated NPU ports and one for the management port (`eth0`). 'eth0' corresponds to the first adapter attached to the VM, `e101-001-0` to the second adapter and so on, and `e101-00N-1` to adapter N+1.
 
 - Use the same type of network adapter for all virtual network adapters (including adapter 1 for the management port). Intel PRO/1000 MT Desktop (82540EM) is recommended for VirtualBox. The PCI enumeration for interfaces may otherwise cause the "standard" interface naming to be off (for example, eth0 assigned to adapter 2 rather than 1).
 
