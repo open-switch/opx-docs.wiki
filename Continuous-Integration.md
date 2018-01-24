@@ -17,7 +17,7 @@ The CI process begins when a review is opened by a developer.
     - `Workflow    +1`
 * Zuul CI submits review to master branch of repository
 
-> Note: The check/gate jobs vary per repository. What follows is an overview. Please see [`infra/project-config`](https://git.openswitch.net/cgit/infra/project-config/tree/) for more details.
+> Note: The check/gate jobs vary per repository. What follows is an overview. See [`infra/project-config`](https://git.openswitch.net/cgit/infra/project-config/tree/) for more details.
 
 ### Debian Package Repositories
 
