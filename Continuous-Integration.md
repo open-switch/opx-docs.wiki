@@ -1,3 +1,5 @@
+> Note: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this document will grow.
+
 The CI process begins when a review is opened by a developer.
 
 * Developer opens review or updates existing review
