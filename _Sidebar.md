@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/open-switch/opx-docs/wiki)
 * [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
-* [Releases](https://github.com/open-switch/opx-docs/wiki/OPX-Base-releases)
+* [Software releases](https://github.com/open-switch/opx-docs/wiki/OPX-Base-releases)
 * [Contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 * [[FAQs]]
 * **Install**
