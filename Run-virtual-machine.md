@@ -78,9 +78,9 @@ By default, the VM is configured with a single adapter which corresponds to eth0
 
 - Set the VM network adapters in promiscuous mode (VirtualBox) — use the *Allow All* option in the advanced adapter settings. **The OPX code reassigns the MAC addresses of e101-00N-0 based on the MAC address of eth0.** Please refer to the file /etc/opx/base_port_physical_mapping_table.xml for corresponding offsets - the field mac_offset, of the front-panel-port records.
 
-- Verify that a `80-dn-virt-intf.rules` file is present on your device (in */etc/udev/rules.d*)
+- Verify that a `80-dn-virt-intf.rules` file is present on your device (in `/etc/udev/rules.d`)
 
-- For Virtual Box, set the network adapters  "Internal Network" to simulate point to point links between data interfaces. Use the same name for the internal network at both endpoints, and different names for different links.
+- For Virtual Box, set the network adapters "Internal Network" to simulate point to point links between data interfaces. Use the same name for the internal network at both endpoints, and different names for different links.
 
 See [`rules.d`](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-vm/lib/udev/rules.d) for more information. The udev rules rename eth<N> devices, N > 0 to e101-00N-0 (interface names for simulated NPU ports).
 
