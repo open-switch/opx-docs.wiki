@@ -54,11 +54,11 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 The VM tool is able to download onie-recovery and onie-installer files from an URL. Users can optionally use local copies of these files. Here are two examples:
 
-1. Use URL to get a specific .iso and .bin files:
+Use URL to get a specific .iso and .bin files:
 
     vm.exe create vm1 --iso http://<your_url>/onie-kvm_x86_64-r0.iso --bin  https://<your_url>/OPX-installerXX_x86_64.bin
 
-2. Use local copies of the files:
+Use local copies of the files:
 
     vm.exe create vm1 --iso c:\temp\onie-kvm_x86_64-r0.iso --bin c:\opx-onie-installer.bin
 
