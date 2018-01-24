@@ -16,6 +16,3 @@ The repository structure is organized around the main architecture components:
 - NAS and SAI
 - PAS and SDI
 - Infrastructure
-
-## Limitations
-> The S3048-ON, S4048-ON/S4048T-ON, S4128F-ON, S4148T-ON, S4148F-ON/S4148FE-ON/S4148T-ON, S6000-ON/S6010-ON, and Z9100-ON  series are currently supported in release 2.2.0. OpenSwitch software currently uses SAI API 0.9.4 of the SAI specification. The OpenSwitch implementation will be compliant to SAI API 1.0 when available.
