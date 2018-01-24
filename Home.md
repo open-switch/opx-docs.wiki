@@ -1,6 +1,6 @@
 ## Welcome to OpenSwitch OPX Base Wiki!
 - [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
-- [OPX Base software roadmap](https://github.com/open-switch/opx-docs/wiki/OPX-Base-roadmap)
+- [OPX Base software releases](https://github.com/open-switch/opx-docs/wiki/OPX-Base-releases)
 - [OpenSwitch OPX contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
 
