@@ -1,7 +1,7 @@
 ## Release 2.2.0
 - Added support for Dell EMC Networking Z9100-ON, S4148F-ON, S4148FE-ON, S4148T-ON, S4128F-ON, and S4128T-ON switches
 - Introduced support for 25G, 50G, and 100G interfaces and fanout modes
-- Forward error correction (FEC)
+- Forward error correction (FEC) support
 - Switch port profiles or the S4148F-ON, S4148FE-ON, and S4148T-ON — determines the set of front panel ports to be enabled and the supported breakout modes on those enabled ports. Change the port profile on a switch to customize uplink and the availability of front panel data ports.
 - Internet group management protocol (IGMP) snooping uses information in IGMP packets to generate a forwarding table that associates ports with multicast groups. Incoming multicast frames are then forwarded only to interested receivers. To optimize bandwidth use, multicast packets are addressed with multicast MAC addresses that represent a group of devices instead of one unique device.
 - IPv6 enhancements:
