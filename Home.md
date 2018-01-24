@@ -56,6 +56,10 @@
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
 - [SaltStack](https://github.com/open-switch/opx-docs/wiki/saltstack)
 
+### Operations
+- [Continuous integration](https://github.com/open-switch/opx-docs/wiki/Continuous-integration)
+- [Continuous delivery](https://github.com/open-switch/opx-docs/wiki/Continuous-delivery)
+
 ### OPX ecosystem
 - Metaswitch (under development)
 - Broadview (under development)
@@ -67,7 +71,3 @@
 - View the [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
 - Read the [OpenSwitch OPX Installation Guide Release 2.1.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_installation_guide_71917.pdf)
 - View the [OpenSwitch OPX Administration, Configuration, and Developer Guides Release 2.1.0 PDFs](http://archive.openswitch.net/docs/2.1.0/)
-
-### Operations
-- [[Continuous Integration]]
-- [[Continuous Delivery]]
