@@ -7,7 +7,7 @@ The OpenSwitch CD system uses [Concourse](https://concourse.k8s.openswitch.net/b
 
 Not all repositories are triggered by all events.
 
-### Debian package repositories
+## Debian package repositories
 
 Debian packages are published to [Bintray](https://bintray.com/open-switch/opx-apt).
 
