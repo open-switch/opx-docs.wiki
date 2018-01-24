@@ -26,18 +26,18 @@ See [opx_platform_shutdown.sh](https://github.com/open-switch/opx-platform-confi
 ## SDI component portability information
 Porting the SDI component to a new hardware platform requires:
 
-- Implementing low-level device drivers for the new platform - these drivers must implement the [SDI API](https://github.com/open-switch/opx-sdi-api).  
-- Creating SDI configuration files for the new platform, as needed - depends on the SDI implementation.
+- Implementing low-level device drivers for the new platform — these drivers must implement the [SDI API](https://github.com/open-switch/opx-sdi-api).  
+- Creating SDI configuration files for the new platform, as needed — depends on the SDI implementation.
 
 The SDI API defines:
-- Entities — represent physical entities that can be replaced or represented as a single unit – Power Supply Units (PSU), Fan Trays, System Board
+- Entities — represent physical entities that can be replaced or represented as a single unit – power supply units (PSUs), fan trays, system board
 - Resources — represent hardware devices that an entity aggregates
 Note. Entities and resources are defined in the `sdi_entity.h` file [SDI API](https://github.com/open-switch/opx-sdi-api)
 
 Examples of SDI implementations are:
 - [Mellanox SDI](https://github.com/open-switch/opx-mlnx-sdi-sys)
 - [SDI-VM](https://github.com/open-switch/opx-sdi-sys-vm) used for the OPX simulator
-- Dell SDI Implementation — made of three cooperating sub-components: [SDI-Sys](https://github.com/open-switch/opx-sdi-sys), [SDI-Framework](https://github.com/open-switch/opx-sdi-framework), [SDI-Drivers](https://github.com/open-switch/opx-sdi-device-drivers) 
+- Dell EMC SDI Implementation — made of three cooperating sub-components: [SDI-Sys](https://github.com/open-switch/opx-sdi-sys), [SDI-Framework](https://github.com/open-switch/opx-sdi-framework), [SDI-Drivers](https://github.com/open-switch/opx-sdi-device-drivers) 
 
 ## NPU porting information
 OPX Base currently uses SAI API 0.9.4.
