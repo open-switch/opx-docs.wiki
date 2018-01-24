@@ -4,7 +4,7 @@
 * [Contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 * [[FAQs]]
 * **Install**
-  * [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-ON-Series-platforms)
+  * [Install OPX Base](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-EMC-ON-Series-platforms)
   * [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
   * [OPX Base package operation](https://github.com/open-switch/opx-docs/wiki/OPX-Base-package-operation)
   * [OPX Base commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-commands)
