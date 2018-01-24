@@ -1,4 +1,4 @@
-> Note: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this document will grow.
+> **NOTE**: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this document will grow.
 
 The OpenSwitch CD system uses [Concourse](https://concourse.k8s.openswitch.net/beta/dashboard).
 
