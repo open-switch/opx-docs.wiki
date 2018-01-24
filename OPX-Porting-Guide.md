@@ -30,14 +30,14 @@ Porting the SDI component to a new hardware platform requires:
 - Creating SDI configuration files for the new platform, as needed - depends on the SDI implementation.
 
 The SDI API defines:
-- Entities – represent physical entities that can be replaced or represented as a single unit – Power Supply Units (PSU), Fan Trays, System Board
-- Resources - represent hardware devices that an entity aggregates
-Note. Entities and resources are defined in the file sdi_entity.h - [SDI API](https://github.com/open-switch/opx-sdi-api)
+- Entities — represent physical entities that can be replaced or represented as a single unit – Power Supply Units (PSU), Fan Trays, System Board
+- Resources — represent hardware devices that an entity aggregates
+Note. Entities and resources are defined in the `sdi_entity.h` file [SDI API](https://github.com/open-switch/opx-sdi-api)
 
 Examples of SDI implementations are:
 - [Mellanox SDI](https://github.com/open-switch/opx-mlnx-sdi-sys)
 - [SDI-VM](https://github.com/open-switch/opx-sdi-sys-vm) used for the OPX simulator
-- Dell SDI Implementation - made of three cooperating sub-components: [SDI-Sys](https://github.com/open-switch/opx-sdi-sys), [SDI-Framework](https://github.com/open-switch/opx-sdi-framework), [SDI-Drivers](https://github.com/open-switch/opx-sdi-device-drivers) 
+- Dell SDI Implementation — made of three cooperating sub-components: [SDI-Sys](https://github.com/open-switch/opx-sdi-sys), [SDI-Framework](https://github.com/open-switch/opx-sdi-framework), [SDI-Drivers](https://github.com/open-switch/opx-sdi-device-drivers) 
 
 ## NPU porting information
 OPX Base currently uses SAI API 0.9.4.
@@ -53,14 +53,14 @@ You need to create an SAI initialization file (`init.xml`) which is required by 
 - NPU traffic scheduler configuration
 - Number of physical and logical ports for the NPU (logical ports corresponding to breakout modes)
 
-See [init.xml](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for a SAI initialization file example.
+See [`init.xml`](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-hw/etc/opx/sai/init.xml) for a SAI initialization file example.
 
 
 ## Using a new NPU
 You have these options when porting to a new NPU:
 
 - Obtain or implement a SAI implementation compatible with the current API version (0.9.4) for the particular NPU (alternatively, SAI API 0.9.6 and SAI API 1.0 will be supported in the future)
-- Develop a separate implementation of the NDI API (part of the NAS) to adapt a SAI implementation not compatible with the current SAI API version. 
+- Develop a separate implementation of the NDI API (part of the NAS) to adapt a SAI implementation not compatible with the current SAI API version 
 
 ### NAS porting information
 See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx) for an 
