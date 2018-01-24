@@ -168,3 +168,60 @@ The bridge interface is operationally up when at least one of its member interfa
              TX packets:7 errors:0 dropped:0 overruns:0 carrier:0
              collisions:0 txqueuelen:0
              RX bytes:0 (0.0 B)  TX bytes:738 (738.0 B)
+
+## Port profiles
+A port profile determines the enabled front-panel ports and supported breakout modes on Ethernet and unified ports. Change the port profile on a switch to customize uplink and unified port operation, and the availability of front-panel data ports.
+
+To set a port profile, do a CPS API set on the switch profile attribute of the base-switch/switching-entities/switching-entity-object.
+
+    #!/bin/bash
+    # Copyright
+    # Script to display and set switch profiles
+    # For an explanation of switch profiles, see ???
+    #
+    # Usage:
+    #
+    #   opx-switch-profile <switch-id>
+    #     - Show current profile and profile on next boot
+    #
+    #   opx-switch-profile <switch-id> --list
+    #     - Show all available profiles
+    #
+    #   opx-switch-profile <switch-id> <profile-name>
+    #     - Set profile to take effect on next boot
+    function usage()
+    {
+        # Show brief command usage
+
+        echo "$0: <switch-id> [ --list |  <profile-name> ]"
+        exit 1
+    }
+
+    if [ $# -lt 1 ]; then
+        usage
+    fi
+
+    if [ $# -eq 1 ]; then
+        # Show profiles
+
+        # Show profile currently in effect
+        echo -n "Current profile: "
+        cps_get_oid.py -qua observed base-switch/switching-entities/switching-entity switch-id=$1 | grep 'switch-profile' | sed 's/^.* = //'
+
+        # Show profile that will be in effect on next boot
+        echo -n "Profile on next boot: "
+        cps_get_oid.py -db -qua target base-switch/switching-entities/switching-entity switch-id=$1 | grep 'switch-profile' | sed 's/^.* = //'
+
+    elif [ $# -eq 2 ]; then
+        if [ $2 = '--list' ]; then
+            # Show available profiles
+
+            cps_get_oid.py -qua observed base-switch/switching-entities/switching-entity switch-id=$1 | grep 'supported-profiles' | sed 's/^.* = //'
+
+        else       
+            # Set profile to take effect on next boot
+            cps_set_oid.py -oper set -db -qua target -commit-event base-switch/switching-entities/switching-entity switch-id=$1 switch-profile=$2 >& /dev/null
+        fi
+    else
+        usage
+    fi
