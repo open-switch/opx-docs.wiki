@@ -7,6 +7,8 @@ The CD process can be triggered by multiple events:
 1. Zuul CI submits review to master branch of repository
 1. Core reviewer pushes tag to repository
 
+Not all repositories are triggered by all events.
+
 ### Debian Package Repositories
 
 Event One:
