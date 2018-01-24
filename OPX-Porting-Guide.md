@@ -62,7 +62,7 @@ You have these options when porting to a new NPU:
 - Develop a separate implementation of the NDI API (part of the NAS) to adapt a SAI implementation not compatible with the current SAI API version 
 
 ### NAS porting information
-See [dell/s6000/etc/opx](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx) for an 
+See [`dell/s6000/etc/opx`](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx) for an 
  NAS configuration example.
 
 ## NAS configuration files
@@ -85,7 +85,7 @@ Create a per-platform `config.xml` file for each PAS configuration file. The PAS
 - Polling intervals
 - Types of transceivers supported for a given platform
 
-See [config.xml](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/pas/config.xml) for a PAS configuration file example.
+See [`config.xml`](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/pas/config.xml) for a PAS configuration file example.
 
 ## Temperature control
 The TC configuration file is located in the `config.json` file. The file contents are specific to a given platform — create a new file and modify the contents to the target platform.
@@ -96,4 +96,4 @@ _Normal_ refers to blowing air from the exterior towards the switch hardware, an
 
 **2**. Define the temperature thresholds of the various sensors in the system which trigger the activation of a given _system level_.
 
-See [env-tmpctl](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/env-tmpctl) for a TC configuration file example.
+See [`env-tmpctl`](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000/etc/opx/env-tmpctl) for a TC configuration file example.
