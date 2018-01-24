@@ -6,7 +6,7 @@ The switch abstraction interface (SAI) and system device interface (SDI) compone
 
 The code for network adaptation services (NAS) and the platform adaptation service (PAS) components are hardware-independent. Porting the NAS and PAS components to a new platform involves creating new configuration and initialization script files for that specific platform.
 
-The configuration for the temperature control (TC) component (architecturally) is in the software layer above the PAS — it also needs to be adapted to the thermal characteristics of new platforms. Some platform may not require a temperature control component - in the case that an external micro-controller performs the cooling algorithm. 
+The configuration for the temperature control (TC) component (architecturally) is in the software layer above the PAS — it also needs to be adapted to the thermal characteristics of new platforms. Some platform may not require a temperature control component — in the case that an external micro-controller performs the cooling algorithm. 
 
 All platform configuration files are stored in [opx-platform-config](https://github.com/open-switch/opx-platform-config). For each new platform, you must create two directories in the `opx-platform-config` repository:
 
