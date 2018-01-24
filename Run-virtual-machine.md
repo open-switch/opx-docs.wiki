@@ -64,7 +64,7 @@ Use local copies of the files:
 
 ## Connect to Vagrant box
 
-Vagrant boxes for various OPX releases are available on [app.vagrantup.com](https://app.vagrantup.com). Please search for the keyword _opx_ and select _virtualbox_ as provider.
+Vagrant boxes for various OPX releases are available on [app.vagrantup.com](https://app.vagrantup.com). Search for the keyword _opx_ and select _virtualbox_ as provider.
 
 > **NOTE**: All official OpenSwitch OPX boxes are labeled as opx/\<version>\.
 
@@ -72,15 +72,15 @@ Vagrant boxes for various OPX releases are available on [app.vagrantup.com](http
 
 By default, the VM is configured with a single adapter which corresponds to eth0 (Management port). Configure supplementary virtual network adapters for data plane networking.
 
-- Use N+1 Virtual Network Adapters for the VM: N for the simulated NPU ports and one for the management port (eth0). 'eth0' corresponds to the first adapter attached to the VM, e101-001-0 to the second adapter and so on, e101-00N-1 to adapter N+1.
+- Use N+1 Virtual Network Adapters for the VM — N for the simulated NPU ports and one for the management port (eth0). 'eth0' corresponds to the first adapter attached to the VM, e101-001-0 to the second adapter and so on, e101-00N-1 to adapter N+1.
 
 - Use the same type of network adapter for all virtual network adapters (including adapter 1 for the management port). Intel PRO/1000 MT Desktop (82540EM) is recommended for VirtualBox. The PCI enumeration for interfaces may otherwise cause the "standard" interface naming to be off (for example, eth0 assigned to adapter 2 rather than 1).
 
-- Set the VM network adapters in promiscuous mode (VirtualBox) — use the *Allow All* option in the advanced adapter settings. **The OPX code reassigns the MAC addresses of e101-00N-0 based on the MAC address of eth0.** Please refer to the file /etc/opx/base_port_physical_mapping_table.xml for corresponding offsets - the field mac_offset, of the front-panel-port records.
+- Set the VM network adapters in promiscuous mode (VirtualBox) — use the *Allow All* option in the advanced adapter settings. **The OPX code reassigns the MAC addresses of e101-00N-0 based on the MAC address of eth0.** See the  `/etc/opx/base_port_physical_mapping_table.xml` file for corresponding offsets — the field mac_offset of the front-panel-port records.
 
 - Verify that a `80-dn-virt-intf.rules` file is present on your device (in `/etc/udev/rules.d`)
 
-- For Virtual Box, set the network adapters "Internal Network" to simulate point to point links between data interfaces. Use the same name for the internal network at both endpoints, and different names for different links.
+- For Virtual Box, set the network adapters "Internal Network" to simulate point-to-point links between data interfaces. Use the same name for the internal network at both endpoints, and different names for different links.
 
 See [`rules.d`](https://github.com/open-switch/opx-platform-config/tree/master/vendor/dell/s6000-vm/lib/udev/rules.d) for more information. The udev rules rename eth<N> devices, N > 0 to e101-00N-0 (interface names for simulated NPU ports).
 
