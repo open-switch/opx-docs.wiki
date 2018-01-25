@@ -1,4 +1,4 @@
-> **NOTE**: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this content will expand.
+> Note: CI and CD for OpenSwitch are in a state of continuous improvement. As more processes are automated, this content will expand.
 
 The CI process starts when a code review is opened by a developer.
 
