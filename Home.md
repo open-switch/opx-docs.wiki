@@ -41,8 +41,8 @@
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
 ### Operations
-- [Continuous integration](https://github.com/open-switch/opx-docs/wiki/Continuous-integration)
-- [Continuous delivery](https://github.com/open-switch/opx-docs/wiki/Continuous-delivery)
+- [Continuous Integration](https://github.com/open-switch/opx-docs/wiki/Continuous-Integration)
+- [Continuous Delivery](https://github.com/open-switch/opx-docs/wiki/Continuous-Delivery)
 
 ### Contribute
 - [To OpenSwitch OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
