@@ -36,3 +36,17 @@ Once a package has entered testing, it can be manually promoted to stable. When 
 
 * Zuul CI submits a review to the master branch of the repository
 * Concourse CD builds Docker image `opxhub/build` and publishes the image to the Docker Hub
+
+# Using OPX Debian Packages
+
+We currently use two Debian repositories. One, `dl.bintray.com/open-switch/opx-apt`, holds all open-source packages. The other, `dell-networking.bintray.com/opx-apt`, holds all closed-source packages. Multiple distributions of packages are available.
+
+Choose the appropriate distribution for your required release.
+
+`deb http://dell-networking.bintray.com/opx-apt unstable main`
+
+* `unstable`: packages built from the HEAD of each repository
+* `testing`: packages built from all `debian/*` tags of each repository
+* `stable`: packages manually promoted from testing after passing regression
+* `2.0`: packages included in the initial OPX release
+* `2.X`: packages included in the **X** OPX release (change the X to your release)
