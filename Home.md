@@ -68,9 +68,9 @@
 ### Resources
 - Join [Rocket.Chat conversation](https://chat.openswitch.net)
 - Join [mailing list](mailto:ops-dev@lists.openswitch.net)
-- View [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
 - Read [OpenSwitch OPX Installation Guide Release 2.2.0](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_install_guide_r220.pdf)
 - Read [OpenSwitch OPX Configuration Guide Release 2.2.0](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_config_guide_r220.pdf)
 - Read [OpenSwitch OPX Administration Guide Release 2.2.0](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_admin_guide_r220.pdf)
 - Read [OpenSwitch OPX Developers Guide Release 2.2.0](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_dev_guide_r220.pdf)
 - Download [documentation PDFs](https://archive.openswitch.net/docs/)
+- View [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
