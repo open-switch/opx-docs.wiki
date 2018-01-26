@@ -73,3 +73,4 @@
 - Read the [OpenSwitch OPX Configuration Guide Release 2.2.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_config_guide_r220.pdf)
 - Read the [OpenSwitch OPX Administration Guide Release 2.2.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_admin_guide_r220.pdf)
 - Read the [OpenSwitch OPX Developers Guide Release 2.2.0 PDF](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_dev_guide_r220.pdf)
+- Download [documentation](https://archive.openswitch.net/docs/)
