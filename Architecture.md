@@ -42,9 +42,9 @@ The PAS object API allows user applications to:
 - Set transceiver module state (Tx laser on/off) and get module information
 
 The PAS detects:
-- Common field replaceable units (FRUs) such as PSUs and fans, and insertion and removal events
+- Common field replaceable units (FRUs) such as PSUs and fans - insertion and removal events
 - Over-temperature events for pre-defined temperature thresholds
-- Transceiver insertion on physical ports
+- Transceiver insertion or removal on physical ports
 
 ## System device interface
 A system device refers to a hardware component including:
