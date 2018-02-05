@@ -1,6 +1,6 @@
 This information describes how to install OpenSwitch OPX Base on Dell EMC Networking S3048-ON, S4048-ON/S4048T, S4128F-ON/S4128T0-ON, S4148F-ON/S4148FE-ON, S4148T-ON, S6000-ON/S6010-ON, and Z9100-ON platforms.
 
-> **NOTE**: Upgrading to OpenSwitch OPX 2.2.0 must be done via ONIE. Future releases may support the 'apt-get upgrade' command.
+> **NOTE**: Upgrading to OpenSwitch OPX 2.2.0 must be done via ONIE. Future releases may support the `apt-get upgrade` command.
 
 ## Requirements
 - Dell ONIE-enabled device with ONIE pre-installed
