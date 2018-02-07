@@ -28,7 +28,7 @@
   * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 * **Operations**
   * [Continuous integration](https://github.com/open-switch/infra_project-config/blob/master/docs/ci.md)
-  * [Continuous delivery](https://github.com/open-switch/opx-docs/wiki/Continuous-delivery)
+  * [Continuous delivery](https://github.com/open-switch/infra_k8s/blob/master/docs/cd.md)
 * **Contribute**
   * [OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
   * [Documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
