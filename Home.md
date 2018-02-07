@@ -42,7 +42,7 @@
 
 ### Operations
 - [Continuous Integration](https://github.com/open-switch/opx-docs/wiki/Continuous-Integration)
-- [Continuous Delivery](https://github.com/open-switch/opx-docs/wiki/Continuous-Delivery)
+- [Continuous Delivery](https://github.com/open-switch/infra_k8s/blob/master/docs/cd.md)
 
 ### Contribute
 - [To OpenSwitch OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
