@@ -1,6 +1,6 @@
 ## Welcome to OpenSwitch OPX Base Wiki!
 
-> **NOTE**: Dell EMC Networking S6000-ON has reached end of life and does not offer technical support.
+> **NOTE**: Dell EMC Networking S6000-ON has reached end of life.
 
 - [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
 - [OPX Base software releases](https://github.com/open-switch/opx-docs/wiki/OPX-Base-releases)
