@@ -80,7 +80,7 @@ By default, the VM is configured with a single adapter which corresponds to eth0
 
 - Verify that a `80-dn-virt-intf.rules` file is present on your device (in `/etc/udev/rules.d`). If this file is not present, copy the [80-dn-virt-intf.rules](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-vm/lib/udev/rules.d/80-dn-virt-intf.rules) file to `/etc/udev/rules.d` and reboot.
 
-- Verify the [/lib/udev/rules.d](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-vm/lib/udev/rules.d/80-dn-virt-intf.rules) and [/user/bin/opx-vport.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-vm/bin/opx-vport.sh) files are present on your device — otherwise copy the files and reboot.
+- Check that the [/lib/udev/rules.d](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-vm/lib/udev/rules.d/80-dn-virt-intf.rules) and [/user/bin/opx-vport.sh](https://github.com/open-switch/opx-platform-config/blob/master/vendor/dell/s6000-vm/bin/opx-vport.sh) files are present on your device — otherwise copy the files and reboot.
 
 - For Virtual Box, set the network adapters "Internal Network" to simulate point-to-point links between data interfaces. Use the same name for the internal network at both endpoints, and different names for different links.
 
