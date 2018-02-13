@@ -1,5 +1,6 @@
 ## Release 2.2.0
 - Added support for Dell EMC Networking Z9100-ON, S4148F-ON, S4148FE-ON, S4148T-ON, S4128F-ON, and S4128T-ON switches
+- Dell EMC Networking S6000-ON has reached end of life
 - Introduced support for 25G, 50G, and 100G interfaces and fanout modes
 - Forward error correction (FEC) support
 - Switch port profiles or the S4148F-ON, S4148FE-ON, and S4148T-ON — determines the set of front panel ports to be enabled and the supported breakout modes on those enabled ports. Change the port profile on a switch to customize uplink and the availability of front panel data ports.
