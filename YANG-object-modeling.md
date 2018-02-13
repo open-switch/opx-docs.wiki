@@ -4,12 +4,13 @@ A YANG model consists of types (typedef, groupings, and enums), containers (cont
 
 Using YANG-modeled data, the CPS object library YANG parser generates:
 
-* C/C++ header file containing:
-  * YANG model name
-  - Type definitions extracted from the model
-  - Enumerations found in the model
-  - Enumeration of any YANG container or properties (leaf, leaf-list, container, list, and so on) found in the model
-* Python C extension library containing CPS object metadata and YANG name-to-CPS object library ID mapping information
+C/C++ header file containing:
+* YANG model name
+* Type definitions extracted from the model
+* Enumerations found in the model
+* Enumeration of any YANG container or properties (leaf, leaf-list, container, list, and so on) found in the model
+
+Python C extension library containing CPS object metadata and YANG name-to-CPS object library ID mapping information
 
 In a C/C++ application, include the generated C header to use the object key and attribute identifiers to create or delete objects and set values for each attribute. In a Python application, use the YANG module, and object and attribute names directly. The CPS object library Python engine automatically uses the extension library to derive the corresponding identifiers for these names.
 
