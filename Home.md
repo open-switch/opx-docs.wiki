@@ -14,7 +14,7 @@
 
 ### Build
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
-- [OPX build](https://github.com/open-switch/opx-build)
+- [OPX Base build](https://github.com/open-switch/opx-build)
 - [OPX Base repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 
 ### Configure
