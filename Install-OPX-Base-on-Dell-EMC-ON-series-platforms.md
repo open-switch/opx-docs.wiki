@@ -1,6 +1,6 @@
 This information describes how to install OpenSwitch OPX Base on Dell EMC Networking S3048-ON, S4048-ON/S4048T, S4128F-ON/S4128T-ON, S4148F-ON/S4148FE-ON, S4148T-ON, S6010-ON, and Z9100-ON platforms.
 
-> **NOTE**: The S6000-ON has reached end of life.
+> **NOTE**: The S6000-ON has reached end of life by Dell EMC Networking.
 
 ## Requirements
 - Dell ONIE-enabled device with ONIE pre-installed
