@@ -1,1 +1,1 @@
-© 2018 Dell EMC
+© 2018 Dell Inc. or its subsidiaries. All Rights Reserved.
