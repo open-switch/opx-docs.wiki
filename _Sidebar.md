@@ -38,7 +38,7 @@
   * [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
   * [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
   * [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
-  * [SaltStack](https://github.com/open-switch/opx-docs/wiki/saltstack)
+  * [Salt](https://github.com/open-switch/opx-docs/wiki/saltstack)
 * **Join**
   * [Rocket.Chat](https://chat.openswitch.net/home)
   * [Mailing list](mailto:ops-dev@lists.openswitch.net)
