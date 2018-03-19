@@ -57,9 +57,12 @@
   - [ansible-role-opx-mac](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-mac)
   - [ansible-role-opx-qos](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos)
   - [ansible-role-opx-system](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
-- [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
+  - Sample Chef cookbooks/roles for OpenSwitch OPX
+- [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
+  - Sample Puppet modules for OpenSwitch OPX
 - [Salt](https://github.com/open-switch/opx-docs/wiki/saltstack)
+  - Sample Salt states for OpenSwitch OPX
 
 ### OPX ecosystem
 - Metaswitch (under development)
