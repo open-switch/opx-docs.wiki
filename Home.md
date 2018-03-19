@@ -59,7 +59,7 @@
   - [ansible-role-opx-system](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
-- [SaltStack](https://github.com/open-switch/opx-docs/wiki/saltstack)
+- [Salt](https://github.com/open-switch/opx-docs/wiki/saltstack)
 
 ### OPX ecosystem
 - Metaswitch (under development)
