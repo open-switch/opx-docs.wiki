@@ -65,7 +65,7 @@
   - Sample Salt states
 
 ### OPX ecosystem
-- Metaswitch[https://www.metaswitch.com/products/networking-software]
+- [Metaswitch](https://www.metaswitch.com/products/networking-software)
 - Broadview (under development)
 - Apstra (under development)
 
