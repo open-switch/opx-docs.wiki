@@ -72,6 +72,6 @@
 ### Resources
 - Join [Rocket.Chat conversation](https://chat.openswitch.net)
 - Join [mailing list](mailto:ops-dev@lists.openswitch.net)
-- Read [OpenSwitch OPX Installation Guide Release 2.2.0](https://github.com/open-switch/opx-docs/blob/master/examples/openswitch_opx_install_guide_r220.pdf)
-- View [OpenSwitch OPX Configuration, Developers, and Administration Guides for release 2.2.0](https://archive.openswitch.net/docs/2.2.0/)
+- Read [OpenSwitch OPX Installation Guide Release 2.3.0](https://archive.openswitch.net/docs/2.3.0/openswitch_opx_230_installation_guide.pdf)
+- View [OpenSwitch OPX Configuration and Administration Guides for release 2.3.0](https://archive.openswitch.net/docs/2.3.0/)
 - View [OpenSwitch OPX video](https://youtu.be/d0SjKwF8IKQ) from OCP Summit 2017
