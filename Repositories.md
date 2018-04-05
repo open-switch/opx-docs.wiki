@@ -11,7 +11,7 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [opx-core](https://github.com/open-switch/opx-core) | OPX core files |
 | [opx-cps](https://github.com/open-switch/opx-cps) | CPS object library |
 | [opx-db-sql](https://github.com/open-switch/opx-db-sql) | SQL database implementation |
-| [opx-docs](https://github.com/open-switch/opx-docs) | OPX Base documentation |
+| [opx-docs](https://github.com/open-switch/opx-docs) | OPX documentation |
 | [opx-logging](https://github.com/open-switch/opx-logging) | Log functions — syslog |
 | [opx-manifest](https://github.com/open-switch/opx-manifest) | Manifest files |
 | [opx-nas-acl](https://github.com/open-switch/opx-nas-acl) | ACL implementation |
