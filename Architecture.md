@@ -1,4 +1,4 @@
-This information describes how the OpenSwitch OPX Base architecture provides an abstraction of hardware devices for network switching platforms in a Linux environment. Each component implements a set of well-defined APIs using full software modularity with hardware and software platform abstractions.
+This information describes how the OpenSwitch OPX architecture provides an abstraction of hardware devices for network switching platforms in a Linux environment. Each component implements a set of well-defined APIs using full software modularity with hardware and software platform abstractions.
 
 ## Components
 - Linux infrastructure
@@ -14,7 +14,7 @@ This information describes how the OpenSwitch OPX Base architecture provides an 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/high_level_open_arc_design.png)
 
 ## Linux infrastructure
-The Linux infrastructure consists of a collection of services, libraries, and utilities pre-installed in an OpenSwitch generic image. Together with the Linux kernel, these components provide the foundation for the implementation of the OpenSwitch OPX Base software components.
+The Linux infrastructure consists of a collection of services, libraries, and utilities pre-installed in an OpenSwitch generic image. Together with the Linux kernel, these components provide the foundation for the implementation of the OpenSwitch OPX software components.
 
 ## Control plane services
 The CPS provides an object-centric framework that mediates interactions between applications, and enables user applications to interact with software components. The CPS defines two types of application roles — clients and servers.
@@ -74,7 +74,7 @@ This example shows a simple implementation of the standard SDI function `sdi_tem
 The platform description infrastructure describes platform-specific configuration parameters — number of ports per system, supported transceiver modules, mapping of Linux interfaces to physical ports, and number of fans and power supply units. This component also contains the platform-specific system startup configuration and scripts.
 
 ### Applications and tools
-The OPX Base software provides a set of tools and commands that allow system administrators to access hardware functionality such as physical port, transceiver information, and system inventory (see [Operation and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands) for more information).
+The OPX software provides a set of tools and commands that allow system administrators to access hardware functionality such as physical port, transceiver information, and system inventory (see [Operation and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands) for more information).
 
 A thermal control application is also provided to prevent damage of hardware components in case of overheating and/or fan failure.
 
