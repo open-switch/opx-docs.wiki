@@ -15,7 +15,7 @@
 ### Build
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
 - [OPX build](https://github.com/open-switch/opx-build)
-- [OPX repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
+- [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 
 ### Configure
 - [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
@@ -27,7 +27,7 @@
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
 - [[Containers]]
 - [Zero-touch provisioning (ZTP)](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
-- [OPX Base porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
+- [OPX porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
 ### Develop
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
