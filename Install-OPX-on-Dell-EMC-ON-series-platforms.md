@@ -5,7 +5,7 @@ This information describes how to install OpenSwitch OPX Base on Dell EMC Networ
 ## Requirements
 - Dell ONIE-enabled device with ONIE pre-installed
 - OPX ONIE installer binary
-- OPX Base package
+- OPX image
 
 > **NOTE**: Upgrading to OpenSwitch OPX 2.2.0 must be done via ONIE. Future releases may support the `apt-get upgrade` command.
 
@@ -20,11 +20,11 @@ Verify you have connected the ONIE-enabled device correctly:
 
 See the _Getting Started Guide_ shipped with your specific device to locate the Console and Management ports.
 
-## Install generic OPX Base image
+## Install generic OPX image
 
 When you power up the ONIE-enabled device, the boot menu displays with the software pre-loaded on your system:
 
-* **Install OS** — Installs an OPX Base image offering both zero touch through DHCP or manual installation.
+* **Install OS** — Installs an OPX image offering both zero touch through DHCP or manual installation.
 * **Rescue** — Provides access to troubleshoot or re-install an ONIE image.
 * **Uninstall OS** — Deletes the contents of all disk partitions except ONIE.
 * **Update ONIE** — Installs a new ONIE image.
@@ -34,14 +34,14 @@ When you power up the ONIE-enabled device, the boot menu displays with the softw
 > **NOTE**: If you have a current OS installed on your ONIE-enabled device, use the **Uninstall OS** option before starting installation of the OPX Base image.
 
 ### Automatic installation
-You can automatically (zero-touch) install an OPX Base image using the ONIE discovery process (see [Software image discovery](https://github.com/opencomputeproject/onie/wiki/Design-Spec-SW-Image-Discovery)). Before you start installation, ensure that the image file follows the naming convention required for ONIE auto-discovery. The image filename must start with the keyword "onie-installer".
+You can automatically (zero-touch) install an OPX image using the ONIE discovery process (see [Software image discovery](https://github.com/opencomputeproject/onie/wiki/Design-Spec-SW-Image-Discovery)). Before you start installation, ensure that the image file follows the naming convention required for ONIE auto-discovery. The image filename must start with the keyword "onie-installer".
 
 ### Manual installation
 If the DHCP server not available, there are a number of other ways to install the OPX Base image. This information describes how to install an OPX Base image over a network. 
 
 To start installation, you need the IP address of the Management interface, along with the IP address and path of the ONIE image. If an IP address for the Management interface is not found when the switch boots, 192.168.3.10 is automatically assigned by default.
 
-**1.** Store the OPX Base image on an HTTP/TFTP/FTP server.
+**1.** Store the OPX image on an HTTP/TFTP/FTP server.
 
 **2.** Power up the switch and boot ONIE.
 
@@ -59,7 +59,7 @@ To start installation, you need the IP address of the Management interface, alon
 
     $ route add default gw <gateway-IP>
 
-**7.** Install the OPX Base image on the switch.  
+**7.** Install the OPX image on the switch.  
 
     $ onie-nos-install http://archive.openswitch.net/installers/2.2.0-dev/Dell-EMC/PKGS_OPX-2.2.0-dev2-installer-x86_64.bin
 
@@ -67,9 +67,9 @@ To start installation, you need the IP address of the Management interface, alon
   
     $ echo "nameserver 8.8.8.8" > /etc/resolv.conf
 
-The ONIE software automatically reboots the switch. You are now ready to install the OPX Base package.
+The ONIE software automatically reboots the switch. You are now ready to install the OPX package.
 
-### OPX Base repository
+### OPX repository
 
 **1.** Add the OPX package repositories
 
@@ -81,11 +81,11 @@ echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /
 sudo apt-get update
 ```
 
-**2.** (Optional) Upgrade the pre-installed OPX Base package.
+**2.** (Optional) Upgrade the pre-installed OPX package.
 
 ```bash
 sudo apt-get upgrade
 sudo reboot
 ```
 
-**3.** Log into the switch with `admin` as the default username and password. See [OPX Base commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-commands) for more information.
+**3.** Log into the switch with `admin` as the default username and password. See [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands) for more information.
