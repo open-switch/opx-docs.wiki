@@ -1,13 +1,13 @@
 * [**Home**](https://github.com/open-switch/opx-docs/wiki)
-* [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
-* [Software releases](https://github.com/open-switch/opx-docs/wiki/OPX-Base-releases)
+* [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-system-overview)
+* [Software releases](https://github.com/open-switch/opx-docs/wiki/OPX-releases)
 * [Contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 * [[FAQs]]
 * **Install**
   * [Install OPX](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-EMC-ON-Series-platforms)
   * [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
-  * [OPX Base package operation](https://github.com/open-switch/opx-docs/wiki/OPX-Base-package-operation)
-  * [OPX Base commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-commands)
+  * [OPX package operation](https://github.com/open-switch/opx-docs/wiki/OPX-package-operation)
+  * [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands)
   * [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 * **Build**
   * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
@@ -27,7 +27,7 @@
   * [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 * **Contribute**
-  * [OPX Base](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX-Base)
+  * [OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
   * [Documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
   * [OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
   * [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
