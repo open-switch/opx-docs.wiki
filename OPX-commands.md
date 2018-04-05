@@ -1,6 +1,6 @@
-# OPX Base commands
+# OPX commands
 
-OPX Base commands are available for Linux management.
+OPX commands are available for Linux management.
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
