@@ -1,21 +1,21 @@
 ## Welcome to OpenSwitch OPX Wiki!
 
-- [OpenSwitch OPX Base system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-Base-system-overview)
-- [OPX Base software releases](https://github.com/open-switch/opx-docs/wiki/OPX-Base-releases)
+- [OpenSwitch OPX system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-system-overview)
+- [OPX software releases](https://github.com/open-switch/opx-docs/wiki/OPX-releases)
 - [OpenSwitch OPX contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
 
 ### Install
 - [Install OPX on Dell EMC ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-EMC-ON-series-platforms)
 - [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
-- [OPX Base package operation](https://github.com/open-switch/opx-docs/wiki/OPX-Base-package-operation)
+- [OPX package operation](https://github.com/open-switch/opx-docs/wiki/OPX-package-operation)
 - [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 
 ### Build
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
-- [OPX Base build](https://github.com/open-switch/opx-build)
-- [OPX Base repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
+- [OPX build](https://github.com/open-switch/opx-build)
+- [OPX repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 
 ### Configure
 - [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
