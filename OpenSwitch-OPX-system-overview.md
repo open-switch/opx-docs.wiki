@@ -9,7 +9,7 @@
 Provides an object-centric API for application development to implement custom applications using a well-defined object model, and set of programmatic APIs. The object model is defined using YANG modeling, and the APIs support Python and C/C++ programming languages. See [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming) for more information.
 
 ## Hardware virtualization
-OPX Base software supports hardware virtualization (or simulation). Software simulation of basic hardware functionality is also provided (“white board”), and the higher layer software functionality can be developed and tested on generic PC/server hardware. See [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization) for more information.
+OPX software supports hardware virtualization (or simulation). Software simulation of basic hardware functionality is also provided (“white board”), and the higher layer software functionality can be developed and tested on generic PC/server hardware. See [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization) for more information.
 
 ## Repositories
 The repository structure is organized around the main architecture components:
