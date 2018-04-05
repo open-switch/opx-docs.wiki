@@ -1,4 +1,4 @@
-This information describes how to install OpenSwitch OPX Base on Dell EMC Networking S3048-ON, S4048-ON/S4048T, S4128F-ON/S4128T-ON, S4148F-ON/S4148FE-ON, S4148T-ON, S6010-ON, and Z9100-ON platforms.
+This information describes how to install OpenSwitch OPX on Dell EMC Networking S3048-ON, S4048-ON/S4048T, S4128F-ON/S4128T-ON, S4148F-ON/S4148FE-ON, S4148T-ON, S6010-ON, and Z9100-ON platforms.
 
 > **NOTE**: The S6000-ON has reached end of life by Dell EMC Networking.
 
@@ -14,7 +14,7 @@ Verify you have connected the ONIE-enabled device correctly:
 
 **1**. Connect a serial cable/terminal emulator to the system Console port and set at 115200, 8 data bits, and no parity.
 
-**2**. Connect the Management port to the network to install and/or download an OPX Base image.
+**2**. Connect the Management port to the network to install and/or download an OPX image.
 
 > **NOTE**: The front panel ports that connect to the switching ASIC are not available in an ONIE installation.
 
@@ -31,13 +31,13 @@ When you power up the ONIE-enabled device, the boot menu displays with the softw
 * **Embed ONIE** — Formats an empty disk and installs ONIE.
 * **Diag ONIE** — Runs system diagnostics.
 
-> **NOTE**: If you have a current OS installed on your ONIE-enabled device, use the **Uninstall OS** option before starting installation of the OPX Base image.
+> **NOTE**: If you have a current OS installed on your ONIE-enabled device, use the **Uninstall OS** option before starting installation of the OPX image.
 
 ### Automatic installation
 You can automatically (zero-touch) install an OPX image using the ONIE discovery process (see [Software image discovery](https://github.com/opencomputeproject/onie/wiki/Design-Spec-SW-Image-Discovery)). Before you start installation, ensure that the image file follows the naming convention required for ONIE auto-discovery. The image filename must start with the keyword "onie-installer".
 
 ### Manual installation
-If the DHCP server not available, there are a number of other ways to install the OPX Base image. This information describes how to install an OPX Base image over a network. 
+If the DHCP server not available, there are a number of other ways to install the OPX image. This information describes how to install an OPX image over a network. 
 
 To start installation, you need the IP address of the Management interface, along with the IP address and path of the ONIE image. If an IP address for the Management interface is not found when the switch boots, 192.168.3.10 is automatically assigned by default.
 
