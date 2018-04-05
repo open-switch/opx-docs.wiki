@@ -1,10 +1,10 @@
-The overall OPX Base architecture does not change for the hardware simulation platform (see [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)). The main difference is that the low-level device drivers for the SAI and SDI libraries are replaced with the packages that support hardware simulation, and interact with the hardware simulation infrastructure.
+The overall OPX architecture does not change for the hardware simulation platform (see [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)). The main difference is that the low-level device drivers for the SAI and SDI libraries are replaced with the packages that support hardware simulation, and interact with the hardware simulation infrastructure.
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/hardware_virtualization.png)
 
 The hardware simulation is implemented using a database (sqlite3) that stores simulated hardware information. This allows user applications of the SDI and SAI VM libraries to set/get hardware state parameters (admin port status: enabled/disabled), and get simulated hardware status information (operational link status: up/down).
 
-A simple host OS virtualization infrastructure allows user applications to create virtual machines. The current version of OPX Base supports virtualization using Virtual Box software.
+A simple host OS virtualization infrastructure allows user applications to create virtual machines. The current version of OPX supports virtualization using Virtual Box software.
 
 ## Hardware simulation
 Support for hardware simulation includes:
@@ -19,7 +19,7 @@ Support for simulated hardware platform events includes:
 - Device state change (temperature increase/decrease, power utilization increase/decrease, cable insertion/removal — link up/down)
 
 ## Install software on virtual machine
-You can install OPX Base on a virtual machine, similar to installing OpenSwitch on hardware platforms.
+You can install OPX on a virtual machine, similar to installing OpenSwitch on hardware platforms.
 
 Main differences:
 - A host machine running Linux, Windows, or Mac OS X with at least 8GB of RAM and 100GB available disk space, and Virtual Box installed. The instructions to Create Virtual Machine have been tested on Ubuntu 16.04LTS, Windows 7, and Mac OS X El Capitan.
