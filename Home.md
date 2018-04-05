@@ -6,7 +6,7 @@
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
 
 ### Install
-- [Install OPX Base on Dell EMC ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-EMC-ON-series-platforms)
+- [Install OPX on Dell EMC ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-EMC-ON-series-platforms)
 - [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
 - [OPX Base package operation](https://github.com/open-switch/opx-docs/wiki/OPX-Base-package-operation)
 - [OPX Base commands](https://github.com/open-switch/opx-docs/wiki/OPX-Base-commands)
