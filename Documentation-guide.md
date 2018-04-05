@@ -1,6 +1,6 @@
-This information explains how to contribute to the OpenSwitch OPX Base documentation project. OPX Base uses the [open-source GitHub Markup library](https://github.com/github/markup) so you can write in Markdown, RST, Textile, or any other supported format.
+This information explains how to contribute to the OpenSwitch OPX documentation project. OPX uses the [open-source GitHub Markup library](https://github.com/github/markup) so you can write in Markdown, RST, Textile, or any other supported format.
 
-Not explained here are the basics — create repositories, branches, commit changes, and so on (see [Hello World](https://guides.github.com/activities/hello-world/) for basic GitHub collaboration). Use the preferences below to write effective and easy-to-read documentation which follow the OPX Base standards and styles.
+Not explained here are the basics — create repositories, branches, commit changes, and so on (see [Hello World](https://guides.github.com/activities/hello-world/) for basic GitHub collaboration). Use the preferences below to write effective and easy-to-read documentation which follow the OPX standards and styles.
 
 ## Preferences
 - Don't use h1 — use h2 (## This is a title) for easy reading
@@ -19,13 +19,13 @@ Not explained here are the basics — create repositories, branches, commit chan
 - All code within sentences (not steps) is tagged as Code (`$ sudo`) — aids readability and helps developers quickly identify code
 - Write casually and have fun — use contractions and explain in simple terms (as you would to a peer)
 
-## OPX Base repository example
-**1.** Configure _/etc/apt/sources.list_ to point to the external OPX Base package repository.
+## OPX repository example
+**1.** Configure _/etc/apt/sources.list_ to point to the external OPX package repository.
 
     deb http://dl.bintray.com/open-switch/opx-apt jessie main
     deb https://dell-networking.bintray.com/opx-apt jessie main
 
-**2.** Upgrade the pre-installed OPX Base package.
+**2.** Upgrade the pre-installed OPX package.
 
     sudo apt-get update
     sudo apt-get upgrade
