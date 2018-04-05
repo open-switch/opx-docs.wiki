@@ -69,22 +69,20 @@ To start installation, you need the IP address of the Management interface, alon
 
 The ONIE software automatically reboots the switch. You are now ready to install the OPX package.
 
-### OPX repository
+### OPX package repository
 
 **1.** Add the OPX package repositories
 
 ```bash
-curl -fsSL https://bintray.com/user/downloadSubjectPublicKey?username=dell-networking | sudo apt-key add -                                                                                                  
-curl -fsSL https://bintray.com/user/downloadSubjectPublicKey?username=open-switch | sudo apt-key add -
-echo "deb http://dell-networking.bintray.com/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
-echo "deb http://dl.bintray.com/open-switch/opx-apt jessie main" | sudo tee -a /etc/apt/sources.list
+echo "deb http://deb.openswitch.net/ 2.3.0 main opx opx-non-free" | sudo tee -a /etc/apt/sources.list
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys AD5073F1
 sudo apt-get update
 ```
 
 **2.** (Optional) Upgrade the pre-installed OPX package.
 
 ```bash
-sudo apt-get upgrade
+sudo apt-get dist-upgrade
 sudo reboot
 ```
 
