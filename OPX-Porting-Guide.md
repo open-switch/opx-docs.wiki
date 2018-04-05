@@ -40,7 +40,7 @@ Examples of SDI implementations are:
 - Dell EMC SDI Implementation — made of three cooperating sub-components: [SDI-Sys](https://github.com/open-switch/opx-sdi-sys), [SDI-Framework](https://github.com/open-switch/opx-sdi-framework), [SDI-Drivers](https://github.com/open-switch/opx-sdi-device-drivers) 
 
 ## NPU porting information
-OPX Base currently uses SAI API 0.9.4.
+OPX currently uses SAI API 0.9.4.
 
 ## SAI portability — using a compatible Broadcom NPU
 A Broadcom-compatible SAI binary (SAI API 0.9.4 compatible) is available in binary form. Its current version supports Trident-II, Maverick, and Tomahawk Broadcom chipsets.
