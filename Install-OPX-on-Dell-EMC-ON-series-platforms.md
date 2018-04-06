@@ -58,6 +58,7 @@ To start installation, you need the IP address of the Management interface, alon
 **6.** (Optional) Configure the default gateway.
 
     $ route add default gw <gateway-IP>
+    $ echo "nameserver 8.8.8.8" > /etc/resolv.conf
 
 **7.** Install the OPX image on the switch.  
 
