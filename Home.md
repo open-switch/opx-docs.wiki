@@ -54,16 +54,28 @@
   - [ansible-role-opx-qos](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos)
   - [ansible-role-opx-system](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
-  - Provision CLOS fabric with Chef using Quagga
+  - Provision CLOS fabric with Chef using Quagga example
   - bgp-quagga-cookbook
   - interface-cookbook
   - lldp-cookbook
   - port-mirroring-cookbook
   - route-cookbook
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
-  - Sample Puppet modules
+  - Sample Puppet modules for OpenSwitch OPX
+  - bpg_quagga-module
+  - interface-module
+  - lldp-module
+  - opx-module
+  - port_mirroring-module
+  - route-module
 - [Salt](https://github.com/open-switch/opx-docs/wiki/saltstack)
-  - Sample Salt states
+  - Sample Salt states for OpenSwitch OPX
+  - bgp-quagga-state
+  - clos-fabric-state
+  - interface-state
+  - lldp-state
+  - port-mirroring-state
+  - route-state
 
 ### OPX ecosystem
 - [Metaswitch](https://www.metaswitch.com/products/networking-software)
