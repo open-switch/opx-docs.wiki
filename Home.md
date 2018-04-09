@@ -54,7 +54,7 @@
   - [ansible-role-opx-qos](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos)
   - [ansible-role-opx-system](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
-  - Sample Chef provisioning of CLOS fabric using Quagga
+  - Sample Chef cookbooks for OpenSwitch OPX
   - bgp-quagga-cookbook
   - interface-cookbook
   - lldp-cookbook
