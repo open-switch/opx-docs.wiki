@@ -67,5 +67,5 @@
 - Join [mailing list](mailto:ops-dev@lists.openswitch.net)
 - Read [OpenSwitch OPX Installation Guide Release 2.3.0](https://archive.openswitch.net/docs/2.3.0/openswitch_opx_230_installation_guide.pdf)
 - View [OpenSwitch OPX Configuration and Administration Guides for Release 2.3.0](https://archive.openswitch.net/docs/2.3.0/)
-- View [Open Networking 2.0 - Disaggregated Software video](https://youtu.be/FZJaS0cLlVc) from ONS 2018
+- View [Open Networking 2.0 - Disaggregated Software video](https://youtu.be/FZJaS0cLlVc) from OCP Summit 2018
 - View [Keynote: Open Networking 2.0 - Raising the Game for the Networking Industry video](https://youtu.be/Eozh9dErmxc) from ONS 2018
