@@ -69,8 +69,8 @@
 - View [OpenSwitch OPX Configuration and Administration Guides for Release 2.3.0](https://archive.openswitch.net/docs/2.3.0/)
 
 ### Videos
-- [Keynote: Open Networking 2.0 - Raising the Game for the Networking Industry](https://youtu.be/Eozh9dErmxc), ONS 2018, Gavin Cato, Senior VP Network Development Engineering at Dell EMC
-- [CTO Advisor: Interview with Inocybe at Open Networking Summit 2018](https://youtu.be/tfGVd7sE94g), OCP Summit 2018, John Zannos, CEO at Inocybe
-- [Keynote: What a Year for Networking, Where Do We Go Next?](https://youtu.be/eY2cHHMzOZw), ONS 2018, Jim Zemlin Executive Director and Arpit Joshpura GM of Networking at The Linux Foundation
-- [Open Networking 2.0 - Disaggregated Software video](https://youtu.be/FZJaS0cLlVc), OCP Summit 2018, Cliff Wichmann, Distinguished Engineer at Dell EMC
-- [What is Composable Networking?](https://youtu.be/F6Gkn3_yf0g), Mobile World Congress 2018 Barcelona, Shriraj Gaglani, Executive VP of Business Development at Metaswitch
+- [Keynote: Open Networking 2.0 - Raising the Game for the Networking Industry](https://youtu.be/Eozh9dErmxc), ONS 2018
+- [CTO Advisor: Interview with Inocybe at Open Networking Summit 2018](https://youtu.be/tfGVd7sE94g), OCP Summit 2018
+- [Keynote: What a Year for Networking, Where Do We Go Next?](https://youtu.be/eY2cHHMzOZw), ONS 2018
+- [Open Networking 2.0 - Disaggregated Software video](https://youtu.be/FZJaS0cLlVc), OCP Summit 2018
+- [What is Composable Networking?](https://youtu.be/F6Gkn3_yf0g), Mobile World Congress 2018 Barcelona
