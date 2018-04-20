@@ -47,3 +47,4 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [ansible-role-opx-mac](https://github.com/open-switch/ansible-role-opx-mac) | Example Ansible role to provision OPX MAC address table |
 | [ansible-role-opx-qos](https://github.com/open-switch/ansible-role-opx-qos) | Example Ansible role to provision OPX QoS tables |
 | [ansible-role-opx-system](https://github.com/open-switch/ansible-role-opx-system) | Example Ansible role to provision OPX via Linux utilities |
+| [chef-cookbook-bgp-quagga](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga) | Sample BGP cookbook for OPX | 
