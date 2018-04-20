@@ -1,4 +1,4 @@
-| Speed | Vendor | Model | Port Configuration | ASIC | Release | 
+| Speed | Vendor | Model | Port Configuration | ASIC | Installer | 
 |-------|--------|-------|-------|------|---------|
 | 100G | Dell EMC | Z9100-ON | 32 x 100G-QSFP28 | Broadcom Tomahawk | [2.2.0 or above](https://archive.openswitch.net/installers/2.2.0/) |
 | 100G | Edgecore | AS7512-32X | 32 x 100G-QSFP28 | Cavium XPliant | [2.1.0 or above](https://archive.openswitch.net/installers/2.1.0/) |
