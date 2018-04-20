@@ -48,3 +48,7 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [ansible-role-opx-qos](https://github.com/open-switch/ansible-role-opx-qos) | Sample Ansible role to provision OPX QoS tables |
 | [ansible-role-opx-system](https://github.com/open-switch/ansible-role-opx-system) | Sample Ansible role to provision OPX via Linux utilities |
 | [chef-cookbook-bgp-quagga](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga) | Sample Chef cookbook to configure BGP quagga | 
+| [chef-cookbook-interface](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface) | Sample Chef cookbook to configure an IPv4 interface | 
+| [chef-cookbook-lldp](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp) | Sample Chef cookbook to configure LLDP |
+| [chef-cookbook-port-mirroring](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring) | Sample Chef cookbook to configure port-mirroring |  
+| [chef-cookbook-route](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route) | Sample Chef cookbook to configure an IPv4 static route | 
