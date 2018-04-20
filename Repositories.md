@@ -52,3 +52,9 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [chef-cookbook-lldp](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp) | Sample Chef cookbook to configure LLDP |
 | [chef-cookbook-port-mirroring](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring) | Sample Chef cookbook to configure port-mirroring |  
 | [chef-cookbook-route](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route) | Sample Chef cookbook to configure an IPv4 static route | 
+| [puppet-module-bgp_quagga](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga) | Sample Puppet module to configure BGP quagga | 
+| [puppet-module-interface](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface) | Sample Puppet module to configure an interface |
+| [puppet-module-lldp](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/lldp) | Sample Puppet module to configure LLDP |
+| [puppet-module-opx](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/opx) | Sample Puppet module to configure OPX features |
+| [puppet-module-port_mirroring](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/port_mirroring) | Sample Puppet module to configure port-mirroring |    
+| [puppet-module-route](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/route) | Sample Puppet module to configure static route entries | 
