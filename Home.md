@@ -54,7 +54,7 @@
   - [ansible-role-opx-mac](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-mac)
   - [ansible-role-opx-qos](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos)
   - [ansible-role-opx-system](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
-- [Chef](https://github.com/open-switch/chef-opx-examples)
+- [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
   - [Sample BGP quagga cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga)
   - [Sample interface cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface)
   - [Sample LLDP cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp)
