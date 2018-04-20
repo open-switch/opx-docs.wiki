@@ -1,7 +1,7 @@
 * [**Home**](https://github.com/open-switch/opx-docs/wiki)
 * [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-system-overview)
 * [Software releases](https://github.com/open-switch/opx-docs/wiki/OPX-releases)
-* [Hardware compatibility](https://github.com/open-switch/opx-docs/wiki/hardware-support)
+* [Hardware support](https://github.com/open-switch/opx-docs/wiki/hardware-support)
 * [Contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 * [[FAQs]]
 * **Install**
