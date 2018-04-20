@@ -9,11 +9,11 @@ Puppet is a configuration management tool used for deploying, configuring, and m
 
 ## Puppet modules
 
-  - [Sample BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga)
-  - [Sample interface module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface)
-  - [Sample LLDP module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/lldp)
-  - [Sample OPX module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/opx)
-  - [Sample port mirroring module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/port_mirroring)
-  - [Sample route module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/route)
+- [Sample BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga)
+- [Sample interface module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface)
+- [Sample LLDP module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/lldp)
+- [Sample OPX module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/opx)
+- [Sample port mirroring module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/port_mirroring)
+- [Sample route module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/route)
 
 See [Puppet](https://puppet.com/) and [Puppet docs](https://puppet.com/docs) for more information.
