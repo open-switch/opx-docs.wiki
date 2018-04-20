@@ -60,7 +60,7 @@
   - [Sample LLDP cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp)
   - [Sample port mirroring cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring)
   - [Sample route cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route)
-- [Puppet](https://github.com/open-switch/puppet-opx-examples)
+- [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
   - [Sample BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga)
   - [Sample interface module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface)
   - [Sample LLDP module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/lldp)
