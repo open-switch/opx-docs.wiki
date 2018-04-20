@@ -47,20 +47,6 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [ansible-role-opx-mac](https://github.com/open-switch/ansible-role-opx-mac) | Sample Ansible role to provision OPX MAC address table |
 | [ansible-role-opx-qos](https://github.com/open-switch/ansible-role-opx-qos) | Sample Ansible role to provision OPX QoS tables |
 | [ansible-role-opx-system](https://github.com/open-switch/ansible-role-opx-system) | Sample Ansible role to provision OPX via Linux utilities |
-| [chef-cookbook-bgp-quagga](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga) | Sample Chef cookbook to configure BGP quagga | 
-| [chef-cookbook-interface](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface) | Sample Chef cookbook to configure an IPv4 interface | 
-| [chef-cookbook-lldp](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp) | Sample Chef cookbook to configure LLDP |
-| [chef-cookbook-port-mirroring](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring) | Sample Chef cookbook to configure port-mirroring |  
-| [chef-cookbook-route](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route) | Sample Chef cookbook to configure static route entries | 
-| [puppet-module-bgp_quagga](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga) | Sample Puppet module to configure BGP quagga | 
-| [puppet-module-interface](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface) | Sample Puppet module to configure an interface |
-| [puppet-module-lldp](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/lldp) | Sample Puppet module to configure LLDP |
-| [puppet-module-opx](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/opx) | Sample Puppet module to configure OPX features |
-| [puppet-module-port_mirroring](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/port_mirroring) | Sample Puppet module to configure port-mirroring |    
-| [puppet-module-route](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/route) | Sample Puppet module to configure static route entries | 
-| [salt-state-bgp_quagga](https://github.com/open-switch/salt-opx-examples/tree/master/bgp-quagga) | Sample Salt state to configure BGP quagga | 
-| [salt-state-clos-fabric](https://github.com/open-switch/salt-opx-examples/tree/master/clos-fabric) | Sample Salt state to provision CLOS fabric | 
-| [salt-state-interface](https://github.com/open-switch/salt-opx-examples/tree/master/interface) | Sample Salt state to configure an interface |
-| [salt-state-lldp](https://github.com/open-switch/salt-opx-examples/tree/master/lldp) | Sample Salt state to configure LLDP |
-| [salt-state-port-mirroring](https://github.com/open-switch/salt-opx-examples/tree/master/port-mirroring) | Sample Salt state to configure port-mirroring |
-| [salt-state-route](https://github.com/open-switch/salt-opx-examples/tree/master/route) | Sample Salt state to configure static route entries |    
+| [chef-opx-examples](https://github.com/open-switch/chef-opx-examples) | Sample Chef cookbooks to configure BGP quagga, interface, LLDP, port mirroring, and route | 
+| [puppet-opx-examples](https://github.com/open-switch/puppet-opx-examples) | Sample Puppet modules to configure BGP quagga, interface, LLDP OPX, port mirroring, and route |
+| [salt-opx-examples](https://github.com/open-switch/salt-opx-examples) | Sample Salt states to configure BGP quagga, CLOS fabric, interface, LLDP, port mirroring, route |    
