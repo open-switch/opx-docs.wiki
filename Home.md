@@ -63,7 +63,7 @@
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
   - [Sample BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga)
   - [Sample interface module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface)
-  - [Sample LLDP module)(https://github.com/open-switch/puppet-opx-examples/tree/master/modules/lldp)
+  - [Sample LLDP module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/lldp)
   - [Sample OPX module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/opx)
   - [Sample port mirroring module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/port_mirroring)
   - [Sample route module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/route)
