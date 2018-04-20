@@ -41,7 +41,7 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [opx-tmpctrl](https://github.com/open-switch/opx-tmpctl) | Temperature control implementation |
 | [opx-tools](https://github.com/open-switch/opx-tools) | OPX tools |
 
-| Ansible role| Description |
+| DevOps support | Description |
 |------------|-------------|
 | [ansible-role-opx-acl](https://github.com/open-switch/ansible-role-opx-acl) | Example Ansible role to provision OPX ACL table | Example Ansible role to provision OPX MAC address table |
 | [ansible-role-opx-mac](https://github.com/open-switch/ansible-role-opx-mac) | Example Ansible role to provision OPX MAC address table |
