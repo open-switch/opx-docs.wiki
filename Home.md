@@ -55,6 +55,11 @@
   - [ansible-role-opx-qos](https://github.com/open-switch/opx-docs/wiki/ansible-role-opx-qos)
   - [ansible-role-opx-system](https://github.com/open-switch/opx-docs/wiki/sample-opx-linux-role)
 - [Chef](https://github.com/open-switch/opx-docs/wiki/chef)
+  - [bgp-quagga](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga)
+  - [interface](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface)
+  - [lldp](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp)
+  - [port-mirroring](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring)
+  - [route](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route)
 - [Puppet](https://github.com/open-switch/opx-docs/wiki/puppet)
 - [Salt](https://github.com/open-switch/opx-docs/wiki/saltstack)
 
