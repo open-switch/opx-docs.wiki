@@ -7,3 +7,10 @@
 | 10G | Dell EMC | S4248FBL-ON | 40 x 10GbE-SFP+; 2 x 40GbE-QSFP+; 6 x 100GbE-QSFP28 | Broadcom Maverick | 2.3.0 or above |
 | 10G | Dell EMC | S4248FB-ON | 40 x 10GbE-SFP+; 2 x 40GbE-QSFP+; 6 x 100GbE-QSFP28 | Broadcom Maverick | 2.3.0 or above |
 | 10G | Dell EMC | S4148T-ON | 48 x 10G-T; 2 x 40G-QSFP+; 4 x 100G-QSFP28 | Broadcom Maverick | 2.2.0 or above |
+| 10G | Dell EMC | S4148FE-ON | 48 x 10GbE-SFP+; 2 x 40GbE-QSFP+; 4 x 100GbE-QSFP28 | Broadcom Maverick | 2.2.0 or above |
+| 10G | Dell EMC | S4148F-ON | 48 x 10GbE-SFP+; 2 x 40GbE-QSFP+; 4 x 100GbE-QSFP28 | Broadcom Maverick | 2.2.0 or above |
+| 10G | Dell EMC | S4128T-ON | 28 x 10GBase-T; 2 x 40GbE-QSFP+; 2 x 100GbE-QFSP28 | Broadcom Maverick | 2.2.0 or above |
+| 10G | Dell EMC | S4128F-ON | 28 x 10GbE-SFP+; 2 x 100GbE-QSFP28 | Broadcom Maverick | 2.2.0 or above |
+| 10G | Dell EMC | S4048T-ON | 48 x 10G-T; 6 x 40G-QSFP+ | Broadcom Trident2+| 2.1.0 or above |
+| 10G | Dell EMC | S4048-ON | 48 x 10G-SFP+; 6 x 40G-QSFP+ | Broadcom Trident2+| 2.1.0 or above |
+| 1G | Dell EMC | S3048-ON | 48 x 1G-T; 4 x 10G-SFP+ | Broadcom Helix4| 2.1.0 or above |
