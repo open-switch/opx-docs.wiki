@@ -1,4 +1,4 @@
-| Speed | Vendor | Model | Port Configuration | ASIC | OPX Installer | 
+| Speed | Vendor | Switch | Port Configuration | ASIC | OPX Installer | 
 |-------|--------|-------|-------|------|---------|
 | 100G | Dell EMC | Z9100-ON | 32x100G | Broadcom Tomahawk | [2.2.0+](https://archive.openswitch.net/installers/2.2.0/) |
 | 100G | Edgecore | AS7512-32X | 32x100G | Cavium XPliant | [2.1.0+](https://archive.openswitch.net/installers/2.1.0/) |
