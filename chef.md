@@ -9,10 +9,10 @@ Chef is an automation tool that provides a way to define infrastructure as code 
 
 ## Chef cookbooks
 
-  - [Sample BGP quagga cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga)
-  - [Sample interface cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface)
-  - [Sample LLDP cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp)
-  - [Sample port mirroring cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring)
-  - [Sample route cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route)
+- [Sample BGP quagga cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga)
+- [Sample interface cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface)
+- [Sample LLDP cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp)
+- [Sample port mirroring cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring)
+- [Sample route cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route)
 
 See [Chef](https://www.chef.io/) and [Chef docs](https://docs.chef.io/) for more information.
