@@ -2,6 +2,7 @@
 
 - [OpenSwitch OPX system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-system-overview)
 - [OPX software releases](https://github.com/open-switch/opx-docs/wiki/OPX-releases)
+- [Supported hardware](https://github.com/open-switch/opx-docs/wiki/hardware-support)
 - [OpenSwitch OPX contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 - [Frequently asked questions (FAQs)](https://github.com/open-switch/opx-docs/wiki/FAQs)
 
