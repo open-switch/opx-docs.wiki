@@ -79,8 +79,8 @@ The Salt minion should be installed and run on the OpenSwitch OPX (client) devic
 ## Sample OPX Salt states
 
 - [BGP quagga state](https://github.com/open-switch/salt-opx-examples/tree/master/bgp-quagga) — configuration of BGP quagga
-- [CLOS fabric state](https://github.com/open-switch/salt-opx-examples/tree/master/clos-fabric) — configuration of CLOS fabric
+- [CLOS fabric state](https://github.com/open-switch/salt-opx-examples/tree/master/clos-fabric) — build CLOS fabric network
 - [Interface state](https://github.com/open-switch/salt-opx-examples/tree/master/interface) — configuration of an interface
 - [LLDP state](https://github.com/open-switch/salt-opx-examples/tree/master/lldp) — configuration of LLDP
-- [Port mirroring state](https://github.com/open-switch/salt-opx-examples/tree/master/port-mirroring) — configuration of LLDP
+- [Port mirroring state](https://github.com/open-switch/salt-opx-examples/tree/master/port-mirroring) — configuration of port mirroring
 - [Route state](https://github.com/open-switch/salt-opx-examples/tree/master/route) — configuration of a static route
