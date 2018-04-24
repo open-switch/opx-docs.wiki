@@ -15,6 +15,11 @@ The modules in the directory contain sample manifests that facilitate the config
 
 Setup uses Puppet 5.3.3 on the server, and Puppet 5.3.4 on the agent (OpenSwitch OPX). The sample manifests for the modules use the [Puppet resource type reference](https://puppet.com/docs/puppet/5.3/type.html).
 
+## Puppet server and agent setup
+
+- [Puppet Server: Installing from Packages](https://puppet.com/docs/puppetserver/5.1/install_from_packages.html)
+- [Installing Puppet agent: Linux](https://puppet.com/docs/puppet/5.4/install_linux.html)
+
 ## Sample OPX Puppet modules
 
 - [BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga)
