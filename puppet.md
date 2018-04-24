@@ -9,8 +9,6 @@ Puppet follows a client-server architecture:
 
 >**NOTE**: See [Puppet 5.4 Reference Manual](https://puppet.com/docs/puppet/5.4/index.html) for the official documentation.
 
-The modules in the directory contain sample manifests that facilitate the configuration of various features such as LLDP, interface, route, BGP (quagga), and port mirroring.
-
 ## Dependencies
 
 Setup uses Puppet 5.3.3 on the server, and Puppet 5.3.4 on the agent (OpenSwitch OPX). The sample manifests for the modules use the [Puppet resource type reference](https://puppet.com/docs/puppet/5.3/type.html).
