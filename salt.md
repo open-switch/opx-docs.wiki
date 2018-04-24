@@ -1,5 +1,11 @@
-# SaltStack
-SaltStack is a revolutionary approach to infrastructure management that replaces complexity with speed. It is simple enough to get running in minutes, scalable enough to manage tens of thousands of servers, and fast enough to communicate with each system in seconds.
+# Salt
+Salt (also referred to as SaltStack) is a Python-based open source configuration management software and remote execution agent. Salt supports the *infrastructure as code* approach to deployment and cloud management.
+
+Salt has two main components:
+
+
+
+>**NOTE**: See [About SaltStack](https://saltstack.com/about/) and [SaltStack Documentation](https://docs.saltstack.com/en/latest/) for complete information.
 
 ## Sample OPX Salt states
 
