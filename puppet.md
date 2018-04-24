@@ -32,6 +32,14 @@ Dependent configuration files are placed in the `files` directory. The code uses
 
 The `site.pp` file is in the manifest path of the Puppet server. An example path in a development environment is `/etc/puppetlabs/code/environments/production/manifests` which includes the OPX module that has specific features that need to be pushed to the list of agent nodes.
 
+### Start the Puppet server
+
+    puppet master --verbose --no-daemonize
+
+### Run Puppet agents
+
+    puppet agent -t
+
 ## Sample OPX Puppet modules
 
 - [BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga)
