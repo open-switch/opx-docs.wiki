@@ -15,7 +15,7 @@ The sample recipe inside the cookbooks are build on resources included in the co
 
 ## Chef setup and execution
 
-- [Install server](https://docs.chef.io/install_server.html)
+- [Install the Chef server](https://docs.chef.io/install_server.html)
 - [Workstation](https://docs.chef.io/workstation.html)
 - [Chef client overview](https://docs.chef.io/chef_client_overview.html)
 - [Knife](https://docs.chef.io/knife.html)
