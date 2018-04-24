@@ -13,7 +13,7 @@ The modules in the directory contain sample manifests that facilitate the config
 
 ## Dependencies
 
-Setup uses Puppet 5.3.3 on the server, and Puppet 5.3.4 on the agent (OpenSwitch OPX). The sample manifests for the modules use [Puppet resource type reference](https://puppet.com/docs/puppet/5.3/type.html).
+Setup uses Puppet 5.3.3 on the server, and Puppet 5.3.4 on the agent (OpenSwitch OPX). The sample manifests for the modules use the [Puppet resource type reference](https://puppet.com/docs/puppet/5.3/type.html).
 
 ## Sample OPX Puppet modules
 
