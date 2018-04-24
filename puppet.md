@@ -5,17 +5,15 @@ Puppet follows a client-server architecture:
 
 - The **client** known as *agents* are the systems that need to be configured. Puppet agents communicate with the server and fetch configuration instructions, then apply the configuration on the system and send the status to the server.
 
-- The **server**( known as the *master* can be used a a standalone application. Puppet can manage any system from scratch, starting from the initial configuration to the end-of-life of any particular machine.
+- The **server** known as *master* can be used a a standalone application. Puppet can manage any system from scratch, starting from the initial configuration to the end-of-life of any particular machine.
 
 >**NOTE**: See [Puppet 5.4 Reference Manual](https://puppet.com/docs/puppet/5.4/index.html) for the official documentation.
 
 The modules in the directory contain sample manifests that facilitate the configuration of various features such as LLDP, interface, route, BGP (quagga), and port mirroring.
 
-## Features
+## Dependencies
 
-* Defines distinct configurations for each host, and continuously checks and confirms if the required configuration is in place and not altered on the host (if the host is altered, Puppet reverts back to the required configuration automatically)
-* Dynamic scaling up and scaling down of machines
-* Provides control over all of your configured machines using a centralized (master-server or repo-based) model so all changes are propagated automatically
+Setup uses Puppet 5.3.3 on the server, and Puppet 5.3.4 on the agent (OpenSwitch OPX). The sample manifests for the modules use [Puppet resource type reference](https://puppet.com/docs/puppet/5.3/type.html).
 
 ## Sample OPX Puppet modules
 
