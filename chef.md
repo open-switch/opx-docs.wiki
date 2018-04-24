@@ -43,6 +43,14 @@ Upload the cookbook (ex: lldp) from the local repo to the Chef server.
 
     knife cookbook upload lldp
 
+Include the cookbook/role into the `run_list` of the managed node.
+
+    knife node run_list add opx_node lldp <and/or>
+    knife node run_list add opx_node role[leaf1]
+
+Execute the `run_list` of the node (Chef client).
+    knife ssh `name:opx_node` `sudo chef-client`
+
 ## Sample OPX Chef cookbooks
 
 - [BGP quagga cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga)
