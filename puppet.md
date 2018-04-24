@@ -5,7 +5,7 @@ Puppet follows a client-server architecture:
 
 - The **client** known as *agents* are the systems to be configured. Puppet agents communicate with the server and fetch configuration instructions, then apply the configuration on the system and send the status to the server.
 
-- The **server** known as *master* can be used a a standalone application. Puppet can manage any system from scratch, starting from the initial configuration to the end-of-life of any particular machine.
+- The **server** known as *master* can be used a a standalone application. Puppet can manage any system from scratch, starting from the initial configuration to end-of-life of any particular machine.
 
 >**NOTE**: See [Puppet 5.4 Reference Manual](https://puppet.com/docs/puppet/5.4/index.html) for the official documentation.
 
