@@ -3,7 +3,7 @@ Puppet is a model-driven, open-source configuration management tool which helps 
 
 Puppet follows a client-server architecture:
 
-- The **client** known as *agents* are the systems that need to be configured. Puppet agents communicate with the server and fetch configuration instructions, then apply the configuration on the system and send the status to the server.
+- The **client** known as *agents* are the systems to be configured. Puppet agents communicate with the server and fetch configuration instructions, then apply the configuration on the system and send the status to the server.
 
 - The **server** known as *master* can be used a a standalone application. Puppet can manage any system from scratch, starting from the initial configuration to the end-of-life of any particular machine.
 
