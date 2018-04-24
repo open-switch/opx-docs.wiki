@@ -11,6 +11,27 @@ The Salt master acts as a hub for configuration data — the Salt master stores 
 
 >**NOTE**: See [About SaltStack](https://saltstack.com/about/) and [SaltStack Documentation](https://docs.saltstack.com/en/latest/) for complete information.
 
+## Dependencies
+The Salt minion should be installed and run on the OpenSwitch OPX (client) device.
+
+## Salt setup and execution
+
+- [Installing/Testing a Salt Release Candidate](https://docs.saltstack.com/en/latest/topics/releases/releasecandidate.html)
+- [Configuring the Salt Master](https://docs.saltstack.com/en/latest/ref/configuration/master.html)
+- [Configuring the Salt Minion](https://docs.saltstack.com/en/latest/ref/configuration/minion.html)
+- [State Modules](https://docs.saltstack.com/en/latest/ref/states/all/)
+
+## Salt master installation
+
+    sudo add-apt-repository --remove ppa:saltstack/salt
+            # if this fails run "sudo apt-get install -y software-properties-common"
+    apt-get install curl
+    curl -L https://bootstrap.saltstack.com -o install_salt.sh
+    sh install_salt.sh -P -M
+            # if this fails kill all Salt processes "ps -ef | grep -i salt" and run the command again
+
+
+
 ## Sample OPX Salt states
 
 - [BGP quagga state](https://github.com/open-switch/salt-opx-examples/tree/master/bgp-quagga)
