@@ -59,5 +59,3 @@ Execute the `run_list` of the node (Chef client).
 - [LLDP cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp)
 - [Port mirroring cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring)
 - [Route cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route)
-
-See [Chef](https://www.chef.io/) and [Chef docs](https://docs.chef.io/) for more information.
