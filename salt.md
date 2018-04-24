@@ -25,16 +25,12 @@ The Salt minion should be installed and run on the OpenSwitch OPX (client) devic
 
     sudo add-apt-repository --remove ppa:saltstack/salt
             # if this fails run "sudo apt-get install -y software-properties-common"
-
     apt-get install curl
-
     curl -L https://bootstrap.saltstack.com -o install_salt.sh
-
     sh install_salt.sh -P -M
             # if this fails kill all Salt processes "ps -ef | grep -i salt" and run the command again
 
     mkdir -p /srv/{salt,pillar}
-
     mkdir -p /srv/salt/{templates,states}
 
     vi /etc/salt/master
@@ -57,9 +53,7 @@ The Salt minion should be installed and run on the OpenSwitch OPX (client) devic
 ## Salt minion installation on OPX device
 
     apt-get install curl
-
     curl -L https://bootstrap.saltstack.com -o install_salt.sh
-
     sh install_salt.sh -P
 
     vi /etc/salt/minion
