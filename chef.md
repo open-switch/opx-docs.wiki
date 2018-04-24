@@ -31,13 +31,11 @@ Cookbooks are written, tested, and maintained in Chef workstations. The cookbook
 
 ### Upload cookbook and execute example
 
-#### Copy the sample cookbooks to the `~/chef-repo/cookbooks` directory in the workstation
+Copy the sample cookbooks to the `~/chef-repo/cookbooks` directory in the workstation.
 
 >**NOTE**: `my_node` is the Chef client created for an OPX device.
 
-#### Copy the sample cookbooks in the `cookbooks` directory to `~/chef-repo/cookbooks` in the workstation
-
-The `clos-fabric` folder alone contains both the cookbook and the role to configure a leaf-spine topology.
+Copy the sample cookbooks in the `cookbooks` directory to `~/chef-repo/cookbooks` in the workstation. The `clos-fabric` folder alone contains both the cookbook and the role to configure a leaf-spine topology.
 
 >**NOTE**: `opx_node` is the Chef client created for an OpenSwitch OPX device.
 
