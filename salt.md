@@ -21,7 +21,7 @@ The Salt minion should be installed and run on the OpenSwitch OPX (client) devic
 - [Configuring the Salt Minion](https://docs.saltstack.com/en/latest/ref/configuration/minion.html)
 - [State Modules](https://docs.saltstack.com/en/latest/ref/states/all/)
 
-## Salt master installation
+#### Salt master installation
 
     sudo add-apt-repository --remove ppa:saltstack/salt
             # if this fails run "sudo apt-get install -y software-properties-common"
@@ -50,7 +50,7 @@ The Salt minion should be installed and run on the OpenSwitch OPX (client) devic
     service salt-master restart
     service salt-master status
 
-## Salt minion installation on OPX device
+#### Salt minion installation on OPX device
 
     apt-get install curl
     curl -L https://bootstrap.saltstack.com -o install_salt.sh
@@ -58,6 +58,20 @@ The Salt minion should be installed and run on the OpenSwitch OPX (client) devic
 
     vi /etc/salt/minion
         master: <salt master-ip>
+
+    service salt-minion restart
+    service salt-minion status
+
+#### Configure key in Salt master
+
+    salt-key -A
+            # This command will ask Y/N - enter Y and include the OPX box name in the output of this command
+    salt-key -L
+            # The OPX box name should be present in the output of this command
+
+>**NOTE**: See [Key Management](https://docs.saltstack.com/en/latest/ref/configuration/index.html#key-management) for more information.
+
+#### Verify Salt minion started successfully in OPX device
 
     service salt-minion restart
     service salt-minion status
