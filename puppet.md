@@ -7,7 +7,7 @@ Puppet is a configuration management tool used for deploying, configuring, and m
 * Dynamic scaling up and scaling down of machines
 * Provides control over all of your configured machines using a centralized (master-server or repo-based) model so all changes are propagated automatically
 
-## Puppet modules
+## Sample OPX Puppet modules
 
 - [Sample BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga)
 - [Sample interface module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface)
