@@ -2,7 +2,7 @@
 
 This sample role facilitates the configuration of various networking features supported using Linux commands in OpenSwitch OPX. This role currently supports LLDP, IPv4/IPv6 unicast routing, ARP and neighbor table updates, STP, and ECMP configurations.
 
-The ansible-role-opx-system role requires an SSH connection for connectivity to an OpenSwitch OPX device. You can use any of the built-in OS connection variables.
+The *ansible-role-opx-system* role requires an SSH connection for connectivity to an OpenSwitch OPX device. You can use any of the built-in OS connection variables.
 
 ## Installation
 
