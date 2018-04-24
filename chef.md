@@ -57,7 +57,7 @@ The `clos-fabric` folder alone contains both the cookbook and the role to config
 ## Sample OPX Chef cookbooks
 
 - [BGP quagga cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga) — configuration of BGP quagga
-- [Interface cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface) — configuration of an IPv4 interface
+- [Interface cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface) — configuration of an interface
 - [LLDP cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp) — configuration of LLDP
 - [Port mirroring cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring) — configuration of port mirroring
 - [Route cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route) — configuration of a static route
