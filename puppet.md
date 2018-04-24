@@ -48,5 +48,3 @@ The `site.pp` file is in the manifest path of the Puppet server. An example path
 - [OPX module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/opx)
 - [Port mirroring module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/port_mirroring)
 - [Route module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/route)
-
-See [Puppet](https://puppet.com/) and [Puppet docs](https://puppet.com/docs) for more information.
