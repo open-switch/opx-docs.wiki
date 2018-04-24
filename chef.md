@@ -15,17 +15,17 @@ The sample recipe inside the cookbooks are build on resources included in the co
 
 ## Chef setup and execution
 
-- [Install the Chef server](https://docs.chef.io/install_server.html)
-- [Workstation](https://docs.chef.io/workstation.html)
-- [Chef client overview](https://docs.chef.io/chef_client_overview.html)
-- [Knife](https://docs.chef.io/knife.html)
+- [Install the Chef Server](https://docs.chef.io/install_server.html)
+- [Workstations](https://docs.chef.io/workstation.html)
+- [Chef Client Overview](https://docs.chef.io/chef_client_overview.html)
+- [About Knife](https://docs.chef.io/knife.html)
 
 ### Cookbooks/roles
 Cookbooks are written, tested, and maintained in Chef workstations. The cookbooks are uploaded to the Chef server from the workstation.
 
-- [Cookbooks](https://docs.chef.io/cookbooks.html)
-- [Resource reference](https://docs.chef.io/resource_reference.html)
-- [Roles](https://docs.chef.io/roles.html)
+- [About Cookbooks](https://docs.chef.io/cookbooks.html)
+- [Resources reference](https://docs.chef.io/resource_reference.html)
+- [About Roles](https://docs.chef.io/roles.html)
 
 >**NOTE**: Various sample cookbooks are available in the [Chef supermarket](https://supermarket.chef.io/cookbooks).
 
