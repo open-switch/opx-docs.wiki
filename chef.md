@@ -49,6 +49,7 @@ Include the cookbook/role into the `run_list` of the managed node.
     knife node run_list add opx_node role[leaf1]
 
 Execute the `run_list` of the node (Chef client).
+
     knife ssh `name:opx_node` `sudo chef-client`
 
 ## Sample OPX Chef cookbooks
