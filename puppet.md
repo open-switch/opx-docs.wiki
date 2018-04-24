@@ -41,7 +41,7 @@ The `site.pp` file is in the manifest path of the Puppet server. An example path
 ## Sample OPX Puppet modules
 
 - [BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga) — configuration of BGP quagga
-- [Interface module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface) — configuration of an interface using Linux commands
+- [Interface module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/interface) — configuration of an interface
 - [LLDP module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/lldp) — configuration of LLDP
 - [OPX module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/opx) — configuration of OPX features
 - [Port mirroring module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/port_mirroring) — configuration of port mirroring
