@@ -1,5 +1,5 @@
 # Chef
-Chef is an automation tool that provides a way to define infrastructure as code (IAC) which simply means that managing infrastructure by writing code (automating infrastructure) rather than using manual processes. Chef uses a pure-Ruby, domain-specific language (DSL) for writing system configurations.
+Chef is a powerful automation tool transforms infrastructure into code. Whether you are operating in the cloud, on-premises or in a hybrid environment, Chef automates how infrastructure is configured, deployed, and managed across your network - no matter its size.
 
 ## Automation types
 
