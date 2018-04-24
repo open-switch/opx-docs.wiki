@@ -29,12 +29,26 @@ Cookbooks are written, tested, and maintained in Chef workstations. The cookbook
 
 >**NOTE**: Various sample cookbooks are available in the [Chef supermarket](https://supermarket.chef.io/cookbooks).
 
-## Chef cookbooks
+### Upload cookbook and execute example
 
-- [Sample BGP quagga cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga)
-- [Sample interface cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface)
-- [Sample LLDP cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp)
-- [Sample port mirroring cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring)
-- [Sample route cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route)
+1. Copy the sample cookbooks to the `~/chef-repo/cookbooks` directory in the workstation.
+
+>**NOTE**: `my_node` is the Chef client created for an OPX device.
+
+2. Copy the sample cookbooks in the `cookbooks` directory to `~/chef-repo/cookbooks` in the workstation. The `clos-fabric` folder alone contains both the cookbook and the role to configure a leaf-spine topology.
+
+>**NOTE**: `opx_node` is the Chef client created for an OpenSwitch OPX device.
+
+3. Upload the cookbook (ex: lldp) from the local repo to the Chef server.
+
+    knife cookbook upload lldp
+
+## Sample OPX Chef cookbooks
+
+- [BGP quagga cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/bgp-quagga)
+- [Interface cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/interface)
+- [LLDP cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/lldp)
+- [Port mirroring cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/port-mirroring)
+- [Route cookbook](https://github.com/open-switch/chef-opx-examples/tree/master/cookbooks/route)
 
 See [Chef](https://www.chef.io/) and [Chef docs](https://docs.chef.io/) for more information.
