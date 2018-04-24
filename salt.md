@@ -54,6 +54,20 @@ The Salt minion should be installed and run on the OpenSwitch OPX (client) devic
     service salt-master restart
     service salt-master status
 
+## Salt minion installation on OPX device
+
+    apt-get install curl
+
+    curl -L https://bootstrap.saltstack.com -o install_salt.sh
+
+    sh install_salt.sh -P
+
+    vi /etc/salt/minion
+        master: <salt master-ip>
+
+    service salt-minion restart
+    service salt-minion status
+
 ## Sample OPX Salt states
 
 - [BGP quagga state](https://github.com/open-switch/salt-opx-examples/tree/master/bgp-quagga)
