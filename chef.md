@@ -31,24 +31,24 @@ Cookbooks are written, tested, and maintained in Chef workstations. The cookbook
 
 ### Upload cookbook and execute example
 
-Copy the sample cookbooks to the `~/chef-repo/cookbooks` directory in the workstation.
+#### Copy the sample cookbooks to the `~/chef-repo/cookbooks` directory in the workstation
 
 >**NOTE**: `my_node` is the Chef client created for an OPX device.
 
-Copy the sample cookbooks in the `cookbooks` directory to `~/chef-repo/cookbooks` in the workstation. The `clos-fabric` folder alone contains both the cookbook and the role to configure a leaf-spine topology.
+#### Copy the sample cookbooks in the `cookbooks` directory to `~/chef-repo/cookbooks` in the workstation; the `clos-fabric` folder alone contains both the cookbook and the role to configure a leaf-spine topology
 
 >**NOTE**: `opx_node` is the Chef client created for an OpenSwitch OPX device.
 
-Upload the cookbook (ex: lldp) from the local repo to the Chef server.
+#### Upload the cookbook (ex: lldp) from the local repo to the Chef server
 
     knife cookbook upload lldp
 
-Include the cookbook/role into the `run_list` of the managed node.
+#### Include the cookbook/role into the `run_list` of the managed node
 
     knife node run_list add opx_node lldp <and/or>
     knife node run_list add opx_node role[leaf1]
 
-Execute the `run_list` of the node (Chef client).
+#### Execute the `run_list` of the node (Chef client)
 
     knife ssh `name:opx_node` `sudo chef-client`
 
