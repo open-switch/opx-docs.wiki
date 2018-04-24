@@ -67,7 +67,7 @@
   - [Sample OPX module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/opx)
   - [Sample port mirroring module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/port_mirroring)
   - [Sample route module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/route)
-- [Salt](https://github.com/open-switch/opx-docs/wiki/saltstack)
+- [Salt](https://github.com/open-switch/opx-docs/wiki/salt)
   - [Sample BGP quagga state](https://github.com/open-switch/salt-opx-examples/tree/master/bgp-quagga)
   - [Sample CLOS fabric state](https://github.com/open-switch/salt-opx-examples/tree/master/clos-fabric)
   - [Sample interface state](https://github.com/open-switch/salt-opx-examples/tree/master/interface)
