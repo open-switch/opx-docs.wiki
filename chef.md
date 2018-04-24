@@ -9,11 +9,25 @@ Chef has three main components:
 
 - The **Chef server** acts as a hub for configuration data. The Chef server stores cookbooks, the policies that are applied to nodes, and metadata that describe each registered node that is being monitored by Chef. Nodes use the Chef client to ask the Chef server for configuration details such as recipes, templates, and file distributions.
 
-## Automation types
+## Dependencies
 
-* Infrastructure configuration
-* Application deployment
-* Configurations managed across your network
+The sample recipe inside the cookbooks are build on resources included in the core Chef code. The resources are available in Chef 12.17.15. It requires the Chef setup (workstation-server-client) to be done and working with an SSH connection to an OpenSwitch OPX device (client).
+
+## Chef setup and execution
+
+- [Install server](https://docs.chef.io/install_server.html)
+- [Workstation](https://docs.chef.io/workstation.html)
+- [Chef client overview](https://docs.chef.io/chef_client_overview.html)
+- [Knife](https://docs.chef.io/knife.html)
+
+### Cookbooks/roles
+Cookbooks are written, tested, and maintained in Chef workstations. The cookbooks are uploaded to the Chef server from the workstation.
+
+- [Cookbooks](https://docs.chef.io/cookbooks.html)
+- [Resource reference](https://docs.chef.io/resource_reference.html)
+- [Roles](https://docs.chef.io/roles.html)
+
+>**NOTE**: Various sample cookbooks are available in the [Chef supermarket](https://supermarket.chef.io/cookbooks).
 
 ## Chef cookbooks
 
