@@ -20,6 +20,16 @@ Setup uses Puppet 5.3.3 on the server, and Puppet 5.3.4 on the agent (OpenSwitch
 - [Puppet Server: Installing from Packages](https://puppet.com/docs/puppetserver/5.1/install_from_packages.html)
 - [Installing Puppet agent: Linux](https://puppet.com/docs/puppet/5.4/install_linux.html)
 
+## Puppet modules overview, setup, and execution
+
+Modules are self-contained bundles of code and data with a specific directory structure. They are written and maintained in server. Modules must have a valid name and must be located in `modulepath`. An example path in a development environment is `opt/puppetlabs/puppet/modules/<mod_name>`.
+
+>**NOTE**: See [Module fundamentals](https://puppet.com/docs/puppet/5.4/modules_fundamentals.html) for more information.
+
+The `opx` module is a high-level module that has an `init.pp` Puppet manifest file where you can include the necessary modules to be applied to the Puppet agent. Each feature-specific module contain manifests which is a `<feature.pp>` Puppet file that has the class definition — this name must match the module name. The dependent configuration files are placed in the `files` directory. The code uses the file path structure (such as `puppet://modules/lldp/lldpd.conf`) which indicates the `/opt/puppetlabs/puppet/modules/lldp/files/lldpd.conf` path.
+
+The `site.pp` file is in the manifest path of the Puppet server. An example path in a development environment is `/etc/puppetlabs/code/environments/production/manifests` which includes the OPX module that has specific features that need to be pushed to the list of agent nodes.
+
 ## Sample OPX Puppet modules
 
 - [BGP quagga module](https://github.com/open-switch/puppet-opx-examples/tree/master/modules/bgp_quagga)
