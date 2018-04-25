@@ -59,7 +59,7 @@ Reconfigure MAC age-timer and set switch values, and display current switch valu
 #### Show switch values
 
     $ opx-config-switch show
-    Key: 2.2.0966121.
+    Key: 2.3.0966121.
     base-switch/switching-entities/switch-count = 1
     Key: 1.30.1966121.1966082.1966085.
     base-switch/switching-entities/switching-entity/bridge-table-size = 163840
@@ -371,7 +371,7 @@ Display detailed information on OPX packages including name, original and curren
     Name                  Original Version  Current Version  Altered  Description                                                  
     =======================================================================================
 
-    libopx-nas-l3-1       2.2.0              2.2.0           No       This package contains 
+    libopx-nas-l3-1       2.3.0              2.3.0           No       This package contains 
     base layer 3 functionality for the OpenSwitch software
 
     libopx-nas-l2-1       1.12.0             1.12.0          No       This package contains 
@@ -517,11 +517,11 @@ Display OPX software version information.
 
     $ opx-show-version
     OS_NAME="OPX"
-    OS_VERSION="2.2.0"
+    OS_VERSION="2.3.0"
     PLATFORM="S6000-ON"
     ARCHITECTURE="x86_64"
     INTERNAL_BUILD_ID="OpenSwitch Blue Print 1.0.0"
-    BUILD_VERSION="2.2.0(27)"
+    BUILD_VERSION="2.3.0(27)"
     BUILD_DATE="2017-07-25T16:28:19-0700"
     INSTALL_DATE="2017-07-08T06:24:18+0000"
     SYSTEM_UPTIME= 21 minutes
