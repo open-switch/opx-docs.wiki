@@ -7,7 +7,7 @@ This information describes how to install OpenSwitch OPX on Dell EMC Networking 
 - OPX ONIE installer binary
 - OPX image
 
-> **NOTE**: Upgrading to OpenSwitch OPX 2.2.0 must be done via ONIE. Future releases may support the `apt-get upgrade` command.
+> **NOTE**: Upgrading to OpenSwitch OPX 2.2.0 must be done via ONIE. Release 2.3.0 supports the `apt-get upgrade` command.
 
 ## Before you start
 Verify you have connected the ONIE-enabled device correctly:
