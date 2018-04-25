@@ -2,7 +2,7 @@
 - Added support for Dell EMC Networking S5148F-ON, S4248FB-ON, and S4248FBL-ON switches
 - Persistent ACL configuration
 - Support for interfaces table MIB via PySNMP
-- Ability to upgrade OPX packages via apt-get upgrade (release 2.3.0 and above)
+- Ability to upgrade OPX packages via `apt-get upgrade` (release 2.3.0 and above)
 - Fixed issues found by the OPX community
 - Dell EMC Networking S6000-ON has reached EOL
 
