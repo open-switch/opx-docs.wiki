@@ -11,8 +11,6 @@ This information describes how the OpenSwitch OPX architecture provides an abstr
 - Application and tools
 - NAS run-time
 
-![](https://github.com/open-switch/opx-docs/blob/master/images/high_level_open_arc_design.png)
-
 ## Linux infrastructure
 The Linux infrastructure consists of a collection of services, libraries, and utilities pre-installed in an OpenSwitch generic image. Together with the Linux kernel, these components provide the foundation for the implementation of the OpenSwitch OPX software components.
 
