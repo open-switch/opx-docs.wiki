@@ -94,6 +94,8 @@ See [create_vlan.py](https://github.com/open-switch/opx-docs/blob/master/example
     if not transaction:
        raise RuntimeError ("Error adding ports to Vlan")
 
+See [add_vlan_port.py](https://github.com/open-switch/opx-docs/blob/master/examples/add_vlan_port.py) to view the Python application example.
+
 ### Verify VLAN port addition using CPS get
 
     # cps_get_oid.py dell-opx-if-cmn/if/interfaces/interface if/interfaces/interface/type=ianaift:l2vlan
