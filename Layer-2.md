@@ -5,7 +5,7 @@ The OPX software supports Layer 2 VLAN bridging by modeling each VLAN as a separ
 
 Creating a VLAN using the Linux bridge command is a two-step process — create the bridge instance, and then add a tagged member to the new bridge instance. The OPX software determines the VLAN ID associated with each bridge instance using the VLAN ID of the first tagged member port assigned to the bridge instance.
 
-> **NOTE**: The VLAN is created only after you add the first tagged member to a new bridge instance; otherwise, the Linux kernel will not generate NETLINK messages to create/update the bridge on the NPU. To create a VLAN consisting of only untagged members, you can use the `cps_config_vlan.py` tool, which will configure the bridge on the NPU via the CPS API.
+> **NOTE**: The VLAN is created only after you add the first tagged member to a new bridge instance; otherwise the Linux kernel will not generate NETLINK messages to create/update the bridge on the NPU. To create a VLAN consisting of only untagged members, use the `cps_config_vlan.py` tool to configure the bridge on the NPU via the CPS API.
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/vlan_bridging.png)
 
