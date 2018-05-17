@@ -1,10 +1,23 @@
 # OpenSwitch contributor guide
 
-You've decided to contribute to the OpenSwitch project. This information describes how to setup an account and open your first review.
+You've decided to contribute to the OpenSwitch project. This information describes how to open your first review.
 
-## Create your account
+## Walkthrough
 
-You need to log into Gerrit, then prepare your account to get ready to submit your first review!
+    git clone https://github.com/open-switch/opx-logging && cd opx-logging
+    git checkout --track origin/master -b bugfix/overflow
+
+    # work work work
+    git commit -s
+    git pull-request
+
+    # receive comments and fix
+    git commit -s
+    git pull-request
+
+## Get personal access token
+
+You need to generate a personal access token to open pull requests from the command line (see [new personal token](https://github.com/settings/tokens/new) to create one). Select **repo** and provide the token description, then add an entry to your ~/.netrc file replacing <username> and <token>.
 
 ### Log into Gerrit
 
