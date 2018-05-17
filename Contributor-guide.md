@@ -27,7 +27,7 @@ Prerequisite: [git-pull-request](https://github.com/jd/git-pull-request)
 
     pip3 install git-pull-request
 
-After cloning the code, you are ready to start:
+After cloning the code:
 
 1. Enter the repo you would like to work on.
 2. Check out a branch which tracks `origin/master`.
