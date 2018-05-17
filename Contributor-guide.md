@@ -41,7 +41,7 @@ After cloning the code:
 
 ## Review checks
 
-For a review to be merged, status checks must pass. Here are a few status checks:
+Status checks must pass for a review to be merged. Here are a few status checks:
 
 - **Code-Review** — A maintainer of the repository must approve your changes
 - **CI Build** — Your change must successfully build
