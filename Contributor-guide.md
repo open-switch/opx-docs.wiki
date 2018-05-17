@@ -15,7 +15,11 @@ You've decided to contribute to the OpenSwitch project. This information describ
 
 ## Get personal access token
 
-You need to generate a personal access token to open pull requests from the command line (see [new personal token](https://github.com/settings/tokens/new) to create one). Select only the **repo** scope and provide the token description, then add an entry to your `~/.netrc` file replacing \<_username_> and \<_token_>.
+You need to generate a personal access token to open pull requests from the command line (see [new personal token](https://github.com/settings/tokens/new) to create one). Select only the **repo** scope and provide the token description, then add an entry to your `~/.netrc` file replacing `<username>` and `<token>`.
+
+```
+machine github.com login <username> password <token>
+```
 
 ## Open first pull request
 
