@@ -1,5 +1,3 @@
-# OpenSwitch contributor guide
-
 You've decided to contribute to the OpenSwitch project. This information describes how to open your first review.
 
 ## Walkthrough
