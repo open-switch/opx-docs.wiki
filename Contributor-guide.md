@@ -34,7 +34,7 @@ After cloning the code:
 1. Enter the repo you would like to work on.
 2. Check out a branch which tracks `origin/master`.
 3. Commit your changes with `git commit -s`.
-4. Run `git pull+request` to fork and submit a pull request.
+4. Run `git pull-request` to fork and submit a pull request.
 
 ## Update review details
 
