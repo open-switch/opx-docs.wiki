@@ -41,3 +41,4 @@
 * **Join**
   * [Rocket.Chat](https://chat.openswitch.net/home)
   * [Mailing list](mailto:ops-dev@lists.openswitch.net)
+  * [Technical Steering Committee](https://github.com/open-switch/opx-docs/wiki/Technical-Steering-Committee-Meeting-Details)
