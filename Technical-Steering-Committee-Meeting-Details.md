@@ -1,4 +1,4 @@
-OpenSwitch Project Weekly TSC Meeting
+OpenSwitch Project Weekly TSC Meeting is typically held on Thursdays at 10:00AM Pacific Time
 
 Topic: Open Switch's Personal Meeting Room
 
