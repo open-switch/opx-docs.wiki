@@ -1,5 +1,5 @@
 ## Release 2.3.1
-- Introduced reload/reboot command to reset the NPU when resetting the switch for all platforms except Dell EMC Networking S5148F-ON
+- Introduced `reload`/`reboot` command to reset the NPU when resetting the switch for all platforms except Dell EMC Networking S5148F-ON
 
 ## Release 2.3.0
 - Added support for Dell EMC Networking S5148F-ON, S4248FB-ON, and S4248FBL-ON switches
