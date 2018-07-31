@@ -83,7 +83,7 @@
 ### Resources
 - Join [Rocket.Chat conversation](https://chat.openswitch.net)
 - Join [mailing list](mailto:ops-dev@lists.openswitch.net)
-- Read [OpenSwitch OPX 2.3.1 Release Notes](http://archive.openswitch.net/docs/2.3.1/openswitch_opx_231_install_guide.pdf) and [OpenSwitch OPX Installation Guide Release 2.3.1](http://archive.openswitch.net/docs/2.3.1/openswitch_opx_231_rel_notes.pdf)
+- Read [OpenSwitch OPX 2.3.1 Release Notes](http://archive.openswitch.net/docs/2.3.1/openswitch_opx_231_install_guide.pdf) and [OpenSwitch OPX Installation Guide for Release 2.3.1](http://archive.openswitch.net/docs/2.3.1/openswitch_opx_231_rel_notes.pdf)
 - View [OpenSwitch OPX Configuration, Administration, and Developer Guides for Release 2.3.1](http://archive.openswitch.net/?prefix=docs/2.3.1/)
 
 ### Videos
