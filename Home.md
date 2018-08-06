@@ -12,7 +12,6 @@
 - [OPX package operation](https://github.com/open-switch/opx-docs/wiki/OPX-package-operation)
 - [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
-- OS10 virtualization guide
 
 ### Build
 - [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
