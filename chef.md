@@ -23,9 +23,9 @@ The sample recipe inside the cookbooks are build on resources included in the co
 ### Cookbooks/roles
 Cookbooks are written, tested, and maintained in Chef workstations. The cookbooks are uploaded to the Chef server from the workstation.
 
-- [About Cookbooks](https://docs.chef.io/cookbooks.html)
+- [About cookbooks](https://docs.chef.io/cookbooks.html)
 - [Resources reference](https://docs.chef.io/resource_reference.html)
-- [About Roles](https://docs.chef.io/roles.html)
+- [About roles](https://docs.chef.io/roles.html)
 
 >**NOTE**: Various sample cookbooks are available in the [Chef supermarket](https://supermarket.chef.io/cookbooks).
 
