@@ -4,16 +4,18 @@ You've decided to contribute to the OpenSwitch project. This information describ
 
 ## Walkthrough
 
-    git clone https://github.com/open-switch/opx-logging && cd opx-logging
-    git checkout --track origin/master -b bugfix/overflow
+```bash
+git clone https://github.com/open-switch/opx-logging && cd opx-logging
+git checkout --track origin/master -b bugfix/overflow
 
-    # work work work
-    git commit -s
-    git pull-request
+# work work work
+git commit -s
+git pull-request
 
-    # receive comments and fix
-    git commit -s
-    git pull-request
+# receive comments and fix
+git commit -s
+git pull-request
+```
 
 ## Get personal access token
 
@@ -27,7 +29,9 @@ machine github.com login <username> password <token>
 
 Prerequisite: [git-pull-request](https://github.com/jd/git-pull-request)
 
-    pip3 install git-pull-request
+```bash
+pip3 install git-pull-request
+```
 
 After cloning the code:
 
