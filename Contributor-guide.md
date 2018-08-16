@@ -1,5 +1,7 @@
 You've decided to contribute to the OpenSwitch project. This information describes how to open your first review.
 
+> Important: the OpenSwitch project enforces commit message formatting and commit signoffs. See [conventionalcommits.org](https://conventionalcommits.org/) for commit rules and sign your commits with `git commit --signoff`.
+
 ## Walkthrough
 
     git clone https://github.com/open-switch/opx-logging && cd opx-logging
@@ -22,8 +24,6 @@ machine github.com login <username> password <token>
 ```
 
 ## Open first pull request
-
-> **Important**: Always use `git commit -s` to sign your commits.
 
 Prerequisite: [git-pull-request](https://github.com/jd/git-pull-request)
 
