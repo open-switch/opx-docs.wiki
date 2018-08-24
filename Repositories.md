@@ -29,12 +29,12 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [opx-onie-installer](https://github.com/open-switch/opx-onie-installer) | OpenSwitch ONIE installer |
 | [opx-pas](https://github.com/open-switch/opx-pas) | PAS daemon implementation |
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
-| [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Deprecated |
-| [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Deprecated |
+| [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Archived |
+| [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Archived |
 | [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for OpenSwitch simulator/virtual machine |
-| [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | Deprecated |
-| [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Low-level system device drivers |
-| [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Deprecated |
+| [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | Archived |
+| [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Archived |
+| [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Archived |
 | [opx-sdi-sys](https://github.com/open-switch/opx-sdi-sys) | High-level SDI device aggregation functionality |
 | [opx-sdi-sys-vm](https://github.com/open-switch/opx-sdi-sys-vm) | SDI implementation for the OpenSwitch simulator/virtual machine |
 | [opx-snmp](https://github.com/open-switch/opx-snmp) | SNMP agent implementation |
