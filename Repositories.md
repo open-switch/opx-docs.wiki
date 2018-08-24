@@ -36,7 +36,7 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Deprecated |
 | [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Deprecated |
 | [opx-sdi-sys](https://github.com/open-switch/opx-sdi-sys) | High-level SDI device aggregation functionality |
-| [opx-sdi-sys-vm](https://github.com/open-switch/opx-sdi-sys-vm) | SDI implementation for the OpenSwitch simulator/virtual machine |
+| [opx-sdi-sys-vm](https://github.com/open-switch/opx-sdi-sys-vm) | Deprecated |
 | [opx-snmp](https://github.com/open-switch/opx-snmp) | SNMP agent implementation |
 | [opx-test](https://github.com/open-switch/opx-test) | Basic PAS, NAS, and CPS check |
 | [opx-tmpctrl](https://github.com/open-switch/opx-tmpctl) | Temperature control implementation |
