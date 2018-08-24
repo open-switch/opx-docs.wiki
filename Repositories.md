@@ -29,8 +29,8 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [opx-onie-installer](https://github.com/open-switch/opx-onie-installer) | OpenSwitch ONIE installer |
 | [opx-pas](https://github.com/open-switch/opx-pas) | PAS daemon implementation |
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
-| [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Common code used for SAI implementation |
-| [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Common utilities used for SAI implementation |
+| [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Deprecated |
+| [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Deprecated |
 | [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for OpenSwitch simulator/virtual machine |
 | [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | SDI API function definitions implemented by the SDI system module |
 | [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Low-level system device drivers |
