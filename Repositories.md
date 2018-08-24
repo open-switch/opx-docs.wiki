@@ -32,7 +32,7 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Deprecated |
 | [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Deprecated |
 | [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for OpenSwitch simulator/virtual machine |
-| [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | SDI API function definitions implemented by the SDI system module |
+| [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | Deprecated |
 | [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Low-level system device drivers |
 | [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Mediation layer between SDI higher-level implementation and device drivers |
 | [opx-sdi-sys](https://github.com/open-switch/opx-sdi-sys) | High-level SDI device aggregation functionality |
