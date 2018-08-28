@@ -57,34 +57,30 @@ See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programm
 ## Fanout (4x10G) interfaces
 Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports — only if supported by the NPU. Each 4x10G port is represented by a Linux interface with a fan-out field in the interface name that identifies the 4x10G port.
 
-Use the `opx-config-fanout` command to fan-out a 40GbE port (true), or disable the port configuration (false), and return the physical port to 40G operation.
+Use the `opx-config-fanout` command to fan-out a 40GbE port, and return the physical port to 40G operation.
 
-    opx-config-fanout <Linux-interface> [true | false]
+    opx-config-fanout <port> <mode> <speed>
 
-### Example
+### Fanout example
 
-    $ opx-config-fanout e101-005-0 true
-    Key: 1.20.1310766.1310754.1310755.1310756.1310757.
-    opx-port/physical/unit-id = 0
-    opx-port/physical/phy-media = 1
-    opx-port/physical/front-panel-number = 0
-    opx-port/physical/loopback = 0
-    opx-port/physical/hardware-port-id = 45
-    opx-port/physical/npu-id = 0
-    opx-port/physical/fanout-mode = 4
-    opx-port/physical/breakout-capabilities  =  4,2
-    opx-port/physical/port-id = 45
-    opx-port/physical/slot-id = 0
-
-    Deleting.. e101-005-0
+    $ opx-config-fanout e101-001-0 4x1 10g
+    Deleting.. e101-001-0
     Completed...
+    Creating interface e101-001-1
+    Creating interface e101-001-2
+    Creating interface e101-001-3
+    Creating interface e101-001-4
+    Successfully created interfaces...
 
-    Creating interface e101-005-1
+### Fanin example
 
-    Creating interface e101-005-2
-    Creating interface e101-005-3
-    Creating interface e101-005-4
-
+    $ opx-config-fanout e101-001-0 1x1 10g
+    Deleting.. e101-001-1
+    Deleting.. e101-001-2
+    Deleting.. e101-001-3
+    Deleting.. e101-001-4
+    Completed...
+    Creating interface e101-001-0
     Successfully created interfaces...
 
 ## Port-channel (LAG) bond interfaces
