@@ -74,7 +74,7 @@ Use the `opx-config-fanout` command to fan-out a 40GbE port, and return the phys
 
 ### Fanin example
 
-    $ opx-config-fanout e101-001-0 1x1 10g
+    $ opx-config-fanout e101-001-0 1x1 40g
     Deleting.. e101-001-1
     Deleting.. e101-001-2
     Deleting.. e101-001-3
