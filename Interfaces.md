@@ -55,9 +55,9 @@ The status of a physical port is administratively down by default. Each interfac
 See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples) to learn how to program physical port configuration using the CPS API.
 
 ## Fanout (4x10G) interfaces
-Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports — only if supported by the NPU. Each 4x10G port is represented by a Linux interface with a fan-out field in the interface name that identifies the 4x10G port.
+Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports — only if supported by the NPU. Each 4x10G port is represented by a Linux interface with a fanout field in the interface name that identifies the 4x10G port.
 
-Use the `opx-config-fanout` command to fan-out a 40GbE port, and return the physical port to 40G operation.
+Use the `opx-config-fanout` command to fanout a 40GbE port, and return the physical port to 40G operation.
 
     opx-config-fanout <port> <mode> <speed>
 
