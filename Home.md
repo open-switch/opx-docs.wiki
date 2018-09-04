@@ -76,7 +76,6 @@
   - [Sample route state](https://github.com/open-switch/salt-opx-examples/tree/master/route)
 
 ### OPX ecosystem
-- [Metaswitch](https://www.metaswitch.com/products/networking-software/composable-networking)
 - Broadview (under development)
 - Apstra (under development)
 
