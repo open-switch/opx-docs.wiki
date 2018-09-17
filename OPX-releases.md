@@ -1,5 +1,5 @@
 ## Release 3.0.0
-- Debian Stretch
+- Distribution upgrade to Debian Stretch (Debian 9)
 - Added support for S4112F-ON, S4112T-ON, and Z9264F-ON switches
 - Data VRF (IP services such as DHCP client and relay, DNS, ping, traceroute; not supported on the S5148-ON in this release)
 - CoPP ACLs (not supported on the S5148-ON in this release)
