@@ -11,7 +11,7 @@
 - TACACS+ and RADIUS (as supported on Linux; OpenSwitch will publish guidance)
 - SNMPv3 support
 - Introduced --set option to the cps_config_lag command which allows you to overwrite an existing list (for example, cps_config_lag --set --lname bnd1 --port e101-001, e101-004, e101-005)
-- Removed FRR from the installer (go to github.com/FRRouting/frr/releases to download the FRR package for installation)
+- Removed FRR from the installer (go to https://github.com/FRRouting/frr/releases to download the FRR package for installation)
 
 ## Release 2.3.1
 - Introduced `reload`/`reboot` command to reset the NPU when resetting the switch for all platforms except Dell EMC Networking S5148F-ON
