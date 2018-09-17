@@ -1,3 +1,18 @@
+## Release 3.0.0
+- Debian Stretch
+- Added support for S4112F-ON, S4112T-ON, and Z9264F-ON switches
+- Data VRF (IP services such as DHCP client and relay, DNS, ping, traceroute; not supported on the S5148-ON in this release)
+- CoPP ACLs (not supported on the S5148-ON in this release)
+- Ansible enhancements
+- NTPv4 now included in installer
+- sFlow (new version built on CPS API - see https://sflow.net/downloads.php to download the hsflowd package for OpenSwitch)
+- Zero-touch deployment
+- IP unnumbered support
+- TACACS+ and RADIUS (as supported on Linux; OpenSwitch will publish guidance)
+- SNMPv3 support
+- Introduced --set option to the cps_config_lag command which allows you to overwrite an existing list (for example, cps_config_lag --set --lname bnd1 --port e101-001, e101-004, e101-005)
+- Removed FRR from the installer (go to github.com/FRRouting/frr/releases to download the FRR package for installation)
+
 ## Release 2.3.1
 - Introduced `reload`/`reboot` command to reset the NPU when resetting the switch for all platforms except Dell EMC Networking S5148F-ON
 
