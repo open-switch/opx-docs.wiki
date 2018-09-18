@@ -371,7 +371,7 @@ Display detailed information on OPX packages including name, original and curren
     Name                  Original Version  Current Version  Altered  Description                                                  
     =======================================================================================
 
-    libopx-nas-l3-1       2.3.0              2.3.0           No       This package contains 
+    libopx-nas-l3-1       3.0.0              3.0.0           No       This package contains 
     base layer 3 functionality for the OpenSwitch software
 
     libopx-nas-l2-1       1.12.0             1.12.0          No       This package contains 
@@ -517,13 +517,13 @@ Display OPX software version information.
 
     $ opx-show-version
     OS_NAME="OPX"
-    OS_VERSION="2.3.0"
+    OS_VERSION="3.0.0"
     PLATFORM="S6000-ON"
     ARCHITECTURE="x86_64"
     INTERNAL_BUILD_ID="OpenSwitch Blue Print 1.0.0"
-    BUILD_VERSION="2.3.0(27)"
-    BUILD_DATE="2017-07-25T16:28:19-0700"
-    INSTALL_DATE="2017-07-08T06:24:18+0000"
+    BUILD_VERSION="3.0.0(27)"
+    BUILD_DATE="2018-07-25T16:28:19-0700"
+    INSTALL_DATE="2018-07-08T06:24:18+0000"
     SYSTEM_UPTIME= 21 minutes
     SYSTEM_STATE= degraded
     UPGRADED_PACKAGES=no
