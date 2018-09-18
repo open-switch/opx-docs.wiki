@@ -1,6 +1,6 @@
 | Speed | Vendor | Switch | Port Configuration | ASIC | OPX Installer | 
 |-------|--------|-------|-------|------|---------|
-| 100G | Dell EMC | Z9264-ON | 32x100G | Broadcom Tomahawk | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
+| 100G | Dell EMC | Z9264F-ON | 32x100G | Broadcom Tomahawk | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
 | 100G | Dell EMC | Z9100-ON | 32x100G | Broadcom Tomahawk | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
 | 100G | Edgecore | AS7512-32X | 32x100G | Cavium XPliant | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
 | 40G | Dell EMC | S6010-ON | 32x40G | Broadcom Trident2+ | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
