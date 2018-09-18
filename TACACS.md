@@ -1,6 +1,6 @@
 Terminal access controller access-control system plus (TACACS+) is a protocol used for centralized authentication, authorization, and accounting (AAA) for network services. This information covers how to set up a generic TACACS+ server, and how to set up a TACACS+ client on OpenSwitch OPX.
 
-# Setting up TACACS+ server
+## Setting up TACACS+ server
 
 1. Install TACACS+ server. 
 ```
