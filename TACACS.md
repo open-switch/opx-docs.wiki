@@ -23,7 +23,7 @@ user = user1 {
 tac_plus -C /etc/tacacs+/tac_plus.conf -G -g -d 512
 ```
 
-# Setting up TACACS+ client on OPX
+## Setting up TACACS+ client on OPX
 
 1. Install the PAM TACACS+ authentication package. Ensure that your `/etc/apt/sources.list` file includes the following line.
 ```
