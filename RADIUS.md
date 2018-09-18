@@ -59,9 +59,9 @@ sudo chmod 0600 /etc/pam_radius_auth.conf
 
 4. Add `auth sufficient pam_radius_auth.so` to `/etc/pam.d/login` and then the following as desired just above the line with `@include common-auth`.
 ```
-       /etc/pam.d/sshd
-       /etc/pam.d/sudo 
-       /etc/pam.d/su
+/etc/pam.d/sshd
+/etc/pam.d/sudo 
+/etc/pam.d/su
 ```
 
 5. Add `try_first_pass` to the `auth` line in `/etc/pam.d/common-auth`.
