@@ -12,7 +12,7 @@
 | 10G | Dell EMC | S4148F-ON | 48x10G-SFP+; 2x40G-QSFP+; 4x100G-QSFP28 | Broadcom Maverick | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
 | 10G | Dell EMC | S4128T-ON | 28x10GBase-T; 2x40G-QSFP+; 2x100G-QFSP28 | Broadcom Maverick | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
 | 10G | Dell EMC | S4128F-ON | 28x10GBase-T; 2x40G-QSFP+; 2x100G-QFSP28 | Broadcom Maverick | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
-| 10G | Dell EMC | S4112F-ON | 12x10G-SFP+ | Broadcom Maverick | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
+| 10G | Dell EMC | S4112T-ON | 12x10G-SFP+ | Broadcom Maverick | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
 | 10G | Dell EMC | S4112F-ON | 12x10GBase-T | Broadcom Maverick | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
 | 10G | Dell EMC | S4048T-ON | 48x10G-T; 6x40G-QSFP+ | Broadcom Trident2+| [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
 | 10G | Dell EMC | S4048-ON | 48x10G-SFP+; 6x40G-QSFP+ | Broadcom Trident2+| [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
