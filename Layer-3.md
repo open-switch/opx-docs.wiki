@@ -4,6 +4,56 @@ The routing subsystem manages the forwarding information base (FIB), and program
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/routing_subsystem.png)
 
+## Virtual routing and forwarding
+VRF allows multiple instances of a routing table to coexist within the same router, at the same time. VRF improves functionality by allowing network paths to be segmented without using multiple devices. The control and data planes are isolated in each VRF, achieving unique routing and forwarding intelligence per VRF.
+
+In OPX, VRF is based on the Linux Stretch (4.9) kernel namespace concept, along with the slave MAC-VLAN interface approach.
+
+### Create VRF
+This command attaches a new MAC-VLAN link to a physical interface, then moves the interface into the namespace.
+
+    $ opx-config-vrf --create ---vrf blue --port e101-001-0
+    Configuration successful...
+
+    root@OPX:~# ip netns exec blue ip link show
+    1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1
+        link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    39: v-e101-001-0@if12: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
+        link/ether 00:0c:29:a2:7e:87 brd ff:ff:ff:ff:ff:ff link-netnsid 0
+
+#### View VRFs
+
+If using FRR, run Zebra with `–n` option to set the VRF backend based on Linux network namespaces.
+
+    $ opx-config-vrf --show
+    Key: 1.292.19136521.
+    ni/network-instances/network-instance/name = blue
+    Key: 1.292.19136521.
+    ni/network-instances/network-instance/name = default
+
+    root@OPX:~# ip netns list
+    default
+    blue (id: 1)
+
+    root@OPX:~# vtysh
+    Hello, this is FRRouting (version 5.0.1).
+    Copyright 1996-2005 Kunihiro Ishiguro, et al.
+
+    OPX# sh vrf
+    vrf blue id 1 netns /run/netns/blue
+
+#### Delete VRF
+First remove ports from the VRF, then delete the VRF.
+
+    $ opx-config-vrf --removeport --vrf blue --port e101-001-0
+    Configuration Successful...
+
+    root@OPX:~# opx-config-vrf --delete --vrf blue
+    Configuration Successful...
+
+    root@OPX:~# ip netns
+    root@OPX:~#                                                                           
+
 ## IPv4 routing
 A routing table entry consists of a destination IP address prefix and at least one next-hop address or a Linux interface.
 
