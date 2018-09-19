@@ -9,7 +9,7 @@ Virtual routing and forwarding (VRF) allows multiple instances of a routing tabl
 
 In OPX, VRF is based on the Linux Stretch (4.9) kernel namespace concept, along with the slave MAC-VLAN interface approach.
 
-#### Create VRF
+### Create VRF
 This command attaches a new MAC-VLAN link to a physical interface, then moves the interface into the namespace.
 
     $ opx-config-vrf --create ---vrf blue --port e101-001-0
@@ -21,7 +21,7 @@ This command attaches a new MAC-VLAN link to a physical interface, then moves th
     39: v-e101-001-0@if12: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
         link/ether 00:0c:29:a2:7e:87 brd ff:ff:ff:ff:ff:ff link-netnsid 0
 
-#### View VRFs
+### View VRFs
 
 If using FRR, run Zebra with `–n` option to set the VRF backend based on Linux network namespaces.
 
@@ -42,7 +42,7 @@ If using FRR, run Zebra with `–n` option to set the VRF backend based on Linux
     OPX# sh vrf
     vrf blue id 1 netns /run/netns/blue
 
-#### Delete VRF
+### Delete VRF
 First remove ports from the VRF, then delete the VRF.
 
     $ opx-config-vrf --removeport --vrf blue --port e101-001-0
