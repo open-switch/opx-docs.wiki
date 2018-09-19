@@ -9,7 +9,7 @@ Virtual routing and forwarding (VRF) allows multiple instances of a routing tabl
 
 In OPX, VRF is based on the Linux Stretch (4.9) kernel namespace concept, along with the slave MAC-VLAN interface approach.
 
-### Create VRF
+#### Create VRF
 This command attaches a new MAC-VLAN link to a physical interface, then moves the interface into the namespace.
 
     $ opx-config-vrf --create ---vrf blue --port e101-001-0
