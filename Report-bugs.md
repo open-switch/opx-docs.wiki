@@ -4,3 +4,14 @@ To report any OPX software bugs, send an email to [ops-dev@lists.openswitch.net]
 - See [ops-dev archives](http://lists.openswitch.net/pipermail/ops-dev/) to view a collection of prior postings
 - See [lists.openswitch.net mailing lists](https://lists.openswitch.net/mailman/listinfo) to view all public mailing lists
 - See [OpenSwitch issues](https://tree.taiga.io/project/openswitch/issues) to view all issues
+
+## OPX bug reporting guidlines
+1. Problem overview:
+2. Use case (with examples):
+3. Blocker? (Y/N) [Provide reasoning if its a blocker):
+4. OPX version (latest/specific version):
+5. Platform:
+6. How frequently is it reproducible (always, intermittently, and so on):
+7. Steps to reproduce the problem:
+8. Logs (`journalctl -f`, `opx-show-version`, `opx-show-system-status`, and so on):
+9. Additional notes:
