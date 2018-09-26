@@ -8,11 +8,11 @@ To report any OPX software bugs, send an email to [ops-dev@lists.openswitch.net]
 ## OPX bug reporting guidelines
 Use the following guidelines to report bugs, and include each of the nine types of information with your bug report.
 1. What is the problem you are reporting?
-2. Use case including examples.
+2. Do you have a use case including examples?
 3. Is there a blocker? (Y/N), and include the reasoning if it is a blocker.
 4. OPX version that you are using (latest or specific version).
 5. Which platform are you using?
-6. How frequently is the reproducible (always, intermittently, and so on)?
+6. How frequently is the bug reproducible (always, intermittently, and so on)?
 7. Include the steps to reproduce the problem.
 8. Include any logs (`journalctl -f`, `opx-show-version`, `opx-show-system-status`, and so on).
 9. Include additional notes.
