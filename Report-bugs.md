@@ -15,5 +15,5 @@ Use the following guidelines to report bugs, and include all of the information 
 6. How frequently is the bug reproducible (always, intermittently, and so on)?
 7. Include the steps to reproduce the problem.
 8. Include any logs (`journalctl -f`, `opx-show-version`, `opx-show-system-status`, and so on).
-9. Do you have a workaround that resolves your problem for the meantime?
+9. Have you found a workaround that resolves your problem?
 10. Include additional notes.
