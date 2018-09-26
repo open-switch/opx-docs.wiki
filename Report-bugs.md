@@ -6,6 +6,7 @@ To report any OPX software bugs, send an email to [ops-dev@lists.openswitch.net]
 - See [OpenSwitch issues](https://tree.taiga.io/project/openswitch/issues) to view all issues
 
 ## OPX bug reporting guidelines
+Use the following guidelines to report bugs, and include each of the nine types of information.
 1. Problem overview:
 2. Use case (with examples):
 3. Blocker? (Y/N) [Provide reasoning if its a blocker):
