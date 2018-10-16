@@ -24,9 +24,9 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **1**. Download the OPX VM for your specific host platform:
 
-  * [vm.exe](https://archive.openswitch.net/vm-tools/vm.exe) — standalone executable for Windows host (Windows 7 and 10)
-  * [lvm](https://archive.openswitch.net/vm-tools/lvm) — standalone executable for Linux host (tested Ubuntu 16.04 LTS)
-  * [mvm](https://archive.openswitch.net/vm-tools/mvm) — standalone executable for Mac OS X host (Mac OS Sierra)
+  * [vm.exe](http://archive.openswitch.net/vm-tools/vm.exe) — standalone executable for Windows host (Windows 7 and 10)
+  * [lvm](http://archive.openswitch.net/vm-tools/lvm) — standalone executable for Linux host (tested Ubuntu 16.04 LTS)
+  * [mvm](http://archive.openswitch.net/vm-tools/mvm) — standalone executable for Mac OS X host (Mac OS Sierra)
 
 **2**. Copy the host-specific executable to a local directory.
 
@@ -56,7 +56,7 @@ The VM tool is able to download onie-recovery and onie-installer files from an U
 
 Use URL to get a specific .iso and .bin files:
 
-    vm.exe create vm1 --iso http://<your_url>/onie-kvm_x86_64-r0.iso --bin  https://<your_url>/OPX-installerXX_x86_64.bin
+    vm.exe create vm1 --iso http://<your_url>/onie-kvm_x86_64-r0.iso --bin  http://<your_url>/OPX-installerXX_x86_64.bin
 
 Use local copies of the files:
 
