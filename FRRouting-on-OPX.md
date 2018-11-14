@@ -3,17 +3,17 @@ OPX developers are in the process of validating FRRouting version 6.0 on OPX ver
 | Feature | Supported? | Notes |
 |:---|:---|:---|
 |VRF | ✔️ | NetNS backend |
-|OSPFv2 | :heavy_check_mark: | |
-|OSPFv2 VRF | :heavy_check_mark: | |
-|OSPFv3 | :heavy_check_mark: | |
-|BGP IPv4 | :heavy_check_mark: | Tested BGP IPv4 neighborship / route learning |
-|BGP IPv6 | :heavy_check_mark: | Tested BGP IPv6 neighborship, Next hop changes with link local and global ipv6 addresses, Local preference with IPv6 , Data traffic check with non-ECMP/ECMP |
-|BGP 4-byte AS | :heavy_check_mark: | Only 4 byte ASPlain format is supported|
-|BGP Unnumbered | :large_orange_diamond: | BGP unnumbered doesn't work from FRR version 5.0.1. Raised a bug in FRR: https://github.com/FRRouting/frr/issues/3251 |
-|BGP Max-paths 64| :heavy_check_mark: | |
-|BGP Shutdown Message| :heavy_check_mark: | Tested BGP neighborship shutdown with ENHE |
-|BGP Large Community| :heavy_check_mark: | Tested BGP community and large-community attribute |
-|BGP BFD (single-hop)| :heavy_check_mark: | Tested using BFDd introduced in FRR 6.0 |
+|OSPFv2 | ✔️ | |
+|OSPFv2 VRF | ✔️ | |
+|OSPFv3 | ✔️ | |
+|BGP IPv4 | ✔️ | Tested BGP IPv4 neighborship / route learning |
+|BGP IPv6 | ✔️ | Tested BGP IPv6 neighborship, Next hop changes with link local and global ipv6 addresses, Local preference with IPv6 , Data traffic check with non-ECMP/ECMP |
+|BGP 4-byte AS | ✔️ | Only 4 byte ASPlain format is supported|
+|BGP Unnumbered | 🔶 | BGP unnumbered doesn't work from FRR version 5.0.1. Raised a bug in FRR: https://github.com/FRRouting/frr/issues/3251 |
+|BGP Max-paths 64| ✔️ | |
+|BGP Shutdown Message| ✔️ | Tested BGP neighborship shutdown with ENHE |
+|BGP Large Community| ✔️ | Tested BGP community and large-community attribute |
+|BGP BFD (single-hop)| ✔️ | Tested using BFDd introduced in FRR 6.0 |
 |BGP BFD (multi-hop)| ❌ | Tested using BFDd introduced in FRR 6.0, will file bugs against FRR |
 |BGP Route Reflectors | ✔️  |  |
 |BGP ECMP | ✔️  |  |
@@ -29,3 +29,5 @@ OPX developers are in the process of validating FRRouting version 6.0 on OPX ver
 |BGP Knobs for Route Selection | ✔️  | Tested route selection using local-pref, MED, and AS-PATH |
 |BGP Route Filtering | ✔️  | Tested prefix-list with route-map , Found an iissue on access-list with IPv6: https://github.com/FRRouting/frr/pull/3287  |
 |BGP Route-maps | ✔️  |  |
+
+Still to come: BGP EVPN, more OSPF features, IS-IS, Static route leaking across VRFs, PBR, etc.
