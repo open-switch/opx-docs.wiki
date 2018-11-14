@@ -27,7 +27,7 @@ OPX developers are in the process of validating FRRouting version 6.0 on OPX ver
 |BGP Community Lists | ✔️  |  |
 |BGP Routing Policy | ✔️  |  |
 |BGP Knobs for Route Selection | ✔️  | Tested route selection using local-pref, MED, and AS-PATH |
-|BGP Route Filtering | ✔️  | Tested prefix-list with route-map , Found an iissue on access-list with IPv6: https://github.com/FRRouting/frr/pull/3287  |
+|BGP Route Filtering | ✔️  | Tested prefix-list with route-map , Found an issue on access-list with IPv6: https://github.com/FRRouting/frr/pull/3287  |
 |BGP Route-maps | ✔️  |  |
 
 Still to come: BGP EVPN, more OSPF features, IS-IS, Static route leaking across VRFs, PBR, etc.
