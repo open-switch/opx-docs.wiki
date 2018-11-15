@@ -102,6 +102,26 @@ Add a Linux bond interface to a VLAN domain — bond1 is a Linux interface that 
 
     $ brctl delbr br200
 
+## Link layer discover protocol (LLDP)
+
+OPX supports the Linux link layer discovery protocol (LLDP) daemon on Linux interfaces. The example shows sample output from the Linux LLDP daemon:
+
+    $ lldpcli show neighbors
+
+    -------------------------------------------------------------------------------
+    LLDP neighbors:
+    -------------------------------------------------------------------------------
+    Interface:    e101-003-0, via: LLDP, RID: 3, Time: 0 day, 01:17:18
+      Chassis:
+        ChassisID:    mac 90:b1:1c:f4:9d:3b
+        SysName:      OS10
+        Capability:   Repeater, on
+        Capability:   Bridge, on
+        Capability:   Router, on
+        Port:
+        PortID:       ifalias ethernet1/1/3
+    -------------------------------------------------------------------------------
+
 ##  Spanning-tree provisioning (STP)
 
 OPX supports spanning-tree provisioning using the CPS API:
@@ -114,12 +134,15 @@ OPX supports spanning-tree provisioning using the CPS API:
 
 You can run spanning-tree protocols (STPs) including rapid spanning-tree protocol (RSTP), per-VLAN spanning-tree (PVST), and multiple spanning-tree (MST).
 
+> **NOTE**: STP is not suppported on a bridge which has multiple member interfaces with different VLAN IDs.
+
 See the `dell-base-stp.yang` model for the supported STP parameters. See [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates) for information about how to configure the system using YANG models and the CPS API.
 
 Linux STP does not support spanning-tree groups. You can enable spanning-tree independently in each bridge instance using Linux. The software treats STP enabled in a bridge instance as a separate spanning-tree group for each VLAN. If a Linux bridge contains only untagged ports, the software does not support STP on the bridge.
 
 ### Enable STP in Linux bridge
-Create a VLAN in the Linux bridge, and then enable STP on the bridge.
+
+Create a VLAN in the Linux bridge, enable STP on the bridge, then view the configuration.
 
     $ brctl stp br100 on
 
@@ -158,24 +181,6 @@ Create a VLAN in the Linux bridge, and then enable STP on the bridge.
 When you enable STP in a Linux bridge which has tagged VLAN interfaces, the system creates a new spanning-tree group and associates the VLAN ID of the bridge with the newly created spanning-tree group. When you delete a bridge from the Linux kernel, the corresponding spanning-tree group is deleted.
 
 > **NOTE**: OpenSwitch does not support RSTP, MSTP, and RPVST in a Linux bridge due to a Linux kernel limitation. STP is not supported on a bridge which has multiple member interfaces with different VLAN IDs.
-
-## Link layer discover protocol (LLDP)
-The OpenSwitch supports the Linux link layer discovery protocol (LLDP) daemon on Linux interfaces. The example shows sample output from the Linux LLDP daemon:
-
-    $ lldpcli show neighbors
-    -------------------------------------------------------------------------------
-    LLDP neighbors:
-    -------------------------------------------------------------------------------
-    Interface:    e101-003-0, via: LLDP, RID: 3, Time: 0 day, 01:17:18
-      Chassis:
-        ChassisID:    mac 90:b1:1c:f4:9d:3b
-        SysName:      OS10
-        Capability:   Repeater, on
-        Capability:   Bridge, on
-        Capability:   Router, on
-        Port:
-        PortID:       ifalias ethernet1/1/3
-    -------------------------------------------------------------------------------
 
 ## MAC address forwarding database (FDB)
 The OPX software provides a CPS API/data model for configuring and managing the MAC forwarding database using the CPS API. See [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates) for an example of how to access and configure the MAC address forwarding database.
