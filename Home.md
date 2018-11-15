@@ -30,6 +30,7 @@
 - [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
 - [TACACS+](https://github.com/open-switch/opx-docs/wiki/TACACS)
 - [Zero-touch provisioning (ZTP)](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
+- [FRRouting on OPX](https://github.com/open-switch/opx-docs/wiki/FRRouting-on-OPX)
 - [OPX porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
 ### Develop
