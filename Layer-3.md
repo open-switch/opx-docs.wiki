@@ -295,3 +295,11 @@ See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programm
 ## Dynamic routing
 
 To enable dynamic routing, configure BGP and OSPF using open-source routing stacks, such as Quagga, Bird, and other third-party applications.
+
+## FRRouting
+
+Free range routing (FRR) is an open-source routing application that provides OSPFv2, OSPFv3, RIPv1 and v2, RIPng, and BGP-4 functionality. FRR is automatically installed with release 2.3.1 and above.
+
+The FRR architecture consists of a core daemon zebra, which acts as an abstraction layer to the underlying Linux kernel and presents a Zserv API over a Unix or TCP socket to FRR clients. The Zserv clients implement a routing protocol and communicate routing updates to the zebra daemon. See [FRR](github.com/opensourcerouting/frr) for complete information.
+
+![](https://github.com/open-switch/opx-docs/blob/master/images/ipv4_routing_topology.png)
