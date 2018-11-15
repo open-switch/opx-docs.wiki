@@ -102,7 +102,7 @@ A port-channel also known as a link aggregation group (LAG) corresponds to a Lin
 
 > **NOTE**: A Linux bond interface must be up before you can add member ports.
 
-### Create bond interface (LAG)
+### Create bond interface
 
     $ ip link add bond1 type bond mode balance-rr miimon 50
 
@@ -164,6 +164,7 @@ The bridge interface is operationally up when at least one of its member interfa
 ### Configure IP address on bridge interface
 
     $ brctl show
+
     bridge name     bridge id               STP enabled     interfaces
     br100           8000.90b11cf49d3c       no              e101-001-0.100
 
