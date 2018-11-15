@@ -14,7 +14,7 @@ OPX developers are in the process of validating FRRouting version 6.0 on OPX ver
 |BGP Shutdown Message| ✔️ | Tested BGP neighborship shutdown with ENHE |
 |BGP Large Community| ✔️ | Tested BGP community and large-community attribute |
 |BGP BFD (single-hop)| ✔️ | Tested using BFDd introduced in FRR 6.0 |
-|BGP BFD (multi-hop)| ❌ | Tested using BFDd introduced in FRR 6.0, ran into this, which was since fixed: https://github.com/FRRouting/frr/pull/3218 |
+|BGP BFD (multi-hop)| ❌ | Tested using BFDd introduced in FRR 6.0, ran into [this](https://github.com/FRRouting/frr/issues/3169), which was since fixed: https://github.com/FRRouting/frr/pull/3218 |
 |BGP Route Reflectors | ✔️  |  |
 |BGP ECMP | ✔️  |  |
 |BGP add-path RX/TX | ✔️  | Tested with IBGP route reflectors where the RR sends multiple paths for the same prefix to client (client to client through RR)  |
