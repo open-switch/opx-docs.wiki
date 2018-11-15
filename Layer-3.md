@@ -66,6 +66,8 @@ First remove ports from the VRF, then delete the VRF.
 
 A routing table entry consists of a destination IP address prefix and at least one next-hop address or a Linux interface.
 
+### Configure static route
+
     $ ip route show
 
     default dev eth0  scope link
@@ -101,16 +103,21 @@ A routing table entry consists of a destination IP address prefix and at least o
 To add a persistent static route that is saved after a reboot, configure the route in the _/etc/network/interfaces_ file. 
 
 ## IPv6 routing
+
 You can add, delete, or modify the IPv6 routes and next-hops in the IPv6 routing table.
 
+### Add IPv4 route
+
     $ ip -6 route  add 5::5/64 via 3::3
+
+### Add IPv6 route
 
     $ ip -6 route show
 
     3::/64 dev e101-003-0  proto kernel  metric 256
     5::/64 via 3::3 dev e101-003-0  metric 1024
 
-### Debug and troubleshoot IPv6 routing
+### Monitor IPv6 routing
 
     $ ip monitor
 
@@ -118,16 +125,21 @@ You can add, delete, or modify the IPv6 routes and next-hops in the IPv6 routing
     3::/64 via 3::3 dev e101-003-0  metric 1024
     5::/64 via 3::3 dev e101-003-0  metric 1024
 
-## ARP and neighbor tables
+## ARP and neighbor table entries
+
 OPX uses ARP and neighbor table entries to resolve adjacencies by using the host IP address-to-MAC address binding. In Linux, the ARP table is used for IPv4 routing, and the neighbor table is used for IPv6 routing.
 
-###  Configure and view kernel ARP table entries
+![](https://github.com/open-switch/opx-docs/blob/master/images/arp_table_entry.png)
+
+###  View kernel ARP table entries
 
     $ arp -n
 
     Address HWtype HWaddress Flags Mask Iface 3.3.3.4 ether 90:b1:1c:f4:9d:44 C
 
-![](https://github.com/open-switch/opx-docs/blob/master/images/arp_table_entry.png)
+### View IPv6 neighbor table
+
+    $ ip -6 neighbor
 
 ### Configure IPv6 address
 
@@ -138,7 +150,6 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
     e101-003-0 Link encap:Ethernet  HWaddr 90:b1:1c:f4:a8:ea
     inet addr:3.3.3.1  Bcast:3.3.3.255  Mask:255.255.255.0
     inet6 addr: 3::1/64 Scope:Global
-
     inet6 addr: fe80::92b1:1cff:fef4:a8ea/64 Scope:Link
     UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
     RX packets:532 errors:0 dropped:0 overruns:0 frame:0
@@ -152,7 +163,7 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
 
     3::3 dev e101-003-0  lladdr 90:b1:1c:f4:9d:44 router REACHABLE
 
-### Ping IPv6 neighbor
+### Check connectivity to IPv6 neighbor
 
     $ ping6 3::3 
 
@@ -164,6 +175,8 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
     tcpdump: verbose output suppressed, use -v or -vv for full protocol decode 
     listening on e101-003-0, link-type EN10MB (Ethernet), capture size 262144 bytes 
     04:30:17.053115 IP6 3::1 > 3::3: ICMP6, echo request, seq 8, length 64
+
+NEXT-HOP
 
 ## Equal cost multi-path (ECMP)
 The Linux networking stack supports ECMP by adding multiple next-hops to the route.
