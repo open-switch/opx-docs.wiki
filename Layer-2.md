@@ -5,7 +5,7 @@ You can configure Layer 2 MAC addresses and VLAN learning and forwarding propert
 If the bridge receives a control protocol data unit (PDU) which does not have a corresponding protocol configured, the control PDU is considered as an unknown multicast data packet, and the packets are flooded across all ports that are part of the same bridge domain. If the bridge has the protocol corresponding to the PDU configured, the control PDU is considered as a control packet and is processed by the routing engine.
 
 ## VLAN bridging
-The OPX software supports Layer 2 VLAN bridging by modeling each VLAN as a separate Linux bridge instance. Each physical or LAG port that is a VLAN member is modeled by adding its corresponding Linux interface to the bridge instance. See [VLAN application examples](https://github.com/open-switch/opx-docs/wiki/VLAN-application-examples) for more information.
+OPX supports Layer 2 VLAN bridging by modeling each VLAN as a separate Linux bridge instance. Each physical or LAG port that is a VLAN member is modeled by adding its corresponding Linux interface to the bridge instance. See [VLAN application examples](https://github.com/open-switch/opx-docs/wiki/VLAN-application-examples) for more information.
 
 Creating a VLAN using the Linux bridge command is a two-step process — create the bridge instance, and then add a tagged member to the new bridge instance. The OPX software determines the VLAN ID associated with each bridge instance using the VLAN ID of the first tagged member port assigned to the bridge instance.
 
@@ -22,6 +22,7 @@ Creating a VLAN using the Linux bridge command is a two-step process — create 
 **2**. Add a tagged port to the VLAN — ensure that the Linux interface mapped to the port being added to the VLAN does not have an IP address.
 
     $ ifconfig e101-001-0
+
     e101-001-0 Link encap:Ethernet  HWaddr 90:b1:1c:f4:9d:3c
     inet addr:1.1.1.1  Bcast:1.1.1.255  Mask:255.255.255.0
     BROADCAST MULTICAST  MTU:1500  Metric:1
@@ -45,10 +46,11 @@ If the interface already has an IP address, remove the IP address before continu
 **5**. Verify the VLAN configuration.
 
     $ brctl show
+
     bridge name     bridge id               STP enabled     interfaces
     br100           8000.90b11cf49d3c       no              e101-001-0.100
 
-### Add Linux interface
+### Add untagged member to VLAN
 
 **1**. Add a Linux interface directly to a Linux bridge as an untagged member without creating a separate VLAN-specific virtual link. The interface does not have the .100 suffix, which means the interface is an untagged VLAN member.
 
@@ -57,6 +59,7 @@ If the interface already has an IP address, remove the IP address before continu
 **2**. Verify the VLAN configuration — a physical port can be an untagged member of only a single VLAN, and you can add a physical port as a tagged member of multiple VLANs.
 
     $ brctl show
+
     bridge name     bridge id               STP enabled     interfaces
     br100           8000.90b11cf49d3c       no              e101-001-0.100
 
@@ -65,7 +68,9 @@ If the interface already has an IP address, remove the IP address before continu
 **1**. To add the same port to a second VLAN, create another VLAN tagged virtual link on the e101-001-0 interface and add the new virtual link to the Linux bridge instance.
 
     $ brctl addbr br200**
+
     $ ip link add link e101-001-0 name e101-001-0.200 type vlan id 200**
+
     $ brctl addif br200 e101-001-0.200**
 
 > **NOTE**: All interfaces in a bridge instance must be either untagged or have the same tagged VLAN ID. You cannot configure e101-001-0.100 and e101-002-0.200 in the same Linux bridge instance.
@@ -73,15 +78,18 @@ If the interface already has an IP address, remove the IP address before continu
 **2**. Verify the VLAN configuration.
 
     $ brctl show
+
     bridge name     bridge id               STP enabled     interfaces
     br100           8000.90b11cf49d3c       no              e101-001-0.100
                                                             e101-002-0
     br200           8000.90b11cf49d3c       no              e101-001-0.200
 
-### Add Linux bond interface
+### Add Linux bond interface to VLAN domain
+
 Add a Linux bond interface to a VLAN domain — bond1 is a Linux interface that maps to a LAG port in the NPU. Add the LAG port to the VLAN associated with the bridge instance in the NPU.
 
     $ ip link add link bond1 name bond1.200 type vlan id 200
+
     $ brctl addif br200 bond1.200
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/add_linux_bond_interface.png)
@@ -95,7 +103,8 @@ Add a Linux bond interface to a VLAN domain — bond1 is a Linux interface that 
     $ brctl delbr br200
 
 ##  Spanning-tree provisioning (STP)
-The OPX software supports spanning-tree provisioning using the CPS API:
+
+OPX supports spanning-tree provisioning using the CPS API:
 
 - Create a new spanning-tree group
 - Add VLANs to a spanning-tree group
