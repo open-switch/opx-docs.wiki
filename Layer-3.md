@@ -302,4 +302,4 @@ Free range routing (FRR) is an open-source routing application that provides OSP
 
 The FRR architecture consists of a core daemon zebra, which acts as an abstraction layer to the underlying Linux kernel and presents a Zserv API over a Unix or TCP socket to FRR clients. The Zserv clients implement a routing protocol and communicate routing updates to the zebra daemon. See [FRR](github.com/opensourcerouting/frr) for complete information.
 
-![](https://github.com/open-switch/opx-docs/blob/master/images/ipv4_routing_topology.png)
+![](https://github.com/open-switch/opx-docs/blob/master/images/oe_quagga.png)
