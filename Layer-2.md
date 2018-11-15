@@ -1,5 +1,7 @@
 This information describes configuring Layer 2 using Linux commands and includes VLAN bridging, spanning-tree provisioning (STP), link layer discovery protocol (LLDP), and MAC address forwarding database (FDB). You can also write applications that access the CPS API to configure Layer 2.
 
+You can configure Layer 2 MAC addresses and VLAN learning and forwarding properties in support of Layer 2 bridging. The device learns unicast MAC addresses to avoid flooding the packets to all the ports in a bridge domain. If the bridge receives a control protocol data unit (PDU) which does not have a corresponding protocol configured, the control PDU is considered as an unknown multicast data packet, and the packets are flooded across all ports that are part of the same bridge domain. If the bridge has the protocol corresponding to the PDU configured, the control PDU is considered as a control packet and is processed by the routing engine.
+
 ## VLAN bridging
 The OPX software supports Layer 2 VLAN bridging by modeling each VLAN as a separate Linux bridge instance. Each physical or LAG port that is a VLAN member is modeled by adding its corresponding Linux interface to the bridge instance. See [VLAN application examples](https://github.com/open-switch/opx-docs/wiki/VLAN-application-examples) for more information.
 
