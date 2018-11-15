@@ -366,3 +366,28 @@ The daemons file is stored in the `/etc/frr` directory. All routing protocol dae
     Building Configuration...
       Integrated configuration saved to /etc/frr/frr.conf
       [OK]
+
+### FRR persistent configuration
+
+The FRR service does not automatically start at system reboot. To start the service, you must add `network-online.target`.
+
+    $ vim.tiny /lib/systemd/system/graphical.target
+
+Usage:
+
+    #  This file is part of systemd.
+    #
+    #  systemd is free software; you can redistribute it and/or modify it
+    #  under the terms of the GNU Lesser General Public License as published by
+    #  the Free Software Foundation; either version 2.1 of the License, or
+    #  (at your option) any later version.
+    [Unit]
+    Description=Graphical Interface
+    Documentation=man:systemd.special(7)
+    Requires=multi-user.target <uicontrol>network-online.target</uicontrol>
+    After=multi-user.target <uicontrol>network-online.target</uicontrol>
+    Conflicts=rescue.target
+    Wants=display-manager.service
+    AllowIsolate=yes
+
+See [FRR](http://github.com/opensourcerouting/frr) for complete information.
