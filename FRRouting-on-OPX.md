@@ -9,12 +9,12 @@ OPX developers are in the process of validating FRRouting version 6.0 on OPX ver
 |BGP IPv4 | ✔️ | Tested BGP IPv4 neighborship / route learning |
 |BGP IPv6 | ✔️ | Tested BGP IPv6 neighborship, Next hop changes with link local and global ipv6 addresses, Local preference with IPv6 , Data traffic check with non-ECMP/ECMP |
 |BGP 4-byte AS | ✔️ | Only 4 byte ASPlain format is supported|
-|BGP Unnumbered | 🔶 | BGP unnumbered doesn't work from FRR version 5.0.1. Raised a bug in FRR: https://github.com/FRRouting/frr/issues/3251 |
+|BGP Unnumbered | 🔶 | BGP unnumbered doesn't work from FRR version 5.0.1. Raised a bug in FRR: https://github.com/FRRouting/frr/issues/3251 -- workaround is to not configure `capability extended next hop` on the peer |
 |BGP Max-paths 64| ✔️ | |
 |BGP Shutdown Message| ✔️ | Tested BGP neighborship shutdown with ENHE |
 |BGP Large Community| ✔️ | Tested BGP community and large-community attribute |
 |BGP BFD (single-hop)| ✔️ | Tested using BFDd introduced in FRR 6.0 |
-|BGP BFD (multi-hop)| ❌ | Tested using BFDd introduced in FRR 6.0, will file bugs against FRR |
+|BGP BFD (multi-hop)| ❌ | Tested using BFDd introduced in FRR 6.0, ran into this, which was since fixed: https://github.com/FRRouting/frr/pull/3218 |
 |BGP Route Reflectors | ✔️  |  |
 |BGP ECMP | ✔️  |  |
 |BGP add-path RX/TX | ✔️  | Tested with IBGP route reflectors where the RR sends multiple paths for the same prefix to client (client to client through RR)  |
