@@ -391,3 +391,9 @@ Usage:
     AllowIsolate=yes
 
 See [FRR](http://github.com/opensourcerouting/frr) for complete information.
+
+## Routing use case using FRR
+
+This use case describes how to configure BGP using FRR in a spine/leaf network. See [FRR](http://github.com/opensourcerouting/frr) for complete information.
+
+![](https://github.com/open-switch/opx-docs/blob/master/images/oe_bgpquagga.png)
