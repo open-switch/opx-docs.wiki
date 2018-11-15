@@ -303,3 +303,52 @@ Free range routing (FRR) is an open-source routing application that provides OSP
 The FRR architecture consists of a core daemon zebra, which acts as an abstraction layer to the underlying Linux kernel and presents a Zserv API over a Unix or TCP socket to FRR clients. The Zserv clients implement a routing protocol and communicate routing updates to the zebra daemon. See [FRR](github.com/opensourcerouting/frr) for complete information.
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/oe_quagga.png)
+
+### FRR configuration
+
+The daemons file is stored in the `/etc/frr` directory. All routing protocol daemons installed with FRR are disabled by default. You must enable the zebra daemon to install the routes in the kernel routing table.
+
+**1**. Open the daemons file for editing and change the daemon status to `yes`.
+
+    $ vim /etc/frr
+
+    zebra=yes
+    bgpd=yes
+    ospfd=no
+    ospf6d=no
+    ripd=no
+    ripngd=no
+    isisd=no
+    babeld=no
+
+**2**. Create the `frr.conf` configuration file.
+
+    $ touch /etc/frr/frr.conf
+
+**3**. Restart the FRR service.
+
+    $ /etc/frr# service frr restart
+
+**4**. View the status of the FRR protocol daemons.
+
+    root@OPX:/etc/frr# service frr status
+    ? frr.service - FRRouting
+       Loaded: loaded (/lib/systemd/system/frr.service; enabled)
+       Active: active (running) since Wed 2018-07-25 21:17:14 UTC; 28s ago
+      Process: 10771 ExecStop=/usr/lib/frr/frr stop (code=exited, status=0/SUCCESS)
+      Process: 10843 ExecStart=/usr/lib/frr/frr start (code=exited, status=0/SUCCESS)
+       CGroup: /system.slice/frr.service
+               ??10859 /usr/lib/frr/zebra -s 90000000 --daemon -A 127.0.0.1
+               ??10866 /usr/lib/frr/bgpd --daemon -A 127.0.0.1
+               ??10873 /usr/lib/frr/watchfrr -adz -r /usr/sbin/servicebBfrrbBrest...
+
+    Nov 25 21:17:13 OPX frr[10843]: Loading capability module if not yet done.
+    Nov 25 21:17:13 OPX frr[10843]: Starting Frr daemons (prio:10):. zebra. bgpd.
+    Nov 25 21:17:13 OPX watchfrr[10873]: watchfrr 3.0.3 watching [zebra bgpd], ...t]
+    Nov 25 21:17:14 OPX watchfrr[10873]: zebra state -&gt; up : connect succeeded
+    Nov 25 21:17:14 OPX watchfrr[10873]: bgpd state -&gt; up : connect succeeded
+    Nov 25 21:17:14 OPX watchfrr[10873]: Watchfrr: Notifying Systemd we are up ...ng
+    Nov 25 21:17:14 OPX frr[10843]: Starting Frr monitor daemon: watchfrr.
+    Nov 25 21:17:14 OPX frr[10843]: Exiting from the script
+    Nov 25 21:17:14 OPX systemd[1]: Started FRRouting.
+    Hint: Some lines were ellipsized, use -l to show in full.
