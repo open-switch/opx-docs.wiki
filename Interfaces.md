@@ -67,9 +67,15 @@ Using a breakout cable, you can split a 40GbE physical port into four (quad) 10G
 
 Use the `opx-config-fanout` command to fanout a 40GbE port, and return the physical port to 40G operation.
 
-    opx-config-fanout <port> <mode> <speed>
+    opx-config-fanout portID <mode> <interface_speed>
 
-### Fanout example
+* `portID` — name of the interface (such as e101-001-0)
+* `mode` — name of the breakout mode which is one of 4x1, 2x1 or 1.1
+* `interface_speed` — speed of the breakout interface (such as 10G, 25G, 100G, and so on)
+
+> **NOTE**: To have fanout settings that persist across reboots, use the `dn_nas_fanout_init_config.xml` file.
+
+### Configure fanout interface 10G
 
     $ opx-config-fanout e101-001-0 4x1 10g
     Deleting.. e101-001-0
@@ -80,7 +86,7 @@ Use the `opx-config-fanout` command to fanout a 40GbE port, and return the physi
     Creating interface e101-001-4
     Successfully created interfaces...
 
-### Fanin example
+### Unconfigue fanout interface 10G
 
     $ opx-config-fanout e101-001-1 1x1 40g
     Deleting.. e101-001-1
