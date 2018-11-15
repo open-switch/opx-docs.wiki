@@ -26,44 +26,55 @@ This command attaches a new MAC-VLAN link to a physical interface, then moves th
 If using FRR, run Zebra with `–n` option to set the VRF backend based on Linux network namespaces.
 
     $ opx-config-vrf --show
+
     Key: 1.292.19136521.
     ni/network-instances/network-instance/name = blue
     Key: 1.292.19136521.
     ni/network-instances/network-instance/name = default
 
     root@OPX:~# ip netns list
+
     default
     blue (id: 1)
 
     root@OPX:~# vtysh
+
     Hello, this is FRRouting (version 5.0.1).
     Copyright 1996-2005 Kunihiro Ishiguro, et al.
 
     OPX# sh vrf
+
     vrf blue id 1 netns /run/netns/blue
 
 ### Delete VRF
+
 First remove ports from the VRF, then delete the VRF.
 
     $ opx-config-vrf --removeport --vrf blue --port e101-001-0
+
     Configuration Successful...
 
     root@OPX:~# opx-config-vrf --delete --vrf blue
+
     Configuration Successful...
 
     root@OPX:~# ip netns
+
     root@OPX:~#                                                                           
 
 ## IPv4 routing
+
 A routing table entry consists of a destination IP address prefix and at least one next-hop address or a Linux interface.
 
     $ ip route show
+
     default dev eth0  scope link
     3.3.3.0/24 dev e101-003-0  proto kernel  scope link  src 3.3.3.1
 
     $ ip route add 11.10.10.0/24  dev e101-003-0
 
     $ ip route show
+
     default dev eth0  scope link
     3.3.3.0/24 dev e101-003-0  proto kernel  scope link  src 3.3.3.1
     11.10.10.0/24 dev e101-003-0  scope link
@@ -73,6 +84,7 @@ A routing table entry consists of a destination IP address prefix and at least o
     $ ip route add 30.30.30.0/24 via 3.3.3.3
 
     $ ip route show
+
     default dev eth0  scope link
     3.3.3.0/24 dev e101-003-0   proto kernel  scope link  src 3.3.3.1
     30.30.30.0/24 via 3.3.3.3 dev e101-003-0
@@ -82,6 +94,7 @@ A routing table entry consists of a destination IP address prefix and at least o
     $ ip route delete 11.10.10.0/24
 
     $ ip route show
+
     default dev eth0  scope link
     3.3.3.0/24 dev e101-003-0  proto kernel  scope link  src 3.3.3.1
 
@@ -93,12 +106,14 @@ You can add, delete, or modify the IPv6 routes and next-hops in the IPv6 routing
     $ ip -6 route  add 5::5/64 via 3::3
 
     $ ip -6 route show
+
     3::/64 dev e101-003-0  proto kernel  metric 256
     5::/64 via 3::3 dev e101-003-0  metric 1024
 
 ### Debug and troubleshoot IPv6 routing
 
     $ ip monitor
+
     30.30.30.0/24 via 3.3.3.3 dev e00-3
     3::/64 via 3::3 dev e101-003-0  metric 1024
     5::/64 via 3::3 dev e101-003-0  metric 1024
@@ -109,6 +124,7 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
 ###  Configure and view kernel ARP table entries
 
     $ arp -n
+
     Address HWtype HWaddress Flags Mask Iface 3.3.3.4 ether 90:b1:1c:f4:9d:44 C
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/arp_table_entry.png)
@@ -118,6 +134,7 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
     $ ifconfig e101-003-0 inet6 add 3::1/64
 
     $ ifconfig e101-003-0
+
     e101-003-0 Link encap:Ethernet  HWaddr 90:b1:1c:f4:a8:ea
     inet addr:3.3.3.1  Bcast:3.3.3.255  Mask:255.255.255.0
     inet6 addr: 3::1/64 Scope:Global
@@ -132,15 +149,18 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
 ### View IPv6 neighbor table
 
     $ ip -6 neighbor show
+
     3::3 dev e101-003-0  lladdr 90:b1:1c:f4:9d:44 router REACHABLE
 
 ### Ping IPv6 neighbor
 
     $ ping6 3::3 
+
     PING 3::3(3::3) 56 data bytes 
     64 bytes from 3::3: icmp_seq=1 ttl=64 time=1.74 ms
 
     $ tcpdump -i e101-003-0 
+
     tcpdump: verbose output suppressed, use -v or -vv for full protocol decode 
     listening on e101-003-0, link-type EN10MB (Ethernet), capture size 262144 bytes 
     04:30:17.053115 IP6 3::1 > 3::3: ICMP6, echo request, seq 8, length 64
@@ -153,6 +173,7 @@ The Linux networking stack supports ECMP by adding multiple next-hops to the rou
     $ ip route add 40.40.40.0/24 nexthop via 3.3.3.6 nexthop via 4.4.4.7
 
     $ ip route show
+
     default dev eth0  scope link
     3.3.3.0/24 dev e101-003-0  proto kernel  scope link  src 3.3.3.1
     40.40.40.0/24
@@ -162,6 +183,7 @@ The Linux networking stack supports ECMP by adding multiple next-hops to the rou
 > **NOTE**: The Linux kernel provides limited support for IPv6 multi-path routing.
 
 ## Layer 3 routing topology example
+
 When you configure an IP address, use any Linux utility command such as `ip addr add` or `ifconfig` to configure an interface.
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/ipv4_routing_topology.png)
@@ -169,16 +191,19 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 ### Configure IP address on R1
 
     $ ip addr add 10.1.1.1/24 dev e101-007-0
+
     $ ip addr add 11.1.1.1/24 dev e101-001-0
 
 ### Configure IP address on R2
 
     $ ip addr add 10.1.1.2/24 dev e101-007-0
+
     $ ip addr add 12.1.1.1/24 dev e101-001-0
 
 ### Verify IP address configuration on R1
 
     $ ip addr show e101-007-0
+
     16: e101-007-0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group
     default qlen 500
        link/ether 74:e6:e2:f6:af:87 brd ff:ff:ff:ff:ff:ff
@@ -188,6 +213,7 @@ When you configure an IP address, use any Linux utility command such as `ip addr
           valid_lft forever preferred_lft forever
 
     $ ip addr show e101-001-0
+
     10: e101-001-0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group
     default qlen 500
        link/ether 74:e6:e2:f6:af:81 brd ff:ff:ff:ff:ff:ff
@@ -199,6 +225,7 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 ### Verify IP address configuration on R2
 
     $ ip addr show e101-007-0
+
     16: e101-007-0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group
     default qlen 500
        link/ether 74:e6:e2:f6:ba:87 brd ff:ff:ff:ff:ff:ff
@@ -208,6 +235,7 @@ When you configure an IP address, use any Linux utility command such as `ip addr
           valid_lft forever preferred_lft forever
 
     $ ip addr show e101-001-0
+
     10: e101-001-0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group
     default qlen 500
        link/ether 74:e6:e2:f6:ba:81 brd ff:ff:ff:ff:ff:ff
@@ -219,6 +247,7 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 ### Enable interfaces on R1 and R2
 
     $ ip link set dev e101-007-0 up
+
     $ ip link set dev e101-001-0 up
 
 ### Configure static route on server on R1
@@ -236,6 +265,7 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 ### View ARP table on R1
 
     $ arp -n
+
     Address      HWtype  HWaddress           Flags Mask      Iface
     11.1.1.2     ether   00:00:00:1d:9a:bd   C               e101-001-0
     10.1.1.2     ether   74:e6:e2:f6:ba:87   C               e101-007-0
@@ -243,6 +273,7 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 ### View ARP table on R2
 
     $ arp -n
+
     Address      HWtype  HWaddress           Flags Mask      Iface
     10.1.1.1     ether   74:e6:e2:f6:af:87   C               e101-007-0
     12.1.1.2     ether   00:00:00:1d:9a:be   C               e101-001-0
@@ -250,4 +281,5 @@ When you configure an IP address, use any Linux utility command such as `ip addr
 See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples) for information on how to program routines using the CPS API.
 
 ## Dynamic routing
+
 To enable dynamic routing, configure BGP and OSPF using open-source routing stacks, such as Quagga, Bird, and other third-party applications.
