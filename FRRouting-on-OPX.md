@@ -249,7 +249,6 @@ This use case describes how to configure BGP using FRR in a spine/leaf network.
 **1**. Verify BGP neighbors from Leaf1 and Leaf2. 
 
     leaf1# show ip bgp sum
-
     BGP router identifier 20.20.20.20, local AS number 64501 vrf-id 0
     RIB entries 11, using 1232 bytes of memory
     Peers 2, using 9136 bytes of memory
@@ -270,3 +269,103 @@ This use case describes how to configure BGP using FRR in a spine/leaf network.
     40.1.1.1  4 64501  192  204  1 0 0 02:39:42  4
 
     Total number of neighbors 2
+
+**2**. Verify BGP neighbors from Spine1 and Spine 2.
+
+    spine1# show ip bgp sum
+    BGP router identifier 20.20.20.21, local AS number 64555 vrf-id 0
+    RIB entries 11, using 1232 bytes of memory
+    Peers 2, using 9136 bytes of memory
+
+    Neighbor  V AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+    10.1.1.0  4 64501  199  201  1 0 0 02:40:55  3
+    40.1.1.0  4 64502  202  198  1 0 0 02:41:01  3
+
+    Total number of neighbors 2
+
+    spine2# show ip bgp sum
+    BGP router identifier 30.20.20.21, local AS number 64555 vrf-id 0
+    RIB entries 11, using 1232 bytes of memory
+    Peers 2, using 9136 bytes of memory
+
+    Neighbor  V AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+    20.1.1.0  4 64501  206  206  1 0 0 02:43:06  3
+    30.1.1.0  4 64502  197  203  1 0 0 02:43:20  3
+
+    Total number of neighbors 2
+
+**3**. Verify BGP neighbors from Spine1 and Spine2.
+
+    spine1# show ip bgp sum
+    BGP router identifier 40.20.20.22, local AS number 64555 vrf-id 0
+    RIB entries 11, using 1232 bytes of memory
+    Peers 2, using 9136 bytes of memory
+
+    Neighbor  V AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+    10.1.1.1  4 64501  199  201  1 0 0 02:40:55  3
+    40.1.1.1  4 64502  202  198  1 0 0 02:41:01  3
+
+    Total number of neighbors 2
+
+    spine2# show ip bgp sum
+    BGP router identifier 30.20.20.22, local AS number 64555 vrf-id 0
+    RIB entries 11, using 1232 bytes of memory
+    Peers 2, using 9136 bytes of memory
+
+    Neighbor  V AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+    20.1.1.1  4 64501  206  206  1 0 0 02:43:06  3
+    30.1.1.1  4 64502  197  203  1 0 0 02:43:20  3
+
+    Total number of neighbors 2
+
+**4**. Verify that the server route is ECMP in the routing table from Leaf1 and Leaf2. 
+
+    leaf1# show ip route
+    Codes: K - kernel route, C - connected, S - static, R - RIP,
+        O - OSPF, I - IS-IS, B - BGP, A - Babel,
+        &gt; - selected route, * - FIB route
+
+    C&gt;* 10.1.1.0/24 is directly connected, e101-049-0
+    C&gt;* 11.1.1.0/24 is directly connected, e101-001-0
+    B&gt;* 12.1.1.0/24 [20/0] via 10.1.1.2, e101-049-0, 02:44:45
+      *     via 20.1.1.2, e101-051-0, 02:44:45
+    C&gt;* 20.1.1.0/24 is directly connected, e101-051-0
+    B&gt;* 30.1.1.0/24 [20/0] via 20.1.1.2, e101-051-0, 02:09:44
+    B&gt;* 40.1.1.0/24 [20/0] via 10.1.1.2, e101-049-0, 02:11:50
+    C&gt;* 127.1.1.0/8 is directly connected, lo
+
+    leaf2# show ip route
+    Codes: K - kernel route, C - connected, S - static, R - RIP,
+        O - OSPF, I - IS-IS, B - BGP, A - Babel,
+        &gt; - selected route, * - FIB route
+
+    B&gt;* 10.1.1.0/24 [20/0] via 40.1.1.2, e101-020-0, 02:12:43
+    B&gt;* 11.1.1.0/24 [20/0] via 30.1.1.2, e101-032-0, 02:45:14
+      *     via 40.1.1.2, e101-020-0, 02:45:14 
+    C&gt;* 12.1.1.0/24 is directly connected, e101-001-0
+    B&gt;* 20.1.1.0/24 [20/0] via 30.1.1.2, e101-032-0, 02:10:16
+    C&gt;* 30.1.1.0/24 is directly connected, e101-032-0
+    C&gt;* 40.1.1.0/24 is directly connected, e101-020-0
+    C&gt;* 127.1.1.0/8 is directly connected, lo
+
+**5**. Verify that the server route is ECMP in the Linux routing table from Leaf1 and Leaf2.
+
+    $ ip route show
+    10.1.1.0/24 dev e101-049-0  proto kernel  scope link  src 10.1.1.1
+    11.1.1.0/24 dev e101-001-0  proto kernel  scope link  src 11.1.1.1
+    12.1.1.0/24  proto zebra
+        nexthop via 10.1.1.2  dev e101-049-0 weight 1
+        nexthop via 20.1.1.2  dev e101-051-0 weight 1 
+    20.1.1.0/24 dev e101-051-0  proto kernel  scope link  src 20.1.1.1
+    30.1.1.0/24 via 20.1.1.2 dev e101-051-0  proto zebra
+    40.1.1.0/24 via 10.1.1.2 dev e101-049-0  proto zebra
+
+    $ ip route show
+    10.1.1.0/24 via 40.1.1.2 dev e101-020-0  proto zebra
+    11.1.1.0/24  proto zebra
+        nexthop via 30.1.1.2  dev e101-032-0 weight 1
+        nexthop via 40.1.1.2  dev e101-020-0 weight 1 
+    12.1.1.0/24 dev e101-001-0  proto kernel  scope link  src 12.1.1.1
+    20.1.1.0/24 via 30.1.1.2 dev e101-032-0  proto zebra
+    30.1.1.0/24 dev e101-032-0  proto kernel  scope link  src 30.1.1.1
+    40.1.1.0/24 dev e101-020-0  proto kernel  scope link  src 40.1.1.1
