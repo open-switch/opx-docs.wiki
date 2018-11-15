@@ -41,6 +41,14 @@ The status of a physical port is administratively down by default. Each interfac
         link/ether 90:b1:1c:f4:ab:f2 brd ff:ff:ff:ff:ff:ff
         alias NAS## 0 29
 
+### Configure L3 IPv4 address
+
+    $ ip addr add 10.1.1.1/24 dev e101-001-0
+
+### Configure L3 IPv6 address
+
+    $ ip -6 addr add 2000::1/64 dev e101-001-0
+
 ### Show interface parameters
 
     $ ip addr show e101-001-0
