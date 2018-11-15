@@ -176,12 +176,11 @@ OPX uses ARP and neighbor table entries to resolve adjacencies by using the host
     listening on e101-003-0, link-type EN10MB (Ethernet), capture size 262144 bytes 
     04:30:17.053115 IP6 3::1 > 3::3: ICMP6, echo request, seq 8, length 64
 
-NEXT-HOP
-
 ## Equal cost multi-path (ECMP)
+
 The Linux networking stack supports ECMP by adding multiple next-hops to the route.
 
-### Configure ECMP route
+### Configure next-hop routing
 
     $ ip route add 40.40.40.0/24 nexthop via 3.3.3.6 nexthop via 4.4.4.7
 
