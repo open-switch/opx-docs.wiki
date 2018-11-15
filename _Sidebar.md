@@ -16,11 +16,11 @@
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 * **Configure**
   * [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
+  * [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting-on-OPX)
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
   * [TACACS+](https://github.com/open-switch/opx-docs/wiki/TACACS)
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
-  * [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting-on-OPX)
   * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 * **Develop**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
