@@ -402,3 +402,11 @@ This use case describes how to configure BGP using FRR in a spine/leaf network.
 |:---|:---|:---|:---|
 | Leaf1-to-Spine1 | 10.1.1.0/24 | Leaf1 | 64501 |
 |  |  |  Spine 1 | 64555 |
+| Leaf1-to-Spine2 | 20.1.1.0/24 | Leaf1 | 64501 |
+|  |  |  Spine 2 | 64555 |
+| Leaf2-to-Spine1 | 40.1.1.0/24 | Leaf2 | 64502 |
+|  |  |  Spine 1 | 64555 |
+| Leaf2-to-Spine2 | 30.1.1.0/24 | Leaf2 | 64502 |
+|  |  |  Spine 2 | 64555 |
+| Leaf1-to-Server1 | 11.1.1.0/24 | Leaf1 | 64501 |
+| Leaf2-to-Server2 | 12.1.1.0/24 | Leaf2 | 64502 |
