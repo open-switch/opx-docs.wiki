@@ -507,3 +507,30 @@ This use case describes how to configure BGP using FRR in a spine/leaf network.
 
     leaf2(config)# router bgp 64502
     leaf2(conf-router-bgp-64502)# maximum-paths 16
+
+### Verify spine/leaf configuration
+
+**1**. Verify BGP neighbors from Leaf1 and Leaf2. 
+
+    leaf1# show ip bgp sum
+
+    BGP router identifier 20.20.20.20, local AS number 64501 vrf-id 0
+    RIB entries 11, using 1232 bytes of memory
+    Peers 2, using 9136 bytes of memory
+
+    Neighbor  V AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+    10.1.1.1  4 64501  196  201  1 0 0 02:39:02  4
+    20.1.1.1  4 64501  195  206  1 0 0 02:38:57  4
+
+    Total number of neighbors 2
+
+    leaf2# show ip bgp sum
+    BGP router identifier 30.20.20.20, local AS number 64501 vrf-id 0
+    RIB entries 11, using 1232 bytes of memory
+    Peers 2, using 9136 bytes of memory
+
+    Neighbor  V AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+    30.1.1.1  4 64501  196  197  1 0 0 02:39:45  4
+    40.1.1.1  4 64501  192  204  1 0 0 02:39:42  4
+
+    Total number of neighbors 2
