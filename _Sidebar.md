@@ -20,6 +20,7 @@
   * [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
   * [TACACS+](https://github.com/open-switch/opx-docs/wiki/TACACS)
   * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
+  * [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting-on-OPX)
   * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 * **Develop**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
