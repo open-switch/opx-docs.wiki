@@ -334,7 +334,7 @@ The daemons file is stored in the `/etc/frr` directory. All routing protocol dae
     root@OPX:/etc/frr# service frr status
     ? frr.service - FRRouting
        Loaded: loaded (/lib/systemd/system/frr.service; enabled)
-       Active: active (running) since Wed 2018-07-25 21:17:14 UTC; 28s ago
+       Active: active (running) since Wed 2018-11-25 21:17:14 UTC; 28s ago
       Process: 10771 ExecStop=/usr/lib/frr/frr stop (code=exited, status=0/SUCCESS)
       Process: 10843 ExecStart=/usr/lib/frr/frr start (code=exited, status=0/SUCCESS)
        CGroup: /system.slice/frr.service
@@ -352,3 +352,17 @@ The daemons file is stored in the `/etc/frr` directory. All routing protocol dae
     Nov 25 21:17:14 OPX frr[10843]: Exiting from the script
     Nov 25 21:17:14 OPX systemd[1]: Started FRRouting.
     Hint: Some lines were ellipsized, use -l to show in full.
+
+**5**. Access the FRR shell.
+
+    $ vtysh
+    Hello, this is FRR (version 3.0.3)
+    Copyright 1996-2017 Kunihiro Ishiguro, et al.
+    OPX#
+
+**6**. Save the configuration changes.
+
+    $ write memory
+    Building Configuration...
+      Integrated configuration saved to /etc/frr/frr.conf
+      [OK]
