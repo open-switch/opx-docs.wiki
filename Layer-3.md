@@ -394,6 +394,11 @@ See [FRR](http://github.com/opensourcerouting/frr) for complete information.
 
 ## Routing use case using FRR
 
-This use case describes how to configure BGP using FRR in a spine/leaf network. See [FRR](http://github.com/opensourcerouting/frr) for complete information.
+This use case describes how to configure BGP using FRR in a spine/leaf network. 
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/oe_bgpquagga.png)
+
+| Link | Network | Link nodes | BGP AS number |
+|:---|:---|:---|:---|
+| Leaf1-to-Spine1 | 10.1.1.0/24 | Leaf1 | 64501 |
+|  |  |  Spine 1 | 64555 |
