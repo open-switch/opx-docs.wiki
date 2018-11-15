@@ -21,8 +21,8 @@
 ### Configure
 - [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
-  - [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2)
-  - [Layer 3](https://github.com/open-switch/opx-docs/wiki/Layer-3)
+  - [Layer 2 bridging](https://github.com/open-switch/opx-docs/wiki/Layer-2)
+  - [Layer 3 routing](https://github.com/open-switch/opx-docs/wiki/Layer-3)
   - [Monitoring](https://github.com/open-switch/opx-docs/wiki/Monitoring)
   - [Access control lists (ACLs)](https://github.com/open-switch/opx-docs/wiki/Access-control-lists-(ACLs))
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
