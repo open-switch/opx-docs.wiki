@@ -9,3 +9,20 @@ Before installing a package, you must first configure the IP address of the Mana
 > **NOTE**: Ensure that the URLs in the sources list configuration files point to the proper repository before installing a Linux package.
 
 Use the `apt-get update` command before installing a package, and use the `dpkg —s package_name` command to check the installation status of a particular package.
+
+## System services
+
+To check the status of a service, use the `service service_name status` command to check if the service is up and running, or inactive.
+
+### Check service status
+
+```
+$ systemctl status opx-pysnmp 
+  opx-pysnmp.service - PySNMP agents 
+   Loaded: loaded (/lib/systemd/system/opx-pysnmp.service; enabled) 
+   Active: active (running) since Fri 2018-11-02 17:34:15 UTC; 30s ago
+Main PID: 393 (SNMPAgent) 
+   CGroup: /system.slice/opx-pysnmp.service 
+           └─393 /usr/bin/python /usr/sbin/SNMPAgent
+November 04 11:39:15 OPX systemd[1]: Started PySNMP agent.
+```
