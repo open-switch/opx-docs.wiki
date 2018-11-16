@@ -1,6 +1,6 @@
 This information describes how to manage Linux packages and system services.
 
-### Manage Linux packages
+## Manage Linux packages
 
 Use standard Linux utilities to manage Linux packages. These utilities provide a simple way to retrieve and install packages from multiple sources using the Linux command line.
 
