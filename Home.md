@@ -33,6 +33,24 @@
 - [Zero-touch provisioning (ZTP)](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
 - [OPX porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
+### Administer
+- [[System utility commands]]
+- Default XML configuration files
+- Operations
+- Maintenance
+- Monitoring
+- Upgrade software image
+- Boot different ONIE mode
+- Puppet open source
+
+### Troubleshoot
+- Debug port interfaces
+- Layer 2 troubleshooting
+- Layer 3 troubleshooting
+- Log management
+- Password recovery
+- Port statistics
+
 ### Develop
 - [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
