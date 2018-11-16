@@ -63,9 +63,12 @@ $ opx-show-stats vlan_stat [vlan_ifname] {filter_list}
 $ opx-show-stats clear [iface_name]
 ```
 
-XXX
+### Clear port statistics
 
-Use the `base-show-stats` and `base-ethtool` commands to display statistical information about ports/VLANs, and installed transceivers.
+```
+$ opx-show-stats clear e101-001-0
+Success
+```
 
 ### View statistics for Linux interface e101-001-0
 
