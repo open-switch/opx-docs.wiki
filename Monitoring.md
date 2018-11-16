@@ -63,13 +63,6 @@ $ opx-show-stats vlan_stat [vlan_ifname] {filter_list}
 $ opx-show-stats clear [iface_name]
 ```
 
-### Clear port statistics
-
-```
-$ opx-show-stats clear e101-001-0
-Success
-```
-
 ### View statistics for Linux interface e101-001-0
 
     $ opx-show-stats if_stat e101-001-0
@@ -197,3 +190,10 @@ Success
     opx-pas/media/bias-high-warning-threshold =
     opx-pas/media/enhanced-options = 0
     opx-pas/media/media-category/qsfp-plus/max-case-temp = 70
+
+### Clear port statistics
+
+```
+$ opx-show-stats clear e101-001-0
+Success
+```
