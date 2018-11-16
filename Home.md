@@ -49,7 +49,6 @@
 - System utility commands
 - [[Default XML configuration files]]
 - [[Operations]]
-- [[Maintenance]]
 - Monitoring
 - Upgrade software image
 - Boot different ONIE mode
