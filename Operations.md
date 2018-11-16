@@ -1,6 +1,6 @@
 This information describes the configuration required for OpenSwitch OPX operation.
 
-### Configure Management interface IP address
+## Configure Management interface IP address
 
 Edit the `/etc/network/interfaces` file to configure the management IP address.
 
@@ -16,11 +16,11 @@ auto eth0
 $ service networking restart
 ```
 
-### Create user accounts
+## Create user accounts
 
 Use standard Linux commands to manage user accounts. Example Linux commands include `useradd`, `userdel`, `usermod`, and `passwd`. Configure access privileges with the `usermod` command.
 
-### Configure date and time
+## Configure date and time
 
 Use the `date` command or NTP to configure the date and time.
 
