@@ -31,7 +31,7 @@ See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programm
 
 > **NOTE**: OPX does not support Linux modeling of sFlow.
 
-## Statistics
+## Port statistics
 Use the `base-show-stats` and `base-ethtool` commands to display statistical information about ports/VLANs, and installed transceivers.
 
 | Command | Description |
