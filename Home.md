@@ -48,7 +48,7 @@
 ### Administer
 - System utility commands
 - [[Default XML configuration files]]
-- Operations
+- [[Operations]]
 - Maintenance
 - Monitoring
 - Upgrade software image
