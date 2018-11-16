@@ -40,7 +40,9 @@ OPX provides scripts to view statistical information about ports, VLANs, and ins
 
 * Display statistics and media information from a Linux interface which maps to a physical port. The output is a subset of the `opx-show-stats` output for the same physical port interface
 
-    $ opx-ethtool [-v | -e | -s | -S]
+```
+$ opx-ethtool [-v | -e | -s | -S]
+```
 
   — `-v` — displays version information
 
