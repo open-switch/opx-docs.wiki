@@ -36,7 +36,9 @@ OPX provides scripts to view statistical information about ports, VLANs, and ins
 
 * Display port statistics for all or a specified Linux interface which maps to physical ports. Enter a filter_list value to display specified statistics.
 
-    $ opx-show-stats if_stat [iface_name] {filter_list}
+```
+$ opx-show-stats if_stat [iface_name] {filter_list}
+```
 
 * Display statistics and media information from a Linux interface which maps to a physical port. The output is a subset of the `opx-show-stats` output for the same physical port interface
 
@@ -44,8 +46,24 @@ OPX provides scripts to view statistical information about ports, VLANs, and ins
 $ opx-ethtool [-v | -e | -s | -S]
 ```
 
-  — `-v` — displays version information
+  * `-v` — displays version information
+  * `-e` — displays media information from EEPROM
+  * `-s` — displays port speed, duplex, and auto-negotiation settings
+  * `-S` — displays port statistics
 
+* Display statistics from all or a specified VLAN. Enter a `filter_list` value to display specified statistics.
+
+```
+$ opx-show-stats vlan_stat [vlan_ifname] {filter_list}
+```
+
+* Delete port statistics for all or a specified Linux interface — command does not support deleting VLAN statistics.
+
+```
+$ opx-show-stats clear [iface_name]
+```
+
+XXX
 
 Use the `base-show-stats` and `base-ethtool` commands to display statistical information about ports/VLANs, and installed transceivers.
 
