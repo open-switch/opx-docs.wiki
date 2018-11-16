@@ -1,1 +1,1 @@
-© 2018 OpenSwitch project. All documentation is contributed to and made available by OpenSwitch OPX under the creative commons attribution 4.0 international license. All rights reserved.
+© 2018 OpenSwitch project. All documentation is contributed to and made available by OpenSwitch OPX under the creative commons attribution 4.0 international license.
