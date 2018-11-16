@@ -33,8 +33,20 @@
 - [Zero-touch provisioning (ZTP)](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
 - [OPX porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 
+### Develop
+- [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
+  - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
+  - [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
+  - [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
+- [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
+  - [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
+  - [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
+  - [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
+  - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
+  - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
+
 ### Administer
-- [[System utility commands]]
+- System utility commands
 - Default XML configuration files
 - Operations
 - Maintenance
@@ -50,18 +62,6 @@
 - Log management
 - Password recovery
 - Port statistics
-
-### Develop
-- [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
-  - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
-  - [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
-  - [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
-- [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
-  - [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
-  - [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
-  - [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
-  - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
-  - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
 ### Contribute
 - [To OpenSwitch OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
