@@ -32,6 +32,19 @@ See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programm
 > **NOTE**: OPX does not support Linux modeling of sFlow.
 
 ## Port statistics
+OPX provides scripts to view statistical information about ports, VLANs, and installed transceivers.
+
+* Display port statistics for all or a specified Linux interface which maps to physical ports. Enter a filter_list value to display specified statistics.
+
+    $ opx-show-stats if_stat [iface_name] {filter_list}
+
+* Display statistics and media information from a Linux interface which maps to a physical port. The output is a subset of the `opx-show-stats` output for the same physical port interface
+
+    $ opx-ethtool [-v | -e | -s | -S]
+
+  — `-v` — displays version information
+
+
 Use the `base-show-stats` and `base-ethtool` commands to display statistical information about ports/VLANs, and installed transceivers.
 
 | Command | Description |
