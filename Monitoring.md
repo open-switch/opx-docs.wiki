@@ -19,7 +19,7 @@ See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programm
 
 > **NOTE**: OPX does not support Linux modeling of port mirroring.
 
-## SFlow
+## SFlow provisioning
 sFlow monitors network traffic by sampling incoming and outgoing packets on physical ports. User applications can provision sFlow functionality using the CPS API:
 
 - Enable packet sampling on a physical port
