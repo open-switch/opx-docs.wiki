@@ -47,7 +47,7 @@
 
 ### Administer
 - System utility commands
-- Default XML configuration files
+- [[Default XML configuration files]]
 - Operations
 - Maintenance
 - Monitoring
