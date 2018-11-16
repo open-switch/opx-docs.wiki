@@ -26,3 +26,47 @@ Main PID: 393 (SNMPAgent)
            └─393 /usr/bin/python /usr/sbin/SNMPAgent
 November 04 11:39:15 OPX systemd[1]: Started PySNMP agent.
 ```
+
+### Stop service
+
+```
+$ systemctl stop opx-pysnmp
+$ service opx-pysnmp status
+  opx-pysnmp.service - PySNMP agents
+   Loaded: loaded (/lib/systemd/system/opx-pysnmp.service; enabled)
+   Active: inactive (dead) since Fri 2018-11-02 11:38:56 UTC; 1s ago
+  Process: 1229 ExecStart=/usr/sbin/SNMPAgent (code=killed, signal=KILL)
+Main PID: 1229 (code=killed, signal=KILL)
+
+November 04 11:38:56 OPX systemd[1]: Stopped PySNMP agent.
+```
+
+### Start service
+
+```
+$ systemctl start opx-pysnmp
+$ service opx-pysnmp status
+  opx-pysnmp.service - PySNMP agents
+   Loaded: loaded (/lib/systemd/system/opx-pysnmp.service; enabled)
+   Active: active (running) since Fri 2018-11-02 17:36:04 UTC; 18h ago
+Main PID: 1229 (SNMPAgent)
+   CGroup: /system.slice/opx-pysnmp.service
+           └─1229 /usr/bin/python /usr/sbin/SNMPAgent
+
+November 04 11:39:15 OPX systemd[1]: Started PySNMP agent.
+```
+
+### Restart service
+
+```
+$ systemctl restart opx-pysnmp
+$ service opx-pysnmp status
+  opx-pysnmp.service - PySNMP agents
+   Loaded: loaded (/lib/systemd/system/opx-pysnmp.service; enabled)
+   Active: active (running) since Fri 2018-11-03 11:39:15 UTC; 1s ago
+Main PID: 2507 (SNMPAgent)
+   CGroup: /system.slice/opx-pysnmp.service
+           └─2507 /usr/bin/python /usr/sbin/SNMPAgent
+
+November 04 11:39:15 OPX systemd[1]: Started PySNMP agent.
+```
