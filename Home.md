@@ -48,23 +48,6 @@
 
 ### Administer
 - [[System utility commands]]
-  - opx-alm-service
-  - opx-chassis-beacon
-  - opx-config-fanout
-  - opx-config-switch
-  - opx-config-vrf
-  - opx-ethtool
-  - opx-interface-beacon
-  - opx_logging_cli
-  - opx-show-alms
-  - opx-show-env
-  - opx-show-packages
-  - opx-show-stats
-  - opx-show-system-status
-  - opx-show-transceivers
-  - opx-show-version
-  - opx-switch-log
-  - opx-switch-profile
 - [[Default XML configuration files]]
 - [[Operations]]
 - [[Monitoring]]
