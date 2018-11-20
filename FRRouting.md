@@ -209,7 +209,7 @@ This use case describes how to configure BGP using FRR in a spine/leaf network.
     leaf2(config)# router bgp 64502
     leaf2(conf-router-bgp-64502)# maximum-paths 16
 
-#### Verify spine/leaf configuration
+## Verify spine/leaf configuration
 
 **1**. Verify BGP neighbors from Leaf1 and Leaf2. 
 
