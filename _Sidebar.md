@@ -34,7 +34,7 @@
   * [XML configuration files](https://github.com/open-switch/opx-docs/wiki/Default-XML-configuration-files)
   * [[Operations]]
   * [[Monitoring]]
-  * [[Boot different ONIE mode]]
+  * [Boot ONIE mode]((https://github.com/open-switch/opx-docs/wiki/Boot-different-ONIE-mode)
   * [[Puppet open source]]
 * **Troubleshoot**
 * **Contribute**
