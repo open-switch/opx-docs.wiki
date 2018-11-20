@@ -6,9 +6,11 @@ OPX commands are available for Linux management for release 3.0.0.
 
 Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports (if supported by the NPU). Each 4x10G port is represented by a Linux interface with a fan-out field in the interface name that identifies the 4x10G port.
 
-You can fan-out a 40GbE port or disable the fanned-out 4x10G configuration, then return the physical port to 40G operation. Use `true` to enable 4x10G fan-out on a 40GbE port, or use `false` to disable 4x10G fan-out on a 40GbE port.
+> **NOTE**: The fanout configuration can be saved persistently over reboots if you edit the `/etc/opx/dn_nas_fanout_init_config.xml` file on the target.
 
-    opx-config-fanout portID [true | false]
+You can fan-out a 40GbE port or disable the fanned-out 4x10G configuration, then return the physical port to 40G operation.
+
+    opx-config-fanout portID <mode> <interface_speed>
 
 ### Fan-out e101-005-0 port
 
