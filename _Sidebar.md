@@ -16,7 +16,7 @@
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 * **Configure**
   * [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
-  * [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting-on-OPX)
+  * [Port mirroring / sFlow](https://github.com/open-switch/opx-docs/wiki/Port-mirroring-and-sFlow)
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
   * [TACACS+](https://github.com/open-switch/opx-docs/wiki/TACACS)
@@ -31,6 +31,11 @@
   * [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 * **Administer**
+  * [[Default XML configuration files]]
+  * [[Operations]]
+  * [[Monitoring]]
+  * [[Boot different ONIE mode]]
+  * [[Puppet open source]]
 * **Troubleshoot**
 * **Contribute**
   * [OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
