@@ -18,7 +18,7 @@ Easily identify each time a beacon is sent to check for pending packets on the i
 
     opx-chassis-beacon [on | off]
 
-### Enable beacon LED
+#### Enable beacon LED
 
     $ opx-chassis-beacon on
 
@@ -32,7 +32,7 @@ You can fanout a 40GbE port, then return the physical port to 40G operation.
 
     opx-config-fanout portID <mode> <interface_speed>
 
-### Fanout e101-005-0 port
+#### Fanout e101-005-0 port
 
 ```
 $ opx-config-fanout e101-001-0 4x1 10g
@@ -45,7 +45,7 @@ Creating interface e101-001-4
 Successfully created interfaces...
 ```
 
-### Unconfigure fanout e101-005-0 port
+#### Unconfigure fanout e101-005-0 port
 
 ```
 # opx-config-fanout e101-001-0 1x1 40g
@@ -60,7 +60,7 @@ Deleting.. e101-001-4
 Completed...
 ```
 
-### Example dn_nas_fanout_init_config.xml
+#### Example dn_nas_fanout_init_config.xml
 
 ```
 <interfaces> 
@@ -75,12 +75,12 @@ Reconfigure MAC age-timer and set switch values, and display current switch valu
 
     opx-config-switch [set | show]
 
-### Set switch values
+#### Set switch values
 
     $ opx-config-switch set switch-id=0 mac-age-timer=1900
     Success
 
-### Show switch values
+#### Show switch values
 
     $ opx-config-switch show
     Key: 2.3.0966121.
@@ -120,14 +120,14 @@ Options:
 * `--removeport` — remove port from given VRF
 * `-s,--show` — display VRF parameter or show all parameters
 
-### Create VRF
+#### Create VRF
 
 ```
 $ opx-vrf-config --create --vrfblue --port e101-001-0
 Configuration successful...
 ```
 
-### Show VRF
+#### Show VRF
 
 ```
 $ opx-vrf-config --show
@@ -137,7 +137,7 @@ Key: 1.292.19136521.
 ni/network-instances/network-instance/name = default
 ```
 
-### Remove VRF
+#### Remove VRF
 
 ```
 $ opx-vrf-config --removeport --vrf blue --port e101-001-0
@@ -157,7 +157,7 @@ Options:
 * `-s` — display port speed, duplex, and auto-negotiation settings
 * `-S` — display port statistics
 
-### View port stats
+#### View port stats
 
     $ opx-ethtool -S e101-001-0
     Statistics for interface e101-001-0
