@@ -15,13 +15,13 @@ node 'R1.dell.com' {
    $int_enabled = true
    $int_loopback = '2.2.2.2'
    $int_layer3 = {
-      e101-019-0  =&gt; {'int'=&gt;'e101-019-0', 'address' =&gt; '19.0.0.1', 'netmask' =&gt; '255.255.255.0', 'cidr_netmask' =&gt; 24},
-      e101-020-0  =&gt; {'int'=&gt;'e101-020-0', 'address' =&gt; '20.0.0.1', 'netmask' =&gt; '255.255.255.0', 'cidr_netmask' =&gt; 24},
+      e101-019-0  => {'int'=>'e101-019-0', 'address' => '19.0.0.1', 'netmask' => '255.255.255.0', 'cidr_netmask' => 24},
+      e101-020-0  => {'int'=>'e101-020-0', 'address' => '20.0.0.1', 'netmask' => '255.255.255.0', 'cidr_netmask' => 24},
    }
 
    $bgp = {
-       myasn =&gt; 65000,
-       peergroupv4 =&gt; [ { name =&gt; 'R2', asn =&gt; 65000, peers =&gt; [ '19.0.0.2','20.0.0.2' ] } ]
+       myasn => 65000,
+       peergroupv4 => [ { name => 'R2', asn => 65000, peers => [ '19.0.0.2','20.0.0.2' ] } ]
    }
    include ibgp::switch
 }
