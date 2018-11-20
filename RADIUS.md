@@ -42,7 +42,7 @@ service freeradius restart
 
 **5**. For debugging, instead of service restart, execute the command `freeradius -XXX` to run the RADIUS server with verbose logs.
 
-## Setting up RADIUS client on OPX
+## Setup RADIUS client on OPX
 
 **1**. Install PAM RADIUS authentication package.
 
