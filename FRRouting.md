@@ -35,7 +35,7 @@ The daemons file is stored in the `/etc/frr` directory. All routing protocol dae
     root@OPX:/etc/frr# service frr status
     ? frr.service - FRRouting
        Loaded: loaded (/lib/systemd/system/frr.service; enabled)
-       Active: active (running) since Wed 2018-11-25 21:17:14 UTC; 28s ago
+       Active: active (running) since Fri 2018-11-16 21:17:14 UTC; 28s ago
       Process: 10771 ExecStop=/usr/lib/frr/frr stop (code=exited, status=0/SUCCESS)
       Process: 10843 ExecStart=/usr/lib/frr/frr start (code=exited, status=0/SUCCESS)
        CGroup: /system.slice/frr.service
@@ -43,15 +43,15 @@ The daemons file is stored in the `/etc/frr` directory. All routing protocol dae
                ??10866 /usr/lib/frr/bgpd --daemon -A 127.0.0.1
                ??10873 /usr/lib/frr/watchfrr -adz -r /usr/sbin/servicebBfrrbBrest...
 
-    Nov 25 21:17:13 OPX frr[10843]: Loading capability module if not yet done.
-    Nov 25 21:17:13 OPX frr[10843]: Starting Frr daemons (prio:10):. zebra. bgpd.
-    Nov 25 21:17:13 OPX watchfrr[10873]: watchfrr 3.0.3 watching [zebra bgpd], ...t]
-    Nov 25 21:17:14 OPX watchfrr[10873]: zebra state -&gt; up : connect succeeded
-    Nov 25 21:17:14 OPX watchfrr[10873]: bgpd state -&gt; up : connect succeeded
-    Nov 25 21:17:14 OPX watchfrr[10873]: Watchfrr: Notifying Systemd we are up ...ng
-    Nov 25 21:17:14 OPX frr[10843]: Starting Frr monitor daemon: watchfrr.
-    Nov 25 21:17:14 OPX frr[10843]: Exiting from the script
-    Nov 25 21:17:14 OPX systemd[1]: Started FRRouting.
+    Nov 16 21:17:13 OPX frr[10843]: Loading capability module if not yet done.
+    Nov 16 21:17:13 OPX frr[10843]: Starting Frr daemons (prio:10):. zebra. bgpd.
+    Nov 16 21:17:13 OPX watchfrr[10873]: watchfrr 3.0.3 watching [zebra bgpd], ...t]
+    Nov 16 21:17:14 OPX watchfrr[10873]: zebra state -&gt; up : connect succeeded
+    Nov 16 21:17:14 OPX watchfrr[10873]: bgpd state -&gt; up : connect succeeded
+    Nov 16 21:17:14 OPX watchfrr[10873]: Watchfrr: Notifying Systemd we are up ...ng
+    Nov 16 21:17:14 OPX frr[10843]: Starting Frr monitor daemon: watchfrr.
+    Nov 16 21:17:14 OPX frr[10843]: Exiting from the script
+    Nov 16 21:17:14 OPX systemd[1]: Started FRRouting.
     Hint: Some lines were ellipsized, use -l to show in full.
 
 **5**. Access the FRR shell.
@@ -68,7 +68,7 @@ The daemons file is stored in the `/etc/frr` directory. All routing protocol dae
       Integrated configuration saved to /etc/frr/frr.conf
       [OK]
 
-### FRR persistent configuration
+## FRR persistent configuration
 
 The FRR service does not automatically start at system reboot. To start the service, you must add `network-online.target`.
 
