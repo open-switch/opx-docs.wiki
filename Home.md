@@ -26,7 +26,7 @@
   - [Monitoring](https://github.com/open-switch/opx-docs/wiki/Monitoring)
   - [Access control lists (ACLs)](https://github.com/open-switch/opx-docs/wiki/Access-control-lists-(ACLs))
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
-- [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting-on-OPX)
+- [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting)
   - [[FRRouting testing]]
 - [[Containers]]
 - [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
