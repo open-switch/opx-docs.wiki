@@ -91,7 +91,7 @@ Options:
 * `-s` — Display port speed, duplex, and auto-negotiation settings
 * `-S` — Display port statistics
 
-#### View port stats
+### View port stats
 
     $ opx-ethtool -S e101-001-0
     Statistics for interface e101-001-0
