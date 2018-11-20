@@ -47,7 +47,7 @@
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
 ### Administer
-- System utility commands
+- [[System utility commands]]
 - [[Default XML configuration files]]
 - [[Operations]]
 - [[Monitoring]]
