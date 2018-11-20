@@ -2,6 +2,16 @@ OPX commands are available for Linux management for release 3.0.0.
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
+## opx-chassis-beacon
+
+Easily identify each time a beacon is sent to check for pending packets on the interface.
+
+    opx-chassis-beacon [on | off]
+
+### Enable beacon LED
+
+    $ opx-chassis-beacon on
+
 ## opx-config-fanout
 
 Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports (if supported by the NPU). Each 4x10G port is represented by a Linux interface with a fanout field in the interface name that identifies the 4x10G port.
@@ -49,16 +59,6 @@ Completed...
 </interfaces>
 ```
 
-## opx-chassis-beacon
-
-Easily identify each time a beacon is sent to check for pending packets on the interface.
-
-    opx-chassis-beacon [on | off]
-
-### Enable beacon LED
-
-    $ opx-chassis-beacon on
-
 ## opx-config-switch
 
 Reconfigure MAC age-timer and set switch values, and display current switch values.
@@ -94,6 +94,46 @@ Reconfigure MAC age-timer and set switch values, and display current switch valu
     base-switch/switching-entities/switching-entity/default-mac-address = 90:b1:1c:f4:aa:81
     base-switch/switching-entities/switching-entity/max-mtu = 9216
 
+## opx-config-vrf
+
+Creates virtual routing and forwarding (VRF) network namespace, add ports to the VRF, and remove the VRF.
+
+    opx-vrf-config [-c,--create | -d,--delete | -v,--vrf | -p,--port | --addport | --removeport | -s,--show]
+
+Options:
+
+* `-c,--create` — add VRF to the configuration
+* `-d,--delete` — delete a specific VRF
+* `-v,--vrf` — VRF name to create
+* `-p,--port` — port to be added to VRF
+* `--addport` — add port to given VRF
+* `--removeport` — remove port from given VRF
+* `-s,--show` — display VRF parameter or show all parameters
+
+### Create VRF
+
+```
+$ opx-vrf-config --create --vrfblue --port e101-001-0
+Configuration successful...
+```
+
+### Show VRF
+
+```
+$ opx-vrf-config --show
+Key: 1.292.19136521.
+ni/network-instances/network-instance/name = blue
+Key: 1.292.19136521.
+ni/network-instances/network-instance/name = default
+```
+
+### Remove VRF
+
+```
+$ opx-vrf-config --removeport --vrf blue --port e101-001-0
+Configuration successful...
+```
+
 ## opx-ethtool
 
 Display statistics and media information from a Linux interface which maps to a physical port. The output is a subset of the `opx-show-stats` output for the same physical port interface. 
@@ -102,10 +142,10 @@ Display statistics and media information from a Linux interface which maps to a 
 
 Options:
 
-* `-v` — Display version information
-* `-e` — Display transceiver statistics
-* `-s` — Display port speed, duplex, and auto-negotiation settings
-* `-S` — Display port statistics
+* `-v` — display version information
+* `-e` — display transceiver statistics
+* `-s` — display port speed, duplex, and auto-negotiation settings
+* `-S` — display port statistics
 
 ### View port stats
 
