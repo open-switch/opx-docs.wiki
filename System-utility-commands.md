@@ -1,4 +1,4 @@
-This information lists the OPX system utility commands.
+This information lists the OPX system utility commands for OPX release 3.0.0.
 
 * ``opx-config-fanout`` — enable or disable interface fan-out on a specific port
 
