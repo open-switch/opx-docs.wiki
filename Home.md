@@ -51,7 +51,7 @@
 - [[Default XML configuration files]]
 - [[Operations]]
 - [[Monitoring]]
-- Upgrade software image
+- [[Upgrade software image]]
 - Boot different ONIE mode
 - Puppet open source
 
