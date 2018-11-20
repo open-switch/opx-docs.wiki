@@ -16,7 +16,7 @@
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 * **Configure**
   * [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
-  * [Port mirroring / sFlow](https://github.com/open-switch/opx-docs/wiki/Port-mirroring-and-sFlow)
+  * [Frrouting](https://github.com/open-switch/opx-docs/wiki/FRRouting)
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
   * [TACACS+](https://github.com/open-switch/opx-docs/wiki/TACACS)
