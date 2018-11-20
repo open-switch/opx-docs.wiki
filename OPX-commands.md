@@ -1,6 +1,4 @@
-# OPX commands
-
-OPX commands are available for Linux management for release 3.1.0.
+OPX commands are available for Linux management for release 3.0.0.
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
