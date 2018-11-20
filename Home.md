@@ -52,7 +52,7 @@
 - [[Operations]]
 - [[Monitoring]]
 - [[Upgrade software image]]
-- Boot different ONIE mode
+- [[Boot different ONIE mode]]
 - Puppet open source
 
 ### Troubleshoot
