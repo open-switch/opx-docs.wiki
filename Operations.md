@@ -25,6 +25,6 @@ Use standard Linux commands to manage user accounts. Example Linux commands incl
 Use the `date` command or NTP to configure the date and time.
 
 ```
-$ date -s "16 FEB 2016 13:12:00"
+$ date -s "16 NOV 2018 13:12:00"
 Fri Nov 16 13:12:00 UTC 2018
 ```
