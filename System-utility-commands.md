@@ -25,5 +25,3 @@ This information lists the OPX system utility commands.
 * ``opx-show-version`` — display OpenSwitch OPX software version information
 
 * ``opx-switch-log`` — enable SAI-specific logging
-
-## opx-config-fanout
