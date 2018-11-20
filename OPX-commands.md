@@ -294,8 +294,8 @@ Display information about current alarms present in OPX.
 ### View current alarms
 
     $ opx-show-alms
-    2017-07-13 13:31:12.170129 Fan tray 1 absent
-    2017-07-13 13:34:09.012345 Temperature sensor NPU sensor warning
+    2018-11-16 13:31:12.170129 Fan tray 1 absent
+    2018-11-16 13:34:09.012345 Temperature sensor NPU sensor warning
 
 ## opx-show-env
 
@@ -440,12 +440,12 @@ Display port statistics for all or a specified Linux interface which maps to phy
 
 Options:
 
-* `if_stat` — Statistics for all or specified port interfaces
-* `iface_name` — Physical port (such as e101-001-0)
-* `filter_list` — Filter to retrieve stats (no filters are applied by default)
-* `vlan_stat` — Stats for all or a specified VLAN interface
+* `if_stat` — statistics for all or specified port interfaces
+* `iface_name` — physical port (such as e101-001-0)
+* `filter_list` — filter to retrieve stats (no filters are applied by default)
+* `vlan_stat` — stats for all or a specified VLAN interface
 * `vlan_ifindex` — VLAN ID using the interface index
-* `clear` — Clears stats for all or a specified port or VLAN
+* `clear` — clears stats for all or a specified port or VLAN
 
 ### View e101-001-0 port stats
 
@@ -598,3 +598,32 @@ Options:
 ### Enable WRED debug log
 
     $ opx-switch-log set wred debug
+
+## opx-switch-profile
+
+Assigns an profile to the switch.
+
+    opx-switch-profile <switch-id> <profile-name> --list
+
+Options:
+
+* `switch-id` — switch ID to enable or disable
+* `profile-name` — name of the switch profile
+* `--list` — list of current switch profiles
+
+### Assign switch profile
+
+```
+$ opx-switch-profile 0
+Current profile: profile1
+Profile on next boot: profile1
+```
+
+### List switch profile
+
+```
+# opx-switch-profile 0 -list
+profile1
+profile2
+profile3
+```
