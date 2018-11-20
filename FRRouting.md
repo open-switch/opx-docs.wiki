@@ -46,8 +46,8 @@ The daemons file is stored in the `/etc/frr` directory. All routing protocol dae
     Nov 16 21:17:13 OPX frr[10843]: Loading capability module if not yet done.
     Nov 16 21:17:13 OPX frr[10843]: Starting Frr daemons (prio:10):. zebra. bgpd.
     Nov 16 21:17:13 OPX watchfrr[10873]: watchfrr 3.0.3 watching [zebra bgpd], ...t]
-    Nov 16 21:17:14 OPX watchfrr[10873]: zebra state -&gt; up : connect succeeded
-    Nov 16 21:17:14 OPX watchfrr[10873]: bgpd state -&gt; up : connect succeeded
+    Nov 16 21:17:14 OPX watchfrr[10873]: zebra state -> up : connect succeeded
+    Nov 16 21:17:14 OPX watchfrr[10873]: bgpd state -> up : connect succeeded
     Nov 16 21:17:14 OPX watchfrr[10873]: Watchfrr: Notifying Systemd we are up ...ng
     Nov 16 21:17:14 OPX frr[10843]: Starting Frr monitor daemon: watchfrr.
     Nov 16 21:17:14 OPX frr[10843]: Exiting from the script
@@ -288,7 +288,7 @@ This use case describes how to configure BGP using FRR in a spine/leaf network.
     leaf1# show ip route
     Codes: K - kernel route, C - connected, S - static, R - RIP,
         O - OSPF, I - IS-IS, B - BGP, A - Babel,
-        &gt; - selected route, * - FIB route
+        > - selected route, * - FIB route
 
     C>* 10.1.1.0/24 is directly connected, e101-049-0
     C>* 11.1.1.0/24 is directly connected, e101-001-0
