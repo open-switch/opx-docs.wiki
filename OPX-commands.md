@@ -39,7 +39,7 @@ Easily identify each time a beacon is sent to check for pending packets on the i
 
     opx-chassis-beacon [on | off]
 
-#### Enable beacon LED
+### Enable beacon LED
 
     $ opx-chassis-beacon on
 
