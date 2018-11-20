@@ -128,3 +128,16 @@ router bgp <%= @bgp["myasn"] %>
 <%   end -%>  
 <% end -%>
 ```
+
+### Sample configuration — FRR daemons file
+
+```
+zebra=yes
+bgpd=yes
+ospfd=no
+ospf6d=no
+ripd=no
+ripngd=no
+isisd=no
+babeld=no
+```
