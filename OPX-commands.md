@@ -4,36 +4,50 @@ OPX commands are available for Linux management for release 3.0.0.
 
 ## opx-config-fanout
 
-Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports (if supported by the NPU). Each 4x10G port is represented by a Linux interface with a fan-out field in the interface name that identifies the 4x10G port.
+Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports (if supported by the NPU). Each 4x10G port is represented by a Linux interface with a fanout field in the interface name that identifies the 4x10G port.
 
 > **NOTE**: The fanout configuration can be saved persistently over reboots if you edit the `/etc/opx/dn_nas_fanout_init_config.xml` file on the target.
 
-You can fan-out a 40GbE port or disable the fanned-out 4x10G configuration, then return the physical port to 40G operation.
+You can fanout a 40GbE port, then return the physical port to 40G operation.
 
     opx-config-fanout portID <mode> <interface_speed>
 
-### Fan-out e101-005-0 port
+### Fanout e101-005-0 port
 
-    $ opx-config-fanout e101-005-0 true
-    Key: 1.20.1310766.1310754.1310755.1310756.1310757.
-    base-port/physical/unit-id = 0
-    base-port/physical/phy-media = 1
-    base-port/physical/front-panel-number = 0
-    base-port/physical/loopback = 0
-    base-port/physical/hardware-port-id = 45
-    base-port/physical/npu-id = 0
-    base-port/physical/fanout-mode = 4
-    base-port/physical/breakout-capabilities  =  4,2
-    base-port/physical/port-id = 45
-    base-port/physical/slot-id = 0
-    Deleting.. e101-005-0
-    Completed...
+```
+$ opx-config-fanout e101-001-0 4x1 10g
+Deleting.. e101-001-0
+Completed...
+Creating interface e101-001-1
+Creating interface e101-001-2
+Creating interface e101-001-3
+Creating interface e101-001-4
+Successfully created interfaces...
+```
 
-    Creating interface e101-005-1
-    Creating interface e101-005-2
-    Creating interface e101-005-3
-    Creating interface e101-005-4
-    Successfully created interfaces...
+### Unconfigure fanout e101-005-0 port
+
+```
+# opx-config-fanout e101-001-0 1x1 40g
+Deleting.. e101-001-1
+Deleting.. e101-001-1
+Deleting.. e101-001-1
+Deleting.. e101-001-2
+Deleting.. e101-001-1
+Deleting.. e101-001-3
+Deleting.. e101-001-3
+Deleting.. e101-001-4
+Completed...
+```
+
+### Example dn_nas_fanout_init_config.xml
+
+```
+<interfaces> 
+    <interface name="e101-001-0" fanout="4x1" speed="10G"/> 
+    <interface name="e101-002-0" fanout="1x1" speed="40G"/>
+</interfaces>
+```
 
 ## opx-chassis-beacon
 
