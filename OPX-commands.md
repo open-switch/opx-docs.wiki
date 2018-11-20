@@ -194,7 +194,7 @@ Options:
         tx_2048_to_4095_byte_packets: 0
         tx_4096_to_9216_byte_packets: 0
 
-### View transceiver stats
+#### View transceiver stats
 
     $ opx-ethtool -e e101-001-0
     Show media info for e101-001-0
@@ -287,11 +287,11 @@ Options:
 * `disable` — disable logging status for all or specific module IDs and logging levels
 * `log-level value` — set logging levels (`debug`, `info`, `notice`, `warning`, `error`, `critical`, `alert`, `emerg`)
 
-### Enable all logging
+#### Enable all logging
 
     $ opx_logging_cli enable all
 
-### Enable L3 services logging
+#### Enable L3 services logging
 
     $ opx_logging_cli enable L3_SERVICES
 
@@ -301,7 +301,7 @@ Display information about current alarms present in OPX.
 
     opx-show-alms
 
-### View current alarms
+#### View current alarms
 
     $ opx-show-alms
     2018-11-16 13:31:12.170129 Fan tray 1 absent
@@ -313,7 +313,7 @@ Display information about environmental system components, such as temperature, 
 
     opx-show-env
 
-### View environmental information
+#### View environmental information
 
     $ opx-show-env
 
@@ -430,7 +430,7 @@ Display detailed information on OPX packages including name, original and curren
 
     opx-show-packages
 
-### View package information
+#### View package information
  
     $ opx-show-packages
     Name                  Original Version  Current Version  Altered  Description                                                  
@@ -457,7 +457,7 @@ Options:
 * `vlan_ifindex` — VLAN ID using the interface index
 * `clear` — clears stats for all or a specified port or VLAN
 
-### View e101-001-0 port stats
+#### View e101-001-0 port stats
 
     $ opx-show-stats if_stat e101-001-0
     Key:
@@ -526,7 +526,7 @@ Options:
     base-stats/interface/ether-in/pkts-64-octets = 0
     base-stats/interface/ether-in/pkts-512-to-1023-octets = 0 
 
-### View VLAN stats
+#### View VLAN stats
 
     $ opx-show-stats vlan_stat br1
     Key:
@@ -536,7 +536,7 @@ Options:
     base-stats/vlan/out-octets:  55146334258
     base-stats/vlan/out-pkts:  67419926 
 
-### Clear port stats
+#### Clear port stats
 
     $ opx-show-stats clear e101-001-0
     Success 
@@ -547,7 +547,7 @@ Display system status information including failed services and corrupted packag
 
     opx-show-system-status
 
-### View system status
+#### View system status
 
     $ opx-show-system-status
     System State:  running
@@ -560,7 +560,7 @@ Display information about the transceiver types present.
 
     opx-show-transceivers [summary]
 
-### View transceiver summary
+#### View transceiver summary
 
     $ opx-show-transceivers summary
     Front Panel Port  Media Type      Part Number     Serial Number DellQualified
@@ -578,7 +578,7 @@ Display OPX software version information.
 
     opx-show-version
 
-### View OPX version
+#### View OPX version
 
     $ opx-show-version
     OS_NAME="OPX"
@@ -605,7 +605,7 @@ Options:
 * `module_name` — SAI module (`WRED`, `FDB`, `ROUTE`, `VLAN`, `HOST_INTERFACE`, `ACL`, `MIRROR`, `QOS_QUEUE`, `SCHEDULER_GROUP`, `PORT`, `VIRTUAL_ROUTER`, `NEXT_HOP_GROUP`, `SWITCH`, `POLICER`, `NEIGHBOR`, `UNSPECIFIED`, `SAMPLEPACKET`, `QOS_MAPS`, `ALL`, `STP`, `LAG`, `ROUTER_INTERFACE`, `NEXT_HOP`, `SCHEDULER`)
 * `level_name` — SAI logging level (`debug`, `info`, `notice`, `warning`, `critical`, `error`)
 
-### Enable WRED debug log
+#### Enable WRED debug log
 
     $ opx-switch-log set wred debug
 
@@ -621,7 +621,7 @@ Options:
 * `profile-name` — name of the switch profile
 * `--list` — list of current switch profiles
 
-### Assign switch profile
+#### Assign switch profile
 
 ```
 $ opx-switch-profile 0
@@ -629,7 +629,7 @@ Current profile: profile1
 Profile on next boot: profile1
 ```
 
-### List switch profile
+#### List switch profile
 
 ```
 # opx-switch-profile 0 -list
