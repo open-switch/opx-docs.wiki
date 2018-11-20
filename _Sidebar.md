@@ -20,7 +20,7 @@
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
   * [TACACS+](https://github.com/open-switch/opx-docs/wiki/TACACS)
-  * [Zero-touch provisioning](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
+  * [ZTP](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
   * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 * **Develop**
   * [Architecture](https://github.com/open-switch/opx-docs/wiki/Architecture)
