@@ -290,28 +290,28 @@ This use case describes how to configure BGP using FRR in a spine/leaf network.
         O - OSPF, I - IS-IS, B - BGP, A - Babel,
         &gt; - selected route, * - FIB route
 
-    C&gt;* 10.1.1.0/24 is directly connected, e101-049-0
-    C&gt;* 11.1.1.0/24 is directly connected, e101-001-0
-    B&gt;* 12.1.1.0/24 [20/0] via 10.1.1.2, e101-049-0, 02:44:45
+    C>* 10.1.1.0/24 is directly connected, e101-049-0
+    C>* 11.1.1.0/24 is directly connected, e101-001-0
+    B>* 12.1.1.0/24 [20/0] via 10.1.1.2, e101-049-0, 02:44:45
       *     via 20.1.1.2, e101-051-0, 02:44:45
-    C&gt;* 20.1.1.0/24 is directly connected, e101-051-0
-    B&gt;* 30.1.1.0/24 [20/0] via 20.1.1.2, e101-051-0, 02:09:44
-    B&gt;* 40.1.1.0/24 [20/0] via 10.1.1.2, e101-049-0, 02:11:50
-    C&gt;* 127.1.1.0/8 is directly connected, lo
+    C>* 20.1.1.0/24 is directly connected, e101-051-0
+    B>* 30.1.1.0/24 [20/0] via 20.1.1.2, e101-051-0, 02:09:44
+    B>* 40.1.1.0/24 [20/0] via 10.1.1.2, e101-049-0, 02:11:50
+    C>* 127.1.1.0/8 is directly connected, lo
 
     leaf2# show ip route
     Codes: K - kernel route, C - connected, S - static, R - RIP,
         O - OSPF, I - IS-IS, B - BGP, A - Babel,
-        &gt; - selected route, * - FIB route
+        > - selected route, * - FIB route
 
-    B&gt;* 10.1.1.0/24 [20/0] via 40.1.1.2, e101-020-0, 02:12:43
-    B&gt;* 11.1.1.0/24 [20/0] via 30.1.1.2, e101-032-0, 02:45:14
+    B>* 10.1.1.0/24 [20/0] via 40.1.1.2, e101-020-0, 02:12:43
+    B>* 11.1.1.0/24 [20/0] via 30.1.1.2, e101-032-0, 02:45:14
       *     via 40.1.1.2, e101-020-0, 02:45:14 
-    C&gt;* 12.1.1.0/24 is directly connected, e101-001-0
-    B&gt;* 20.1.1.0/24 [20/0] via 30.1.1.2, e101-032-0, 02:10:16
-    C&gt;* 30.1.1.0/24 is directly connected, e101-032-0
-    C&gt;* 40.1.1.0/24 is directly connected, e101-020-0
-    C&gt;* 127.1.1.0/8 is directly connected, lo
+    C>* 12.1.1.0/24 is directly connected, e101-001-0
+    B>* 20.1.1.0/24 [20/0] via 30.1.1.2, e101-032-0, 02:10:16
+    C>* 30.1.1.0/24 is directly connected, e101-032-0
+    C>* 40.1.1.0/24 is directly connected, e101-020-0
+    C>* 127.1.1.0/8 is directly connected, lo
 
 **5**. Verify that the server route is ECMP in the Linux routing table from Leaf1 and Leaf2.
 
