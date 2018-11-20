@@ -2,6 +2,16 @@ OPX commands are available for Linux management for release 3.0.0.
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
+## opx-alm-service
+
+Monitors system status, and as status changes, it drives front-panel LEDs to indicate status. This service maintains current system status, in the form of a list of outstanding alarm conditions which can be queried via the CPS API `base-alms/active-alms` object.
+
+    opx-alm-service [-f file]
+
+Option:
+
+* `-f file` — JSON configuration file describing what events to monitor, and how to drive front-panel LEDs. Default is `/etc/opx.alms/config.json`. 
+
 ## opx-chassis-beacon
 
 Easily identify each time a beacon is sent to check for pending packets on the interface.
