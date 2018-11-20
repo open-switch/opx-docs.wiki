@@ -30,13 +30,13 @@ node 'R2.dell.com' {
    $int_enabled = true
    $int_loopback = '3.3.3.3'
    $int_layer3 = {
-       e101-019-0  =>; { 'int'=>; 'e101-019-0', 'address' =>; '19.0.0.2', 'netmask' =>; '255.255.255.0', 'cidr_netmask' =>; 24 },
-       e101-020-0​  =>; { 'int'=>; ' e101-020-0','address' =>; '21.0.0.1', 'netmask' =>; '255.255.255.0', 'cidr_netmask' =>; 24 },
+       e101-019-0  => { 'int'=> 'e101-019-0', 'address' => '19.0.0.2', 'netmask' => '255.255.255.0', 'cidr_netmask' => 24 },
+       e101-020-0​  => { 'int'=> ' e101-020-0','address' => '21.0.0.1', 'netmask' => '255.255.255.0', 'cidr_netmask' => 24 },
    }
 
    $bgp = {
-       myasn =>; 65000,
-       peergroupv4 =&gt; [ { name =>; 'R1', asn =>; 65000, peers =>; [ '19.0.0.1','20.0.0.1' ] } ]
+       myasn => 65000,
+       peergroupv4 => [ { name => 'R1', asn => 65000, peers => [ '19.0.0.1','20.0.0.1' ] } ]
    }
    include ibgp::switch
 }
@@ -51,24 +51,24 @@ class ibgp::switch {
 
 class ibgp::quagga {
    service { 'quagga':
-       ensure    =>; running,
-       hasstatus =>; false,
-       enable    =>; true,
+       ensure    => running,
+       hasstatus => false,
+       enable    => true,
    }
 
    file { '/etc/quagga/daemons':
-       owner  =>; quagga,
-       group  =>; quagga,
-       source =>; 'puppet:///modules/ibgp/quagga_daemons',
-       notify =>; Service['quagga']
+       owner  => quagga,
+       group  => quagga,
+       source => 'puppet:///modules/ibgp/quagga_daemons',
+       notify => Service['quagga']
    }
 
    file { '/etc/quagga/Quagga.conf':
-       owner   =>; root,
-       group   =>; quaggavty,
-       mode    =>; '0644',
-       content =>; template('ibgp/Quagga.conf.erb'),
-       notify  =>; Service['quagga']
+       owner   => root,
+       group   => quaggavty,
+       mode    => '0644',
+       content => template('ibgp/Quagga.conf.erb'),
+       notify  => Service['quagga']
    }
 }
 ```
@@ -120,7 +120,7 @@ router bgp <%= @bgp["myasn"] %>
 <%   @int_unnumbbers.each do |interface| -%>
  no passive-interface <%= interface %>
 <%   end -%>
- network <%= @int_loopback >;/32 area 0.0.0.0
+ network <%= @int_loopback >/32 area 0.0.0.0
 <%   if @hostnetranges and @is_leaf -%>
 <%     @hostnetranges.each do |hostnetrange| -%>
  network <%= hostnetrange %> area 0.0.0.0
