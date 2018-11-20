@@ -50,7 +50,7 @@
 - System utility commands
 - [[Default XML configuration files]]
 - [[Operations]]
-- Monitoring
+- [[Monitoring]]
 - Upgrade software image
 - Boot different ONIE mode
 - Puppet open source
