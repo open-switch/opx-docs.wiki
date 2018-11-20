@@ -31,7 +31,7 @@
   * [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   * [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 * **Administer**
-  * [[Default XML configuration files]]
+  * [XML configuration files](https://github.com/open-switch/opx-docs/wiki/Default-XML-configuration-files)
   * [[Operations]]
   * [[Monitoring]]
   * [[Boot different ONIE mode]]
