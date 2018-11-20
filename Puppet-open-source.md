@@ -1,0 +1,1 @@
+This use case describes how to use Puppet to configure systems — each system is connected to a server.
