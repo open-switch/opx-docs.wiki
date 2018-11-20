@@ -51,9 +51,8 @@
 - [[Default XML configuration files]]
 - [[Operations]]
 - [[Monitoring]]
-- [[Upgrade software image]]
 - [[Boot different ONIE mode]]
-- Puppet open source
+- [[Puppet open source]]
 
 ### Troubleshoot
 - Debug port interfaces
