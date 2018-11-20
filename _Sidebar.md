@@ -11,7 +11,7 @@
   * [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands)
   * [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 * **Build**
-  * [Build ONIE installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
+  * [Build installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
   * [OPX build](https://github.com/open-switch/opx-build)
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 * **Configure**
