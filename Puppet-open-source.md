@@ -30,7 +30,7 @@ node 'R2.dell.com' {
    $int_enabled = true
    $int_loopback = '3.3.3.3'
    $int_layer3 = {
-       e101-019-0  =>; { 'int'=>; 'e101-019-0', 'address' =>; '19.0.0.2', 'netmask' =?; '255.255.255.0', 'cidr_netmask' =>; 24 },
+       e101-019-0  =>; { 'int'=>; 'e101-019-0', 'address' =>; '19.0.0.2', 'netmask' =>; '255.255.255.0', 'cidr_netmask' =>; 24 },
        e101-020-0​  =>; { 'int'=>; ' e101-020-0','address' =>; '21.0.0.1', 'netmask' =>; '255.255.255.0', 'cidr_netmask' =>; 24 },
    }
 
