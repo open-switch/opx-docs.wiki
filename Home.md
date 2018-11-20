@@ -23,7 +23,7 @@
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2 bridging](https://github.com/open-switch/opx-docs/wiki/Layer-2)
   - [Layer 3 routing](https://github.com/open-switch/opx-docs/wiki/Layer-3)
-  - [Monitoring](https://github.com/open-switch/opx-docs/wiki/Monitoring)
+  - [Port mirroring and sFlow](https://github.com/open-switch/opx-docs/wiki/Port-mirroring-and-sFlow)
   - [Access control lists (ACLs)](https://github.com/open-switch/opx-docs/wiki/Access-control-lists-(ACLs))
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
 - [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting)
