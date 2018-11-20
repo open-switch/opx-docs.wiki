@@ -1,4 +1,4 @@
-Remote authentication dial in user service (RADIUS) is a protocol used for centralized authentication, authorization, and accounting (AAA) for network services. This information covers how to set up a generic RADIUS server, and how to set up a RADIUS client on OpenSwitch OPX.
+Remote authentication dial in user service (RADIUS) is a protocol used for centralized authentication, authorization, and accounting (AAA) for network services. This information covers how to setup a generic RADIUS server, and how to setup a RADIUS client on OpenSwitch OPX.
 
 ## Setup RADIUS server
 
