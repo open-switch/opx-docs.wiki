@@ -2,8 +2,6 @@ OPX commands are available for Linux management for release 3.0.0.
 
 > **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
 
-* [[## opx-config-fanout]]
-
 ## opx-chassis-beacon
 
 Easily identify each time a beacon is sent to check for pending packets on the interface.
