@@ -267,14 +267,15 @@ Options:
 
 Enables logging which is maintained in the `var/log/syslog` file. You must restart the module after changing logging levels.
 
-    opx_logging_cli [show all module-id {log-level value} | enable | disable]
+    opx_logging_cli [show-id | show all module-id {log-level value} | enable | disable]
 
 Options:
 
-* `show` — Display current logging status for all or specific module IDs and logging levels
-* `enable` — Enable logging status for all or specific module IDs and logging levels
-* `disable` — Disable logging status for all or specific module IDs and logging levels
-* `log-level value` — Set logging levels (`debug`, `info`, `notice`, `warning`, `error`, `critical`, `alert`, `emerg`)
+* `show-id` — display module IDs and current logging levels
+* `show` — display current logging status for all or specific module IDs and logging levels
+* `enable` — enable logging status for all or specific module IDs and logging levels
+* `disable` — disable logging status for all or specific module IDs and logging levels
+* `log-level value` — set logging levels (`debug`, `info`, `notice`, `warning`, `error`, `critical`, `alert`, `emerg`)
 
 ### Enable all logging
 
