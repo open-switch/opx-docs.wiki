@@ -2,7 +2,7 @@ You can use virtualization software to evaluate and test OPX. A virtual machine 
 
 The OPX VM executable is an automated tool that allows for rapid setup and running of an OPX VM instance. The `opx_vagrant.tgz` compressed file contains `opx_base.box` and the Vagrant configuration file.
 
-### What you need
+### What you need to do
 
 - Install VirtualBox on the platform of your choice
 - Create virtual machine
@@ -32,23 +32,23 @@ All host files work identical for Windows, Linux, and Mac OS X. Use the examples
 
 **3**. Run the executable.
 
-#### Create VM instance
+### Create VM instance
 
     vm.exe create <vm_name> --gui 
 
-#### Power off a VM session
+### Power off a VM session
 
     vm.exe poweroff <vm_name>
 
-#### Restart an existing VM session
+### Restart existing VM session
 
     vm.exe restart <vm_name>
 
-#### Delete a specific VM
+### Delete specific VM
 
     vm.exe delete <vm_name>
 
-#### Delete all existing VMs
+### Delete all existing VMs
 
     vm.exe cleanVms
 
