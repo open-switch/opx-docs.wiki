@@ -4,7 +4,7 @@ The FRR architecture consists of a core daemon zebra, which acts as an abstracti
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/oe_quagga.png)
 
-### FRR configuration
+## FRR configuration
 
 The daemons file is stored in the `/etc/frr` directory. All routing protocol daemons installed with FRR are disabled by default. You must enable the zebra daemon to install the routes in the kernel routing table.
 
