@@ -96,7 +96,7 @@ Usage:
 --service: PPP service specified in TACACS+ server
 ```
 
-**9**. Create the local user `user1` before SSHing to the OPX system. `-m` option will create a home directory in (i.e., `/home/user1`).
+**9**. Create the local user `user1` before SSHing to the OPX system. `-m` option will create a home directory in (for example, `/home/user1`).
 
 ```
 useradd –m user1
