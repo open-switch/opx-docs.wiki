@@ -3,7 +3,7 @@ This information describes how to install OpenSwitch OPX on Dell EMC Networking 
 > **NOTE**: The S6000-ON has reached end of life by Dell EMC Networking.
 
 ## Requirements
-- Dell ONIE-enabled device with ONIE pre-installed
+- Dell EMC Networking ONIE-enabled device with ONIE pre-installed
 - OPX ONIE installer binary
 - OPX image
 
