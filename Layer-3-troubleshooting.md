@@ -1,6 +1,6 @@
 You can use `opx_logging_cli` commands to view the contents of NPU log files in Layer 3.
 
-## Verify routing-related tables
+### Verify routing-related tables
 
 ```
 ip route show
@@ -16,7 +16,7 @@ ip -6 neighbor show
 ip -6 route showEnable
 ```
 
-## Enable NAS and SAI L3 logging
+### Enable NAS and SAI L3 logging
 
 ```
 opx_logging_cli enable ROUTE
