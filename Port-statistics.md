@@ -1,0 +1,1 @@
+Use the `opx-show-stats` command to perform a dump of port and VLAN interface statistics.
