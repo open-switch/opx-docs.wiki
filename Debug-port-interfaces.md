@@ -4,7 +4,7 @@ During system startup, physical ports map to Linux network interfaces. See Physi
 
 * If Linux network interfaces are not created:
 
-  – Check that the NAS process is running, and check the /var/log/syslog file for errors
+  – Check that the NAS process is running, and check the `/var/log/syslog` file for errors
 
   – If the NAS is not running, check if other processes on which NAS depends are running
 
