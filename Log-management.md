@@ -39,7 +39,7 @@ Enables or disables logging for all OPX application modules at all levels or for
 
 If you enter only a module ID, all log levels and log sub-levels are enabled or disabled, or if you enter only a module ID and log level, all log sub-levels are enabled or disabled.
 
-## Enable and view SAI application log
+### Enable and view SAI application log
 
 The SAI application module has its own specific logging. To enable SAI-specific logs, enter the `opx-switch-log set` command.
 
