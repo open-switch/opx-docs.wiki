@@ -47,7 +47,12 @@ The SAI application module has its own specific logging. To enable SAI-specific 
 opx-switch-log set [module_name] [level_name]
 ```
 
-Options:
+### SAI module_name options
+
+|:---|:---|:---|
+| `WRED` | `FDB` | NetNS backend |
+
+
 * `module_name` specifies a SAI module:
   * `WRED`
   - FDB
