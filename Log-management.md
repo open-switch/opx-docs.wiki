@@ -49,7 +49,7 @@ opx-switch-log set [module_name] [level_name]
 
 ### SAI module_name options
 
-|:---|:---|:---|
+|---|---|---|
 | `WRED` | `FDB` | NetNS backend |
 
 
