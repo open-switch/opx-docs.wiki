@@ -1,0 +1,1 @@
+During system startup, physical ports map to Linux network interfaces. See Physical ports in the OpenSwitch OPX Configuration Guide for information about the naming convention of Linux network interfaces.
