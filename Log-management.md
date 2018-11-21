@@ -1,17 +1,17 @@
 OPX utilizes primary `systemd-journald` for all system logging. Log entries captured by `journald` can be viewed by the `journalctl` command.
 
-## Application logging format
+### Application logging format
 
 The syslog format for logging application events is `date timestamp hostname severity process_name filename function_name line_number string`.
 
-## PAS logging
+### PAS logging
 
 ```
 Nov 16 18:16:52 OPX pas_svc: [PAS:PAS]:pas_entity.c:dn_entity_poll:366, PSU 1 is present
 Nov 16 18:16:52 OPX pas_svc: [PAS:PAS]:pas_entity.c:dn_entity_poll:366, Fan Tray 1 is present
 ```
 
-## NAS logging
+### NAS logging
 
 ```
 Nov 16 18:49:18 OPX nas_svc: [INTERFACE:INT-CREATE]:port/nas_int_port.cpp:nas_int_port_create:347, Interface created 0:29:e101-021-0 - 22
@@ -19,7 +19,7 @@ Nov 16 18:49:18 OPX nas_svc: [INTERFACE:NAS-INT-CREATE], Interface e101-021-0 in
 Nov 16 18:49:18 OPX nas_svc: [INTERFACE:INT-STATE]:port/nas_int_port.cpp:nas_int_port_link_change:312, Interface state change 0:29 to 2
 ```
 
-## Enable and display application logs (except SAI)
+### Enable and display application logs (except SAI)
 
 Use `opx_logging_cli` to enable/disable logging and display logged events for OPX applications, except SAI. In these commands, OPX applications are identified by a `module-id` value. 
 
