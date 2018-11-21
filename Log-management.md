@@ -47,36 +47,32 @@ The SAI application module has its own specific logging. To enable SAI-specific 
 opx-switch-log set [module_name] [level_name]
 ```
 
-### SAI module_name options
-
-|---|---|---|
-| `WRED` | `FDB` | NetNS backend |
-
+Options:
 
 * `module_name` specifies a SAI module:
-  * `WRED`
-  - FDB
-  - ROUTE
-  - VLAN
-  - HOST_INTERFACE
-  - ACL
-  - MIRROR
-  - QOS_QUEUE
-  - SCHEDULER_GROUP
-  - PORT
-  - VIRTUAL_ROUTER
-  - NEXT_HOP_GROUP
-  - SWITCH
-  - POLICER
-  - NEIGHBOR
-  - UNSPECIFIED
-  - SAMPLEPACKET
-  - QOS_MAPS
-  - ALL
-  - STP
-  - LAG
-  - ROUTER_INTERFACE
-  - NEXT_HOP
-  - SCHEDULER
+  - `WRED`
+  - `FDB`
+  - `ROUTE`
+  - `VLAN`
+  - `HOST_INTERFACE`
+  - `ACL`
+  - `MIRROR`
+  - `QOS_QUEUE`
+  - `SCHEDULER_GROUP`
+  - `PORT`
+  - `VIRTUAL_ROUTER`
+  - `NEXT_HOP_GROUP`
+  - `SWITCH`
+  - `POLICER`
+  - `NEIGHBOR`
+  - `UNSPECIFIED`
+  - `SAMPLEPACKET`
+  - `QOS_MAPS`
+  - `ALL`
+  - `STP`
+  - `LAG`
+  - `ROUTER_INTERFACE`
+  - `NEXT_HOP`
+  - `SCHEDULER`
 
 * `level_name` sets the SAI logging level to `debug`, `info`, `notice`, `warning`, `critical`, or `error`.
