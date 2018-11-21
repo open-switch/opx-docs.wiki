@@ -37,6 +37,12 @@
   * [Boot ONIE mode](https://github.com/open-switch/opx-docs/wiki/Boot-different-ONIE-mode)
   * [[Puppet open source]]
 * **Troubleshoot**
+  * [[Debug port interfaces]]
+  * [L2 troubleshooting](https://github.com/open-switch/opx-docs/wiki/Layer-2-troubleshooting)
+  * [L3 troubleshooting](https://github.com/open-switch/opx-docs/wiki/Layer-3-troubleshooting)
+  * [[Log management]]
+  * [[Password recovery]]
+  * [[Port statistics]]
 * **Contribute**
   * [OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
   * [Documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
