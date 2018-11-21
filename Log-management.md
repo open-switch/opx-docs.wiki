@@ -49,7 +49,7 @@ opx-switch-log set [module_name] [level_name]
 
 Options:
 * `module_name` specifies a SAI module:
-  - WRED
+  * `WRED`
   - FDB
   - ROUTE
   - VLAN
