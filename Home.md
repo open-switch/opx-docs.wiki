@@ -59,7 +59,7 @@
 - [[Layer 3 troubleshooting]]
 - [[Log management]]
 - [[Password recovery]]
-- Port statistics
+- [[Port statistics]]
 
 ### Contribute
 - [To OpenSwitch OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
