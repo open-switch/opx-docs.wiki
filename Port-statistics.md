@@ -18,7 +18,7 @@ opx-show-stats vlan_stat [vlan_ifindex] [filter_list]
 
 * `vlan_ifindex` — VLAN using the interface index
 
-* `filter_list — filters to use to retrieve desired statistics (no filters are applied by default)
+* `filter_list` — filters to use to retrieve desired statistics (no filters are applied by default)
 
 #### Delete statistics for all or specified port or VLAN interfaces
 
