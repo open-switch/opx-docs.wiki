@@ -58,7 +58,7 @@
 - [[Layer 2 troubleshooting]]
 - [[Layer 3 troubleshooting]]
 - [[Log management]]
-- Password recovery
+- [[Password recovery]]
 - Port statistics
 
 ### Contribute
