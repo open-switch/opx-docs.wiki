@@ -47,9 +47,7 @@ The SAI application module has its own specific logging. To enable SAI-specific 
 opx-switch-log set [module_name] [level_name]
 ```
 
-Options:
-
-* `module_name` specifies a SAI module:
+* `module_name` — specifies a SAI module. Options:
   - `WRED`
   - `FDB`
   - `ROUTE`
@@ -75,4 +73,4 @@ Options:
   - `NEXT_HOP`
   - `SCHEDULER`
 
-* `level_name` sets the SAI logging level to `debug`, `info`, `notice`, `warning`, `critical`, or `error`.
+* `level_name` — sets the SAI logging level to `debug`, `info`, `notice`, `warning`, `critical`, or `error`.
