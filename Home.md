@@ -57,7 +57,7 @@
 - [[Debug port interfaces]]
 - [[Layer 2 troubleshooting]]
 - [[Layer 3 troubleshooting]]
-- Log management
+- [[Log management]]
 - Password recovery
 - Port statistics
 
