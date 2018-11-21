@@ -1,7 +1,6 @@
 You can use Linux commands to troubleshoot Layer 2, and use `ip link show` to verify that all Linux network interfaces are created.
 
-## Enable NAS and SAI L2 logging
-You can use these commands to enable NAS and SAI L2 logging:
+### Enable NAS and SAI L2 logging
 
 ```
 opx_logging_cli enable NAS_L2
