@@ -51,6 +51,10 @@ The NAS enables adaptation of the low-level switch abstraction provided by the S
 ## Switch abstraction interface
 The SAI API is based on the Open Compute Project SAI API specification. The NAS implementation uses the SAI API, rather than a vendor-dependent SDK API to access NPU services.
 
+The OPX switch abstraction interface (SAI) implements an API for network processor units (NPUs) supported on Dell EMC platforms. The SAI API is an open interface that abstracts vendor-specific NPU behavior. 
+
+The SAI API is the result of a joint effort of multiple NPU vendors and user companies, who contributed the SAI to the Open Compute Platform. OPX is NPU-independent and not locked into specific NPU hardware. If a new NPU is used in an OPX platform, the only component that Dell EMC engineers replace is the SAI.
+
 ## Platform adaptation service
 The PAS provides a higher-level abstraction and aggregation of the functionality provided by the SDI component, and implements the object models associated with system devices. The PAS monitors system devices and reports (publishes) status changes or faults as events. It also allows user applications to retrieve current status information and set control variables of system devices.
 
