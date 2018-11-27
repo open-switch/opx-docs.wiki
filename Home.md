@@ -42,8 +42,9 @@
   - [[Boot sequence]]
 - [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
   - [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
-  - [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
   - [C header generated from YANG model](https://github.com/open-switch/opx-docs/wiki/C-header-generated-from-YANG-model)
+  - [[sFlow using YANG and Python]]
+  - [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
   - [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples)
   - [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates)
 
