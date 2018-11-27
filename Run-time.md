@@ -17,8 +17,12 @@ System components managed by applications:
 ## NAS Linux adaptation functionality
 The NAS daemon integrates standard Linux network APIs with NPU hardware functionality, and registers and listens to networking (netlink) events. When it receives an event, the NAS daemon processes the event contents and programs the NPU with relevant information, such as enabling/disabling an interface, adding/removing a route, or adding/deleting a VLAN.
 
+| Functionality | Description |
 |--|--|
-| Linux interfaces associated with physical ports | blah |
+| Linux interfaces associated with physical ports | OPX uses internal Linux tap devices to associate physical ports on the NPU with Linux interfaces. When a change in physical port status (up/down) occurs, the NAS daemon propagates the new port status to the associated tap device. |
+| Packet I/O | Packet I/O describes the control plane packet forwarding between physical ports and associated Linux interfaces—implemented as a standalone thread of the NAS daemon. Packets received by the NPU are forwarded to the CPU, and the packet I/O thread receives the packet through a SAI API callback. Each received packet contains the identity of the source physical port. 
+
+The packet I/O module then injects the packet to the tap device associated with the source physical port. Applications receive packets from the Linux IP stack using standard sockets. Applications use tap devices to transmit packets, and the packet I/O receives the transmitted packet from the Linux IP stack. Based on the source tap device of the packet, the transmitted packet is forwarded to the associated physical port. |
 
 Internal tap devices are used to associate physical ports on the NPU with Linux interfaces. When the NAS detects a change in physical port status (up/down), the daemon propagates the new port status to the associated tap device.
 
