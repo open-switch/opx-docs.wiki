@@ -1,0 +1,1 @@
+This Python example shows how to use a YANG model to configure a new sFlow entry. The Python utility cps_utils is used to create CPS objects and CPS transactions.
