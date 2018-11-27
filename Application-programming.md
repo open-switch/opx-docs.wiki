@@ -45,8 +45,8 @@ The CPS infrastructure invokes the function registered by PAS to execute the set
 Objects have attributes such as temperature value (sensor object) and fan speed (fan object): 
 
 - Applications can publish events — when and how events are generated is controlled by the application implementation. An application can publish an event when the value of an attribute changes, or when the value of an attribute crosses a threshold. 
-- Applications can subscribe to (listen for) events. 
-- Applications can make requests on objects using a set operation — service which registers for the ownership of the specific object category and performs the operation. 
+- Applications can subscribe to (listen for) events
+- Applications can make requests on objects using a set operation — service which registers for the ownership of the specific object category and performs the operation
 - Provides database-like semantics — services that implement operations (object owners) do not necessarily persistently store attribute values.
 
 ## Object keys
@@ -61,7 +61,10 @@ A key has two components:
 - An optional (dynamic) key component
 
 ### Fixed component of key
-The fixed part of a key consists of a qualifier (target, observed, real-time), and attribute identifiers that describe the object name and hierarchy.
+The fixed part of a key consists of:
+
+- Qualifier — Target, observed, real-time
+- Attribute identifiers that describe the object name and hierarchy — object category and subcategory. An object category refers to a class of objects, such as interfaces, and object subcategories are defined relative to categories — LAG interface and VLAN interface which are subcategories of interfaces.
 
 | Qualifier | C enum SymbolC enum | String FormSTr | Applicability | Description |
 |------|------|------|------|------|
