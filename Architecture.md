@@ -15,7 +15,7 @@ Using well-defined APIs allow OPX to provide full software modularity and abstra
 
 | Feature | Description |
 |--|--|
-| Software partitioning| Software is partitioned into subcomponents that are organized as Linux packages—each package contains only related functionality |
+| Software partitioning| Software is partitioned into subcomponents that are organized as Linux packages — each package contains only related functionality |
 | Software layering | System components depend only on the components that logically support them |
 | Hardware and software platform abstraction | The SDI, SAI modules, and platform startup scripts are the only hardware-specific components in OPX — all other modules are hardware-independent. Hardware-specific variations (such as number and names of physical ports, or number of power supplies) are defined using platform definition files. OPX uses portable operating system interface (POSIX) APIs. Software platform implementation-specific details are abstracted using OPX run-time libraries (common utilities and logging) as necessary. |
 | Open API | User applications interact with OPX modules using the CPS API, and OPX provides an object-centric API in the control plane services (CPS) component |
