@@ -32,7 +32,49 @@ cps_get_oid.py [-h] [-mod module] [-d]
                     [-attr ATTR] [-db]
                     module [additional [additional ...]]
 ```
-- `module`
+- `module` — object's name and optional qualifier; for example, cps/node-group of if/interfaces/interface (a qualifier can optionally be placed at the beginning)
+- `additional` — field can contain a series of object attributes in the form of attr=value combinations
+- `-h,--help` — (Optional) displays this help message and exit
+- `mod module` — (Optional) alternate way to specify the module name
+- `-d` — (Optional) print some additional details about the objects parsed and sent to the backend
+- `-qua {target,observed,proposed,realtime,registration,running,startup}`— (Optional) object's qualifier
+- `attr ATTR` — (Optional) object attributes in the form of attr=value
+- `db` — (Optional) attempt to use the database directly to satisfy the request instead of the normally registered object
+
+#### Retrieve entity object for slot 1 PSU
+
+```
+cps_get_oid.py observed/base-pas/entity entity-type=1 slot=1
+
+============base-pas/entity==========
+
+base-pas/entity/platform-name =
+base-pas/entity/hw-version = A00
+base-pas/entity/present = 1
+base-pas/entity/service-code = 226 457 410 55
+base-pas/entity/insertion-timestamp = 1522692340
+base-pas/entity/product-name = CN0T9FNW2829845L0006
+base-pas/entity/oper-status = 1
+base-pas/entity/vendor-name =
+base-pas/entity/slot = 1
+base-pas/entity/entity-type = 1
+base-pas/entity/name = PSU Tray-1
+base-pas/entity/service-tag = AEIOU##
+base-pas/entity/part-number = 0T9FNW
+base-pas/entity/slot = 1
+base-pas/entity/fault-type = 1
+base-pas/entity/entity-type = 1
+base-pas/entity/ppid = CN0T9FNW2829845L0006
+base-pas/entity/insertion-cnt = 1
+base-pas/entity/admin-status = 1
+------------------------------------------------
+```
+
+#### Alternate retrieve entity object for slot 1 PSU
+
+```
+cps_get_oid.py -qua observed base-pas/entity entity-type=1 slot=1
+```
 
 ## Object dictionary support
 The object dictionary APIs access metadata for each YANG model. The dictionary contains the following items for each YANG class or attribute:
