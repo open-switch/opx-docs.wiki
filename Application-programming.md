@@ -105,28 +105,27 @@ When the real-time qualifier is used, the PAS reads the current value of the sen
 ### Target vs. observed qualifiers
 When an application retreives an attribute value after a set operation, target and observed qualifiers may produce different results. The TC example shows a set operation to change the fan speed that uses a target qualifier. Because it takes a few seconds for the fan speed to reach the specified value, an immediate get operation using an observed qualifier may return a fan speed value different from a get operation that uses a target qualifier for the fan object key.
 
-## Objects
-Objects and object lists are the primitives used in the CPS infrastructure. An object consists of a key (which uniquely identifies the object) and zero or more object attributes.
+## Objects and attributes
+CPS objects and object lists are the primitives used in the CPS infrastructure. An object consists of a key (which uniquely identifies the object) and zero or more object attributes.
 
-Object properties:
+A CPS object:
 - Contains a variable number of attributes
 - Can embed other objects
-- Can be easily serialized (can be written to, and read from, a persistent or temporary storage device)
-
-Attribute type support:
-- `uint8_t`
-- `uint16_t`
-- `uint32_t`
-- `uint64_t`
-- `char []`
+- Can be easily serialized —  written to, read from, or a persistent or temporary storage device
+- Supports attribute types:
+  - `uint8_t`
+  - `uint16_t`
+  - `uint32_t`
+  - `uint64_t`
+  - `char []`
 - Attributes that contain other attributes
 
 ### Object attributes
-Object attributes are identified by a 64-bit ID tag (attribute identifier) and represented using a type, length, value (TLV) format. The value consists of a sequence of octets.
+CPS object attributes are identified by a 64-bit ID tag (attribute identifier) and represented using a type, length, value (TLV) format. The value consists of a sequence of octets.
 
 When an attribute contains a zero-terminated string, the terminating octet must be included in the length field. For example, the total length of the string “Dell” must be set to 5 to include the zero terminating octet.
 
-> **NOTE**: The Python implementation automatically adds a zero octet to all string values, while the C/C++ implementation does not. You must take into account the zero-terminating octet when you use a C/C++ application to set the length of an attribute.
+> **NOTE**: Although the Python implementation automatically adds a zero octet to all string values, the C/C++ implementation does not. You must take into account the zero-terminating octet when you use a C/C++ application to set the length of an attribute.
 
 ## Publish/subscribe
 The CPS infrastructure provides a subscription mechanism for receiving and publishing object events. An application registers to receive objects using an object key — the key identifies a set of objects in an object category.
