@@ -11,6 +11,8 @@ This information describes how the OPX architecture provides an abstraction of h
 - NAS run-time
 - Dell EMC applications and tools
 
+Using well-defined APIs allow OPX to provide full software modularity and abstraction of the hardware and software platforms.
+
 ## Linux infrastructure
 The Linux infrastructure consists of a collection of services, libraries, and utilities pre-installed in an OPX generic image. Together with the Linux kernel, these components provide the foundation for the implementation of the OPX software components.
 
