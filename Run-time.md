@@ -29,8 +29,8 @@ The NAS daemon registers with the object library as a server application to prov
 
 ## File system organization
 OPX uses a standard Linux ext4 file system. The Linux packages required for OPX software is installed on the file system as per standard package locations.
-- _/usr/bin_ — contains binaries and YANG models
-- _/usr/lib_ — contains libraries
+- _/usr/bin_ — contains binaries
+- _/usr/lib_ — contains libraries and YANG models
 - _/etc/opx/_ — contains platform description files and default configuration files
 
 | Files | Description |
