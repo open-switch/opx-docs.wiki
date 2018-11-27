@@ -121,8 +121,8 @@ The object dictionary APIs access metadata for each YANG model. The dictionary c
 
 - Static key of the element (including the elements hierarchy)
 - Type of element
-- Documentation associated with the element
-- Model type (attribute, attribute-list, or object)
+- Information associated with the element
+- Model type — attribute, attribute-list, or object
 - Unique attribute identifier
 
 >**NOTE**: You can access the CPS dictionary in both C/C++ and Python.
