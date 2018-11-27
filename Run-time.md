@@ -35,8 +35,8 @@ OPX uses a standard Linux ext4 file system. The Linux packages required for OPX 
 
 | Files | Description |
 |--|--|
-| Platform description files | Contain hardware module descriptions that apply to the current platform — the number of physical ports, fans, and power supplies |
-| Default configuration files | Contain initialization applicable to the current platform, such as the initial SAI configuration and system ACL rules applied at initialization |
+| Platform description files | Contains hardware module descriptions that apply to the current platform — the number of physical ports, fans, and power supplies |
+| Default configuration files | Contains initialization applicable to the current platform, such as the initial SAI configuration and system ACL rules applied at initialization |
 
 ## System startup
 OPX uses the `systemd` framework to define the system startup sequence — unit definitions are stored in _/lib/systemd/system/opx*.service_.
