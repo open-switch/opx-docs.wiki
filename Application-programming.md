@@ -86,7 +86,7 @@ Use the `cps_api_key_from_attr_with_qual` function to build a CPS key. Create a 
 
 This function looks up the dynamic portion of the key, and copies it into the key using the qualifier target. To add the dynamic portion of the key, add attributes using the standard object attribute function.
 
-##  Qualifiers
+##  CPS qualifiers
 A qualifier provides the type of object data to retrieve or act on, and qualifiers are provided as part of the key. The TC example shows a client application specifies the target qualifier in the key of the fan object used to set the fan speed. This qualifier tells the PAS application to apply the specified speed to the fan (hardware) device. Applications can only use the target qualifier for create or set operations.
 
 An application can use any supported qualifier in a get operation:
