@@ -103,9 +103,9 @@ This example shows a simple implementation of the standard SDI function `sdi_tem
 The platform description infrastructure describes platform-specific configuration parameters — number of ports per system, supported transceiver modules, mapping of Linux interfaces to physical ports, and number of fans and power supply units. This component also contains the platform-specific system startup configuration and scripts.
 
 ### Applications and tools
-OPX provides a set of tools and commands that allow system administrators to manage Dell EMC-specific software and hardware functionality such as software upgrades, physical port, media information, and system inventory (see [Operation and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands) for more information). 
-
-OPX provides a Dell EMC-implemented thermal control application which prevents damage of hardware components in case of overheating and/or fan failure.
+OPX provides a set of tools and commands that allow system administrators to manage Dell EMC-specific software and hardware functionality such as software upgrades, physical port, media information, and system inventory (see [Operation and commands](https://github.com/open-switch/opx-docs/wiki/Operations-and-commands) for more information). OPX provides a Dell EMC-implemented thermal control application which prevents damage of hardware components in case of overheating and/or fan failure.
 
 ### Run-time
 NAS run-time processes and components (see [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time) for complete information).
+
+> **CAUTION**: Do not disable the thermal control application, as hardware damage may result.
