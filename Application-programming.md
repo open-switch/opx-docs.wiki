@@ -12,15 +12,22 @@ CPS infrastructure provides:
 - Introspection
 
 ## Client and server applications
-Client applications operate on objects and subscribe to events published by server applications, while server applications register for the ownership of objects and implement operations (object create, set, get, and delete)
+CPS client applications operate on objects and subscribe to events published by CPS server applications. CPS server applications register for the ownership of CPS objects and implement CPS operations, such as object create, set, get, and delete.
 
-To understand how the CPS infrastructure operates, consider a very basic temperature control (TC) application. It shows how the CPS object model disaggregates client and server applications. The client is the TC application, and the server is the platform adaptation service (PAS) component.
+A temperature control (TC) application is a simple OPX implementation that shows how the CPS API object model disaggregates client and server applications. The client is the TC application, and the server is the platform adaptation services (PAS) component.
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/temperature_control.png)
 
 The TC application increases the speed of a system fan when the value reported by a temperature sensor exceeds a pre-defined high threshold — it decreases the fan speed when the temperature falls below another (lower) threshold. 
 
 The TC application needs to subscribe to temperature threshold crossing events published by the PAS, and invoke a set request to change the speed of the fan object. Neither the TC application nor the PAS are part of the CPS infrastructure — they function as user applications of the CPS infrastructure.
+
+- Entities handled by the CPS infrastructure are called CPS objects (referred to as objects) — the temperature sensor and the fan are both modeled as objects
+- Objects have attributes, for example, temperature value and fan speed
+- CPS applications can publish events — when and how events are generated is controlled by the application implementation. For example, an application can publish an event when the value of an attribute changes or when the value of an attribute crosses a threshold.
+- CPS applications can subscribe to (listen for) events
+- CPS applications can request operations to be performed on objects — a set operation. The CPS service, which registers for the ownership of the specific object category, performs the operation.
+- The CPS API provides database-like semantics—services that implement CPS operations (object owners) do not persistently store attribute values
 
 ## CPS concepts
 > **NOTE**: Entities handled by the CPS infrastructure are called _objects_. The temperature sensor and the fan are both modeled as objects.
