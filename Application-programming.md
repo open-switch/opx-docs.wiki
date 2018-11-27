@@ -29,16 +29,6 @@ The TC application needs to _subscribe_ to temperature threshold crossing events
 - CPS applications can request operations to be performed on objects — a set operation. The CPS service, which registers for the ownership of the specific object category, performs the operation.
 - The CPS API provides database-like semantics—services that implement CPS operations (object owners) do not persistently store attribute values
 
-## CPS concepts
-> **NOTE**: Entities handled by the CPS infrastructure are called _objects_. The temperature sensor and the fan are both modeled as objects.
-
-Objects have attributes such as temperature value (sensor object) and fan speed (fan object): 
-
-- Applications can publish events — when and how events are generated is controlled by the application implementation. An application can publish an event when the value of an attribute changes, or when the value of an attribute crosses a threshold. 
-- Applications can subscribe to (listen for) events. 
-- Applications can make requests on objects using a set operation — service which registers for the ownership of the specific object category and performs the operation. 
-- Provides database-like semantics — services that implement operations (object owners) do not necessarily persistently store attribute values.
-
 The PAS registers for ownership of both the temperature sensor and fan object types. The PAS application periodically reads the value of a temperature sensor — when the temperature is greater than a pre-defined threshold, the PAS creates an over-temperature event.
 
 The event contains the identity of the temperature sensor object, and possibly the new temperature value. The PAS then publishes the event using one of the CPS API functions. The CPS infrastructure determines the applications that have subscribed for the event and object type, and provides the applications (TC application) with the contents of the event.
@@ -48,6 +38,16 @@ The publisher of the event (PAS) does not have any knowledge of the applications
 When the TC application receives the temperature event, it increases the fan speed — it creates a simple CPS transaction in which a set operation requests a change in the speed attribute value of the fan object. CPS API functions perform the transaction. When the transaction is committed, the CPS infrastructure finds the owner of the fan object category — the application that has registered to execute operations requested for fan objects (PAS).
 
 The CPS infrastructure invokes the function registered by PAS to execute the set operation for fans. PAS simply invokes the set operation for low-level fan speed provided by the system device interface (SDI), which acts on the fan hardware and changes its speed.
+
+## CPS concepts
+> **NOTE**: Entities handled by the CPS infrastructure are called _objects_. The temperature sensor and the fan are both modeled as objects.
+
+Objects have attributes such as temperature value (sensor object) and fan speed (fan object): 
+
+- Applications can publish events — when and how events are generated is controlled by the application implementation. An application can publish an event when the value of an attribute changes, or when the value of an attribute crosses a threshold. 
+- Applications can subscribe to (listen for) events. 
+- Applications can make requests on objects using a set operation — service which registers for the ownership of the specific object category and performs the operation. 
+- Provides database-like semantics — services that implement operations (object owners) do not necessarily persistently store attribute values.
 
 ## Object keys
 The concept of a key is central to the CPS infrastructure — all objects require a key. An application uses a key to:
