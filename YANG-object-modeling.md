@@ -87,10 +87,37 @@ cps_set_oid.py [-h] [-mod module] [-d]
                     module [additional [additional ...]]
 ```
 
+- `module` — object's name and optional qualifier; for example, cps/node-group or if/interfaces/interface (a qualifier can optionally be placed at the beginning)
+- `additional` — field can contain a series of object attributes in the form of attr=value combinations
+- `-h,--help` — (Optional) displays this help message and exit
+- `-mod module` — (Optional) alternate way to specify the module name
+- `-d` — (Optional) print some additional details about the objects parsed and sent to the backend
+- `-qua {target,observed,proposed,realtime,registration,running,startup}` — (Optional) object's qualifier
+- `attr ATTR` — (Optional) object attributes in the form of attr=value
+- `-db` — (Optional) attempt to use the database directly to satisfy the request instead of the normally registered object
+- `-oper {delete,create,set,action}` — (Optional) operations types; only used in CPS commit operations
+- `-commit-event` — (Optional) flag will try to force the default state of the auto-commit event to true; only used in CPS commit operations
 
+#### Turn on beacon LED
+
+```
+cps_set_oid.py -oper create base-pas/led entity-type=3 slot=1 name=Beacon on=1
+Success
+Key: 1.28.1835214.1835062.1835063.1835064.
+base-pas/led/slot = 1
+base-pas/led/on = 1
+cps/object-group/return-code = 0
+base-pas/led/entity-type = 3
+base-pas/led/name = Beacon
+```
+
+#### Alternate turn on beacon LED
+```
+cps_set_oid.py –oper create target/base-pas/led entity-type=3 slot=1 name=Beacon on=1
+```
 
 ## Object dictionary support
-The object dictionary APIs access metadata for each YANG model. The dictionary contains the following items for each YANG class or attribute:
+The object dictionary APIs access metadata for each YANG model. The dictionary contains these items for each YANG class or attribute:
 
 - Static key of the element (including the elements hierarchy)
 - Type of element
