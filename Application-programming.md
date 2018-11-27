@@ -86,25 +86,6 @@ Use the `cps_api_key_from_attr_with_qual` function to build a CPS key. Create a 
 
 This function looks up the dynamic portion of the key, and copies it into the key using the qualifier target. To add the dynamic portion of the key, add attributes using the standard object attribute function.
 
-##  CPS qualifiers
-A qualifier provides the type of object data to retrieve or act on, and qualifiers are provided as part of the key. The TC example shows a client application specifies the target qualifier in the key of the fan object used to set the fan speed. This qualifier tells the PAS application to apply the specified speed to the fan (hardware) device. Applications can only use the target qualifier for create or set operations.
-
-An application can use any supported qualifier in a get operation:
-
-| Qualifier | Description |
-|---|---|
-| Target qualifier | Server application (object owner) returns the values of attributes previously specified in a set operation |
-| Observed qualifier | Server application (object owner) returns the values of the attributes already successfully applied to hardware entities (for user configurable attributes), or the last retrieved hardware status information values |
-| Real-time qualifier | Server application (object owner) reads the current status of the hardware entity to return the value of a requested attribute |
-
-### Observed vs. real-time qualifiers
-The TC example shows when an application uses the observed qualifier to a get operation on the temperature sensor object — the PAS returns the last value read from the sensor (cached value). 
-
-When the real-time qualifier is used, the PAS reads the current value of the sensor and returns the current — instead of the cached value. Using real-time instead of observed qualifiers produces different results when the server application maintains cached values. If the application always reads the current hardware status when it uses a get operation, the results are identical.
-
-### Target vs. observed qualifiers
-When an application retreives an attribute value after a set operation, target and observed qualifiers may produce different results. The TC example shows a set operation to change the fan speed that uses a target qualifier. Because it takes a few seconds for the fan speed to reach the specified value, an immediate get operation using an observed qualifier may return a fan speed value different from a get operation that uses a target qualifier for the fan object key.
-
 ## Objects and attributes
 CPS objects and object lists are the primitives used in the CPS infrastructure. An object consists of a key (which uniquely identifies the object) and zero or more object attributes.
 
@@ -126,6 +107,25 @@ CPS object attributes are identified by a 64-bit ID tag (attribute identifier) a
 When an attribute contains a zero-terminated string, the terminating octet must be included in the length field. For example, the total length of the string “Dell” must be set to 5 to include the zero terminating octet.
 
 > **NOTE**: Although the Python implementation automatically adds a zero octet to all string values, the C/C++ implementation does not. You must take into account the zero-terminating octet when you use a C/C++ application to set the length of an attribute.
+
+##  CPS qualifiers
+A qualifier provides the type of object data to retrieve or act on, and qualifiers are provided as part of the key. The TC example shows a client application specifies the target qualifier in the key of the fan object used to set the fan speed. This qualifier tells the PAS application to apply the specified speed to the fan (hardware) device. Applications can only use the target qualifier for create or set operations.
+
+An application can use any supported qualifier in a get operation:
+
+| Qualifier | Description |
+|---|---|
+| Target qualifier | Server application (object owner) returns the values of attributes previously specified in a set operation |
+| Observed qualifier | Server application (object owner) returns the values of the attributes already successfully applied to hardware entities (for user configurable attributes), or the last retrieved hardware status information values |
+| Real-time qualifier | Server application (object owner) reads the current status of the hardware entity to return the value of a requested attribute |
+
+### Observed vs. real-time qualifiers
+The TC example shows when an application uses the observed qualifier to a get operation on the temperature sensor object — the PAS returns the last value read from the sensor (cached value). 
+
+When the real-time qualifier is used, the PAS reads the current value of the sensor and returns the current — instead of the cached value. Using real-time instead of observed qualifiers produces different results when the server application maintains cached values. If the application always reads the current hardware status when it uses a get operation, the results are identical.
+
+### Target vs. observed qualifiers
+When an application retreives an attribute value after a set operation, target and observed qualifiers may produce different results. The TC example shows a set operation to change the fan speed that uses a target qualifier. Because it takes a few seconds for the fan speed to reach the specified value, an immediate get operation using an observed qualifier may return a fan speed value different from a get operation that uses a target qualifier for the fan object key.
 
 ## Publish/subscribe
 The CPS infrastructure provides a subscription mechanism for receiving and publishing object events. An application registers to receive objects using an object key — the key identifies a set of objects in an object category.
