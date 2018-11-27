@@ -59,14 +59,21 @@ The PAS provides a higher-level abstraction and aggregation of the functionality
 The PAS object API allows user applications to:
 - Read current values reported by temperature sensors
 - Get and set fan speed values
+- Set a LED state
 - Read power levels reported by PSUs
 - Get system inventory and EEPROM information
-- Set transceiver module state (Tx laser on/off) and get module information
+- Set and get operations on transceivers
 
 The PAS detects:
-- Common field replaceable units (FRUs) such as PSUs and fans - insertion and removal events
-- Over-temperature events for pre-defined temperature thresholds
-- Transceiver insertion or removal on physical ports
+- Insertion and removal of common field replaceable units (FRUs) such as PSUs and fans
+- Over-temperature events based on pre-defined thresholds
+- Media insertion or removal on physical ports
+
+The PAS is responsible for:
+- Monitoring the status of system devices
+- Allowing applications to retrieve current status information
+- Reporting status changes or faults as CPS events
+- Allowing applications to set the control variables of system devices
 
 ## System device interface
 All hardware components except for NPUs are abstracted as system devices. The system device interface (SDI) API defines a low-level platform-independent abstraction for all types of system devices. Only system device drivers that implement the SDI API are hardware-specific—the API itself is hardware-independent.
