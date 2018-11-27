@@ -26,7 +26,7 @@ The Linux infrastructure consists of a collection of services, libraries, and ut
 ## Control plane services
 The CPS provides an object-centric framework that mediates interactions between applications, and enables user applications to interact with software components. The CPS defines two types of application roles — clients and servers.
 
-| Application roles | Description |
+| Role | Description |
 |--|--|
 | Client applications | Execute, create, set, get, and delete operations on individual objects or lists of objects |
 | Server applications | Execute operations requested by client applications |
