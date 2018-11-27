@@ -39,6 +39,7 @@
   - [Network adaptation service (NAS)](https://github.com/open-switch/opx-docs/wiki/Network-adaptation-service)
   - [System device interface (SDI)](https://github.com/open-switch/opx-docs/wiki/System-device-interface)
   - [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time)
+  - [[Boot sequence]]
 - [Application programming](https://github.com/open-switch/opx-docs/wiki/Application-programming)
   - [YANG object modeling](https://github.com/open-switch/opx-docs/wiki/YANG-object-modeling)
   - [YANG model reference](https://github.com/open-switch/opx-docs/wiki/YANG-model-reference)
