@@ -79,8 +79,8 @@ Keys can be represented in binary form (byte arrays) or string form. Use a strin
 ### Optional key component
 The optional (dynamic) component of a key consists of a series of attribute values stored in the object itself. This key component is created by adding the relevant attributes to the object.
 
-### Build key
-Use the `cps_api_key_from_attr_with_qual` function to create a key by specifying the object name and qualifier:
+### Build CPS key
+Use the `cps_api_key_from_attr_with_qual` function to build a CPS key. Create a key by specifying the object name and qualifier:
 
     cps_api_key_from_attr_with_qual(cps_api_object_key(the_object), object_name, cps_api_qualifier_TARGET);
 
