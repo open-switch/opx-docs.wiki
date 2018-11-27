@@ -8,8 +8,8 @@ This information describes how the OPX architecture provides an abstraction of h
 - Platform adaptation service (PAS)
 - System device interface (SDI)
 - Platform description infrastructure
+- Applications and tools
 - NAS run-time
-- Dell EMC applications and tools
 
 Using well-defined APIs allow OPX to provide full software modularity and abstraction of the hardware and software platforms.
 
@@ -69,7 +69,9 @@ The PAS detects:
 - Transceiver insertion or removal on physical ports
 
 ## System device interface
-A system device refers to a hardware component including:
+All hardware components except for NPUs are abstracted as system devices. The system device interface (SDI) API defines a low-level platform-independent abstraction for all types of system devices. Only system device drivers that implement the SDI API are hardware-specific—the API itself is hardware-independent.
+
+Example system devices:
 - Fans/cooling devices
 - Power supplies
 - Temperature sensors
@@ -77,8 +79,6 @@ A system device refers to a hardware component including:
 - EEPROM
 - Programmable devices
 - Transceivers
-
-All hardware components except for NPUs are abstracted as system devices. The SDI API defines a low-level platform-independent abstraction for all types of system devices. Only system device drivers that implement the SDI API are hardware-specific — the API itself is hardware-independent.
 
 The implementation of the SDI API can use any approach suitable for a given platform or vendor:
 - `sysfs` access to Linux kernel device drivers
