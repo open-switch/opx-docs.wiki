@@ -1,8 +1,10 @@
 This information includes an example which shows the C header file generated from the sFlow YANG model by the CPS object library YANG parser.
 
 The YANG model has two top-level containers:
-- YANG list named entry
-- YANG container named socket-address
+- YANG list named `entry`
+- YANG container named `socket-address`
+
+See [dell-base-sflow.yang](https://github.com/open-switch/opx-base-model/blob/master/yang-models/dell-base-sflow.yang) for complete information.
 
 The CPS object library YANG parser generates the C header for this YANG model. The header includes the C definitions for the YANG entities:
 
