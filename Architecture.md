@@ -8,8 +8,8 @@ This information describes how the OPX architecture provides an abstraction of h
 - Platform adaptation service (PAS)
 - System device interface (SDI)
 - Platform description infrastructure
-- Application and tools
 - NAS run-time
+- Dell EMC applications and tools
 
 ## Linux infrastructure
 The Linux infrastructure consists of a collection of services, libraries, and utilities pre-installed in an OPX generic image. Together with the Linux kernel, these components provide the foundation for the implementation of the OPX software components.
