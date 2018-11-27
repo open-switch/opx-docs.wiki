@@ -22,7 +22,17 @@ Python values present in the top-level dictionary:
 | operation | Indicates whether an object is related to a set, delete, create, or action transaction (used when events are received). |
 
 ## CPS API objects
-Common commands
+Common commands used to manage CPS API objects are included.
+
+### get object
+Retrieve and view the contents of a CPS API object.
+```
+cps_get_oid.py [-h] [-mod module] [-d]
+                    [-qua {target,observed,proposed,realtime,registration,running,startup}]
+                    [-attr ATTR] [-db]
+                    module [additional [additional ...]]
+```
+- `module`
 
 ## Object dictionary support
 The object dictionary APIs access metadata for each YANG model. The dictionary contains the following items for each YANG class or attribute:
