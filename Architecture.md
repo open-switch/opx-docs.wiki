@@ -108,4 +108,4 @@ OPX provides a set of tools and commands that allow system administrators to man
 ### Run-time
 NAS run-time processes and components (see [Run-time](https://github.com/open-switch/opx-docs/wiki/Run-time) for complete information).
 
-> **CAUTION**: Do not disable the thermal control application, as hardware damage may result.
+> **CAUTION: Do not disable the thermal control application, as hardware damage may result.**
