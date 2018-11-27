@@ -45,8 +45,8 @@ The header includes the C definitions for the YANG entities:
 
 #include "cps_api_operation.h"
 #include "dell-base-common.h"
-#include &lt;stdint.h&gt;
-#include &lt;stdbool.h&gt;
+#include <stdint.h>
+#include <stdbool.h>
 
 #define cps_api_obj_CAT_BASE_SFLOW (27)
 
