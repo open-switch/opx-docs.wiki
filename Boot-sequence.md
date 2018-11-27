@@ -17,7 +17,7 @@ After you install an OPX image, the system automatically loads the image and boo
 The `systemd` daemon starts custom services during initialization:
 - PAS service initializes the platform and devices on the system
 - NAS service initializes the NPU and system interfaces
-- Other OpenSwitch OPX services create Linux interfaces that map to physical, front-panel ports on the switch
+- Other OPX services create Linux interfaces that map to physical, front-panel ports on the switch
 
 After OPX custom services run successfully and the system boots up, the Linux prompt displays on the console for you to log in.
 
