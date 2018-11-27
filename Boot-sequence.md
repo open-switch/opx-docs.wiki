@@ -2,7 +2,7 @@ After you install an OPX image, the system automatically loads the image and boo
 
 ![](https://github.com/open-switch/opx-docs/blob/master/images/open_install_bootseq.png)
 
-**1**. After the switch powers up or reboots, the boot menu displays. After a short delay, the system auto boots by loading the image—in this case OPX-A partition. If required, during the delay you can interrupt the auto boot and select other options to select OPX-B to load another software image, or go back to ONIE for upgrades, system recovery, and so on.
+**1**. After the switch powers up or reboots, the boot menu displays. After a short delay, the system auto boots by loading the image — in this case OPX-A partition. If required, during the delay you can interrupt the auto boot and select other options to select OPX-B to load another software image, or go back to ONIE for upgrades, system recovery, and so on.
 
 ```
 +--------------------------------------------------------+
