@@ -39,4 +39,4 @@ OPX uses a standard Linux ext4 file system. The Linux packages required for OPX 
 | Default configuration files | Contains initialization applicable to the current platform, such as the initial SAI configuration and system ACL rules applied at initialization |
 
 ## System startup
-OPX uses the `systemd` framework to define the system startup sequence — unit definitions are stored in _/lib/systemd/system/opx*.service_.
+OPX uses the `systemd` framework to define the system startup sequence — unit definitions are stored in _/lib/systemd/system/opx*.service_. The `systemd` framework is enabled under Debian Stretch (see [systemd](https://www.freedesktop.org/wiki/Software/systemd/)).
