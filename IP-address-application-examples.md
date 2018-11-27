@@ -1,3 +1,5 @@
+This information describes how to configure an IP address, and delete an IP address using Python. Verification examples are included.
+
 ## Configure IP address using Python
 
 **1**. Import the CPS object Python library.
