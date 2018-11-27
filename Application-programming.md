@@ -138,10 +138,10 @@ When an application publishes an event, subscriber applications receive the even
 
 The object key for the object is `{target, base-ip, ipv4, address}`, and the qualifier (in this case `target`) is always a mandatory part of the key.
 
-Any application that subscribes for objects that match any of the following keys receives the event:
-- Key 1: `{target, base-ip}` — Receives all events for objects under base-ip
-- Key 2: `{target, base-ip,ipv4}` — Receives all events for objects under ipv4
-- Key 3: `{target, base-ip,ipv4,address}` — Receives all IPv4 address objects
+Any application that subscribes for objects that match any keys receives the event:
+- Key 1: `{target, base-ip}` — receives all events for objects under `base-ip`
+- Key 2: `{target, base-ip,ipv4}` — receives all events for objects under `ipv4`
+- Key 3: `{target, base-ip,ipv4,address}` — receives all IPv4 address objects
 
 Multiple applications can subscribe for events that match a specified key.
 
