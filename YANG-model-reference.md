@@ -1,4 +1,4 @@
-OPX provides YANG models to configure networking- and platform-related functions. These YANG models are defined by the NAS and PAS.
+OPX provides YANG models to configure networking and platform-related functions. These YANG models are defined by the NAS and PAS.
 
 | YANG model | Description |
 |-----------|-----------|
