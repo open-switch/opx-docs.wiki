@@ -20,7 +20,7 @@ A temperature control (TC) application is a simple OPX implementation that shows
 
 The TC application increases the speed of a system fan when the value reported by a temperature sensor exceeds a pre-defined high threshold — it decreases the fan speed when the temperature falls below another (lower) threshold. 
 
-The TC application needs to subscribe to temperature threshold crossing events published by the PAS, and invoke a set request to change the speed of the fan object. Neither the TC application nor the PAS are part of the CPS infrastructure — they function as user applications of the CPS infrastructure.
+The TC application needs to _subscribe_ to temperature threshold crossing events published by the OPX PAS, and invoke a set request to change the speed of the fan object. Neither the TC application nor the OPX PAS are part of the CPS infrastructure — they function as user applications of the CPS infrastructure.
 
 - Entities handled by the CPS infrastructure are called CPS objects (referred to as objects) — the temperature sensor and the fan are both modeled as objects
 - Objects have attributes, for example, temperature value and fan speed
