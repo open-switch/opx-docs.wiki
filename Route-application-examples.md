@@ -1,4 +1,6 @@
-> **NOTE**: Refer to the dell-base-route.yang model which defines the route object and attributes before you configure route settings.
+This information describes how to create a route, and delete a route using Python. Verification examples are included.
+
+> **NOTE**: Refer to the `dell-base-route.yang` model which defines the route object and attributes before you configure route settings.
 
 ## Create route using Python
 
