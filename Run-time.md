@@ -25,7 +25,7 @@ The NAS daemon integrates standard Linux network APIs with NPU hardware function
 Applications receive packets from the Linux IP stack using standard sockets. Applications use tap devices to transmit packets. The packet I/O thread receives the transmitted packet from the Linux IP stack. Based on the source tap device of the packet, the transmitted packet is forwarded to the associated physical port.
 
 ## Control plane services
-The NAS daemon registers with the object library as a server application to provide programmability of the NPU. The NAS performs create, delete, set, and get operations for objects which model the networking functionality. The PAS daemon also registers with the OpenSwitch object library service as a server application to provide programmability for system devices.
+The NAS daemon registers with the object library as a server application to provide programmability of the NPU. The NAS performs create, delete, set, and get operations for objects which model the networking functionality. The PAS daemon also registers with the OPX object library service as a server application to provide programmability for system devices.
 
 ## File system organization
 OPX uses a standard Linux ext4 file system. The Linux packages required for OPX software is installed on the file system as per standard package locations.
