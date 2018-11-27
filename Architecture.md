@@ -13,8 +13,6 @@ This information describes how the OPX architecture provides an abstraction of h
 
 Using well-defined APIs allow OPX to provide full software modularity and abstraction of the hardware and software platforms.
 
-| | |
-|---|---|
 | blah | description |
 
 ## Linux infrastructure
