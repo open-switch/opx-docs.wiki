@@ -1,0 +1,1 @@
+After you install an OPX image, the system automatically loads the image and boots.
