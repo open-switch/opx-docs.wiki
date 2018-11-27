@@ -1,3 +1,5 @@
+This information describes how to create a VLAN, add a VLAN port, and delete a port using Python. Verification examples are included.
+
 > **NOTE**: VLAN refers to an NPU VLAN object which is modeled as a Linux bridge.
 
 ## Create VLAN using Python
