@@ -76,6 +76,19 @@ base-pas/entity/admin-status = 1
 cps_get_oid.py -qua observed base-pas/entity entity-type=1 slot=1
 ```
 
+### set object
+Perform a CPS commit operation taking the object specified on the command line.
+
+```
+cps_set_oid.py [-h] [-mod module] [-d]
+                    [-qua {target,observed,proposed,realtime,registration,running,startup}]
+                    [-attr ATTR] [-db] -oper {delete,create,set,action}
+                    [-commit-event]
+                    module [additional [additional ...]]
+```
+
+
+
 ## Object dictionary support
 The object dictionary APIs access metadata for each YANG model. The dictionary contains the following items for each YANG class or attribute:
 
