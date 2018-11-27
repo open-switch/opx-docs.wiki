@@ -1,0 +1,1 @@
+To access the Python and C/C++ CPS API reference guides, see the README file in included with the software image. The YANG model files and C header files derived from the YANG models are included in the development packages and downloaded with the software image.
