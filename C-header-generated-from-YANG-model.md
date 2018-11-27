@@ -25,7 +25,6 @@ The header includes the C definitions for the YANG entities:
 * source file : dell-base-sflow.h
 */
 
-
 /*
 * Copyright (c) 2018 Dell Inc.
 *
@@ -49,11 +48,9 @@ The header includes the C definitions for the YANG entities:
 #include &lt;stdint.h&gt;
 #include &lt;stdbool.h&gt;
 
-
 #define cps_api_obj_CAT_BASE_SFLOW (27)
 
 #define DELL_BASE_SFLOW_MODEL_STR "dell-base-sflow"
-
 
 /*Enumeration base-sflow:traffic-path */
 typedef enum {
