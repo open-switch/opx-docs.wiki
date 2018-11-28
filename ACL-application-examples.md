@@ -124,10 +124,19 @@ An ACL entry is a rule that consists of a set of filters that define packets to 
 **2**. Define the enum map.
 >  **NOTE**: A CPS Python application does not automatically map the YANG model enum name to a number.
 
-    e_stg = {'INGRESS': 1, 'EGRESS': 2}
-    e_ftype = {'SRC_MAC': 3, 'DST_MAC': 4, 'SRC_IP': 5, 'DST_IP': 6, 'IN_PORT': 9, 'DSCP': 21}
-    e_atype = {'PACKET_ACTION': 3, 'SET_TC': 10}
-    e_ptype = {'DROP': 1}
+```
+e_stg = {'INGRESS': 1, 'EGRESS': 2}
+e_ftype = {
+    'SRC_MAC': 3,
+    'DST_MAC': 4,
+    'SRC_IP': 5,
+    'DST_IP': 6,
+    'IN_PORT': 9,
+    'DSCP': 21,
+    }
+e_atype = {'PACKET_ACTION': 3, 'SET_TC': 10}
+e_ptype = {'DROP': 1}
+```
 
 **3**. Register the attribute type with the CPS utility for attributes with non-integer values.
 
