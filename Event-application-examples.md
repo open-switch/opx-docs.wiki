@@ -1,10 +1,10 @@
-`opx-alm-service` contains an example of a Python application that registers for events. See [opx-alm-service](https://github.com/open-switch/opx-alarm/blob/master/scripts/bin/opx-alm-service) for more information.
+`opx-alm-service` contains an example of a Python application that registers for events (see [opx-alm-service](https://github.com/open-switch/opx-alarm/blob/master/scripts/bin/opx-alm-service)).
 
-`cps_api_events_unittest.cpp` contains an example of a C++ application that registers for events. See [cps_api_events_unittest.cpp](https://github.com/open-switch/opx-cps/blob/master/src/unit_test/cps_api_events_unittest.cpp) for more information.
+`cps_api_events_unittest.cpp` contains an example of a C++ application that registers for events (see [cps_api_events_unittest.cpp](https://github.com/open-switch/opx-cps/blob/master/src/unit_test/cps_api_events_unittest.cpp)).
 
-`cps_send_event.py` contains an example of publishing events in Python. See [cps_send_event.py](https://github.com/open-switch/opx-cps/blob/master/scripts/bin/cps_send_event.py) for more information.
+`cps_send_event.py` contains an example of publishing events in Python (see [cps_send_event.py](https://github.com/open-switch/opx-cps/blob/master/scripts/bin/cps_send_event.py)).
 
-`cps_api_events_unittest.cpp` contains an example of publishing events in C++. See [cps_api_events_unittest.cpp](https://github.com/open-switch/opx-cps/blob/master/src/unit_test/cps_api_events_unittest.cpp) for more information.
+`cps_api_events_unittest.cpp` contains an example of publishing events in C++ (see [cps_api_events_unittest.cpp](https://github.com/open-switch/opx-cps/blob/master/src/unit_test/cps_api_events_unittest.cpp)).
 
 ## Register events
 
