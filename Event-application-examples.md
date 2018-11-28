@@ -1,3 +1,7 @@
+`opx-alm-service` contains an example of a Python application that registers for events. See [opx-alm-service](https://github.com/open-switch/opx-alarm/blob/master/scripts/bin/opx-alm-service) for more information.
+
+`cps_api_events_unittest.cpp` contains an example of a C++ application that registers for events. See [cps_api_events_unittest.cpp](https://github.com/open-switch/opx-cps/blob/master/src/unit_test/cps_api_events_unittest.cpp) for more information.
+
 ## Register events
 
 **1**. Import the CPS object Python library.
