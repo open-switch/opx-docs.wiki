@@ -140,12 +140,12 @@ e_ptype = {'DROP': 1}
 
 **3**. Register the attribute type with the CPS utility for attributes with non-integer values.
 
-    type_map = {
-     'base-acl/entry/SRC_MAC_VALUE/addr': 'mac',
-     'base-acl/entry/SRC_MAC_VALUE/mask': 'mac',
-    }
-    for key,val in type_map.items():
-      cps_utils.cps_attr_types_map.add_type(key, val)
+```
+type_map = {'base-acl/entry/SRC_MAC_VALUE/addr': 'mac',
+            'base-acl/entry/SRC_MAC_VALUE/mask': 'mac'}
+for (key, val) in type_map.items():
+    cps_utils.cps_attr_types_map.add_type(key, val)
+```
 
 **4**. Import the CPS object library to convert the interface name to an index.
 
