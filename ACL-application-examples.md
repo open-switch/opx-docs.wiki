@@ -31,6 +31,7 @@ An ACL table groups entries and allows a packet to match one of the entries in t
 **1**. Import the CPS object Python library.
 
     import cps_utils
+    import nas_os_utils
 
 **2**. Define the enum map.
 > **NOTE**: A CPS Python application does not automatically map the YANG model enum name to a number.
@@ -77,10 +78,11 @@ The allowed-match-list attribute is a YANG leaf list, which takes multiple value
     if not r:
       raise RuntimeError ("Error creating ACL Table")
 
-**9**. Retrieve the table ID from the ACL table - this ID is used for all operations in the ACL table.
+**9**. Retrieve the table ID from the ACL table — this ID is used for all operations in the ACL table.
 
     cps_get_val = cps_utils.CPSObject (module='base-acl/table', obj=r[0]['change'])
     tbl_id = cps_get_val.get_attr_data ('id')
+
     print "Successfully created ACL Table " + str(tbl_id)
 
 See [create_acl.py](https://github.com/open-switch/opx-docs/blob/master/examples/create_acl.py) to view the Python application example.
