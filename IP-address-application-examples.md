@@ -1,5 +1,7 @@
 This information describes how to configure an IP address, and delete an IP address using Python. Verification examples are included.
 
+`base_ip.py` contains examples for configuring an IP address, and deleting an IP address. See [bin_ip.py](https://github.com/open-switch/opx-nas-linux/blob/master/scripts/bin/base_ip.py) for complete information.
+
 ## Configure IP address using Python
 
 **1**. Import the CPS object Python library.
