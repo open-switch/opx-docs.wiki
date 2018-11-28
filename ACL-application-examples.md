@@ -83,7 +83,7 @@ The allowed-match-list attribute is a YANG leaf list, which takes multiple value
     tbl_id = cps_get_val.get_attr_data ('id')
     print "Successfully created ACL Table " + str(tbl_id)
 
-See [create_acl.py](https://github.com/open-switch/opx-docs/blob/master/examples/create_acl.py) to view the Python application example.
+See create_acl.py to view the Python application example.
 
 #### Verify ACL table creation using CPS get
 
