@@ -1,6 +1,4 @@
-This information contains VLAN application examples, including verification.
-
-`cps_config_vlan.py` contains examples for adding and deleting VLANs, adding and deleting ports to and from VLANs, and so on (see [cps_config_vlan.py](https://github.com/open-switch/opx-nas-interface/blob/master/scripts/bin/cps_config_vlan.py)).
+This information contains VLAN application examples, including verification. `cps_config_vlan.py` contains examples for adding and deleting VLANs, adding and deleting ports to and from VLANs, and so on (see [cps_config_vlan.py](https://github.com/open-switch/opx-nas-interface/blob/master/scripts/bin/cps_config_vlan.py)).
 
 > **NOTE**: VLAN refers to an NPU VLAN object which is modeled as a Linux bridge.
 
