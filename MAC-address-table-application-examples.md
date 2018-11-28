@@ -1,8 +1,10 @@
+This information contains MAC address table application examples, including verification. 
+
+* `cps_config_mac.py` contains examples for creating and deleting MAC entries, as well as manipulating MAC tables for VLANs (see [cps_config_mac.py](https://github.com/open-switch/opx-nas-l2/blob/master/scripts/bin/cps_config_mac.py)).
+
+* `nas_mac_unittest.cpp` contains examples of MAC operations in C++ (see [nas_mac_unittest.cpp](https://github.com/open-switch/opx-nas-l2/blob/master/src/unit_test/nas_mac_unittest.cpp)).
+
 > **NOTE**: Refer to the dell-base-l2-mac.yang model which defines the MAC address object and attributes before you configure MAC address table settings.
-
-`cps_config_mac.py` contains examples for creating and deleting MAC entries, as well as manipulating MAC tables for VLANs. See [cps_config_mac.py](https://github.com/open-switch/opx-nas-l2/blob/master/scripts/bin/cps_config_mac.py) for more information.
-
-`nas_mac_unittest.cpp` contains examples of MAC operations in C++. See [nas_mac_unittest.cpp](https://github.com/open-switch/opx-nas-l2/blob/master/src/unit_test/nas_mac_unittest.cpp) for more information.
 
 ## Create MAC address table entry
 
