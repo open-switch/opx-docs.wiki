@@ -2,6 +2,8 @@ This information describes how to create a VLAN, add a VLAN port, delete a VLAN 
 
 > **NOTE**: VLAN refers to an NPU VLAN object which is modeled as a Linux bridge.
 
+`cps_config_vlan.py` contains examples for adding and deleting VLANs, adding and deleting ports to and from VLANs, and so on. See [cps_config_vlan.py](https://github.com/open-switch/opx-nas-interface/blob/master/scripts/bin/cps_config_vlan.py) for complete information.
+
 ## Create VLAN using Python
 **1**. Import the CPS and CPS object Python library.
 
