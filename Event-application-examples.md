@@ -2,6 +2,10 @@
 
 `cps_api_events_unittest.cpp` contains an example of a C++ application that registers for events. See [cps_api_events_unittest.cpp](https://github.com/open-switch/opx-cps/blob/master/src/unit_test/cps_api_events_unittest.cpp) for more information.
 
+`cps_send_event.py` contains an example of publishing events in Python. See [cps_send_event.py](https://github.com/open-switch/opx-cps/blob/master/scripts/bin/cps_send_event.py) for more information.
+
+`cps_api_events_unittest.cpp` contains an example of publishing events in C++. See [cps_api_events_unittest.cpp](https://github.com/open-switch/opx-cps/blob/master/src/unit_test/cps_api_events_unittest.cpp) for more information.
+
 ## Register events
 
 **1**. Import the CPS object Python library.
