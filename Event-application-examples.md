@@ -1,3 +1,5 @@
+This information describes how to register and publish events.
+
 * `opx-alm-service` contains an example of a Python application that registers for events (see [opx-alm-service](https://github.com/open-switch/opx-alarm/blob/master/scripts/bin/opx-alm-service)).
 
 * `cps_api_events_unittest.cpp` contains an example of a C++ application that registers for events (see [cps_api_events_unittest.cpp](https://github.com/open-switch/opx-cps/blob/master/src/unit_test/cps_api_events_unittest.cpp)).
