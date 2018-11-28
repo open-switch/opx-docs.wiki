@@ -101,7 +101,7 @@ The allowed-match-list attribute is a YANG leaf list, which takes multiple value
     cps_get_val = cps_utils.CPSObject (module='base-acl/table', obj=r[0]['change'])
     tbl_id = cps_get_val.get_attr_data ('id')
 
-    print "Successfully created ACL Table " + str(tbl_id)
+    print 'Successfully created ACL Table ' + str(tbl_id)
 
 See [create_acl.py](https://github.com/open-switch/opx-docs/blob/master/examples/create_acl.py) to view the Python application example.
 
@@ -198,7 +198,7 @@ for (key, val) in type_map.items():
 
     ps_get_val = cps_utils.CPSObject (module='base-acl/entry', obj=r[0]['change'])
     mac_eid = cps_get_val.get_attr_data ('id')
-    print "Successfully created MAC ACL Entry " + str(mac_eid)
+    print 'Successfully created MAC ACL Entry ' + str(mac_eid)
 
 See [create_acl_table.py](https://github.com/open-switch/opx-docs/blob/master/examples/create_acl_table.py) to view the Python application example.
 
