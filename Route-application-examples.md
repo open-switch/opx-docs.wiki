@@ -1,6 +1,6 @@
 This information describes how to create a route, and delete a route using Python. Verification examples are included.
 
-`cps_config_route.py` contains examples for creating a route, and deleting a route. See [cps_config_route.py](http://git.openswitch.net/cgit/opx/opx-nas-l3/tree/scripts/bin/cps_config_route.py) for complete information.
+`cps_config_route.py` contains examples for creating a route, and deleting a route. See [cps_config_route.py](https://github.com/open-switch/opx-nas-l3/blob/master/scripts/bin/cps_config_route.py) for complete information.
 
 > **NOTE**: Refer to the `dell-base-route.yang` model which defines the route object and attributes before you configure route settings.
 
