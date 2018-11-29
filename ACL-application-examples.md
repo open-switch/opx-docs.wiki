@@ -1,4 +1,4 @@
-> **NOTE**: Refer to the `dell-base-acl.yang` model which defines an ACL object and attributes before you configure ACL settings.
+> **NOTE**: Refer to the [dell-base-acl.yang](https://github.com/open-switch/opx-base-model/blob/master/yang-models/dell-base-acl.yang) model which defines an ACL object and attributes before you configure ACL settings.
 
 ## Configure ACL using Python
 
