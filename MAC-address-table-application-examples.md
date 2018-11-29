@@ -4,7 +4,7 @@ This information contains MAC address table application examples, including veri
 
 * `nas_mac_unittest.cpp` contains examples of MAC operations in C++ (see [nas_mac_unittest.cpp](https://github.com/open-switch/opx-nas-l2/blob/master/src/unit_test/nas_mac_unittest.cpp)).
 
-> **NOTE**: Refer to the dell-base-l2-mac.yang model which defines the MAC address object and attributes before you configure MAC address table settings.
+> **NOTE**: Refer to the [dell-base-l2-mac.yang](https://github.com/open-switch/opx-base-model/blob/master/yang-models/dell-base-l2-mac.yang) model which defines the MAC address object and attributes before you configure MAC address table settings.
 
 ## Create MAC address table entry
 
