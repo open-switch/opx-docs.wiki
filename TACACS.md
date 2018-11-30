@@ -86,7 +86,7 @@ Accounting: START OK
 Accounting: STOP OK
 ```
 
-Usage:
+#### Usage
 
 ```
 --username: Specified in the tacacs+ server which is user1
