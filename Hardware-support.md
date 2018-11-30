@@ -1,3 +1,5 @@
+This information describes the OPX hardware support.
+
 | Speed | Vendor | Switch | Port Configuration | ASIC | OPX Installer | 
 |-------|--------|-------|-------|------|---------|
 | 100G | Dell EMC | Z9264F-ON | 64x100G-QSFP28 | Broadcom StrataXGS Tomahawk 2 | [3.0.0](http://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin) |
