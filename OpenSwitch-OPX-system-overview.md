@@ -1,3 +1,5 @@
+This information describes OpenSwitch OPX and includes features, application programming, hardware virtualization, and repositories.
+
 ## Features
 - Provides an abstraction of hardware devices of network switch platforms in a Linux OS environment
 - Uses standard open source software including an ONIE installer, and an unmodified Linux kernel based on Debian Jessie distribution
