@@ -76,7 +76,7 @@ session    sufficient   /root/pam_tacplus-1.5.0-beta.2/.libs/pam_tacplus.so debu
 systemctl restart sshd 
 ```
 
-**8**. The `libtac2` library includes a client program called ‘tacc’, which can be used for testing.
+**8**. The `libtac2` library includes a client program called _tacc_, which can be used for testing.
 
 ```
 tacc --authenticate --authorize --account --username user1 --password pass1 --server 10.11.14.116 --remote localhost --secret testing123 --service ppp --protocol ip --login pap -y ttyS1
