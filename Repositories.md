@@ -26,12 +26,12 @@ This information provides a list of all OPX repositories which are mapped to arc
 | [opx-nas-platform-s6000](https://github.com/open-switch/opx-nas-platform-s6000) | Deprecated |
 | [opx-nas-platform-vm](https://github.com/open-switch/opx-nas-platform-vm) | Deprecated |
 | [opx-nas-qos](https://github.com/open-switch/opx-nas-qos) | QoS functionality |
-| [opx-onie-installer](https://github.com/open-switch/opx-onie-installer) | OpenSwitch ONIE installer |
+| [opx-onie-installer](https://github.com/open-switch/opx-onie-installer) | OPX ONIE installer |
 | [opx-pas](https://github.com/open-switch/opx-pas) | PAS daemon implementation |
 | [opx-platform-config](https://github.com/open-switch/opx-platform-config) | Platform adaptation description files |
 | [opx-sai-common](https://github.com/open-switch/opx-sai-common) | Deprecated |
 | [opx-sai-common-utils](https://github.com/open-switch/opx-sai-common-utils) | Deprecated |
-| [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for OpenSwitch simulator/virtual machine |
+| [opx-sai-vm](https://github.com/open-switch/opx-sai-vm) | SAI implementation for OPX simulator/virtual machine |
 | [opx-sdi-api](https://github.com/open-switch/opx-sdi-api) | Deprecated (consolidated with opx-sdi-sys)|
 | [opx-sdi-device-drivers](https://github.com/open-switch/opx-sdi-device-drivers) | Deprecated (consolidated with opx-sdi-sys)|
 | [opx-sdi-framework](https://github.com/open-switch/opx-sdi-framework) | Deprecated (consolidated with opx-sdi-sys)|
