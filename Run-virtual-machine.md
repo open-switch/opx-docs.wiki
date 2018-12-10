@@ -13,7 +13,7 @@ The OPX VM executable is an automated tool that allows for rapid setup and runni
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
 
 ## Microsoft Windows only
-> **NOTE**: OpenSSH is only required to connect to the VM — no need to run an SSH server.
+> **OpenSSH is only required to connect to the VM — no need to run an SSH server**.
 
 **1**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
 
