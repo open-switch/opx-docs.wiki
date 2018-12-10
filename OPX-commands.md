@@ -1,6 +1,6 @@
 OPX commands are available for Linux management for release 3.0.0.
 
-> **Note**: Use `source etc/opx/opx-environment.sh` in advance before using any of these commands.
+> **Use `source etc/opx/opx-environment.sh` in advance before using any of these commands**.
 
 ## opx-alm-service
 
@@ -26,7 +26,7 @@ Easily identify each time a beacon is sent to check for pending packets on the i
 
 Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports (if supported by the NPU). Each 4x10G port is represented by a Linux interface with a fanout field in the interface name that identifies the 4x10G port.
 
-> **NOTE**: The fanout configuration can be saved persistently over reboots if you edit the `/etc/opx/dn_nas_fanout_init_config.xml` file on the target.
+> **The fanout configuration can be saved persistently over reboots if you edit the `/etc/opx/dn_nas_fanout_init_config.xml` file on the target**.
 
 You can fanout a 40GbE port, then return the physical port to 40G operation.
 
