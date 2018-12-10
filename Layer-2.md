@@ -73,7 +73,7 @@ If the interface already has an IP address, remove the IP address before continu
 
     $ brctl addif br200 e101-001-0.200**
 
-> **NOTE**: All interfaces in a bridge instance must be either untagged or have the same tagged VLAN ID. You cannot configure e101-001-0.100 and e101-002-0.200 in the same Linux bridge instance.
+> **All interfaces in a bridge instance must be either untagged or have the same tagged VLAN ID. You cannot configure e101-001-0.100 and e101-002-0.200 in the same Linux bridge instance**.
 
 **2**. Verify the VLAN configuration.
 
