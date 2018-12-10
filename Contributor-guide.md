@@ -1,6 +1,6 @@
 You've decided to contribute to the OpenSwitch project. This information describes how to open your first review.
 
-> **Important**: The OpenSwitch project enforces commit signoffs. Sign your commits with `git commit --signoff`.
+> **Important: The OpenSwitch project enforces commit signoffs. Sign your commits with `git commit --signoff`**.
 
 ## Walkthrough
 
