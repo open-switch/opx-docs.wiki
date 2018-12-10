@@ -7,7 +7,7 @@ This information describes how to install OPX on Dell EMC Networking S3048-ON, S
 - OPX ONIE installer binary
 - OPX image
 
-> **Upgrading to OPX 2.2.0 must be done via ONIE. Release 2.3.0 supports the `apt-get upgrade` command**.
+> **Upgrading to OPX 2.2.0 must be done via ONIE. Release 2.3.0 and later supports the `apt-get upgrade` command**.
 
 ## Before you start
 Verify you have connected the ONIE-enabled device correctly:
