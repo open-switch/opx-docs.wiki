@@ -13,7 +13,7 @@ The OPX VM executable is an automated tool that allows for rapid setup and runni
 Install [VirtualBox](https://www.virtualbox.org/), then ensure the installed directory is added to the PATH and `VT-x` is enabled in the BIOS for all CPUs.
 
 ## Microsoft Windows only
-> OpenSSH is only required to connect to the VM — no need to run an SSH server.
+> **OpenSSH is only required to connect to the VM — no need to run an SSH server**.
 
 **1**. Install [OpenSSH](https://winscp.net/eng/docs/guide_windows_openssh_server) and ensure the installed directory is added to the PATH.
 
@@ -66,7 +66,7 @@ Use local copies of the files:
 
 Vagrant boxes for various OPX releases are available on [app.vagrantup.com](https://app.vagrantup.com). Search for the keyword _opx_ and select _virtualbox_ as provider.
 
-> All official OPX boxes are labeled as opx/\<version>\.
+> **All official OPX boxes are labeled as opx/\<version>\**.
 
 ## Setup VM network adapters
 
