@@ -70,7 +70,7 @@ Where _x.x.x_ represents the location to download the image from, and _3.x.x.x_ 
  
 The ONIE software automatically reboots the switch. You are now ready to install the OPX package.
 
-### Install using USB drive
+### USB installation
 You can manually install the OPX software image using USB media. Verify that the USB storage device supports a FAT or EXT2 file system. Plug the USB storage device into the USB port on the device.
 
 **1**. Power up the system to automatically boot with the `ONIE: Rescue` option.
