@@ -192,7 +192,7 @@ The Linux networking stack supports ECMP by adding multiple next-hops to the rou
            nexthop via 3.3.3.6  dev e101-003-0 weight 1
            nexthop via 4.4.4.7  dev e101-004-0 weight 1
 
-> **NOTE**: The Linux kernel provides limited support for IPv6 multi-path routing.
+> **The Linux kernel provides limited support for IPv6 multi-path routing**.
 
 ## Layer 3 routing topology example
 
