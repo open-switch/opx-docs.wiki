@@ -13,4 +13,4 @@ The technologies that provide these services are known as _container orchestrato
 
 Additional technologies are available including [Ansible](https://www.ansible.com/) for configuration management and provisioning, [Grafana](https://www.grafana.com) for monitoring and analytics, and [Kibana](https://www.elastic.co/products/kibana) for analytics and visualization. 
 
-> **NOTE**: Only Kubernetes is tightly bound to containers.
+> **Only Kubernetes is tightly bound to containers**.
