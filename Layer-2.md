@@ -134,7 +134,7 @@ OPX supports spanning-tree provisioning using the CPS API:
 
 You can run spanning-tree protocols (STPs) including rapid spanning-tree protocol (RSTP), per-VLAN spanning-tree (PVST), and multiple spanning-tree (MST).
 
-> **NOTE**: STP is not suppported on a bridge which has multiple member interfaces with different VLAN IDs.
+> **STP is not suppported on a bridge which has multiple member interfaces with different VLAN IDs**.
 
 See the `dell-base-stp.yang` model for the supported STP parameters. See [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates) for information about how to configure the system using YANG models and the CPS API.
 
@@ -180,9 +180,9 @@ Create a VLAN in the Linux bridge, enable STP on the bridge, then view the confi
 
 When you enable STP in a Linux bridge which has tagged VLAN interfaces, the system creates a new spanning-tree group and associates the VLAN ID of the bridge with the newly created spanning-tree group. When you delete a bridge from the Linux kernel, the corresponding spanning-tree group is deleted.
 
-> **NOTE**: OpenSwitch does not support RSTP, MSTP, and RPVST in a Linux bridge due to a Linux kernel limitation. STP is not supported on a bridge which has multiple member interfaces with different VLAN IDs.
+> **OPX does not support RSTP, MSTP, and RPVST in a Linux bridge due to a Linux kernel limitation. STP is not supported on a bridge which has multiple member interfaces with different VLAN IDs.**
 
 ## MAC address forwarding database (FDB)
 The OPX software provides a CPS API/data model for configuring and managing the MAC forwarding database using the CPS API. See [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates) for an example of how to access and configure the MAC address forwarding database.
 
-> **NOTE**: The OPX software implementation does not support Linux commands to configure the MAC address FDB.
+> **The OPX software implementation does not support Linux commands to configure the MAC address FDB**.
