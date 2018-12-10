@@ -66,7 +66,7 @@ Use local copies of the files:
 
 Vagrant boxes for various OPX releases are available on [app.vagrantup.com](https://app.vagrantup.com). Search for the keyword _opx_ and select _virtualbox_ as provider.
 
-> All official OpenSwitch OPX boxes are labeled as opx/\<version>\.
+> All official OpenSwitch OPX boxes are labeled as _opx/\<version>\_.
 
 ## Setup VM network adapters
 
