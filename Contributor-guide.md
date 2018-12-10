@@ -56,5 +56,3 @@ Status checks must pass for a review to be merged. Here are a few status checks:
 ## Finish review
 
 Use the **Squash and merge** option to finish the review to keep the history linear and commits atomic.
-
-© 2018 OpenSwitch project. All information is contributed to and made available by OPX under the Creative Commons Attribution 4.0 International License (available at http://creativecommons.org/licenses/by/4.0/).
