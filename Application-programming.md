@@ -40,7 +40,7 @@ When the TC application receives the temperature event, it increases the fan spe
 The CPS infrastructure invokes the function registered by PAS to execute the set operation for fans. PAS simply invokes the set operation for low-level fan speed provided by the system device interface (SDI), which acts on the fan hardware and changes its speed.
 
 ## CPS concepts
-> **NOTE**: Entities handled by the CPS infrastructure are called _objects_. The temperature sensor and the fan are both modeled as objects.
+> **Entities handled by the CPS infrastructure are called _objects_. The temperature sensor and the fan are both modeled as objects**.
 
 Objects have attributes such as temperature value (sensor object) and fan speed (fan object): 
 
@@ -106,7 +106,7 @@ CPS object attributes are identified by a 64-bit ID tag (attribute identifier) a
 
 When an attribute contains a zero-terminated string, the terminating octet must be included in the length field. For example, the total length of the string “Dell” must be set to 5 to include the zero terminating octet.
 
-> **NOTE**: Although the Python implementation automatically adds a zero octet to all string values, the C/C++ implementation does not. You must take into account the zero-terminating octet when you use a C/C++ application to set the length of an attribute.
+> **Although the Python implementation automatically adds a zero octet to all string values, the C/C++ implementation does not. You must take into account the zero-terminating octet when you use a C/C++ application to set the length of an attribute**.
 
 ##  CPS qualifiers
 A qualifier provides the type of object data to retrieve or act on, and qualifiers are provided as part of the key. The TC example shows a client application specifies the target qualifier in the key of the fan object used to set the fan speed. This qualifier tells the PAS application to apply the specified speed to the fan (hardware) device. Applications can only use the target qualifier for create or set operations.
