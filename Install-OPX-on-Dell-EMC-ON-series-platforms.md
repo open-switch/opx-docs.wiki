@@ -53,7 +53,7 @@ To start installation, you need the IP address of the Management interface, alon
 
     $ onie-discovery-stop
           
-**5.** Configure the Management port IP address.  
+**5.** Configure the Management port IP address. Once you configure the Management port, the response should be `up`.
 
     $ ifconfig eth0 <ipaddress> netmask <mask>
 
