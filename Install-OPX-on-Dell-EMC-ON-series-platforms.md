@@ -118,4 +118,23 @@ sudo apt-get dist-upgrade
 sudo reboot
 ```
 
-**3.** Log into the switch with `admin` as the default username and password. See [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands) for more information.
+**3.** Log into the switch with `admin` as the default username and password. 
+
+```
+Debian GNU/Linux 9 OPX ttyS0
+
+OPX login: admin
+Password:
+Linux OPX 3.16.0-4-amd64 #1 SMP Debian 3.16.43-2+deb8u2 (2018-12-14) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+
+admin@OPX:~$
+```
+
+See [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands) for more information.
