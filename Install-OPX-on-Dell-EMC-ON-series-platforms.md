@@ -64,7 +64,7 @@ To start installation, you need the IP address of the Management interface, alon
 
 **7.** Install the OPX image on the switch.  
 
-    $ onie-nos-install https://archive.openswitch.net/installers/2.3.0/Dell-EMC/PKGS_OPX-2.3.0-installer-x86_64.bin
+    $ onie-nos-install https://archive.openswitch.net/installers/3.0.0/Dell-EMC/PKGS_OPX-3.0.0-installer-x86_64.bin
 
 The ONIE software automatically reboots the switch. You are now ready to install the OPX package.
 
@@ -73,7 +73,7 @@ The ONIE software automatically reboots the switch. You are now ready to install
 **1.** Add the OPX package repositories
 
 ```bash
-echo "deb http://deb.openswitch.net/ 2.3.0 main opx opx-non-free" | sudo tee -a /etc/apt/sources.list
+echo "deb http://deb.openswitch.net/ 3.0.0 main opx opx-non-free" | sudo tee -a /etc/apt/sources.list
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys AD5073F1
 sudo apt-get update
 ```
