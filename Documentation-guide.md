@@ -42,4 +42,4 @@ Not explained here are the basics — create repositories, branches, commit chan
 
 ## Notes
 All notes or important information is tagged as Blockquote (>) to stand out and be easily noticed.
-> **NOTE**: This is important information.
+> **This is important information**.
