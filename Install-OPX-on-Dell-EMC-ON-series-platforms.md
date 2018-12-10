@@ -34,7 +34,9 @@ When you power up the ONIE-enabled device, the boot menu displays with the softw
 > **NOTE**: If you have a current OS installed on your ONIE-enabled device, use the **Uninstall OS** option before starting installation of the OPX image.
 
 ### Automatic installation
-You can automatically (zero-touch) install an OPX image using the ONIE discovery process (see [ONIE User Guide](https://opencomputeproject.github.io/onie/user-guide/index.html#user-guide)). Before you start installation, ensure that the image file follows the naming convention required for ONIE auto-discovery. The image filename must start with the keyword "onie-installer".
+You can automatically (zero-touch) install an OPX image using the ONIE discovery process. Before you start installation, ensure that the image file follows the naming convention required for ONIE auto-discovery. The image filename must start with the keyword "onie-installer".
+
+> See [ONIE User Guide](https://opencomputeproject.github.io/onie/user-guide/index.html#user-guide)) for complete ONIE information.
 
 ### Manual installation
 If the DHCP server not available, there are a number of other ways to install the OPX image. This information describes how to install an OPX image over a network. 
