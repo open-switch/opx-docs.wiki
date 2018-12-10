@@ -73,7 +73,7 @@ Use the `opx-config-fanout` command to fanout a 40GbE port, and return the physi
 * `mode` — name of the breakout mode which is one of 4x1, 2x1 or 1.1
 * `interface_speed` — speed of the breakout interface (such as 10G, 25G, 100G, and so on)
 
-> **NOTE**: To have fanout settings that persist across reboots, use the `dn_nas_fanout_init_config.xml` file.
+> **To have fanout settings that persist across reboots, use the `dn_nas_fanout_init_config.xml` file**.
 
 ### Configure fanout interface 10G
 
@@ -100,7 +100,7 @@ Use the `opx-config-fanout` command to fanout a 40GbE port, and return the physi
 ## Port-channel (LAG) bond interfaces
 A port-channel also known as a link aggregation group (LAG) corresponds to a Linux bond interface, which aggregates multiple physical interfaces into one virtual interface for load-balancing and link failovers. A LAG and a bond interface both refer to a LAG. The term LAG refers to an NPU configuration, while the term bond interface refers to a Linux configuration.
 
-> **NOTE**: A Linux bond interface must be up before you can add member ports.
+> **A Linux bond interface must be up before you can add member ports**.
 
 ### Create bond interface
 
