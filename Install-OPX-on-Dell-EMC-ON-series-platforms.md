@@ -1,13 +1,13 @@
 This information describes how to install OPX on Dell EMC Networking S3048-ON, S4048-ON/S4048T, S4128F-ON/S4128T-ON, S4148F-ON/S4148FE-ON, S4148T-ON, S6010-ON, and Z9100-ON platforms. See [Hardware support](https://github.com/open-switch/opx-docs/wiki/hardware-support) for complete information.
 
-> The S6000-ON has reached end of life by Dell EMC Networking.
+> **The S6000-ON has reached end of life by Dell EMC Networking**.
 
 ## Requirements
 - Dell EMC Networking ONIE-enabled device with ONIE pre-installed
 - OPX ONIE installer binary
 - OPX image
 
-> Upgrading to OPX 2.2.0 must be done via ONIE. Release 2.3.0 supports the `apt-get upgrade` command.
+> **Upgrading to OPX 2.2.0 must be done via ONIE. Release 2.3.0 supports the `apt-get upgrade` command**.
 
 ## Before you start
 Verify you have connected the ONIE-enabled device correctly:
@@ -16,7 +16,7 @@ Verify you have connected the ONIE-enabled device correctly:
 
 **2**. Connect the Management port to the network to install and/or download an OPX image.
 
-> The front panel ports that connect to the switching ASIC are not available in an ONIE installation.
+> **The front panel ports that connect to the switching ASIC are not available in an ONIE installation**.
 
 See the _Getting Started Guide_ shipped with your specific device to locate the Console and Management ports.
 
@@ -31,12 +31,12 @@ When you power up the ONIE-enabled device, the boot menu displays with the softw
 * **Embed ONIE** — Formats an empty disk and installs ONIE.
 * **Diag ONIE** — Runs system diagnostics.
 
-> If you have a current OS installed on your ONIE-enabled device, use the **Uninstall OS** option before starting installation of the OPX image.
+> **If you have a current OS installed on your ONIE-enabled device, use the **Uninstall OS** option before starting installation of the OPX image**.
 
 ### Automatic installation
 You can automatically (zero-touch) install an OPX image using the ONIE discovery process. Before you start installation, ensure that the image file follows the naming convention required for ONIE auto-discovery. The image filename must start with the keyword "onie-installer".
 
-> See [ONIE User Guide](https://opencomputeproject.github.io/onie/user-guide/index.html#user-guide) for complete ONIE information.
+> **See [ONIE User Guide](https://opencomputeproject.github.io/onie/user-guide/index.html#user-guide) for complete ONIE information**.
 
 ### Manual installation
 If the DHCP server not available, there are a number of other ways to install the OPX image. This information describes how to install an OPX image over a network. 
