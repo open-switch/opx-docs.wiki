@@ -2,7 +2,7 @@
 ifupdown2 is not included by default in the OPX installer. To install it, you should run `sudo apt-get install ifupdown2`.
 
 ## Things that work
-The following includes information about interface ranges, Python mako templates, and dummy loopback IP addresses.
+The following includes information on network interface features that do work.
 ### Interface ranges
 Interface ranges may be specified in the `/etc/network/interfaces` file:
 ```
@@ -19,13 +19,13 @@ iface br1 inet manual
     bridge-ports glob e101-00[1-10]-0.1  # ports from e101-001-1 to e101-001-10 tagged with vlan 1
 ```
 
-## Bringing interfaces up and down, reloading
+### Bringing interfaces up and down, reloading
 * `ifup` brings up all interfaces specified in the `/etc/network/interfaces` file
 * `ifdown` brings down all interfaces and removes their configurations from the kernel
 * `ifreload` reloads the `/etc/network/interfaces` file without affecting the existing configuration
 * `ifreload -s -a` performs a syntax check and reloads the `/etc/network/interfaces` file.
 
-## Configuration display 
+### Configuration display 
 `ifquery` queries the configuration from `/etc/network/interfaces` and displays it.
 ```
 root@OS10:/etc/network# ifquery br1011
