@@ -23,7 +23,7 @@ iface br1 inet manual
 * `ifup` brings up all interfaces specified in the `/etc/network/interfaces` file
 * `ifdown` brings down all interfaces and removes their configurations from the kernel
 * `ifreload` reloads the `/etc/network/interfaces` file without affecting the existing configuration
-* `ifreload -s -a` performs a syntax check and reloads the `/etc/network/interfaces` file.
+* `ifreload -s -a` performs a syntax check and reloads the `/etc/network/interfaces` file
 
 ### Configuration display 
 `ifquery` queries the configuration from `/etc/network/interfaces` and displays it.
