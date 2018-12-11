@@ -1,4 +1,4 @@
-ACLs are flexible, hardware-accelerated sets of rules that match packets using packet header criteria and perform actions on the selected packets. You can configure an ACL on a physical port (NPU) only by using the CPS API. 
+ACLs are flexible, hardware-accelerated sets of rules that match packets using packet header criteria and perform actions on the selected packets. You can configure an ACL on NPU-connected data ports only by using the CPS API. 
 
 > **OPX does not support ACL configuration using Linux commands or an open source application**.
 
