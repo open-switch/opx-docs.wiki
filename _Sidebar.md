@@ -2,7 +2,6 @@
 * [System overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-system-overview)
 * [Software releases](https://github.com/open-switch/opx-docs/wiki/OPX-releases)
 * [Hardware support](https://github.com/open-switch/opx-docs/wiki/hardware-support)
-* [Contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
 * [[FAQs]]
 * **Install**
   * [Install OPX](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-EMC-ON-Series-platforms)
@@ -40,6 +39,7 @@
   * [[Port statistics]]
 * **Contribute**
   * [OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
+  * [Contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
   * [Documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
   * [OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
   * [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
