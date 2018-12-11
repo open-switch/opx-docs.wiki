@@ -1,5 +1,6 @@
 # Introduction
 [ifupdown2](https://github.com/CumulusNetworks/ifupdown2) is an alternate implementation of Debian's network interface manager ifupdown. It has been tested on OPX, and this page covers the details and usage examples from that testing.
+ifupdown2 is not included by default in the OPX installer. To install it, you should run `sudo apt-get install ifupdown2`.
 
 # Things that work
 ## Interface ranges
