@@ -125,7 +125,7 @@ Debian GNU/Linux 9 OPX ttyS0
 
 OPX login: admin
 Password:
-Linux OPX 3.16.0-4-amd64 #1 SMP Debian 3.16.43-2+deb8u2 (2018-12-14) x86_64
+Linux OPX 4.9.110-opx #1 SMP Thu Nov 15 23:51:16 etc 2018 x86_64
 
 The programs included with the Debian GNU/Linux system are free software;
 the exact distribution terms for each program are described in the
