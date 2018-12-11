@@ -3,18 +3,19 @@
 
 # Things that work
 ## Interface ranges
+Interface ranges may be specified in the `/etc/network/interfaces` file:
 ```
 auto bond11
 iface bond11 inet manual
-bond-slaves glob e101-00[3-9]-[1-4]   -> These are the breakout ports e101-003-1 to e101-009-4
-bond-mode 802.3ad
-bond-miimon 100
-bond-min-links 1
-bond-lacp-rate 1
+    bond-slaves glob e101-00[3-9]-[1-4]   # These are the breakout ports e101-003-1 to e101-009-4
+    bond-mode 802.3ad
+    bond-miimon 100
+    bond-min-links 1
+    bond-lacp-rate 1
  
 auto br1
 iface br1 inet manual
-    bridge-ports glob e101-00[1-10]-0.1  -> ports from e101-001-1 to e101-001-10 tagged with vlan 1
+    bridge-ports glob e101-00[1-10]-0.1  # ports from e101-001-1 to e101-001-10 tagged with vlan 1
 ```
 
 ## Bringing interfaces up and down, reloading
@@ -64,7 +65,7 @@ bridge_ports bond11.${i}
 Dummy loopback IP address programming works without having to make any changes to OPX scripts or service files.
 
 # Things that don't work
-## VLAN-aware bridge mode
-## VxLAN-aware bridge mode
-## `ethtool`-related settings
-Setting link speed, duplex, and auto-negotiation settings on the `/etc/network/interfaces` file doesn't work. Cumulus uses the `ethtool` command to configure these parameters, whereas OPX provides `opx-ethtool` to push those parameters to the interface.
+- VLAN-aware bridge mode
+- VxLAN-aware bridge mode
+- `ethtool`-related settings
+  - Setting link speed, duplex, and auto-negotiation settings on the `/etc/network/interfaces` file doesn't work. Cumulus uses the `ethtool` command to configure these parameters, whereas OPX provides `opx-ethtool` to push those parameters to the interface.
