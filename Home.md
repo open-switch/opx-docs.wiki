@@ -65,7 +65,7 @@
 
 ### Software compatibility
 - [[FRRouting testing]]
-- [ifupdown2]https://github.com/open-switch/opx-docs/wiki/ifupdown2-testing
+- [ifupdown2 testing](https://github.com/open-switch/opx-docs/wiki/ifupdown2-testing
 
 ### Contribute
 - [To OpenSwitch OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
