@@ -62,7 +62,7 @@ bridge_ports bond11.${i}
 % endfor
 ```
 
-#### Dummy loopback IP address 
+### Dummy loopback IP address 
 Dummy loopback IP address programming works without having to make any changes to OPX scripts or service files.
 
 ## Things that don't work
