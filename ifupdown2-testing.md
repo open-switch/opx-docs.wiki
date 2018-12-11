@@ -1,8 +1,9 @@
-[ifupdown2](https://github.com/CumulusNetworks/ifupdown2) is an alternate implementation of Debian's network interface manager ifupdown. It has been tested on OPX, and this page covers the details and usage examples from that testing.
-ifupdown2 is not included by default in the OPX installer. To install it, you should run `sudo apt-get install ifupdown2`.
+[ifupdown2](https://github.com/CumulusNetworks/ifupdown2) is an alternate implementation of Debian's network interface manager `ifupdown`. It has been tested on OPX, and this information includes usage examples from that testing.
+`ifupdown2` is not included by default in the OPX installer. To install it, you should run `sudo apt-get install ifupdown2`.
 
 ## Things that work
-The following includes information on network interface features that do work.
+This information details interface features that do work.
+
 ### Interface ranges
 Interface ranges may be specified in the `/etc/network/interfaces` file:
 ```
@@ -36,7 +37,7 @@ iface br1011 inet static
 ```
 
 ### Python Mako templates
-This is more of a tip, but you can use a Python Mako template to generate configurations for `/etc/network/interfaces`. Below is an example template used to generate configs that we use in OPX system testing. Note that you must first install mako using `pip install mako`. Use `mako-render <template-file>` to convert the template to an actual configuration.
+This is more of a tip, but you can use a Python Mako template to generate configurations for `/etc/network/interfaces`. This example template was used to generate configurations in OPX system testing. Note that you must first install mako using `pip install mako`. Use `mako-render <template-file>` to convert the template to an actual configuration.
 ```
 auto bond11
 iface bond11 inet manual
