@@ -37,6 +37,9 @@
   * [[Log management]]
   * [[Password recovery]]
   * [[Port statistics]]
+* **Software compatibility**
+  * [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting-testing)
+  * [ifupdown2](https://github.com/open-switch/opx-docs/wiki/ifupdown2-testing)
 * **Contribute**
   * [OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
   * [Contributor guide](https://github.com/open-switch/opx-docs/wiki/Contributor-guide)
