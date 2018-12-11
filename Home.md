@@ -27,7 +27,6 @@
   - [Access control lists (ACLs)](https://github.com/open-switch/opx-docs/wiki/Access-control-lists-(ACLs))
   - [Quality of service (QoS)](https://github.com/open-switch/opx-docs/wiki/Quality-of-service-(QoS))
 - [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting)
-  - [[FRRouting testing]]
 - [[Containers]]
 - [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
 - [TACACS+](https://github.com/open-switch/opx-docs/wiki/TACACS)
@@ -63,6 +62,10 @@
 - [[Log management]]
 - [[Password recovery]]
 - [[Port statistics]]
+
+### Software compatibility
+- [[FRRouting testing]]
+- [ifupdown2]https://github.com/open-switch/opx-docs/wiki/ifupdown2-testing
 
 ### Contribute
 - [To OpenSwitch OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
