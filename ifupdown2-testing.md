@@ -1,9 +1,9 @@
-# Introduction
 [ifupdown2](https://github.com/CumulusNetworks/ifupdown2) is an alternate implementation of Debian's network interface manager ifupdown. It has been tested on OPX, and this page covers the details and usage examples from that testing.
 ifupdown2 is not included by default in the OPX installer. To install it, you should run `sudo apt-get install ifupdown2`.
 
-# Things that work
-## Interface ranges
+## Things that work
+The following includes information about interface ranges, Python mako templates, and dummy loopback IP addresses.
+### Interface ranges
 Interface ranges may be specified in the `/etc/network/interfaces` file:
 ```
 auto bond11
@@ -35,7 +35,7 @@ iface br1011 inet static
         bridge-ports bond11.1011
 ```
 
-## Python Mako templates
+### Python Mako templates
 This is more of a tip, but you can use a Python Mako template to generate configurations for `/etc/network/interfaces`. Below is an example template used to generate configs that we use in OPX system testing. Note that you must first install mako using `pip install mako`. Use `mako-render <template-file>` to convert the template to an actual configuration.
 ```
 auto bond11
@@ -62,10 +62,10 @@ bridge_ports bond11.${i}
 % endfor
 ```
 
-## Dummy loopback IP address 
+#### Dummy loopback IP address 
 Dummy loopback IP address programming works without having to make any changes to OPX scripts or service files.
 
-# Things that don't work
+## Things that don't work
 - VLAN-aware bridge mode
 - VxLAN-aware bridge mode
 - `ethtool`-related settings
