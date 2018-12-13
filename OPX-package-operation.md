@@ -3,6 +3,23 @@ This information describes the standard Linux Debian distribution operation for 
 ## Log into switch
 The default _admin_ username is part of the Linux `sudo` group for executing privilege commands. The default password is _admin_ but you must change the password the first-time you log into the device. Before continuing, verify you have connected to the serial console on the device.
 
+```
+Debian GNU/Linux 9 OPX ttyS0
+
+OPX login: admin
+Password:
+Linux OPX 4.9.110-opx #1 SMP Thu Nov 15 23:51:16 etc 2018 x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+
+admin@OPX:~$
+```
+
 ## Mangement interface
 The Management port name is **eth0**, and the Management interface is configured to automatically obtain its IP address using DHCP by default. You can change the behavior by modifying the `/etc/network/interfaces` file with these parameters:
 
