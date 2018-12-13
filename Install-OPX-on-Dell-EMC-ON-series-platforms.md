@@ -120,4 +120,4 @@ sudo reload
 
 **3.** Log into the switch with `admin` as the default username and password. 
 
-See [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands) for more information.
+See [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands) for specific Linux management command information.
