@@ -22,7 +22,7 @@ See the _Getting Started Guide_ shipped with your specific device to locate the 
 
 ## Install generic OPX image
 
-When you power up the ONIE-enabled device, the boot menu displays with the software pre-loaded on your system:
+When you power up the ONIE-enabled device, the boot menu is visible and accessible via the console:
 
 * **Install OS** — Installs an OPX image offering both zero touch through DHCP or manual installation.
 * **Rescue** — Provides access to troubleshoot or re-install an ONIE image.
