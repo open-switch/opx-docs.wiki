@@ -120,21 +120,4 @@ sudo reload
 
 **3.** Log into the switch with `admin` as the default username and password. 
 
-```
-Debian GNU/Linux 9 OPX ttyS0
-
-OPX login: admin
-Password:
-Linux OPX 4.9.110-opx #1 SMP Thu Nov 15 23:51:16 etc 2018 x86_64
-
-The programs included with the Debian GNU/Linux system are free software;
-the exact distribution terms for each program are described in the
-individual files in /usr/share/doc/*/copyright.
-
-Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
-permitted by applicable law.
-
-admin@OPX:~$
-```
-
 See [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands) for more information.
