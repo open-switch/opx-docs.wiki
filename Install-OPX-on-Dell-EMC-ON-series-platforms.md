@@ -24,7 +24,7 @@ See the _Getting Started Guide_ shipped with your specific device to locate the 
 
 When you power up the ONIE-enabled device, the boot menu is visible and accessible via the console:
 
-* **Install OS** — Installs an OPX image offering both zero touch through DHCP or manual installation.
+* **Install OS** — Installs an OPX image offering both zero-touch through DHCP or manual installation.
 * **Rescue** — Provides access to troubleshoot or re-install an ONIE image.
 * **Uninstall OS** — Deletes the contents of all disk partitions except ONIE.
 * **Update ONIE** — Installs a new ONIE image.
