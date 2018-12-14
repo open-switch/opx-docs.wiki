@@ -1,73 +1,9 @@
-This repository contains build information for OpenSwitch OPX Base.
+This document contains build information for OpenSwitch OPX Base.
 
 ## Get OpenSwitch
 There are two ways to get the image:
-- **Download and install binaries** — see Installation below for complete information, **or**
-- **Build from scratch** — see the step-by-step instructions below to build the project.
-
-## Build environment recommendations
-- Intel multi-core
-- Ubuntu 16.04 or later (desktop edition with Python installed)
-- 20G available free disk space
-
-## Build environment prerequisites
-Updated environment: `sudo apt-get update`
-- GIT: `sudo apt-get install git`
-- Repo: `sudo apt-get install repo`
-- apt-utils: `sudo apt-get install apt-utils`
-- Docker: `sudo apt-get install docker.io`
-
-## Clone the source code
-To get the source files for the OpenSwitch OPX Base repositories, run the commands in an empty directory (root directory). For example: _~/dev/opx/_:
-
-    repo init -u https://github.com/open-switch/opx-manifest.git
-    repo sync
-
-The `repo sync` command downloads all of the source files that you need to build OpenSwitch. In addition to the source files, you will also need some binary libraries for the SAI. The SAI is currently not open sourced entirely, as it is based on Broadcom's SDK and there is no open source SAI implementation from Broadcom at this time.
-
-All build scripts are found in the `opx-build` repo and will be downloaded as part of the above `repo sync`.
-
-## Build the code
-Setup your path to include _opx-build/scripts_ folder (if you plan to run this command often, you could optionally add it to the `.bashrc`):
-
-    cd opx-build/scripts
-    export PATH=$PATH:$PWD
-
-## OpenSwitch Docker environment
-To setup your Docker OPX image, use the script in the _opx-build/scripts_ folder called `opx_setup`. This script builds a Docker container called `docker-opx` which will be used by the build scripts:
-
-    cd opx-build/scripts/
-    opx_setup
-
-## Build one repository
-Go to the root directory where you installed the OPX Base repositories and run the OPX Docker container:
-
-    cd ~/dev/opx
-    opx-build/scripts/opx_run
-
-To build a single repository, go to the repository and build. For example, to build `opx-logging`:
-
-    opx-dev@077f7b30f8ef:/# cd /mnt
-    opx-dev@077f7b30f8ef:/mnt# opx-build/scripts/opx_build opx-logging
-
-## Build all repositories
-Issue the `opx_build all` command from the root directory to build all repos and create packages in the same root directory.
-
-    opx-dev@077f7b30f8ef:/# cd /mnt
-    opx-dev@077f7b30f8ef:/mnt# opx-build/scripts/opx_build all
-
-## Subsequent build
-The build packages (`.deb`) are generated at the root directory. This directory gets mounted when you execute `opx_run` and is accessible from the Docker container through _/mnt_. For any subsequent build, inside the container copy all `.deb` files (previously built and available at _/mnt_) to _/var/cache/pbuilder/result/_.
-
-Issue the `opx_build <repo name>` command from the root directory to build the repository.
-
-    opx-dev@077f7b30f8ef:/# cd /mnt
-    opx-dev@077f7b30f8ef:/mnt# cp *.deb /var/cache/pbuilder/result/
-    opx-dev@077f7b30f8ef:/mnt# opx-build/scripts/opx_build opx-common-utils
-
-You can refer the dependency order of building repositories at [opx_build](https://github.com/open-switch/opx-build/blob/master/scripts/opx_build).
+- **Download and install binaries** — see the [OPX Installation Guide](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-EMC-ON-Series-platforms) for complete information., **or**
+- **Build from scratch** — Refer to the documentation for building OPX at the opx-build repository [README file](https://github.com/open-switch/opx-build/blob/master/README.md).
 
 ## Installation
-Once all of the repositories have been built, you can install the created ONIE Debian x86_64 image. You can then install all of the build packages, along with other Debian files you downloaded earlier in the root directory.
-
-See [Install OpenSwitch OPX Base on Dell S6000 Platform](https://github.com/open-switch/opx-docs/wiki/Install-OPX-Base-on-Dell-S6000-ON-platform) for complete information.
+After packages are built, they can be installed into an existing OPX system using `dpkg -i` or combined into an OPX installation image for installation via ONIE using the `opx-build/scripts/opx_run opx_rel_pkgasm.py` command. Full documentation for this step can also be found in the opx-build repository's README file. 
