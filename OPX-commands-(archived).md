@@ -1,5 +1,7 @@
 OPX commands are available for Linux management for release 3.0.0.
 
+**Note:** In OPX release 3.1.0, these commands have been deprecated in favor of the commands provided by the `opx-tools` repo. Documentation for those commands can be found in the man pages provided by that repo, as well as the [wiki page](https://github.com/open-switch/opx-docs/wiki/OPX-Command-Documentation).
+
 > **Use `source etc/opx/opx-environment.sh` in advance before using any of these commands**.
 
 ## opx-alm-service
