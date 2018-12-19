@@ -1,4 +1,6 @@
-OPX utilities are a set of Linux command-line tools that use the CPS API to perform various configuration actions on the system. The source code for the OPX utilities are kept in the [opx-tools](https://github.com/open-switch/opx-tools) repository. Documentation for the utilities can be found in man-pages that are installed by the `opx-tools` Debian package, and in the below pages as well.
+OPX utilities are a set of Linux command-line tools that use the CPS API to perform various configuration actions on the system. These utilities, which are prefaced by `opx-config` and `opx-show`, were introduced as of OPX 3.1.0 and will be maintained and supported by OPX developers going forward. Support for previous utilities like `cps_config_vlan.py` and `cps_config_lag.py` will be deprecated after OPX 3.1.0.
+
+The source code for the OPX utilities are kept in the [opx-tools](https://github.com/open-switch/opx-tools) repository. Documentation for the utilities can be found in man pages that are installed by the `opx-tools` Debian package. The below pages provide a Markdown rendering of the man pages as well.
 
 * [opx-config-beacon](https://github.com/open-switch/opx-docs/wiki/opx-config-beacon)
 * [opx-config-global-switch](https://github.com/open-switch/opx-docs/wiki/opx-config-global-switch)
