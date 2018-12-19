@@ -1,7 +1,7 @@
 NAME
 ====
 
-opx-config-lag - Configure LAG
+opx-config-lag - Configure a link aggregation group (LAG)
 
 SYNOPSIS
 ========
@@ -32,9 +32,9 @@ OPTIONS
 \--mac-learn-mode (drop \| disable \| hw \| cpu\_trap \| cpu\_log)
 
 :   MAC learning mode of the LAG. It takes one of the 5 possible values.
-    By default it is set to \'disable\'.
+    By default it is set to 'disable'.
 
-    drop Drop packets with unkown source MAC address. Do not learn, Do
+    drop Drop packets with unknown source MAC address. Do not learn, Do
     not forward.
 
     disable Do not learn new source MAC address. Forward Based on
@@ -43,13 +43,13 @@ OPTIONS
     hw Hardware Learning. Learn source MAC address. Forward based on
     destination.
 
-    cpu\_trap Trap packets with unknown source MAC address to CPU. Do
+    cpu_trap Trap packets with unknown source MAC address to CPU. Do
     not learn. Do not forward.
 
-    cpu\_log Trap packets with unknown source MAC address to CPU. Do not
+    cpu_log Trap packets with unknown source MAC address to CPU. Do not
     learn. Forward based on destination MAC.
 
-\--blockedports* port-list*
+\--blockedports *port-list*
 
 :   Specify a list of front panel Ethernet ports to configure as blocked
     ports. A blocked port is a member port of the LAG that would not
@@ -69,7 +69,7 @@ e101-001-0,e101-004-0,e101-005-0,e101-006-0
 If the port list is not specified, all Ethernet front-panel ports are
 configured.
 
-\--unblockedports* port-list*
+\--unblockedports *port-list*
 
 :   Specify a list of front panel Ethernet ports to configure as
     unblocked ports. An unblocked port is a member port of the LAG that
@@ -147,10 +147,6 @@ REPORTING BUGS
 To report any OPX software bugs, please refer to
 https://github.com/open-switch/opx-docs/wiki/Report-bugs.
 
-COPYRIGHT
-=========
-
-Copyright © 2018 Dell Inc. and its subsidiaries. All Rights Reserved.
 
 SEE ALSO
 ========
