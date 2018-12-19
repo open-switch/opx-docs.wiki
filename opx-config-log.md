@@ -64,11 +64,6 @@ REPORTING BUGS
 To report any OPX software bugs, please refer to
 https://github.com/open-switch/opx-docs/wiki/Report-bugs.
 
-COPYRIGHT
-=========
-
-Copyright © 2018 Dell Inc. and its subsidiaries. All Rights Reserved.
-
 SEE ALSO
 ========
 
