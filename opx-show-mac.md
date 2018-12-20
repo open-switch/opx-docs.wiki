@@ -61,8 +61,9 @@ Static
 
 ### EXIT STATUS
 
-0 if OK, 1 if minor problems (e.g., syntax error, wrong perameters
-passed), 2 if serious trouble (e.g., the CPS commit fails).
+0 if OK]
+1 if minor problems (syntax error, wrong parameters passed)\
+2 if serious trouble (CPS commit fails)
 
 ### EXAMPLE
 
