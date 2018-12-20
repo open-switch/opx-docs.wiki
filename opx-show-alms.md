@@ -5,7 +5,7 @@
 ### SYNOPSIS
 
 ```
-opx-show-alms
+opx-show-alms [-h,--help]
 ```
 
 ### DESCRIPTION
