@@ -1,53 +1,56 @@
-NAME
-====
+### NAME
 
-opx-show-vlan - Display VLAN configuration
+`opx-show-vlan` — Display VLAN configuration
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-show-vlan** \[ **-h** \] \[ **\--help** \] \[ **\--id** ID \] \[
-**\--name** NAME \] \[ **\--ifindex** IFINDEX \] \[ **\--type** TYPE \]
-\[ **\--summary** \]
+```
+opx-show-vlan [-h,--help]
+[--id <ID>]
+[--name <NAME>]
+[--ifindex <IFINDEX>]
+[--type <TYPE>]
+[--summary]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command prints the current configuration of a VLAN.
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--id ID
+--id <ID>
 
 :   Print the configuration information of the VLAN having the given ID.
 
-\--name NAME
+--name <NAME>
 
 :   Print the configuration information of the VLAN having the given
     name.
 
-\--ifindex IFINDEX
+--ifindex <IFINDEX>
 
 :   Print the configuration information of the VLAN having the given
     ifindex.
 
-\--type TYPE
+--type <TYPE>
 
 :   Print the configuration information of the VLAN(s) having the given
     type (data or management).
 
-\--summary
+--summary
 
 :   Print a summary table, with each VLAN on a single line.
+```
 
-OUTPUT
-======
+### OUTPUT
 
+```
 VLAN ID
 
 :   Displays the ID assigned to the VLAN.
@@ -87,44 +90,41 @@ MTU
 Type
 
 :   Displays the type(data or management) of the VLAN.
+```
 
-EXIT STATUS
-===========
+### EXIT STATUS
 
 If there is a syntax error in the given arguments, the exit status shall
 be 2.\
 If there is any other error, the exit status shall be 1.\
 Otherwise, the exit status is 0.
 
-EXAMPLE
-=======
+### EXAMPLE
+
 ```
-    $ ./opx-show-vlan --name br105
-    br105
-            VLAN ID:          105
-            Name:             br105
-            Interface index:  60
-            Physical address: None
-            Tagged ports:     e101-009-0
-            Untagged ports:   None
-            Type:             data
-            Learning mode:    UNKNOWN
-            MTU:              None
+$ ./opx-show-vlan --name br105
+br105
+        VLAN ID:          105
+        Name:             br105
+        Interface index:  60
+        Physical address: None
+        Tagged ports:     e101-009-0
+        Untagged ports:   None
+        Type:             data
+        Learning mode:    UNKNOWN
+        MTU:              None
 
-    $ ./opx-show-vlan --summary
-    ID  | Name  | Type | Tagged ports | Untagged ports
-    --------------------------------------------------
-    101 | br101 | data | None         | None
-    105 | br105 | data | e101-009-0   | None
+$ ./opx-show-vlan --summary
+ID  | Name  | Type | Tagged ports | Untagged ports
+--------------------------------------------------
+101 | br101 | data | None         | None
+105 | br105 | data | e101-009-0   | None
 ```
-REPORTING BUGS
-==============
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+### REPORTING BUGS
 
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
-SEE ALSO
-========
+### SEE ALSO
 
-opx-config-vlan(1)
+[opx-config-vlan](https://github.com/open-switch/opx-docs/wiki/opx-config-vlan)
