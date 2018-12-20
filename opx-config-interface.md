@@ -21,7 +21,7 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 :   Print help text.
 
-\--port *port-list*
+--port port-list
 
 :   Specify front panel Ethernet interface(s) to configure. A
     *port-list* is a comma-separated list of 1 one more ranges. Each
@@ -39,44 +39,40 @@ e101-001-0,e101-004-0,e101-005-0,e101-006-0
 If the port list is not specified, all Ethernet front-panel ports are
 configured.
 
-\--autoneg ( on \| off )
+--autoneg ( on \| off )
 
 :   Enable or disable link auto-negotiation.
 
-\--speed ( 10M \| 100M \| 1G \| 10G \| 25G \| 40G \| 100G \| 20G \| 50G \| 200G \| 400G \| 4G-FC \| 8G-FC \| 16G-FC \| 32G-FC \| 2G-FC \| 64G-FC \| 128G-FC \| 4G \| 1G-FC )
+--speed ( 10M \| 100M \| 1G \| 10G \| 25G \| 40G \| 100G \| 20G \| 50G \| 200G \| 400G \| 4G-FC \| 8G-FC \| 16G-FC \| 32G-FC \| 2G-FC \| 64G-FC \| 128G-FC \| 4G-FC \| 1G-FC )
 
 :   Set interface link speed. This only has effect if link
     auto-negotiation is disabled.
 
-\--duplex ( half \| full )
+--duplex ( half | full )
 
 :   Set link duplex. This only has effect if link auto-negotiation is
     disabled.
 
-\--fec ( auto \| off \| cl91-rs \| cl74-fc \| cl108-rs )
+--fec ( auto | off | cl91-rs | cl74-fc | cl108-rs )
 
 :   Set link forward error correction.
+```
 
-EXIT STATUS
-===========
+### EXIT STATUS
 
 If an invalid port list is specified, the exit status shall be 1.\
 If there is a syntax error in the given arguments, the exit status shall
 be 2.\
 Otherwise, the exit status is 0.
 
-EXAMPLE
-=======
+### EXAMPLE
 
     $ opx-config-interface --port e101-001-0 --autoneg off --speed 1G --duplex full --fec auto
 
-REPORTING BUGS
-==============
+### REPORTING BUGS
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
-SEE ALSO
-========
+### SEE ALSO
 
-opx-show-interface(1)
+[opx-show-interface](https://github.com/open-switch/opx-docs/wiki/opx-show-interface)
