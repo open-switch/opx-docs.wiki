@@ -5,7 +5,7 @@
 ### SYNOPSIS
 
 ```
-opx-config-interface [-h] [--help] [--port \_port-list_] 
+opx-config-interface [-h] [--help] [--port <port-list>] 
 [--autoneg (on | off)] [--speed (10M | 100M | 1G | 10G | 25G | 40G | 100G | 20G | 50G 
 | 200G | 400G | 4G-FC | 8G-FC | 16G-FC | 32G-FC | 2G-FC | 64G-FC | 128G-FC | 4G-FC | 1G-FC)] 
 [--duplex (half | full)] [--fec (auto | off | cl91-rs | cl74-fc | cl108-rs)]
@@ -21,13 +21,13 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 :   Print help text.
 
---port port-list
+--port <port-list>
 
 :   Specify front panel Ethernet interface(s) to configure. A
-    *port-list* is a comma-separated list of 1 one more ranges. Each
+    <port-list> is a comma-separated list of 1 one more ranges. Each
     range is either a single interface, or a pair of interfaces of the
-    form *from*..*to*, which specifies all interfaces from *from* to
-    *to* inclusive. Examples are:
+    form <from..to>, which specifies all interfaces from <from> to
+    <to> inclusive. Examples are:
 
     e101-001-0 - Expands to e101-001-0
 
