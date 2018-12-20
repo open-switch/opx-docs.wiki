@@ -59,7 +59,7 @@ Some NPUs have various capabilities or limitations that require special consider
 
 ### Dell EMC S5248F-ON and S5296F-ON
 
-The S5248F-ON and S5296F-ON require that groups of 4 ports (known as "port-groups") share the same speed setting. For port-groups, the same `opx-config-fanout` command is used, but with a "4x4" grouping for the 10 and 25 GbE access ports. 
+The S5248F-ON and S5296F-ON require that groups of four ports (known as "port-groups") share the same speed setting. For port-groups, the same `opx-config-fanout` command is used, but with a "4x4" grouping for the 10 and 25 GbE access ports. 
 
 #### Example
 ```
