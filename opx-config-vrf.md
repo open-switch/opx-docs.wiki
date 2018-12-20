@@ -1,55 +1,52 @@
-NAME
-====
+### NAME
 
-opx-config-vrf - Create or update VRF
+`opx-config-vrf` — Create or update VRF
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-config-route** \[ **-h** \] \[ **\--help** \] \[
-**create/delete/add/remove** \] \[ **\--name** VRF name \] \[
-**\--ports** Port names \]
+```
+opx-config-route [-h,--help]
+[create | delete | add | remove] 
+[--name <vrf>] 
+[--ports <port-names>]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command creates namespace(VRF) and add or remove ports to it.
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--name vrf
+--name <vrf>
 
-:   VRF name
+:   VRF name.
 
-\--ports *port-names*
+--ports <port-names>
 
-:   Specify ports to be part of VRF
+:   Specify ports to be part of VRF.
+```
 
-EXIT STATUS
-===========
+### EXIT STATUS
 
 If an invalid port is specified, the exit status shall be 1.\
 Otherwise, the exit status is 0.
 
-EXAMPLE
-=======
+### EXAMPLE
 
-    $ opx-config-vrf create --name blue --port e101-001-0,e101-004-0
-    $ opx-config-vrf delete --name blue
+```
+$ opx-config-vrf create --name blue --port e101-001-0,e101-004-0
+$ opx-config-vrf delete --name blue
+```
 
-REPORTING BUGS
-==============
+### REPORTING BUGS
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
+### SEE ALSO
 
-SEE ALSO
-========
-
-opx-show-vrf(1)
+[opx-show-vrf](https://github.com/open-switch/opx-docs/wiki/opx-show-vrf)
