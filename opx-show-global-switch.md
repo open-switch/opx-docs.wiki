@@ -336,7 +336,7 @@ Switch id 0
 
 ### REPORTING BUGS
 
-To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs(.
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
 ### SEE ALSO
 
