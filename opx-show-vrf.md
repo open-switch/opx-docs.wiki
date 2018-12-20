@@ -1,49 +1,47 @@
-NAME
-====
+### NAME
 
-opx-show-vrf - Show VRF details
+`opx-show-vrf` — Show VRF details
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-show-vrf** \[ **-h** \] \[ **\--help** \] \[ **\--name** VRF name
-\] \[ **\--list** \] \[ **\--summary** \]
+```
+opx-show-vrf [-h,--help]
+[--name <VRF>] 
+[--list] 
+[--summary]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
-This command displays namespaces(VRF) details.
+This command displays namespaces (VRF) details.
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--name VRF name
+--name VRF name
 
-:   Display ports and routes present in given VRF name \--list Display
-    existing VRF names. \--summary Display VRF name and ports present in
+:   Display ports and routes present in given VRF name --list Display
+    existing VRF names. --summary Display VRF name and ports present in
     it.
-
-EXAMPLE
-=======
-```
-    $ opx-show-vrf --name blue
-    $ opx-show-vrf
-    $ opx-show-vrf --list
-    $ opx-show-vrf --summary
 ```
 
-REPORTING BUGS
-==============
+### EXAMPLE
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+```
+$ opx-show-vrf --name blue
+$ opx-show-vrf
+$ opx-show-vrf --list
+$ opx-show-vrf --summary
+```
 
+### REPORTING BUGS
 
-SEE ALSO
-========
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
-opx-config-vrf(1)
+### SEE ALSO
+
+[opx-config-vrf](https://github.com/open-switch/opx-docs/wiki/opx-config-vrf)
