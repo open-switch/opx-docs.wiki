@@ -1,43 +1,45 @@
-### NAME
+NAME
+====
 
-`opx-show-log` — Display log configuration and status
+opx-show-log - Display the Module name and the logging level enabled
 
-### SYNOPSIS
+SYNOPSIS
+========
 
-```
-opx-show-log [-h,--help] 
-```
+**opx-show-log** \[ **-h** \] \[ **\--help** \] \[ **\--module** MODULE
+\]
 
-### DESCRIPTION
+DESCRIPTION
+===========
 
-This command prints the current configuration and status.
+This will show the summary of modules and the log levels enabled
 
-### OPTIONS
+OPTIONS
+=======
 
-```
--h,--help
+-h, \--help
 
 :   Print help text.
 
-```
+\--module MODULE
 
-### EXIT STATUS
+:   Pass the module name to display the log levels enabled. List of
+    modules are
+    {INTERFACE,ROUTE,NBR\_MGR,L2MAC,NAS\_L2,SYSTEM,NAS\_OS,NETLICAST\_SNOOP,QOS,NDI,CPS-EVT,DSAPI,CPS,PAS,NAS\_COM,BOARD,ACL}.
 
-If there is a syntax error in the given arguments, the exit status shall
-be 2.\
-If there is any other error, the exit status shall be 1.\
-Otherwise, the exit status is 0.
+EXAMPLE
+=======
 
-### EXAMPLE
+     opx-show-log <enter>
+     opx-show-log --module INTERFACE
 
-``` 
-$ opx-show-log
-```
+REPORTING BUGS
+==============
 
-### REPORTING BUGS
+To report any OPX software bugs, please refer to
+https://github.com/open-switch/opx-docs/wiki/Report-bugs.
 
-To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
+SEE ALSO
+========
 
-### SEE ALSO
-
-[opx-config-log](https://github.com/open-switch/opx-docs/wiki/opx-config-log)
+opx-config-log(1)
