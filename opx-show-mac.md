@@ -1,38 +1,39 @@
-NAME
-====
+### NAME
 
-opx-show-mac - Display FDB configuration (single entry)
+`opx-show-mac` — Display FDB configuration (single entry)
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-show-mac** \[ **-h** \] \[ **\--help** \] \[ **\--mac** MAC \] \[
-**\--vlan** VLAN \]
+```
+opx-show-mac [-h,--help]
+[--mac <MAC>]
+[--vlan <VLAN>]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command prints the current configuration of single FBD entry if MAC
-and VLAN are passed
+and VLAN are passed.
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--mac
+--mac
 
-:   Specify the MAC address in : format (e.g. 00:11:22:33:44:55).
+:   Specify the MAC address in : format (00:11:22:33:44:55).
 
-\--vlan
+--vlan
 
 :   Specify the VLAN id.
+```
 
-OUTPUT
-======
+### OUTPUT
 
+```
 MAC Addr
 
 :   Displays the MAC address.
@@ -56,33 +57,30 @@ Actions
 Static
 
 :   Displays whether the entry is static (True/False).
+```
 
-EXIT STATUS
-===========
+### EXIT STATUS
 
 0 if OK, 1 if minor problems (e.g., syntax error, wrong perameters
 passed), 2 if serious trouble (e.g., the CPS commit fails).
 
-EXAMPLE
-=======
+### EXAMPLE
 
-    $opx-show-mac --mac 00:00:12:34:56:87 --vlan 200
-    MAC Addr          | VLAN | IF-Index | Port       | Actions | Static
-    -------------------------------------------------------------------
-    00:00:12:34:56:87 | 200  | 26       | e101-014-0 | Forward | True
+```
+$ opx-show-mac --mac 00:00:12:34:56:87 --vlan 200
+MAC Addr          | VLAN | IF-Index | Port       | Actions | Static
+-------------------------------------------------------------------
+00:00:12:34:56:87 | 200  | 26       | e101-014-0 | Forward | True
+```
 
-LIMITATION
-==========
+### LIMITATION
 
 Only single entry can be displayed when both MAC and VLAN are provided.
 
-REPORTING BUGS
-==============
+### REPORTING BUGS
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
-SEE ALSO
-========
+### SEE ALSO
 
-opx-config-mac(1)
+[opx-config-mac](https://github.com/open-switch/opx-docs/wiki/opx-config-mac)
