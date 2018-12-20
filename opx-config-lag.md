@@ -5,7 +5,7 @@
 ### SYNOPSIS
 
 ```
-opx-config-lag [-h] [--help]
+opx-config-lag [-h,--help]
 [create  | delete | set | add | remove]
 [--name <NAME>]
 [--mac-learn-mode (drop | disable | hw | cpu_log | cpu_trap)]
