@@ -4,7 +4,7 @@ Using a breakout cable, you can split a 40GbE physical port into four (quad) 10G
 
 ## Fanout/Fanin during switch operation
 
-For example, you can fanout a 40GbE port, then return the physical port to 40G operation.
+You can fanout a 40GbE port, then return the physical port to 40G operation.
 
     opx-config-fanout portID <mode> <interface_speed>
 
