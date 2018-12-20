@@ -56,7 +56,6 @@ $ opx-config-sflow set --id 7 --direction ingress_egress --rate 600
 ```
 
 ### REPORTING BUGS
-==============
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
