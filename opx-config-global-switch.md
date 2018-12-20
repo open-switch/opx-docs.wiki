@@ -4,17 +4,18 @@
 
 ### SYNOPSIS
 
-**opx-config-global-switch** \[ **-h** \] \[ **\--help** \] \[
-**\--switch-mode** ( **store-and-forward** \| **cut-through** ) \] \[
-**\--lag-hash-alg** ( **crc** \| **random** \| **xor** ) \] \[
-**\--lag-hash-seed** seed \] \[ **\--lag-hash-fields** fields \] \[
-**\--ecmp-hash-alg** ( **crc** \| **random** \| **xor** ) \] \[
-**\--ecmp-hash-seed** seed \] \[ **\--ecmp-hash-fields** fields \] \[
-**\--mac-age-time** time \] \[ **\--default-vlan-id** vid \] \[
-**\--disable-default-vlan** ( **on** \| **off** ) \] \[
-**\--default-mac-addr** macaddr \] \[ **\--counter-refresh** time \] \[
-**\--uft-mode** ( **default** \| **scaled-L2** \| **scaled-L3-hosts** \|
-**scaled-L3-routes** ) \] \[ **\--next-profile** profile \]
+```
+opx-config-global-switch [-h] [--help] 
+[--switch-mode (store-and-forward | cut-through)]
+[--lag-hash-alg (crc | random | xor)] 
+[--lag-hash-seed seed] [--lag-hash-fields fields] 
+[--ecmp-hash-alg (crc | random | xor)] 
+[--ecmp-hash-seed seed] [--ecmp-hash-fields fields] 
+[--mac-age-time time] [--default-vlan-id vid] 
+[--disable-default-vlan (on | off)] 
+[--default-mac-addr** macaddr] [--counter-refresh time] 
+[--uft-mode (default | scaled-L2 | scaled-L3-hosts | scaled-L3-routes)] 
+[--next-profile** profile]
 
 DESCRIPTION
 ===========
