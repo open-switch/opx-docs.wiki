@@ -58,16 +58,16 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 --mac-age-time *time*
 
-:   Set ageing timeout for MAC addresses, in seconds. Must be a decimal integer in the range ?.
+:   Set aging timeout for MAC addresses, in seconds. Must be a decimal integer in the range ?.
 
 --default-vlan-id *vid*
 
-:   Set VLAN id assigned to inbound frames which are not tagged. Must be
+:   Set VLAN ID assigned to inbound frames which are not tagged. Must be
     a decimal integer in the range 1..4095.
 
 --disable-default-vlan ( on | off )
 
-:   ???
+:   Disable default VLAN.
 
 --default-mac-addr *macaddr*
 
