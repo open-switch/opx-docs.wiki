@@ -14,11 +14,12 @@ This command turns on or off the beacon LED on the chassis front panel, or the g
 
 ## OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--port* port-list*
+-port port-list
 
 :   Specify front panel Ethernet interface(s) to configure. A
     *port-list* is a comma-separated list of 1 one more ranges. Each
@@ -34,11 +35,11 @@ e101-001-0,e101-004-0..e101-006-0 - Expands to
 e101-001-0,e101-004-0,e101-005-0,e101-006-0
 
 If the port list is not specified, the chassis beacon LED is set.
+```
 
 ## EXIT STATUS
 
-If there is a syntax error in the given arguments, the exit status shall
-be 2.\
+If there is a syntax error in the given arguments, the exit status shall be 2.\
 If the command fails to set the beacon LED, the exit status shall be 1.\
 Otherwise, the exit status is 0.
 
