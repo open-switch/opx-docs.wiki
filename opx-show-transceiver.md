@@ -1,50 +1,51 @@
-NAME
-====
+### NAME
 
-opx-show-transceiver - Display optical transceiver modules
+`opx-show-transceiver` — Display optical transceiver modules
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-show-transceiver** \[ **-h** \] \[ **\--help** \] \[ **\--port**
-port-list \] \[ **\--summary** \]
+```
+opx-show-transceiver [-h,--help]
+[--port <port-list>] 
+[--summary]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command prints information regarding the front-panel optical
 transceiver modules.
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--port *port-list*
+--port <port-list>
 
-:   Specify front panel port to print. A *port-list* is a
+:   Specify front panel port to print. A <port-list> is a
     comma-separated list of 1 one more ranges. Each range is either a
-    single port, or a pair of ports of the form *from*..*to*, which
-    specifies all ports from *from* to *to* inclusive. Examples are:
+    single port, or a pair of ports of the form <from..to>, which
+    specifies all ports from <from> to <to> inclusive. Examples are:
 
-1 - Expands to 1
+    1 — Expands to 1
 
-1,10 - Expands to 1,10
+    1,10 — Expands to 1,10
 
-1,4..6 - Expands to 1,4,5,6
+    1,4..6 — Expands to 1,4,5,6
 
-If the port list is not specified, all front-panel optical transceiver
-ports are shown.
+    If the port list is not specified, all front-panel optical transceiver
+    ports are shown.
 
-\--summary
+--summary
 
 :   Print a summary table, with each port on a single line.
+```
 
-OUTPUT
-======
+### OUTPUT
 
+```
 Present
 
 :   Displays whether an adapter is installed in the port.
@@ -104,73 +105,69 @@ High power mode
 
 :   Displays whether the adapter is operating in high power mode. Shown
     only if an adapter is present.
+```
 
-
-EXIT STATUS
-===========
+### EXIT STATUS
 
 If an invalid port list is specified, the exit status shall be 1.\
 If there is a syntax error in the given arguments, the exit status shall
 be 2.\
 Otherwise, the exit status is 0.
 
-EXAMPLE
-=======
+### EXAMPLE
+
 ```
-    $ opx-show-transceiver --port 1
-    Port 1
-            Present:            yes
-            Type:               QSFP+ 40GBASE CR4 1.0M
-            Vendor:             W2W
-            Vendor part number: 75-Q010-1M
-            Vendor revision:    4200
-            Serial number:      161013200003
-            Qualified:          yes
-            Temperature:        0.0 deg. C
-            Temperature state:  nominal
-            Voltage:            0.0 V
-            Voltage state:      nominal
-            High power mode:    yes
+$ opx-show-transceiver --port 1
+Port 1
+        Present:            yes
+        Type:               QSFP+ 40GBASE CR4 1.0M
+        Vendor:             W2W
+        Vendor part number: 75-Q010-1M
+        Vendor revision:    4200
+        Serial number:      161013200003
+        Qualified:          yes
+        Temperature:        0.0 deg. C
+        Temperature state:  nominal
+        Voltage:            0.0 V
+        Voltage state:      nominal
+        High power mode:    yes
 
-    $ opx-show-transceiver --summary
-    Port | Present | Type                   | Vendor P/N | Serial #        | Qualified
-    ----------------------------------------------------------------------------------
-    1    | yes     | QSFP+ 40GBASE CR4 1.0M | 75-Q010-1M | 161013200003    | yes
-    2    | yes     | QSFP+ 40GBASE CR4 2.0M | 616750002  | CN04TC093741LGB | yes
-    3    | no      |                        |            |                 |
-    4    | no      |                        |            |                 |
-    5    | no      |                        |            |                 |
-    6    | no      |                        |            |                 |
-    7    | no      |                        |            |                 |
-    8    | no      |                        |            |                 |
-    9    | no      |                        |            |                 |
-    10   | no      |                        |            |                 |
-    11   | no      |                        |            |                 |
-    12   | no      |                        |            |                 |
-    13   | no      |                        |            |                 |
-    14   | no      |                        |            |                 |
-    15   | no      |                        |            |                 |
-    16   | no      |                        |            |                 |
-    17   | no      |                        |            |                 |
-    18   | no      |                        |            |                 |
-    19   | no      |                        |            |                 |
-    20   | no      |                        |            |                 |
-    21   | no      |                        |            |                 |
-    22   | no      |                        |            |                 |
-    23   | no      |                        |            |                 |
-    24   | no      |                        |            |                 |
-    25   | no      |                        |            |                 |
-    26   | no      |                        |            |                 |
-    27   | no      |                        |            |                 |
-    28   | no      |                        |            |                 |
-    29   | no      |                        |            |                 |
-    30   | no      |                        |            |                 |
-    31   | no      |                        |            |                 |
-    32   | no      |                        |            |                 |
+$ opx-show-transceiver --summary
+Port | Present | Type                   | Vendor P/N | Serial #        | Qualified
+----------------------------------------------------------------------------------
+1    | yes     | QSFP+ 40GBASE CR4 1.0M | 75-Q010-1M | 161013200003    | yes
+2    | yes     | QSFP+ 40GBASE CR4 2.0M | 616750002  | CN04TC093741LGB | yes
+3    | no      |                        |            |                 |
+4    | no      |                        |            |                 |
+5    | no      |                        |            |                 |
+6    | no      |                        |            |                 |
+7    | no      |                        |            |                 |
+8    | no      |                        |            |                 |
+9    | no      |                        |            |                 |
+10   | no      |                        |            |                 |
+11   | no      |                        |            |                 |
+12   | no      |                        |            |                 |
+13   | no      |                        |            |                 |
+14   | no      |                        |            |                 |
+15   | no      |                        |            |                 |
+16   | no      |                        |            |                 |
+17   | no      |                        |            |                 |
+18   | no      |                        |            |                 |
+19   | no      |                        |            |                 |
+20   | no      |                        |            |                 |
+21   | no      |                        |            |                 |
+22   | no      |                        |            |                 |
+23   | no      |                        |            |                 |
+24   | no      |                        |            |                 |
+25   | no      |                        |            |                 |
+26   | no      |                        |            |                 |
+27   | no      |                        |            |                 |
+28   | no      |                        |            |                 |
+29   | no      |                        |            |                 |
+30   | no      |                        |            |                 |
+31   | no      |                        |            |                 |
+32   | no      |                        |            |                 |
 ```
-REPORTING BUGS
-==============
+### REPORTING BUGS
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
-
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
