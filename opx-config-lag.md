@@ -1,134 +1,128 @@
-NAME
-====
+### NAME
 
-opx-config-lag - Configure a link aggregation group (LAG)
+`opx-config-lag` — Configure a link aggregation group (LAG)
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-config-lag** \[ **-h** \] \[ **\--help** \] \[ **\--name** NAME \]
-\[ **\--mac-learn-mode** ( **drop** \| **disable** \| **hw** \|
-**cpu\_log** \| **cpu\_trap**) \] \[ **\--blockedports** port-list \] \[
-**\--unblockedports** port-list \] **\[\--enable \| \--disable\]**
-**\<commands\>**
+```
+opx-config-lag [-h] [--help]
+[create --name <NAME> | delete --name <NAME> | set --name <NAME> | add --name <NAME> | remove --name <NAME>]
+[--mac-learn-mode (drop | disable | hw | cpu_log | cpu_trap)]
+[--blockedports <port-list>]
+[-unblockedports <port-list>] 
+[--enable | --disable] 
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command creates and deletes a LAG. It also sets various attributes
 of a LAG.
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h, --help
 
 :   Print help text.
 
-\--name NAME
-
-:   Name of the LAG
-
-\--mac-learn-mode (drop \| disable \| hw \| cpu\_trap \| cpu\_log)
-
-:   MAC learning mode of the LAG. It takes one of the 5 possible values.
-    By default it is set to 'disable'.
-
-    drop Drop packets with unknown source MAC address. Do not learn, Do
-    not forward.
-
-    disable Do not learn new source MAC address. Forward Based on
-    destination MAC.
-
-    hw Hardware Learning. Learn source MAC address. Forward based on
-    destination.
-
-    cpu_trap Trap packets with unknown source MAC address to CPU. Do
-    not learn. Do not forward.
-
-    cpu_log Trap packets with unknown source MAC address to CPU. Do not
-    learn. Forward based on destination MAC.
-
-\--blockedports *port-list*
-
-:   Specify a list of front panel Ethernet ports to configure as blocked
-    ports. A blocked port is a member port of the LAG that would not
-    allow the traffic to flow through it. *port-list* is a
-    comma-separated list of single or a range of interfaces. Each range
-    is either a single interface, or a pair of interfaces of the form
-    *from*..*to*, which specifies all interfaces from *from* to *to*
-    inclusive. Examples are:
-
-e101-001-0 - Expands to e101-001-0
-
-e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
-
-e101-001-0,e101-004-0..e101-006-0 - Expands to
-e101-001-0,e101-004-0,e101-005-0,e101-006-0
-
-If the port list is not specified, all Ethernet front-panel ports are
-configured.
-
-\--unblockedports *port-list*
-
-:   Specify a list of front panel Ethernet ports to configure as
-    unblocked ports. An unblocked port is a member port of the LAG that
-    would allow the traffic to flow through it. *port-list* is a
-    comma-separated list of single or a range of interfaces. Each range
-    is either a single interface, or a pair of interfaces of the form
-    *from*..*to*, which specifies all interfaces from *from* to *to*
-    inclusive. Examples are:
-
-e101-001-0 - Expands to e101-001-0
-
-e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
-
-e101-001-0,e101-004-0..e101-006-0 - Expands to
-e101-001-0,e101-004-0,e101-005-0,e101-006-0
-
-If the port list is not specified, all Ethernet front-panel ports are
-configured.
-
-\--enable \| \--disable
-
-:   Set the admin status (enable or disable) of the LAG.
-
-COMMANDS
-========
-
-One of the below mandatory commands needs to be provided.
-
-**create**
+create
 
 :   Create a new LAG
 
-**delete**
+delete
 
 :   Delete an existing LAG
 
-**set**
+set
 
 :   Set the ports (blocked and unblocked), admin status and MAC learning
     mode of a LAG, to the given value(s)
 
-**add**
+add
 
 :   Add some blocked or unblocked port(s) to the port-list of a LAG
 
-**remove**
+remove
 
 :   Remove some blocked or unblocked port(s) from the port-list of a LAG
 
-EXIT STATUS
-===========
+--name <NAME>
+
+:   Name of the LAG
+
+--mac-learn-mode (drop | disable | hw | cpu_trap | cpu_log)
+
+:   MAC learning mode of the LAG. It takes one of the 5 possible values.
+    By default it is set to 'disable'.
+
+    drop — Drop packets with unknown source MAC address. Do not learn, Do
+    not forward.
+
+    disable — Do not learn new source MAC address. Forward Based on
+    destination MAC.
+
+    hw — Hardware Learning. Learn source MAC address. Forward based on
+    destination.
+
+    cpu_trap — Trap packets with unknown source MAC address to CPU. Do
+    not learn. Do not forward.
+
+    cpu_log — Trap packets with unknown source MAC address to CPU. Do not
+    learn. Forward based on destination MAC.
+
+--blockedports <port-list>
+
+:   Specify a list of front panel Ethernet ports to configure as blocked
+    ports. A blocked port is a member port of the LAG that would not
+    allow the traffic to flow through it. <port-list> is a
+    comma-separated list of single or a range of interfaces. Each range
+    is either a single interface, or a pair of interfaces of the form
+    <from..to>, which specifies all interfaces from <from> to <to>
+    inclusive. Examples are:
+
+    e101-001-0 - Expands to e101-001-0
+
+    e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
+
+    e101-001-0,e101-004-0..e101-006-0 - Expands to
+    e101-001-0,e101-004-0,e101-005-0,e101-006-0
+
+    If the port list is not specified, all Ethernet front-panel ports are
+    configured.
+
+--unblockedports <port-list>
+
+:   Specify a list of front panel Ethernet ports to configure as
+    unblocked ports. An unblocked port is a member port of the LAG that
+    would allow the traffic to flow through it. <port-list> is a
+    comma-separated list of single or a range of interfaces. Each range
+    is either a single interface, or a pair of interfaces of the form
+    <from..to>, which specifies all interfaces from <from> to <to>
+    inclusive. Examples are:
+
+    e101-001-0 - Expands to e101-001-0
+
+    e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
+
+    e101-001-0,e101-004-0..e101-006-0 - Expands to
+    e101-001-0,e101-004-0,e101-005-0,e101-006-0
+
+    If the port list is not specified, all Ethernet front-panel ports are
+    configured.
+
+--enable | --disable
+
+:   Set the admin status (enable or disable) of the LAG.
+```
+
+### EXIT STATUS
 
 If there is a syntax error in the given arguments, the exit status shall
 be 2.\
 If there is any other error, the exit status shall be 1.\
 Otherwise, the exit status is 0.
 
-EXAMPLE
-=======
+### EXAMPLE
 
 ```
     $ opx-config-lag create --name lag1 --blockedports e101-002-0 --unblockedports e101-003-0..e101-005-0
@@ -136,19 +130,14 @@ EXAMPLE
     $ opx-config-lag delete --name lag1
 ```
 
-LIMITATIONS
-===========
+### LIMITATIONS
 
 Adding a port which is already a part of another LAG is not supported.
 
-REPORTING BUGS
-==============
+### REPORTING BUGS
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
+### SEE ALSO
 
-SEE ALSO
-========
-
-opx-show-lag(1)
+[opx-show-lag]((https://github.com/open-switch/opx-docs/wiki/opx-show-lag)
