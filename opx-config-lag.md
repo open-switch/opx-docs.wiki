@@ -141,4 +141,4 @@ To report any OPX software bugs, see [Report bugs](https://github.com/open-switc
 
 ### SEE ALSO
 
-[opx-show-lag]((https://github.com/open-switch/opx-docs/wiki/opx-show-lag)
+[opx-show-lag](https://github.com/open-switch/opx-docs/wiki/opx-show-lag)
