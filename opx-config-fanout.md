@@ -2,9 +2,9 @@ Using a breakout cable, you can split a 40GbE physical port into four (quad) 10G
 
 > **The fanout configuration can be saved persistently over reboots if you edit the `/etc/opx/startup/config-interfaces` file on the target.**
 
-# Fanout/Fanin during switch operation
+## Fanout/Fanin during switch operation
 
-For instance, you can fanout a 40GbE port, then return the physical port to 40G operation.
+For example, you can fanout a 40GbE port, then return the physical port to 40G operation.
 
     opx-config-fanout portID <mode> <interface_speed>
 
@@ -49,20 +49,19 @@ _port 108
 Creating interface e101-027-0
 Successfully created interfaces
 ```
+## Persistence
 
-# Persistence
+To persist fanout settings across reboots, see the self-documented `/etc/opx/startup/config-interfaces` file on the target. A copy can also be found in the `opx-platform-config` [repository](https://github.com/open-switch/opx-platform-config/blob/master/common/etc/opx/startup/config-interfaces).
 
-To persist fanout settings across reboots, refer to the self-documented `/etc/opx/startup/config-interfaces` file on the target. A copy can also be found in the `opx-platform-config` repository [here](https://github.com/open-switch/opx-platform-config/blob/master/common/etc/opx/startup/config-interfaces).
-
-# Special considerations
+## Special considerations
 
 Some NPUs have various capabilities or limitations that require special considerations for fanout. 
 
-## Dell EMC S5248F-ON and S5296f-ON
+### Dell EMC S5248F-ON and S5296F-ON
 
 The S5248F-ON and S5296F-ON require that groups of 4 ports (known as "port-groups") share the same speed setting. For port-groups, the same `opx-config-fanout` command is used, but with a "4x4" grouping for the 10 and 25 GbE access ports. 
 
-Example usage:
+#### Example
 ```
 root@OPX:~# opx-config-fanout --pg_name port-group-8 --mode 4x4 --speed 10g
 Given port group name is valid
@@ -112,15 +111,15 @@ dell-pg/port-groups/port-group/id = port-group-8
 root@OPX:~# 
 ```
 
-## Dell EMC Z9264F-ON
+### Dell EMC Z9264F-ON
 
 The Z9264F-ON has 64 100GbE QSFP28 ports, but the NPU supports up to 128 physical ports. To avoid exceeding the physical port limit, pairs of ports (known as a "hybrid-group") must be set to "restricted" or "unrestricted" profile modes. Hybrid groups in "unrestricted" mode can not be fanned out, but may operate at 40/100 GbE speeds. Hybrid groups in "restricted" mode only have one operational port that may be fanned out. 
 
-Therefore, fanning out a port on the Z9264F-ON is a two-step process:
+fanning out a port on the Z9264F-ON is a two-step process:
 1. Set the hybrid-group to `restricted` mode.
 2. Set the hybrid-group `breakout` setting.
 
-Example fanout usage:
+Example fanout
 ```
 root@OPX:~#  opx-config-hybrid-group set hybrid-group profile --name hybrid-group-12 --profile restricted
 Namespace(command='set', config='profile', name='hybrid-group-12', profile='restricted', subcommand='hybrid-group')
@@ -133,7 +132,7 @@ e101-023-1
 Success
 ```
 
-Example fanin usage:
+#### Example fanin
 ```
 root@OPX:~# opx-config-hybrid-group set hybrid-group port --name hybrid-group-12 --port-id 23 --breakout 100gx1
 Namespace(breakout='100gx1', command='set', config='port', name='hybrid-group-12', phy_mode='ether', port_id='23', subcommand='hybrid-group')
