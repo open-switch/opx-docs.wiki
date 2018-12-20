@@ -19,6 +19,7 @@ This command enables and disables the logging for different modules
 
 ### OPTIONS
 
+```
 -h, --help
 
 :   Print help text.
@@ -47,6 +48,7 @@ disable
 
 :   Shows the logging modules enabled/disabled and the log level
     information
+```
 
 ### EXAMPLE
 
