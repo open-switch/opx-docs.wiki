@@ -39,7 +39,8 @@ This shows the summary of modules and the log levels enabled.
     CPS
     PAS
     NAS_COM
-    BOARD,ACL
+    BOARD
+    ACL
 ```
 
 ### EXAMPLE
