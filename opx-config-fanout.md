@@ -29,7 +29,7 @@ Creating interface e101-027-4
 Successfully created interfaces
 ```
 
-#### Unconfigure fanout e101-027-0 port
+### Unconfigure fanout e101-027-0 port
 
 ```
 root@OPX:/# opx-config-fanout --port e101-027-1 --mode 1x1 --speed 40g 
