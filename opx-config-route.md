@@ -1,60 +1,59 @@
-NAME
-====
+### NAME
 
-opx-config-route - Configure static route
+`opx-config-route` — Configure static route
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-config-route** \[ **-h** \] \[ **\--help** \] \[
-**create/delete/set** \] \[ **\--vrf\_name** VRF name \] \[ **\--nh**
-Next hop address \] \[ **\--dst** Destination address \]
+```
+opx-config-route [-h,--help] 
+[create | delete | set] 
+[--vrf_name <vrf>]
+[--nh <next-hop-address>] 
+[--dst <destination-address>]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
-This command creates and deletes static routes in the given
-namespace(VRF).
+This command creates and deletes static routes in the given namespace (VRF).
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--vrf\_name vrf
+--vrf_name <vrf>
 
 :   VRF name
 
-\--nh *next-hop-address*
+--nh <next-hop-address>
 
-:   Specify next hop address.
+:   Specify next-hop address.
 
-\--dst *destination-adress*
+\--dst <destination-address>
 
 :   Specify a destination address
+```
 
-EXIT STATUS
-===========
+### EXIT STATUS
 
 If an invalid address is specified, the exit status shall be 1.\
 Otherwise, the exit status is 0.
 
-EXAMPLE
-=======
+### EXAMPLE
 
-    $ opx-config-route create --vrf_name default --dst 192.168.10.2/24 --nh "127.0.0.1 127.0.0.2"
-    $ opx-config-route set --vrf_name default --dst 192.168.10.2 --nh "127.0.0.1 127.0.0.3"
-    $ opx-config-route del --vrf_name default --dst 192.168.10.2
+```
+$ opx-config-route create --vrf_name default --dst 192.168.10.2/24 --nh "127.0.0.1 127.0.0.2"
+$ opx-config-route set --vrf_name default --dst 192.168.10.2 --nh "127.0.0.1 127.0.0.3"
+$ opx-config-route del --vrf_name default --dst 192.168.10.2
+```
 
-REPORTING BUGS
+### REPORTING BUGS
 ==============
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
-SEE ALSO
-========
+### SEE ALSO
 
-opx-show-route(1)
+[opx-show-route](https://github.com/open-switch/opx-docs/wiki/opx-show-route)
