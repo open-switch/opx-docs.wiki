@@ -6,7 +6,8 @@ modules
 ### SYNOPSIS
 
 ```
-opx-configure-log [-h,--help] 
+opx-configure-log 
+[-h,--help] 
 [enable] [disable] 
 [--module <MODULE>] 
 [--level <LogLevel>] 
