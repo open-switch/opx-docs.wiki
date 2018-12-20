@@ -73,6 +73,5 @@ $ opx-config-mac delete --mac 00:00:12:34:56:90 --vlan 800 --delete-type single
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
 ### SEE ALSO
-========
 
 [opx-show-mac](https://github.com/open-switch/opx-docs/wiki/opx-show-mac)
