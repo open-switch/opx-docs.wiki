@@ -4,14 +4,11 @@
 
 ## SYNOPSIS
 
-```
-opx-config-beacon** \[ ****-h** \| **\--help**** \] \[ **\--port** port-list \] {**on** | **off**}
-```
+**opx-config-beacon** \[ ****-h** \| **\--help**** \] \[ **\--port** port-list \] {**on** | **off**}**
 
 ## DESCRIPTION
 
-This command turns on or off the beacon LED on the chassis front panel
-or the given port(s).
+This command turns on or off the beacon LED on the chassis front panel, or the given port(s).
 
 ## OPTIONS
 
