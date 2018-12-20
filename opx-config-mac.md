@@ -1,25 +1,28 @@
-NAME
-====
+### NAME
 
-opx-config-mac - Configure FDB entries
+`opx-config-mac` — Configure FDB entries
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-configure-mac** \[ **-h** \] \[ **\--help** \] \[ **\--mac** MAC
-\] \[ **\--port** PORT \] \[ **\--vlan** VLAN \] \[ **\--static** \] \[
-**\--kernel\_conf** \] \[ **\--kernel\_conf\_only** \] \[
-**\--delete-type** ( **single** \| **all** **filter** ) \]
+```
+opx-configure-mac [-h, --help]
+[--mac <MAC>] 
+[--port <PORT> 
+[--vlan <VLAN>] 
+[--static] 
+[--kernel_conf] 
+[--kernel_conf_only] 
+[--delete-type (single | all | filter)]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command creates and deletes FDB entries.
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h, --help
 
 :   Print help text.
 
