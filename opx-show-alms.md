@@ -8,6 +8,14 @@
 opx-show-alms [-h,--help]
 ```
 
+### OPTIONS
+
+```
+-h,--help
+
+:   Print help text.
+```
+
 ### DESCRIPTION
 
 This command shows the currently active alarms. Alarms are displayed as:
