@@ -120,7 +120,7 @@ Therefore, fanning out a port on the Z9264F-ON is a two-step process:
 1. Set the hybrid-group to `restricted` mode.
 2. Set the hybrid-group `breakout` setting.
 
-Example usage:
+Example fanout usage:
 ```
 root@OPX:~#  opx-config-hybrid-group set hybrid-group profile --name hybrid-group-12 --profile restricted
 Namespace(command='set', config='profile', name='hybrid-group-12', profile='restricted', subcommand='hybrid-group')
@@ -133,3 +133,9 @@ e101-023-1
 Success
 ```
 
+Example fanin usage:
+```
+root@OPX:~# opx-config-hybrid-group set hybrid-group port --name hybrid-group-12 --port-id 23 --breakout 100gx1
+Namespace(breakout='100gx1', command='set', config='port', name='hybrid-group-12', phy_mode='ether', port_id='23', subcommand='hybrid-group')
+e101-023-1
+```
