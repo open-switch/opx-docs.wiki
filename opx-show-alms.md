@@ -19,7 +19,7 @@ timestamp2 message2
 timestampN messageN
 ```
 
-where <timestamp> indicates when the condition occurred.
+where _timestamp_ indicates when the condition occurred.
 
 ### EXAMPLE
 
