@@ -11,6 +11,7 @@ opx-config-vlan [-h,--help]
 [--type (data | mgmt)] 
 [--ports <port-list>] 
 [--taggedports <port-list>]
+```
 
 ### DESCRIPTION
 
