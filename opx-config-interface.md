@@ -5,7 +5,7 @@
 ### SYNOPSIS
 
 ```
-opx-config-interface [-h] [--help] 
+opx-config-interface [-h,--help] 
 [--port <port-list>] 
 [--autoneg (on | off)] 
 [--speed (10M | 100M | 1G | 10G | 25G | 40G | 100G | 20G | 50G | 200G | 400G | 4G-FC | 8G-FC | 16G-FC | 32G-FC | 2G-FC | 64G-FC | 128G-FC | 4G-FC | 1G-FC)] 
