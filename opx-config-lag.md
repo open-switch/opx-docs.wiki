@@ -126,9 +126,9 @@ Otherwise, the exit status is 0.
 ### EXAMPLE
 
 ```
-    $ opx-config-lag create --name lag1 --blockedports e101-002-0 --unblockedports e101-003-0..e101-005-0
-    $ opx-config-lag set --name lag1 --enable
-    $ opx-config-lag delete --name lag1
+$ opx-config-lag create --name lag1 --blockedports e101-002-0 --unblockedports e101-003-0..e101-005-0
+$ opx-config-lag set --name lag1 --enable
+$ opx-config-lag delete --name lag1
 ```
 
 ### LIMITATIONS
