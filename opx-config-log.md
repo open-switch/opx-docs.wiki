@@ -8,7 +8,7 @@ modules
 ```
 opx-configure-log [-h,--help] 
 [enable] [disable] 
-[--module** <MODULE>] 
+[--module <MODULE>] 
 [--level <LogLevel>] 
 [--d]
 ```
