@@ -1,48 +1,51 @@
-NAME
-====
+### NAME
 
-opx-show-lag - Display LAG configuration and status
+`opx-show-lag` — Display LAG configuration and status
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-show-lag** \[ **-h** \] \[ **\--help** \] \[ **\--id** ID \] \[
-**\--name** NAME \] \[ **\--ifindex** IFINDEX \] \[ **\--summary** \]
+```
+opx-show-lag [-h,--help] 
+[--id <ID>] 
+[--name <NAME>] 
+[--ifindex <IFINDEX>]
+[--summary]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command prints the current configuration and status of LAG(s).
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--id ID
+--id <ID>
 
 :   Print the configuration and status information of the LAG having the
     given ID.
 
-\--name NAME
+--name <NAME>
 
 :   Print the configuration and status information of the LAG having the
     given name.
 
-\--ifindex IFINDEX
+--ifindex <IFINDEX>
 
 :   Print the configuration and status information of the LAG having the
     given ifindex.
 
-\--summary
+--summary
 
 :   Print a summary table, with each LAG on a single line.
+```
 
-OUTPUT
-======
+### OUTPUT
 
+```
 LAG ID
 
 :   Displays the ID assigned to the LAG.
@@ -92,48 +95,46 @@ Admin State
 Oper State
 
 :   Displays if the lag is operational.
+```
 
-EXIT STATUS
-===========
+### EXIT STATUS
 
 If there is a syntax error in the given arguments, the exit status shall
 be 2.\
 If there is any other error, the exit status shall be 1.\
 Otherwise, the exit status is 0.
 
-EXAMPLE
-=======
+### EXAMPLE
 
-    $opx-show-lag --name test2
-    test2
-            LAG ID:           2
-            Name:             test2
-            Interface Index:  53
-            Physical Address: ec:f4:bb:fb:f7:55
-            Number of ports:  2
-            Member Ports:     e101-004-0 e101-001-0
-            Blocked Ports:    e101-001-0
-            Un-blocked Ports: e101-004-0
-            Learning Mode:    disable
-            MTU:              1532
-            Admin State:      down
-            Oper State:       up
-            LAG Opaque Data:  01000000000000002c000000000000000100000000000000040000000000000000000000020000000000000008000000000000000200000000000200
+``` 
+$ opx-show-lag --name test2
+test2
+    LAG ID:           2
+    Name:             test2
+        Interface Index:  53
+        Physical Address: ec:f4:bb:fb:f7:55
+        Number of ports:  2
+        Member Ports:     e101-004-0 e101-001-0
+        Blocked Ports:    e101-001-0
+        Un-blocked Ports: e101-004-0
+        Learning Mode:    disable
+        MTU:              1532
+        Admin State:      down
+        Oper State:       up
+        LAG Opaque Data:  01000000000000002c000000000000000100000000000000040000000000000000000000020000000000000008000000000000000200000000000200
 
-    $opx-show-lag --summary
-    IFINDEX | NAME  | MEMBER PORTS            | ADMIN STATE | OPER STATE
-    --------------------------------------------------------------------
-    45      | bond0 | None                    | down        | down
-    51      | test  | e101-002-0              | down        | up
-    53      | test2 | e101-004-0 e101-001-0   | down        | up
+$ opx-show-lag --summary
+IFINDEX | NAME  | MEMBER PORTS            | ADMIN STATE | OPER STATE
+--------------------------------------------------------------------
+45      | bond0 | None                    | down        | down
+51      | test  | e101-002-0              | down        | up
+53      | test2 | e101-004-0 e101-001-0   | down        | up
+```
 
-REPORTING BUGS
-==============
+### REPORTING BUGS
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
-SEE ALSO
-========
+### SEE ALSO
 
-opx-config-lag(1)
+[opx-config-lag](https://github.com/open-switch/opx-docs/wiki/opx-config-lag)
