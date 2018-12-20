@@ -6,7 +6,8 @@
 
 ```
 opx-config-lag [-h] [--help]
-[create --name <NAME> | delete --name <NAME> | set --name <NAME> | add --name <NAME> | remove --name <NAME>]
+[create  | delete | set | add | remove]
+[--name <NAME>]
 [--mac-learn-mode (drop | disable | hw | cpu_log | cpu_trap)]
 [--blockedports <port-list>]
 [-unblockedports <port-list>] 
