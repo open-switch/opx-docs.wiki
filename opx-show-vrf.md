@@ -22,11 +22,17 @@ This command displays namespaces (VRF) details.
 
 :   Print help text.
 
---name VRF name
+--name <VRF>
 
-:   Display ports and routes present in given VRF name --list Display
-    existing VRF names. --summary Display VRF name and ports present in
-    it.
+:   Display ports and routes present in given VRF name.
+
+--list 
+
+:   Display existing VRF names. 
+
+--summary 
+
+:   Display VRF name and ports present in it.
 ```
 
 ### EXAMPLE
