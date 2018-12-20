@@ -34,8 +34,7 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 --lag-hash-seed *seed*
 
-:   Set LAG hash algorithm seed value. Must be a decimal integer in the
-    range ?
+:   Set LAG hash algorithm seed value. Must be a decimal integer in the range ?
 
 --lag-hash-fields *fields*
 
@@ -49,8 +48,7 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 --ecmp-hash-seed *seed*
 
-:   Set ECMP hash algorithm seed value. Must be a decimal integer in the
-    range ?
+:   Set ECMP hash algorithm seed value. Must be a decimal integer in the range ?
 
 --ecmp-hash-fields *fields*
 
@@ -60,8 +58,7 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 --mac-age-time *time*
 
-:   Set ageing timeout for MAC addresses, in seconds. Must be a decimal
-    integer in the range ?.
+:   Set ageing timeout for MAC addresses, in seconds. Must be a decimal integer in the range ?.
 
 --default-vlan-id *vid*
 
@@ -74,8 +71,7 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 --default-mac-addr *macaddr*
 
-:   Set default MAC address. Must be a set of 6 colon-separated hex
-    octets.
+:   Set default MAC address. Must be a set of 6 colon-separated hex octets.
 
 --counter-refresh *time*
 
