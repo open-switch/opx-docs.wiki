@@ -15,7 +15,7 @@ opx-configure-log [-h,--help]
 
 ### DESCRIPTION
 
-This command enables and disables the logging for different modules
+This command enables and disables the logging for different modules.
 
 ### OPTIONS
 
