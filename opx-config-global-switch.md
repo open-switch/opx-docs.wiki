@@ -93,9 +93,9 @@ This command sets various attributes of a front-panel Ethernet interface.
 --next-profile <profile>
 
 :   Switch profile used at next boot. Must be a supported profile.
-
-Note that not all options are available on all platforms.
 ```
+
+> **Note that not all options are available on all platforms**.
 
 ### EXIT STATUS
 
