@@ -1,42 +1,43 @@
-NAME
-====
+### NAME
 
-opx-show-mirror - Display Mirroring configuration and status
+`opx-show-mirror` — Display Mirroring configuration and status
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-show-mirror** \[ **-h** \] \[ **\--help** \] \[ **\--id** ID \] \[
-**\--type** ( **span** \| **rspan** ) \]
+```
+opx-show-mirror [-h,--help] 
+[--id <ID>]
+[--type (span | rspan)]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command prints the current configuration and status of Mirroring
-sessions
+sessions.
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+```
+-h,--help
 
 :   Print help text.
 
-\--id
+--id
 
-:   Session identifier
+:   Session identifier.
 
-\--port
+--port
 
-:   Specify front panel Ethernet interface
+:   Specify front panel Ethernet interface.
 
-\--type
+--type
 
-:   Specify the Mirroring session type (i.e. span/rspan)
+:   Specify the Mirroring session type (span/rspan).
+```
 
-OUTPUT
-======
+### OUTPUT
 
+```
 Id
 
 :   Displays the Mirroring session ID.
@@ -44,48 +45,47 @@ Id
 Direction
 
 :   Displays the direction (ingress/egress/ingress\_egress) on which the
-    mirroring session is configured
+    mirroring session is configured.
 
 Src Intf
 
-:   Displays the port name of the source interface
+:   Displays the port name of the source interface.
 
 Dest Intf
 
-:   Displays the port name of the destination interface
+:   Displays the port name of the destination interface.
 
 VLAN
 
-:   Displays the RSPAN VLAN id
-
-EXIT STATUS
-===========
-
-0 if OK, 1 if minor problems (e.g., syntax error, wrong perameters
-passed), 2 if serious trouble (e.g., the CPS commit fails).
-
-EXAMPLE
-=======
+:   Displays the RSPAN VLAN ID.
 ```
-    $opx-show-mirror --summary
-    Session ID | Dest Interface | Type  | VLAN
-    ------------------------------------------
-    2          | e101-004-0     | rspan | 600
-    1          | e101-002-0     | span  | 600
 
-    $opx-show-mirror --id 2
-    Session ID=2
-            Destination Interface: e101-004-0
-            Type:                  rspan
-            VLAN:                  600
+### EXIT STATUS
+
+0 if OK\
+1 if minor problems (syntax error, wrong parameters passed)\
+2 if serious trouble (CPS commit fails)
+
+### EXAMPLE
+
 ```
-REPORTING BUGS
-==============
+$ opx-show-mirror --summary
+Session ID | Dest Interface | Type  | VLAN
+------------------------------------------
+2          | e101-004-0     | rspan | 600
+1          | e101-002-0     | span  | 600
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+$ opx-show-mirror --id 2
+Session ID=2
+        Destination Interface: e101-004-0
+        Type:                  rspan
+        VLAN:                  600
+```
 
-SEE ALSO
-========
+### REPORTING BUGS
 
-opx-config-mirror(1)
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
+
+### SEE ALSO
+
+[opx-config-mirror](https://github.com/open-switch/opx-docs/wiki/opx-config-mirror)
