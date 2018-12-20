@@ -6,7 +6,7 @@ modules
 ### SYNOPSIS
 
 ```
-opx-configure-log [-h] [--help] 
+opx-configure-log [-h,--help] 
 [enable] [disable] 
 [--module** <MODULE>] 
 [--level <LogLevel>] 
@@ -20,7 +20,7 @@ This command enables and disables the logging for different modules
 ### OPTIONS
 
 ```
--h, --help
+-h,--help
 
 :   Print help text.
 
