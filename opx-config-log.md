@@ -54,15 +54,10 @@ disable
 
 ```
 $ opx-config-log enable --module INTERFACE --level info
-
 $ opx-config-log enable --module ROUTE --level debug
-
 $ opx-config-log disable --module INTERFACE --level debug
-     
 $ opx-config-log disable --module ROUTE --level debug
-    
 $ opx-config-log enable --module PAS
-    
 $ opx-config-log disable --module PAS
 ```
 
