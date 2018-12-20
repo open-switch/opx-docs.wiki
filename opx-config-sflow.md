@@ -14,7 +14,7 @@ opx-configure-sflow [-h,--help]
 
 ### DESCRIPTION
 
-This command creates and configures various attributes of a Sflow
+This command creates and configures various attributes of a sFlow
 session.
 
 ### OPTIONS
