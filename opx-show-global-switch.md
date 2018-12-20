@@ -1,12 +1,12 @@
-NAME
-====
+### NAME
 
-opx-show-global-switch - Display
+`opx-show-global-switch` — Display configuration and switch status
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-show-global-switch** \[ **-h** \] \[ **\--help** \]
+```
+opx-show-global-switch [-h,--help]
+```
 
 DESCRIPTION
 ===========
