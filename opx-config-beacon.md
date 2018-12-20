@@ -5,7 +5,7 @@
 ### SYNOPSIS
 
 ```
-opx-config-beacon [-h | --help] [--port <port-list>] {on | off}
+opx-config-beacon [-h,--help] [--port <port-list>] {on | off}
 ```
 
 ### DESCRIPTION
