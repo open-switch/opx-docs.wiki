@@ -1,41 +1,38 @@
-NAME
-====
+### NAME
 
-opx-show-alms - Show active alarms
+`opx-show-alms` — Show active alarms
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-show-alms**
-
-DESCRIPTION
-===========
-
-This command shows the currently active alarms.
-
-Alarms are displayed in the form:
-
-*timestamp1 message1*\
-*timestamp2 message2*\
-\...\
-*timestampN messageN*
-
-where *timestamp* indicates when the condition occurred.
-
-EXAMPLE
-=======
 ```
-root\@OPX:/\# opx-show-alms\
-2018-06-12 11:11:39.607066 PSU 1 absent\
+opx-show-alms
+```
+
+### DESCRIPTION
+
+This command shows the currently active alarms. Alarms are displayed as:
+
+```
+timestamp1 message1
+timestamp2 message2
+...
+timestampN messageN
+```
+
+where <timestamp> indicates when the condition occurred.
+
+### EXAMPLE
+
+```
+$ opx-show-alms
+2018-06-12 11:11:39.607066 PSU 1 absent
 2018-06-12 11:12:04.805768 Fan tray 2 absent
 ```
-REPORTING BUGS
-==============
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+### REPORTING BUGS
 
-SEE ALSO
-========
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
-opx-alm-service(1)
+### SEE ALSO
+
+[opx-alm-service](https://github.com/open-switch/opx-docs/wiki/opx-alm-service)
