@@ -62,40 +62,10 @@ The status of a physical port is administratively down by default. Each interfac
 
 See [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples) to learn how to program physical port configuration using the CPS API.
 
-## Fanout (4x10G) interfaces
+## Fanout interfaces
 Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports — only if supported by the NPU. Each 4x10G port is represented by a Linux interface with a fanout field in the interface name that identifies the 4x10G port.
 
-Use the `opx-config-fanout` command to fanout a 40GbE port, and return the physical port to 40G operation.
-
-    opx-config-fanout portID <mode> <interface_speed>
-
-* `portID` — name of the interface (such as e101-001-0)
-* `mode` — name of the breakout mode which is one of 4x1, 2x1 or 1.1
-* `interface_speed` — speed of the breakout interface (such as 10G, 25G, 100G, and so on)
-
-> **To have fanout settings that persist across reboots, use the `dn_nas_fanout_init_config.xml` file**.
-
-### Configure fanout interface 10G
-
-    $ opx-config-fanout e101-001-0 4x1 10g
-    Deleting.. e101-001-0
-    Completed...
-    Creating interface e101-001-1
-    Creating interface e101-001-2
-    Creating interface e101-001-3
-    Creating interface e101-001-4
-    Successfully created interfaces...
-
-### Unconfigue fanout interface 10G
-
-    $ opx-config-fanout e101-001-1 1x1 40g
-    Deleting.. e101-001-1
-    Deleting.. e101-001-2
-    Deleting.. e101-001-3
-    Deleting.. e101-001-4
-    Completed...
-    Creating interface e101-001-0
-    Successfully created interfaces...
+Use the `opx-config-fanout` command to fanout and fanin a capable port. Refer to [this page](https://github.com/open-switch/opx-docs/wiki/opx-config-fanout) for more details about its usage.
 
 ## Port-channel (LAG) bond interfaces
 A port-channel also known as a link aggregation group (LAG) corresponds to a Linux bond interface, which aggregates multiple physical interfaces into one virtual interface for load-balancing and link failovers. A LAG and a bond interface both refer to a LAG. The term LAG refers to an NPU configuration, while the term bond interface refers to a Linux configuration.
@@ -118,7 +88,7 @@ A port-channel also known as a link aggregation group (LAG) corresponds to a Lin
 
     $ ip link set e101-010-0 master bond1
 
-### Show bind interface
+### Show bond interface
 
     $ ip link show | grep bond1
     12: e101-010-0: <BROADCAST,MULTICAST,SLAVE,UP,LOWER_UP> mtu 1500 qdisc mq master
@@ -154,7 +124,7 @@ A port-channel also known as a link aggregation group (LAG) corresponds to a Lin
 
     $ ip link show | grep bond1
 
-See _Bonding_ on [kernel.org](https://www.kernel.org/) for more information about how to use Linux bond interfaces, and see [Programming examples](https://github.com/open-switch/opx-docs/wiki/Programming-examples) to learn how to program a bond interface using the CPS API.
+See _Bonding_ on [kernel.org](https://www.kernel.org/) for more information about how to use Linux bond interfaces. You may also use the [opx-config-lag utility](https://github.com/open-switch/opx-docs/wiki/opx-config-lag) to configure a bond. The [source code for opx-config-lag](https://github.com/open-switch/opx-tools/blob/master/bin/opx-config-lag) also serves as an example for how to program a bond interface using the CPS API.
 
 ## VLAN bridge interfaces
 Virtual LANs (VLANs) define broadcast domains in a Layer 2 network. Each VLAN is modeled as a separate Linux bridge instance, and is exposed as a Linux interface. A Linux bridge interface uses the MAC address from the first port added as its member port.
