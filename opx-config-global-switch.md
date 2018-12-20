@@ -5,7 +5,7 @@
 ### SYNOPSIS
 
 ```
-opx-config-global-switch [-h] [--help] 
+opx-config-global-switch [-h,--help] 
 [--switch-mode (store-and-forward | cut-through)]
 [--lag-hash-alg (crc | random | xor)] 
 [--lag-hash-seed <seed>] 
