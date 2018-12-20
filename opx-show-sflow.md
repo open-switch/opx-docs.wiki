@@ -25,15 +25,15 @@ sessions.
 
 --id
 
-:   Session identifier
+:   Session identifier.
 
 --port
 
-:   Specify front panel Ethernet interface
+:   Specify front panel Ethernet interface.
 
 --direction
 
-:   Specify the direction (ingress/egress/ingress\_egress)
+:   Specify the direction (ingress/egress/ingress_egress).
 ```
 
 ### OUTPUT
