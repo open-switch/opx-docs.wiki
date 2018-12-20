@@ -23,9 +23,23 @@ This shows the summary of modules and the log levels enabled.
 --module <MODULE>
 
 :   Pass the module name to display the log levels enabled. List of
-    modules are
-    {INTERFACE,ROUTE,NBR\_MGR,L2MAC,NAS\_L2,SYSTEM,NAS\_OS,NETLICAST\_SNOOP,QOS,NDI,
-    CPS-EVT,DSAPI,CPS,PAS,NAS\_COM,BOARD,ACL}.
+    modules are:
+    INTERFACE
+    ROUTE
+    NBR_MGR
+    L2MAC
+    NAS_L2
+    SYSTEM
+    NAS_OS
+    NETLICAST_SNOOP
+    QOS
+    NDI
+    CPS-EVT
+    DSAPI
+    CPS
+    PAS
+    NAS_COM
+    BOARD,ACL
 ```
 
 ### EXAMPLE
