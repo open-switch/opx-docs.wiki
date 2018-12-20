@@ -1,18 +1,18 @@
-## NAME
+### NAME
 
 `opx-config-beacon` — Turn chassis or interface beacon LED on or off
 
-## SYNOPSIS
+### SYNOPSIS
 
 ```
 opx-config-beacon [-h | --help] [--port port-list] {on | off}
 ```
 
-## DESCRIPTION
+### DESCRIPTION
 
 This command turns on or off the beacon LED on the chassis front panel, or the given port(s).
 
-## OPTIONS
+### OPTIONS
 
 ```
 -h,--help
@@ -43,10 +43,10 @@ If there is a syntax error in the given arguments, the exit status shall be 2.\
 If the command fails to set the beacon LED, the exit status shall be 1.\
 Otherwise, the exit status is 0.
 
-## EXAMPLE
+### EXAMPLE
 
     $ opx-config-beacon on
 
-## REPORTING BUGS
+### REPORTING BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
