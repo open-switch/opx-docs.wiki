@@ -127,9 +127,9 @@ A port-channel also known as a link aggregation group (LAG) corresponds to a Lin
 See _Bonding_ on [kernel.org](https://www.kernel.org/) for more information about how to use Linux bond interfaces. You may also use the [opx-config-lag utility](https://github.com/open-switch/opx-docs/wiki/opx-config-lag) to configure a bond. The [source code for opx-config-lag](https://github.com/open-switch/opx-tools/blob/master/bin/opx-config-lag) also serves as an example for how to program a bond interface using the CPS API.
 
 ## VLAN bridge interfaces
-Virtual LANs (VLANs) define broadcast domains in a Layer 2 network. Each VLAN is modeled as a separate Linux bridge instance, and is exposed as a Linux interface. A Linux bridge interface uses the MAC address from the first port added as its member port.
+Virtual LANs (VLANs) define broadcast domains in a Layer 2 network. Each VLAN is modeled as a separate Linux bridge instance, and is exposed as a Linux interface. A Linux bridge interface uses the MAC address from the first port added as its member port. For more information about configuring Layer 2 VLANs, refer to the [Layer 2](https://github.com/open-switch/opx-docs/wiki/Layer-2) portion of this guide.
 
-The bridge interface is operationally up when at least one of its member interfaces is up. You can assign IP addresses to multiple bridge interfaces to create an inter-VLAN routing domain.
+The bridge interface is operationally up when at least one of its member interfaces is up. You can assign IP addresses to multiple bridge interfaces to create an inter-VLAN routing domain. 
 
 ### Configure IP address on bridge interface
 
