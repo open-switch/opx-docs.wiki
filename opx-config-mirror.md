@@ -53,7 +53,7 @@ session.
     to other switches, allowing the RSPAN session traffic to be
     transported across multiple switches
 
---type ( span | rspan )
+--type (span | rspan)
 
 :   Configure the Mirroring session type.
 ```
