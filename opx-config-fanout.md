@@ -115,7 +115,7 @@ root@OPX:~#
 
 The Z9264F-ON has 64 100GbE QSFP28 ports, but the NPU supports up to 128 physical ports. To avoid exceeding the physical port limit, pairs of ports (known as a "hybrid-group") must be set to "restricted" or "unrestricted" profile modes. Hybrid groups in "unrestricted" mode can not be fanned out, but may operate at 40/100 GbE speeds. Hybrid groups in "restricted" mode only have one operational port that may be fanned out. 
 
-fanning out a port on the Z9264F-ON is a two-step process:
+#### Fanout port on the Z9264F-ON
 1. Set the hybrid-group to `restricted` mode.
 2. Set the hybrid-group `breakout` setting.
 
