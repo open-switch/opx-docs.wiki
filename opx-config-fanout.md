@@ -108,7 +108,6 @@ dell-pg/port-groups/port-group/port-speed = 4
 cps/object-group/return-code = 0
 dell-pg/port-groups/port-group/breakout-mode = 7
 dell-pg/port-groups/port-group/id = port-group-8
-root@OPX:~# 
 ```
 
 ### Dell EMC Z9264F-ON
