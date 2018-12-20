@@ -8,7 +8,7 @@ For example, you can fanout a 40GbE port, then return the physical port to 40G o
 
     opx-config-fanout portID <mode> <interface_speed>
 
-#### Fanout e101-027-0 port
+### Fanout e101-027-0 port
 
 ```
 root@OPX:/# opx-config-fanout --port e101-027-0 --mode 4x1 --speed 10g 
@@ -119,7 +119,7 @@ fanning out a port on the Z9264F-ON is a two-step process:
 1. Set the hybrid-group to `restricted` mode.
 2. Set the hybrid-group `breakout` setting.
 
-Example fanout
+#### Example fanout
 ```
 root@OPX:~#  opx-config-hybrid-group set hybrid-group profile --name hybrid-group-12 --profile restricted
 Namespace(command='set', config='profile', name='hybrid-group-12', profile='restricted', subcommand='hybrid-group')
