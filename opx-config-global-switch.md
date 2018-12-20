@@ -1,10 +1,8 @@
-NAME
-====
+### NAME
 
-opx-config-global-switch - Configure switch
+`opx-config-global-switch` — Configure switch
 
-SYNOPSIS
-========
+### SYNOPSIS
 
 **opx-config-global-switch** \[ **-h** \] \[ **\--help** \] \[
 **\--switch-mode** ( **store-and-forward** \| **cut-through** ) \] \[
