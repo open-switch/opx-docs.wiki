@@ -22,7 +22,7 @@ of a LAG.
 ### OPTIONS
 
 ```
--h, --help
+-h,--help
 
 :   Print help text.
 
