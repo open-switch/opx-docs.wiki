@@ -17,7 +17,7 @@ This command prints the current configuration and status of sFlow
 sessions.
 
 ### OPTIONS
-\
+
 ```
 -h,--help
 
