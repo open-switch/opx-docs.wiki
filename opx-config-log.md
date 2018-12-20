@@ -1,25 +1,25 @@
-NAME
-====
+### NAME
 
-opx-config-log - Configure logging and logging levels for different
+`opx-config-log` — Configure logging and logging levels for different
 modules
 
-SYNOPSIS
-========
+### SYNOPSIS
 
-**opx-configure-log** \[ **-h** \] \[ **\--help** \] \[ **enable** \] \[
-**disable** \] \[ **\--module** MODULE \] \[ **\--level** LogLevel \] \[
-**\--d** \]
+```
+opx-configure-log [-h] [--help] 
+[enable] [disable] 
+[--module** <MODULE>] 
+[--level <LogLevel>] 
+[--d]
+```
 
-DESCRIPTION
-===========
+### DESCRIPTION
 
 This command enables and disables the logging for different modules
 
-OPTIONS
-=======
+### OPTIONS
 
--h, \--help
+-h, --help
 
 :   Print help text.
 
@@ -31,40 +31,43 @@ disable
 
 :   Disable the logging for a module.
 
-\--module MODULE
+--module <MODULE>
 
-:   Enable/Disable logging for a module. List of modules are
-    {INTERFACE,ROUTE,NBR\_MGR,L2MAC,NAS\_L2,SYSTEM,NAS\_OS,NETLICAST\_SNOOP,QOS,NDI,CPS-EVT,DSAPI,CPS,PAS,NAS\_COM,BOARD,ACL}.
+:   Enable/disable logging for a module. List of modules are
+    {INTERFACE,ROUTE,NBR\_MGR,L2MAC,NAS\_L2,SYSTEM,NAS\_OS,NETLICAST\_SNOOP,QOS,NDI,
+    CPS-EVT,DSAPI,CPS,PAS,NAS\_COM,BOARD,ACL}.
 
-
-\--level LogLevel
+--level <LogLevel>
 
 :   Enable/Disable logging for a module with the log level. Log levels
     are {info,notice,warning,critical,error,debug,emerg,alert}. All the
     levels are enabled if the level argument is not specified.
 
-\--d
+--d
 
 :   Shows the logging modules enabled/disabled and the log level
     information
 
-EXAMPLE
-=======
+### EXAMPLE
 
-     opx-config-log enable --module INTERFACE --level info
-     opx-config-log enable --module ROUTE --level debug
-     opx-config-log disable --module INTERFACE --level debug
-     opx-config-log disable --module ROUTE --level debug
-     opx-config-log enable --module PAS
-     opx-config-log disable --module PAS
+```
+$ opx-config-log enable --module INTERFACE --level info
 
-REPORTING BUGS
-==============
+$ opx-config-log enable --module ROUTE --level debug
 
-To report any OPX software bugs, please refer to
-https://github.com/open-switch/opx-docs/wiki/Report-bugs.
+$ opx-config-log disable --module INTERFACE --level debug
+     
+$ opx-config-log disable --module ROUTE --level debug
+    
+$ opx-config-log enable --module PAS
+    
+$ opx-config-log disable --module PAS
+```
 
-SEE ALSO
-========
+### REPORTING BUGS
 
-opx-show-log(1)
+To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
+
+### SEE ALSO
+
+[opx-show-log](https://github.com/open-switch/opx-docs/wiki/opx-show-log)
