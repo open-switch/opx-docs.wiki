@@ -37,7 +37,7 @@ e101-001-0,e101-004-0,e101-005-0,e101-006-0
 If the port list is not specified, the chassis beacon LED is set.
 ```
 
-## EXIT STATUS
+### EXIT STATUS
 
 If there is a syntax error in the given arguments, the exit status shall be 2.\
 If the command fails to set the beacon LED, the exit status shall be 1.\
