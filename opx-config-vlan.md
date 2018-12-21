@@ -1,6 +1,7 @@
 ### NAME
 
-`opx-config-vlan` — Configure VLAN
+`opx-config-vlan` — Creates and deletes a VLAN, and configures various attributes
+of a VLAN.
 
 ### SYNOPSIS
 
@@ -12,11 +13,6 @@ opx-config-vlan [-h,--help]
 [--ports <port-list>] 
 [--taggedports <port-list>]
 ```
-
-### DESCRIPTION
-
-This command creates and deletes a VLAN. It also sets various attributes
-of a VLAN.
 
 ### OPTIONS
 
@@ -92,7 +88,7 @@ $ opx-config-vlan set --id 101 --ports e101-003-0,e101-005-0
 $ opx-config-vlan delete --id 101
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
