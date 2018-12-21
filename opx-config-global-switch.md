@@ -27,22 +27,14 @@ opx-config-global-switch [-h,--help]
 This command sets various attributes of a front-panel Ethernet interface.
 
 ### OPTIONS
-```
--h,--help
 
-:   Print help text.
+* `-h,--help` — Print help text
 
---switch-mode (store-and-forward | cut-through)
+* `--switch-mode (store-and-forward | cut-through)` — Set switch forwarding mode
 
-:   Set switch forwarding mode.
+* `--lag-hash-alg (crc | random | xor)` — Set LAG hash algorithm
 
---lag-hash-alg (crc | random | xor)
-
-:   Set LAG hash algorithm.
-
---lag-hash-seed <seed>
-
-:   Set LAG hash algorithm seed value. Must be a decimal integer in the range ?
+* `--lag-hash-seed <seed>` — Set LAG hash algorithm seed value. Must be a decimal integer in the range ?
 
 --lag-hash-fields <fields>
 
@@ -93,7 +85,6 @@ This command sets various attributes of a front-panel Ethernet interface.
 --next-profile <profile>
 
 :   Switch profile used at next boot. Must be a supported profile.
-```
 
 > **Note that not all options are available on all platforms**.
 
