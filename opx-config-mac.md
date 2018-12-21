@@ -1,6 +1,6 @@
 ### NAME
 
-`opx-config-mac` — Configure FDB entries
+`opx-config-mac` — Creates and deletes FDB entries.
 
 ### SYNOPSIS
 
@@ -14,10 +14,6 @@ opx-configure-mac [-h,--help]
 [--kernel_conf_only] 
 [--delete-type (single | all | filter)]
 ```
-
-### DESCRIPTION
-
-This command creates and deletes FDB entries.
 
 ### OPTIONS
 
@@ -52,7 +48,7 @@ $ opx-config-mac create --mac 00:00:12:34:56:90 --vlan 800 --port e101-021-0 --s
 $ opx-config-mac delete --mac 00:00:12:34:56:90 --vlan 800 --delete-type single
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
