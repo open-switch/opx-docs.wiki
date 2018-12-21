@@ -17,19 +17,11 @@ This command creates namespace(VRF) and add or remove ports to it.
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Print help text
 
-:   Print help text.
+* `--name <vrf>` — VRF name
 
---name <vrf>
-
-:   VRF name.
-
---ports <port-names>
-
-:   Specify ports to be part of VRF.
-```
+* `--ports <port-names>` — Ports to be part of VRF
 
 ### EXIT STATUS
 
