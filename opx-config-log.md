@@ -1,7 +1,7 @@
 ### NAME
 
 `opx-config-log` — Configure logging and logging levels for different
-modules
+modules.
 
 ### SYNOPSIS
 
@@ -12,10 +12,6 @@ opx-configure-log [-h,--help]
 [--level <LogLevel>] 
 [--d]
 ```
-
-### DESCRIPTION
-
-This command enables and disables the logging for different modules.
 
 ### OPTIONS
 
@@ -68,7 +64,7 @@ $ opx-config-log enable --module PAS
 $ opx-config-log disable --module PAS
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
