@@ -19,6 +19,14 @@ This command creates namespace(VRF) and add or remove ports to it.
 
 * `-h,--help` — Print help text
 
+* `create` — Create a new VRF
+
+* `delete` — Delete an existing VRF
+
+* `add` — Add a VRF
+
+* `remove` — Remove a VRF
+
 * `--name <vrf>` — VRF name
 
 * `--ports <port-names>` — Ports to be part of VRF
