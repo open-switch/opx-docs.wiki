@@ -34,27 +34,37 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 * `--lag-hash-alg (crc | random | xor)` — Set LAG hash algorithm
 
-* `--lag-hash-seed <seed>` — Set LAG hash algorithm seed value. Must be a decimal integer in the range ?
+* `--lag-hash-seed <seed>` — Set LAG hash algorithm seed value; must be a decimal integer
 
---lag-hash-fields <fields>
+* `--lag-hash-fields <fields>` — Set frame fields used for LAG hash; comma-separated list of one or
+    more of: 
+    dest-ip
+    dest-mac
+    l4-dest-port
+    l4-src-port
+    src-mac
+    vlan-id
+    ethertype
+    ip-protocol
+    in-port
+    src-ip
 
-:   Set frame fields used for LAG hash; comma-separated list of one or
-    more of: dest-ip, dest-mac, l4-dest-port, l4-src-port, src-mac,
-    vlan-id, ethertype, ip-protocol, in-port, src-ip.
+* `--ecmp-hash-alg (crc | random | xor)` — Set ECMP hash algorithm
 
---ecmp-hash-alg (crc | random | xor)
+* `--ecmp-hash-seed <seed>` — Set ECMP hash algorithm seed value; must be a decimal integer
 
-:   Set ECMP hash algorithm.
-
---ecmp-hash-seed <seed>
-
-:   Set ECMP hash algorithm seed value. Must be a decimal integer in the range ?
-
---ecmp-hash-fields <fields>
-
-:   Set frame fields used for ECMP hash; comma-separated list of one or
-    more of: dest-ip, dest-mac, l4-dest-port, l4-src-port, src-mac,
-    vlan-id, ethertype, ip-protocol, in-port, src-ip.
+* `--ecmp-hash-fields <fields>` — Set frame fields used for ECMP hash; comma-separated list of one or
+    more of: 
+    dest-ip
+    dest-mac
+    l4-dest-port
+    l4-src-port
+    src-mac
+    vlan-id
+    ethertype
+    ip-protocol
+    in-port
+    src-ip
 
 --mac-age-time <time>
 
