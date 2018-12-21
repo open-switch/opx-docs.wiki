@@ -14,9 +14,8 @@ This command turns on or off the beacon LED on the chassis front panel, or the g
 
 ### OPTIONS
 
+* -h,--help — print help text
 ```
--h,--help
-
 :   Print help text.
 
 --port <port-list>
