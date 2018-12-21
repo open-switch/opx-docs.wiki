@@ -41,6 +41,6 @@ Otherwise, the exit status is 0.
 
     $ opx-config-beacon on
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
