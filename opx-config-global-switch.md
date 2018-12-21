@@ -38,16 +38,16 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 * `--lag-hash-fields <fields>` — Set frame fields used for LAG hash; comma-separated list of one or
     more of: 
-    * dest-ip
-    * dest-mac
-    * l4-dest-port
-    * l4-src-port
-    * src-mac
-    * vlan-id
-    * ethertype
-    * ip-protocol
-    * in-port
-    * src-ip
+  * `dest-ip`
+    * `dest-mac`
+    * `l4-dest-port`
+    * `l4-src-port`
+    * `src-mac`
+    * `vlan-id`
+    * `ethertype`
+    * `ip-protocol`
+    * `in-port`
+    * `src-ip`
 
 * `--ecmp-hash-alg (crc | random | xor)` — Set ECMP hash algorithm
 
