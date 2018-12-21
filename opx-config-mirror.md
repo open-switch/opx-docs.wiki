@@ -1,6 +1,7 @@
 ### NAME
 
-`opx-config-mirror` — Configure Mirroring feature
+`opx-config-mirror` — Creates and configures various attributes of a mirroring
+session.
 
 ### SYNOPSIS
 
@@ -13,11 +14,6 @@ opx-configure-mirror [-h,--help]
 [--vlan <VLAN>] 
 [--type (span | rspan)]
 ```
-
-### DESCRIPTION
-
-This command creates and configures various attributes of a mirroring
-session.
 
 ### OPTIONS
 
@@ -56,7 +52,7 @@ $ opx-config-mirror set --id 4  --dest_intf e101-014-0 --direction ingress_egres
 $ opx-config-mirror create --src_intf e101-009-0 --dest_intf e101-010-0 --direction ingress --vlan 700 --type rspan
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
