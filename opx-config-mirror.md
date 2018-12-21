@@ -21,42 +21,26 @@ session.
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Print help text
 
-:   Print help text.
+* `--src_intf` — Port name (such as front panel Ethernet interface) as the
+    source interface for this mirroring session
 
---src_intf
+* `--dest_intf` — Port name (such as front panel Ethernet interface) as the
+    destination interface for this mirroring session
 
-:   Specify the port name (such as front panel Ethernet interface) as the
-    source interface for this mirroring session.
+* `--direction (ingress | egress | ingress_egress)` — Configure the direction for the mirroring session
 
---dest_intf
+* `--id` — Session ID for updating a mirroring session
 
-:   Specify the port name (such as front panel Ethernet interface) as the
-    destination interface for this mirroring session.
-
---direction (ingress | egress | ingress_egress)
-
-:   Configure the direction for the mirroring session.
-
---id
-
-:   Specify the session ID for updating a mirroring session.
-
-\--vlan
-
-:   Specify the VLAN for RSPAN session. This VLAN has special properties
+*`--vlan` — VLAN for RSPAN session. This VLAN has special properties
     and cannot be assigned to any access ports. It works by mirroring
     the traffic from the source ports of an RSPAN session onto a VLAN
     that is dedicated for the RSPAN session. This VLAN is then trunked
     to other switches, allowing the RSPAN session traffic to be
     transported across multiple switches
 
---type (span | rspan)
-
-:   Configure the Mirroring session type.
-```
+* `--type (span | rspan)` — Mirroring session type
 
 ### EXIT STATUS
 
