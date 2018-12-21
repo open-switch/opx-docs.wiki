@@ -1,6 +1,7 @@
 ### NAME
 
-`opx-config-lag` — Configure a link aggregation group (LAG)
+`opx-config-lag` — Creates and deletes a LAG, and configures various attributes
+of a LAG.
 
 ### SYNOPSIS
 
@@ -13,11 +14,6 @@ opx-config-lag [-h,--help]
 [-unblockedports <port-list>] 
 [--enable | --disable] 
 ```
-
-### DESCRIPTION
-
-This command creates and deletes a LAG. It also sets various attributes
-of a LAG.
 
 ### OPTIONS
 
@@ -110,7 +106,7 @@ $ opx-config-lag delete --name lag1
 
 Adding a port which is already a part of another LAG is not supported.
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
