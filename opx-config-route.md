@@ -1,6 +1,6 @@
 ### NAME
 
-`opx-config-route` — Configure static route
+`opx-config-route` — Creates and deletes static routes in the given namespace (VRF).
 
 ### SYNOPSIS
 
@@ -11,10 +11,6 @@ opx-config-route [-h,--help]
 [--nh <next-hop-address>] 
 [--dst <destination-address>]
 ```
-
-### DESCRIPTION
-
-This command creates and deletes static routes in the given namespace (VRF).
 
 ### OPTIONS
 
