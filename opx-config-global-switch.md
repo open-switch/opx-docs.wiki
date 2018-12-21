@@ -1,6 +1,6 @@
 ### NAME
 
-`opx-config-global-switch` — Sets various attributes of the front-panel Ethernet interface
+`opx-config-global-switch` — Sets various attributes of the front-panel Ethernet interface.
 
 ### SYNOPSIS
 
