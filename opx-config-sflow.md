@@ -19,28 +19,16 @@ session.
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Print help text
 
-:   Print help text.
+* `--port <PORT>` — Front panel Ethernet interface to configure
 
---port
+* `--direction (ingress | egress | ingress_egress)` — Packet sampling direction
 
-:   Specify front panel Ethernet interface to configure.
+* `--rate <RATE>` — Sampling rate; one packet out of <--rate> no of
+    packets to be sampled through this session
 
---direction (ingress | egress | ingress_egress)
-
-:   Configure the packet sampling direction.
-
---rate
-
-:   Configure the Sampling rate. One packet out of <--rate> no of
-    packets to be sampled through this session.
-
---id
-
-:   Set using this session ID.
-```
+* `--id <ID)` — Session ID
 
 ### EXIT STATUS
 
