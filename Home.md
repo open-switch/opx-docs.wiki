@@ -86,8 +86,7 @@
 ### Resources
 - Join [Rocket.Chat conversation](https://chat.openswitch.net)
 - Join [mailing list](mailto:ops-dev@lists.openswitch.net)
-- Read [OpenSwitch OPX Installation Guide for Release 3.0.0](http://archive.openswitch.net/docs/3.0.0/openswitch_opx_300_install_guide.pdf) and [OpenSwitch OPX 3.0.0 Release Notes](http://archive.openswitch.net/docs/3.0.0/openswitch_opx_300_rel_notes.pdf)
-- View [OpenSwitch OPX Configuration, Administration, and Developer Guides for Release 3.0.0 PDFs](http://archive.openswitch.net/)
+- Read [OpenSwitch OPX 3.1.0 Release Notes](http://archive.openswitch.net/docs/3.1.0/openswitch_opx_310_rel_notes.pdf)
 
 ### Videos
 - [Keynote: Open Networking 2.0 - Raising the Game for the Networking Industry](https://youtu.be/Eozh9dErmxc), ONS 2018
