@@ -2,9 +2,9 @@ This information describes the OPX hardware support.
 
 | Speed | Vendor | Switch | Port Configuration | ASIC | OPX Installer | 
 |-------|--------|-------|-------|------|---------|
-| 100G | Dell EMC | Z9264F-ON | 64x100G-QSFP28 | Broadcom StrataXGS Tomahawk 2 | [3.1.0]http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
-| 100G | Dell EMC | Z9100-ON | 32x100G-QSFP28 | Broadcom Tomahawk | [3.1.0]http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
-| 100G | Edgecore | AS7512-32X | 32x100G-QSFP28 | Cavium XPliant | [3.1.0]http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
+| 100G | Dell EMC | Z9264F-ON | 64x100G-QSFP28 | Broadcom StrataXGS Tomahawk 2 | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
+| 100G | Dell EMC | Z9100-ON | 32x100G-QSFP28 | Broadcom Tomahawk | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
+| 100G | Edgecore | AS7512-32X | 32x100G-QSFP28 | Cavium XPliant | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
 | 100G | Dell EMC | S5232F-ON | 32x100G-QSFP28 | Broadcom Tomahawk | [3.1.0(http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
 | 40G | Dell EMC | S6010-ON | 32x40G-QSFP+ | Broadcom Trident2+ | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
 | 40G | Dell EMC | S5296F-ON | 96x25G-SFP28; 8x100G-QSFP28 | Broadcom Trident3 | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
