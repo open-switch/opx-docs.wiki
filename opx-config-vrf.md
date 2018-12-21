@@ -6,14 +6,14 @@
 
 ```
 opx-config-route [-h,--help]
-[create | delete | add | remove] 
+[create | delete | set | add | remove] 
 [--name <vrf>] 
 [--ports <port-names>]
 ```
 
 ### DESCRIPTION
 
-This command creates namespace(VRF) and add or remove ports to it.
+This command creates namespace (VRF) and add or remove ports to it.
 
 ### OPTIONS
 
@@ -23,9 +23,11 @@ This command creates namespace(VRF) and add or remove ports to it.
 
 * `delete` — Delete an existing VRF
 
-* `add` — Add a VRF
+* `set` — Set the ports to the port-list of a VRF
 
-* `remove` — Remove a VRF
+* `add` — Add port(s) to the port-list of a VRF
+
+* `remove` — Remove port(s) from the port-list of a VRF
 
 * `--name <vrf>` — VRF name
 
