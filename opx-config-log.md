@@ -44,7 +44,7 @@ This command enables and disables the logging for different modules.
     * `BOARD`
     * `ACL`
 
-* `--level <LogLevel>` — Enable/disable logging for a module with the log-level; all levels are enabled if the level argument is not specified; log levels:
+* `--level <LogLevel>` — Enable/disable logging for a module with the log-level. All levels are enabled if the level argument is not specified. List of log levels are:
     are:
     * `info`
     * `notice`
