@@ -7,7 +7,7 @@
 ```
 opx-config-vlan [-h,--help] 
 [create | delete | set | add | remove] 
-[--id** <ID>] 
+[--id <id>] 
 [--type (data | mgmt)] 
 [--ports <port-list>] 
 [--taggedports <port-list>]
@@ -20,47 +20,28 @@ of a VLAN.
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Print help text
 
-:   Print help text.
+* `create` — Create a new VLAN
 
-create
+* `delete` — Delete an existing VLAN
 
-:   Create a new VLAN.
+* `set` — Set the ports (blocked and unblocked) of a VLAN, to the given
+    value(s)
 
-delete
+* `add` — Add some blocked or unblocked port(s) to the port-list of a VLAN
 
-:   Delete an existing VLAN.
+* `remove` — Remove some blocked or unblocked port(s) from the port list of a
+    VLAN
 
-set
+* `--id <id>` — Unique ID of the VLAN
 
-:   Set the ports (blocked and unblocked) of a VLAN, to the given
-    value(s).
+* `--type (data | mgmt)` — Type of the VLAN; list of VLAN types:
 
-add
+    * `data` — VLAN that carries data traffic
+    * `mgmt` — VLAN that carries switch management traffic
 
-:   Add some blocked or unblocked port(s) to the port-list of a VLAN.
-
-remove
-
-:   Remove some blocked or unblocked port(s) from the port-list of a
-    VLAN.
-
---id <ID>
-
-:   A numeric and unique ID of the VLAN.
-
---type (data | mgmt)
-
-:   Type of the VLAN. It could be a data or a management VLAN.
-
-    data — VLAN that carries data traffic.
-    mgmt — VLAN that carries switch management traffic.
-
---ports <port-list>
-
-:   Specify a list of front panel Ethernet ports to configure as
+* `--ports <port-list>` — List of front panel Ethernet ports to configure as
     untagged ports. An untagged port accepts traffic for the associated
     VLAN only. It is also referred as an access port. <port-list> is a
     comma-separated list of single or a range of interfaces. Each range
@@ -68,19 +49,17 @@ remove
     <from..to>, which specifies all interfaces from <from> to <to>
     inclusive. Examples are:
 
-    e101-001-0 - Expands to e101-001-0
+    `e101-001-0` — expands to `e101-001-0`
 
-    e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
+    `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0`
 
-    e101-001-0,e101-004-0..e101-006-0 - Expands to
-    e101-001-0,e101-004-0,e101-005-0,e101-006-0
+    `e101-001-0,e101-004-0..e101-006-0` — expands to
+    `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
     If the port list is not specified, all Ethernet front-panel ports are
     configured.
 
---taggedports <port-list>
-
-:   Specify a list of front panel Ethernet ports to configure as tagged
+* `--taggedports <port-list>` — List of front panel Ethernet ports to configure as tagged
     ports. A tagged port accepts traffic for all VLANs. It is also
     referred as a trunk port. <port-list> is a comma-separated list of
     single or a range of interfaces. Each range is either a single
@@ -88,16 +67,15 @@ remove
     specifies all interfaces from <from> to <to> inclusive. Examples
     are:
 
-    e101-001-0 - Expands to e101-001-0
+    `e101-001-0` — expands to `e101-001-0`
 
-    e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
+    `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0`
 
-    e101-001-0,e101-004-0..e101-006-0 - Expands to
-    e101-001-0,e101-004-0,e101-005-0,e101-006-0
+    `e101-001-0,e101-004-0..e101-006-0` — expands to
+    `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
     If the port list is not specified, all Ethernet front-panel ports are
     configured.
-```
 
 ### EXIT STATUS
 
