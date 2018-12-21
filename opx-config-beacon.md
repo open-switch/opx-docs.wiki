@@ -24,11 +24,11 @@ This command turns on or off the beacon LED on the chassis front panel, or the g
 
     Examples:
 
-    `e101-001-0` - Expands to e101-001-0
+    `e101-001-0` — expands to `e101-001-0`
 
-    `e101-001-0,e101-010-0` - Expands to e101-001-0,e101-010-0
+    `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0`
 
-    `e101-001-0,e101-004-0..e101-006-0` - Expands to
+    `e101-001-0,e101-004-0..e101-006-0` — expands to
     `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
     If the port list is not specified, the chassis beacon LED is set.
