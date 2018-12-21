@@ -1,6 +1,6 @@
 ### NAME
 
-`opx-config-beacon` — Turn chassis or interface beacon LED on or off
+`opx-config-beacon` — Turns on or off the beacon LED on the chassis front panel, or the given port(s)
 
 ### SYNOPSIS
 
@@ -9,10 +9,6 @@ opx-config-beacon [-h,--help]
 [--port <port-list>] 
 {on | off}
 ```
-
-### DESCRIPTION
-
-This command turns on or off the beacon LED on the chassis front panel, or the given port(s).
 
 ### OPTIONS
 
