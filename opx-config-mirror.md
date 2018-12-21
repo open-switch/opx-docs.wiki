@@ -33,7 +33,7 @@ session.
 
 * `--id` — Session ID for updating a mirroring session
 
-*`--vlan` — VLAN for RSPAN session. This VLAN has special properties
+* `--vlan` — VLAN for RSPAN session. This VLAN has special properties
     and cannot be assigned to any access ports. It works by mirroring
     the traffic from the source ports of an RSPAN session onto a VLAN
     that is dedicated for the RSPAN session. This VLAN is then trunked
