@@ -55,46 +55,31 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 * `--ecmp-hash-fields <fields>` — Set frame fields used for ECMP hash; comma-separated list of one or
     more of: 
-    dest-ip
-    dest-mac
-    l4-dest-port
-    l4-src-port
-    src-mac
-    vlan-id
-    ethertype
-    ip-protocol
-    in-port
-    src-ip
+    * `dest-ip`
+    * `dest-mac`
+    * `l4-dest-port`
+    * `l4-src-port`
+    * `src-mac`
+    * `vlan-id`
+    * `ethertype`
+    * `ip-protocol`
+    * `in-port`
+    * `src-ip`
 
---mac-age-time <time>
+* `--mac-age-time <time>` — Set aging timeout for MAC addresses (in seconds); must be a decimal integer
 
-:   Set aging timeout for MAC addresses, in seconds. Must be a decimal integer in the range ?.
+* `--default-vlan-id <vid>` — Set VLAN ID assigned to inbound frames which are not tagged; must be
+    a decimal integer in the range 1..4095
 
---default-vlan-id <vid>
+* `--disable-default-vlan (on | off)` — Disable default VLAN
 
-:   Set VLAN ID assigned to inbound frames which are not tagged. Must be
-    a decimal integer in the range 1..4095.
+* `--default-mac-addr <macaddr>` — Set default MAC address; must be a set of six colon-separated hex octets
 
---disable-default-vlan (on | off)
+* `--counter-refresh <time>` — Set time interval for refreshing statistics counters (in seconds); must be a decimal integer
 
-:   Disable default VLAN.
+* `--uft-mode (default| scaled-L2 | scaled-L3-hosts | scaled-L3-routes)` — Set unified forwarding table mode
 
---default-mac-addr <macaddr>
-
-:   Set default MAC address. Must be a set of 6 colon-separated hex octets.
-
---counter-refresh <time>
-
-:   Set time interval for refreshing statistics counters, in seconds.
-    Must be a decimal integer in the range ?.
-
---uft-mode (default| scaled-L2 | scaled-L3-hosts | scaled-L3-routes)
-
-:   Set unified forwarding table mode.
-
---next-profile <profile>
-
-:   Switch profile used at next boot. Must be a supported profile.
+* `--next-profile <profile>` — Switch profile used at next boot; must be a supported profile
 
 > **Note that not all options are available on all platforms**.
 
