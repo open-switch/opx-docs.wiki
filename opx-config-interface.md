@@ -39,7 +39,7 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 * `--autoneg (on | off)` — Enable or disable link auto-negotiation
 
-* `--speed (10M | 100M | 1G | 10G | 25G | 40G | 100G | 20G | 50G | 200G | 400G | 4G-FC | 8G-FC | 16G-FC | 32G-FC | 2G-FC | 64G-FC | 128G-FC | 4G-FC | 1G-FC)` — Set interface link speed. This only has effect if link
+* `--speed (10M | 100M | 1G | 10G | 25G | 40G | 100G | 20G | 50G | 200G | 400G | 4G-FC | 8G-FC | 16G-FC | 32G-FC | 2G-FC | 64G-FC | 128G-FC | 4G-FC | 1G-FC)` — Set interface link speed; this only has effect if link
     auto-negotiation is disabled
 
 * `--duplex (half | full)` — Set link duplex; this only has effect if link auto-negotiation is
