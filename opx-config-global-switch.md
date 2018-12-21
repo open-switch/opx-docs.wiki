@@ -89,7 +89,7 @@ Otherwise, the exit status is 0.
 
     $ opx-config-global-switch --switch-mode store-and-forward --mac-age-time 300 --default-vlan-id 1
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
