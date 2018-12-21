@@ -1,6 +1,6 @@
 ### NAME
 
-`opx-config-interface` — Configure Ethernet interface
+`opx-config-interface` — Configures various attributes of the front-panel Ethernet interface.
 
 ### SYNOPSIS
 
@@ -12,10 +12,6 @@ opx-config-interface [-h,--help]
 [--duplex (half | full)] 
 [--fec (auto | off | cl91-rs | cl74-fc | cl108-rs)]
 ```
-
-### DESCRIPTION
-
-This command sets various attributes of a front-panel Ethernet interface.
 
 ### OPTIONS
 
