@@ -1,5 +1,13 @@
 This information lists the new features included in each OPX release.
 
+## Release 3.1.0
+- Added support for S5232F-ON, S5248F-ON, and S5296F-ON switches
+- Inter-VRF routing
+- Static L2 VxLAN
+- S5148-ON ingress ACL improvement
+- OPX config tools phase 1
+- Z9264F-ON and S5200 fanout utilities
+
 ## Release 3.0.0
 - Distribution upgrade to Debian Stretch (Debian 9)
 - Added support for S4112F-ON, S4112T-ON, and Z9264F-ON switches
