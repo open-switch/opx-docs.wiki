@@ -33,7 +33,7 @@ This command enables and disables the logging for different modules.
     * `NAS_L2`
     * `SYSTEM`
     * `NAS_OS`
-    * NETLICAST_SNOOP`
+    * `NETLICAST_SNOOP`
     * `QOS`
     * `NDI`
     * `CPS-EVT`
