@@ -1,6 +1,6 @@
 ### NAME
 
-`opx-config-global-switch` — Configure switch
+`opx-config-global-switch` — Sets various attributes of the front-panel Ethernet interface
 
 ### SYNOPSIS
 
@@ -21,10 +21,6 @@ opx-config-global-switch [-h,--help]
 [--uft-mode (default | scaled-L2 | scaled-L3-hosts | scaled-L3-routes)] 
 [--next-profile <profile>]
 ```
-
-### DESCRIPTION
-
-This command sets various attributes of a front-panel Ethernet interface.
 
 ### OPTIONS
 
