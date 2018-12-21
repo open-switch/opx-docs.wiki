@@ -1,6 +1,7 @@
 ### NAME
 
-`opx-config-sflow` — Configure Sflow feature
+`opx-config-sflow` — Creates and configures various attributes of a sFlow
+session.
 
 ### SYNOPSIS
 
@@ -11,11 +12,6 @@ opx-configure-sflow [-h,--help]
 [--rate <rate>] 
 [--id <id>]
 ```
-
-### DESCRIPTION
-
-This command creates and configures various attributes of a sFlow
-session.
 
 ### OPTIONS
 
@@ -43,7 +39,7 @@ $ opx-config-sflow create --port e101-019-0 --direction ingress --rate 1000
 $ opx-config-sflow set --id 7 --direction ingress_egress --rate 600
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
