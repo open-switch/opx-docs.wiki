@@ -36,7 +36,7 @@ of a VLAN.
 
 * `--id <id>` — Unique ID of the VLAN
 
-* `--type (data | mgmt)` — Type of the VLAN; list of VLAN types:
+* `--type (data | mgmt)` — List of VLAN types:
 
     * `data` — VLAN that carries data traffic
     * `mgmt` — VLAN that carries switch management traffic
