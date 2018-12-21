@@ -18,23 +18,13 @@ This command creates and deletes static routes in the given namespace (VRF).
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Print help text
 
-:   Print help text.
+* `--vrf_name <vrf>` — VRF name
 
---vrf_name <vrf>
+* `--nh <next-hop-address>` — Next-hop address
 
-:   VRF name
-
---nh <next-hop-address>
-
-:   Specify next-hop address.
-
-\--dst <destination-address>
-
-:   Specify a destination address
-```
+* `--dst <destination-address>` — Destination address
 
 ### EXIT STATUS
 
