@@ -7,7 +7,7 @@
 ```
 opx-configure-mac [-h,--help]
 [--mac <MAC>] 
-[--port <PORT> 
+[--port <PORT>]
 [--vlan <VLAN>] 
 [--static] 
 [--kernel_conf] 
@@ -21,41 +21,24 @@ This command creates and deletes FDB entries.
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Print help text
 
-:   Print help text.
+* `--mac` — MAC address in format `00:11:22:33:44:55``
 
---mac
+* `--port` — Front panel Ethernet interface
 
-:   Specify the MAC address in : format (e.g. 00:11:22:33:44:55).
+* `--vlan` — VLAN ID
 
---port
+* `--static` — Specify if static entry
 
-:   Specify front panel Ethernet interface.
+* `--kernel_conf` — Specify if the entry should be available in kernel (with NPU)
 
---vlan
+* `--kernel_conf_only` — Specify if the entry should be available in kernel only (not in NPU)
 
-:   Specify the VLAN ID.
-
---static
-
-:   Specify in case of static entry.
-
---kernel_conf
-
-:   Specify if the entry should be available in kernel (with NPU).
-
---kernel_conf_only
-
-:   Specify if the entry should be available in kernel only (not in NPU).
-
---delete-type (single | all | filter)
-
-:   single — Specify MAC address and VLAN id 
-:   all — Delete all dynamic FDB entries 
-:   filter — Delete dynamic entries based on attributes passed (port, port-vlan, vlan)
-```
+* `--delete-type (single | all | filter)` — List of delete types are:
+    * `single` — Specify MAC address and VLAN ID
+    * `all` — Delete all dynamic FDB entries 
+    * `filter` — Delete dynamic entries based on attributes passed (port, port-vlan, vlan)
 
 ### EXIT STATUS
 
