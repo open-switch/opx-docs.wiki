@@ -54,7 +54,7 @@ Otherwise, the exit status is 0.
 
     $ opx-config-interface --port e101-001-0 --autoneg off --speed 1G --duplex full --fec auto
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
