@@ -21,59 +21,39 @@ of a LAG.
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Print help text
 
-:   Print help text.
+* `create` — Create a new LAG
 
-create
+* `delete` — Delete an existing LAG
 
-:   Create a new LAG
-
-delete
-
-:   Delete an existing LAG
-
-set
-
-:   Set the ports (blocked and unblocked), admin status and MAC learning
+* `set` — Set the ports (blocked and unblocked), admin status and MAC learning
     mode of a LAG, to the given value(s)
 
-add
+* `add` — Add some blocked or unblocked port(s) to the port-list of a LAG
 
-:   Add some blocked or unblocked port(s) to the port-list of a LAG
+* `remove` — Remove some blocked or unblocked port(s) from the port-list of a LAG
 
-remove
+* `--name <NAME>` — Name of the LAG
 
-:   Remove some blocked or unblocked port(s) from the port-list of a LAG
+* `--mac-learn-mode (drop | disable | hw | cpu_trap | cpu_log)` — MAC learning mode of the LAG; takes one of the five possible values; by default it is set to 'disable'
 
---name <NAME>
+    * `drop` — Drop packets with unknown source MAC address; do not learn, do
+    not forward
 
-:   Name of the LAG
+    * `disable` — Do not learn new source MAC address; forward based on
+    destination MAC
 
---mac-learn-mode (drop | disable | hw | cpu_trap | cpu_log)
+    * `hw` — Hardware learning; learn source MAC address; forward based on
+    destination
 
-:   MAC learning mode of the LAG. It takes one of the 5 possible values.
-    By default it is set to 'disable'.
+    * `cpu_trap` — Trap packets with unknown source MAC address to CPU; do
+    not learn; do not forward
 
-    drop — Drop packets with unknown source MAC address. Do not learn, Do
-    not forward.
+    * `cpu_log` — Trap packets with unknown source MAC address to CPU; do not
+    learn; forward based on destination MAC
 
-    disable — Do not learn new source MAC address. Forward Based on
-    destination MAC.
-
-    hw — Hardware Learning. Learn source MAC address. Forward based on
-    destination.
-
-    cpu_trap — Trap packets with unknown source MAC address to CPU. Do
-    not learn. Do not forward.
-
-    cpu_log — Trap packets with unknown source MAC address to CPU. Do not
-    learn. Forward based on destination MAC.
-
---blockedports <port-list>
-
-:   Specify a list of front panel Ethernet ports to configure as blocked
+* `--blockedports <port-list>` — Specify a list of front panel Ethernet ports to configure as blocked
     ports. A blocked port is a member port of the LAG that would not
     allow the traffic to flow through it. <port-list> is a
     comma-separated list of single or a range of interfaces. Each range
@@ -81,19 +61,17 @@ remove
     <from..to>, which specifies all interfaces from <from> to <to>
     inclusive. Examples are:
 
-    e101-001-0 - Expands to e101-001-0
+    `e101-001-0` — expands to `e101-001-0`
 
-    e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
+    `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0`
 
-    e101-001-0,e101-004-0..e101-006-0 - Expands to
-    e101-001-0,e101-004-0,e101-005-0,e101-006-0
+    `e101-001-0,e101-004-0..e101-006-0` — expands to
+    `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
     If the port list is not specified, all Ethernet front-panel ports are
     configured.
 
---unblockedports <port-list>
-
-:   Specify a list of front panel Ethernet ports to configure as
+* `--unblockedports <port-list>` — Specify a list of front panel Ethernet ports to configure as
     unblocked ports. An unblocked port is a member port of the LAG that
     would allow the traffic to flow through it. <port-list> is a
     comma-separated list of single or a range of interfaces. Each range
@@ -101,20 +79,17 @@ remove
     <from..to>, which specifies all interfaces from <from> to <to>
     inclusive. Examples are:
 
-    e101-001-0 - Expands to e101-001-0
+    `e101-001-0` — expands to `e101-001-0`
 
-    e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
+    `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0`
 
-    e101-001-0,e101-004-0..e101-006-0 - Expands to
-    e101-001-0,e101-004-0,e101-005-0,e101-006-0
+    `e101-001-0,e101-004-0..e101-006-0` — expands to
+    `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
     If the port list is not specified, all Ethernet front-panel ports are
     configured.
 
---enable | --disable
-
-:   Set the admin status (enable or disable) of the LAG.
-```
+* `--enable | --disable` — Set the admin status (enable or disable) of the LAG
 
 ### EXIT STATUS
 
