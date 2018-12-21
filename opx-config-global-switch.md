@@ -38,7 +38,7 @@ This command sets various attributes of a front-panel Ethernet interface.
 
 * `--lag-hash-fields <fields>` — Set frame fields used for LAG hash; comma-separated list of one or
     more of: 
-  * `dest-ip`
+    * `dest-ip`
     * `dest-mac`
     * `l4-dest-port`
     * `l4-src-port`
