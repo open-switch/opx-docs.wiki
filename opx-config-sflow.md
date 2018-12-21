@@ -25,7 +25,7 @@ session.
 
 * `--direction (ingress | egress | ingress_egress)` — Packet sampling direction
 
-* `--rate <RATE>` — Sampling rate; one packet out of <--rate> no of
+* `--rate <RATE>` — Sampling rate; one packet out of number of
     packets to be sampled through this session
 
 * `--id <ID)` — Session ID
