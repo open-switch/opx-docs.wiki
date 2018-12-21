@@ -28,7 +28,7 @@ session.
 * `--rate <rate>` — Sampling rate; one packet out of number of
     packets to be sampled through this session
 
-* `--id <id)` — Session ID
+* `--id <id>` — Session ID
 
 ### EXIT STATUS
 
