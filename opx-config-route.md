@@ -35,8 +35,7 @@ $ opx-config-route set --vrf_name default --dst 192.168.10.2 --nh "127.0.0.1 127
 $ opx-config-route del --vrf_name default --dst 192.168.10.2
 ```
 
-### REPORTING BUGS
-==============
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
