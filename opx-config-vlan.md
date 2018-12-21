@@ -31,7 +31,7 @@ of a VLAN.
 
 * `add` — Add some blocked or unblocked port(s) to the port-list of a VLAN
 
-* `remove` — Remove some blocked or unblocked port(s) from the port list of a
+* `remove` — Remove some blocked or unblocked port(s) from the port-list of a
     VLAN
 
 * `--id <id>` — Unique ID of the VLAN
