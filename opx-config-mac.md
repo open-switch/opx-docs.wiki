@@ -42,7 +42,8 @@ This command creates and deletes FDB entries.
 
 ### EXIT STATUS
 
-0 if OK, 1 if minor problems (syntax error, wrong parameters passed)\
+0 if OK\
+1 if minor problems (syntax error, wrong parameters passed)\
 2 if serious trouble (the CPS commit fails)
 
 ### EXAMPLE
