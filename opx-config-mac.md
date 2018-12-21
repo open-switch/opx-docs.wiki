@@ -23,7 +23,7 @@ This command creates and deletes FDB entries.
 
 * `-h,--help` — Print help text
 
-* `--mac` — MAC address in format `00:11:22:33:44:55``
+* `--mac` — MAC address in format `00:11:22:33:44:55`
 
 * `--port` — Front panel Ethernet interface
 
