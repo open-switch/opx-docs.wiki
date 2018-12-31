@@ -1,6 +1,6 @@
-### NAME
+### COMMAND
 
-`opx-show-alms` — Show active alarms
+`opx-show-alms` — Displays currently active alarms including a timestamp of when the condition occurred
 
 ### SYNOPSIS
 
@@ -8,26 +8,9 @@
 opx-show-alms [-h,--help]
 ```
 
-### DESCRIPTION
-
-This command shows the currently active alarms. Alarms are displayed as:
-
-```
-timestamp1 message1
-timestamp2 message2
-...
-timestampN messageN
-```
-
-where _timestamp_ indicates when the condition occurred.
-
 ### OPTIONS
 
-```
--h,--help
-
-:   Print help text.
-```
+* `-h,--help` — Print help text
 
 ### EXAMPLE
 
