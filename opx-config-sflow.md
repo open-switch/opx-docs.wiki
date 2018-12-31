@@ -15,9 +15,9 @@ opx-configure-sflow [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
-* `--port <port>` — Front panel Ethernet interface to configure
+* `--port <port>` — Front-panel Ethernet interface to configure
 
 * `--direction (ingress | egress | ingress_egress)` — Packet sampling direction
 
