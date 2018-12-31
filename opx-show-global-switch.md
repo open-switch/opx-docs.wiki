@@ -191,7 +191,7 @@ Switch id 0
         UFT L3 route table size:                    32768
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
