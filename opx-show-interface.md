@@ -1,6 +1,7 @@
-### NAME
+### COMMAND
 
-`opx-show-interface` — Display Ethernet interface configuration and status
+`opx-show-interface` — Displays the current configuration and status of the
+front-panel Ethernet interface.
 
 ### SYNOPSIS
 
@@ -9,22 +10,11 @@ opx-show-interface [-h,--help]
 [--port <port-list>] 
 [--summary]
 ```
-
-### DESCRIPTION
-
-This command prints the current configuration and status of a
-front-panel Ethernet interface.
-
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Print help text
 
-:   Print help text.
-
---port <port-list>
-
-:   Specify front panel Ethernet interface(s) to print. A <port-list> is
+* `--port <port-list>` — Front panel Ethernet interface(s) to display. A <port-list> is
     a comma-separated list of 1 one more ranges. Each range is either a
     single interface, or a pair of interfaces of the form <from..to>,
     which specifies all interfaces from <from> to <to> inclusive.
@@ -38,7 +28,7 @@ front-panel Ethernet interface.
     e101-001-0,e101-004-0,e101-005-0,e101-006-0
 
     If the port list is not specified, all Ethernet front-panel ports are
-    shown.
+    shown.`
 
 --summary
 
