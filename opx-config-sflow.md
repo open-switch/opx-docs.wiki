@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-config-sflow` — Creates and configures various attributes of a sFlow
 session.
