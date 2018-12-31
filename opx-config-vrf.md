@@ -13,15 +13,15 @@ opx-config-route [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
-* `create` — Create a new VRF
+* `create` — Creates a new VRF
 
-* `delete` — Delete an existing VRF
+* `delete` — Deletes an existing VRF
 
-* `add` — Add port(s) to the port-list of a VRF
+* `add` — Adds port(s) to the port-list of a VRF
 
-* `remove` — Remove port(s) from the port-list of a VRF
+* `remove` — Removes port(s) from the port-list of a VRF
 
 * `--name <vrf>` — VRF name
 
