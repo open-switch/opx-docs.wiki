@@ -33,42 +33,21 @@ opx-show-interface [-h,--help]
 
 ### OUTPUT
 
-```
-Interface index
+* `Interface index` — Interface index assigned to the interface
 
-:   Displays the interface index assigned to the interface.
+* `Enabled` — Indicates if the interface is administratively enabled
 
-Enabled
+* `MAC address` — Ethernet MAC address assigned to the interface
 
-:   Displays if the interface is administratively enabled.
+* `MTU` — Current maximum transmission unit (MTU) of the interface
 
-MAC address
+* `FEC` — Current forward error correction (FEC) setting of the interface.
 
-:   Displays the Ethernet MAC address assigned to the interface.
+* `Autonegotiation` — Current link auto-negotiation setting of the interface.
 
-MTU
+* `Speed` — Configured link speed of the interface; shown only if auto-negotiation is off
 
-:   Displays the current maximum transmission unit (MTU) of the
-    interface.
-
-FEC
-
-:   Displays the current forward error correction (FEC) setting of the
-    interface.
-
-Autonegotiation
-
-:   Display the current link autonegotiation setting of the interface.
-
-Speed
-
-:   Displays the configured link speed of the interface; shown only if
-    autonegotiation is off.
-
-Duplex
-
-:   Displays the configured link duplex of the interface; shown only if
-    autonegotiation is off.
+* `Duplex` — Configured link duplex of the interface; shown only if auto-negotiation is off
 
 Operational status
 
@@ -92,7 +71,6 @@ Current duplex
 
 :   Displays the current link duplex of the interface; shown only if
     operational status is up.
-```
 
 ### EXIT STATUS
 
