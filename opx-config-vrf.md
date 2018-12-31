@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-config-vrf` — Creates namespace (VRF) and add or remove ports to it.
 
