@@ -57,13 +57,9 @@ opx-show-global-switch [-h,--help]
 * `Egress flow table size` — Egress flow table size
 
 * `Ingress buffer pool num` — Ingress buffer pool number
-
 * `Ingress flow table size` — Ingress flow table size
-
 * `IPv4 host size` — IPv4 host size
-
 * `IPv4 route table size` — IPv4 route table size
-
 * `IPv6 extended prefix routes` — IPv6 extended prefix routes
 
 IPv6 extended prefix routes LPM block size
