@@ -10,7 +10,7 @@ opx-show-alms [-h,--help]
 
 ### OPTION
 
-`-h,--help` — Print help text
+`-h,--help` — Display help text
 
 ### EXAMPLE
 
