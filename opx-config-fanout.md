@@ -11,6 +11,11 @@ opx-config-fanout [-h,--help]
 [portID <mode> <interface_speed>]
 ```
 
+### OPTIONS
+
+* `-h,--help` — Displays help text
+* `portID <mode> <interface_speed>` — Sets the port mode and interface speed
+
 ## Fanout/Fanin during switch operation
 
 You can fanout a 40GbE port, then return the physical port to 40G operation.
