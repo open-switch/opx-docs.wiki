@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-config-interface` — Configures various attributes of the front-panel Ethernet interface.
 
