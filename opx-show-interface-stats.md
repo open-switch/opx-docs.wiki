@@ -145,155 +145,61 @@ opx-show-interface-stats [-h,--help]
 
 * `IPv6 in address errors` — Number of IP address errors
 
-IPv6 in discards
+* `IPv6 in discards` — Number of discarded incoming IP packets
 
-:   Number of discarded incoming IP packets.
+* `IPv6 in header errors` — Number of incoming IPv6 packets with header errors
 
-IPv6 in header errors
+* `IPv6 in multicast packets` — Number of incoming IPv6 multicast packets
 
-:   Number of incoming IPv6 packets with header errors.
+* `IPv6 in receives` — Number of received IPv6 packets
 
-IPv6 in multicast packets
+* `IPv6 out discards` — Number of discarded outgoing IPv6 packets
 
-:   Number of incoming IPv6 multicast packets.
+* `IPv6 out forwarded datagrams` — Number of forwarded IPv6 datagrams
 
-IPv6 in receives
+* `IPv6 out multicast packets` — Number of outgoing IPv6 multicast packets
 
-:   Number of received IPv6 packets.
+* `Late collisions` — Number of times that a collision is detected on later than one slotTime into the transmission of a packet; a (late) collision is also considered as a (generic) collision for purposes of other collision-related statistics: this counter does not increment when the interface is operating in full-duplex mode
 
-IPv6 out discards
+* `Multiple collision frames` — Number of inbound Ethernet frames that are involved in more than one collision and are subsequently transmitted successfully; a frame that is counted by this counter is also counted by "Out unicast packets", "Out multicast packets", or "Out broadcast packets", and is not counted by "Single collision frames"; this counter does not increment when the interface is operating in full-duplex mode
 
-:   Number of discarded outgoing IPv6 packets.
-IPv6 out forwarded datagrams
+* `Out broadcast packets` — Total number of packets that higher-level protocols requested be transmitted, and that were addressed to a broadcast address at this sub-layer, including those that were discarded or not sent
 
-:   Number of forwarded IPv6 datagrams.
+* `Out discards` — Number of outbound packets that were chosen to be discarded even though no errors had been detected to prevent their being transmitted; one possible reason for discarding such a packet could be to free up buffer space
 
-IPv6 out multicast packets
+* `Out errors` — For packet-oriented interfaces, the number of outbound packets that could not be transmitted because of errors; for character-oriented or fixed-length interfaces, the number of outbound transmission units that could not be transmitted because of errors
 
-:   Number of outgoing IPv6 multicast packets.
+* `Out multicast packets` — Total number of packets that higher-level protocols requested be transmitted, and that were addressed to a multicast address at this sub-layer, including those that were discarded or not sent; for a MAC-layer protocol, this includes both Group and Functional addresses
 
-Late collisions
+* `Out octets` — Total number of octets transmitted out of the interface, including framing characters
 
-:   Number of times that a collision is detected on later than one
-    slotTime into the transmission of a packet.
+* `Out queue length` — Transmit queue length
 
-    A (late) collision is also considered as a (generic) collision for
-    purposes of other collision-related statistics.
+* `Out unicast packets` — Total number of packets that higher-level protocols requested be transmitted, and that were not addressed to a multicast or broadcast address at this sub-layer, including those that were discarded or not sent
 
-    This counter does not increment when the interface is operating in
-    full-duplex mode.
+* `Pause rx frames` — Count of MAC Control frames received with an opcode indicating the PAUSE operation; this counter does not increment when the interface is operating in half-duplex mode
 
-Multiple colision frames
+* `Pause tx frames` — Count of MAC Control frames transmitted with an opcode indicating the PAUSE operation; this counter does not increment when the interface is operating in half-duplex mode
 
-:   Number of inbound Ethernet frames that are involved in more than one
-    collision and are subsequently transmitted successfully.
+* `PFC 0 rx packets` — Number of received level 0 priority-based flow control frames
 
-    A frame that is counted by this counter is also counted by "Out unicast
-    packets", "Out multicast packets", or "Out broadcast packets", and
-    is not counted by "Single collision frames".
+* `PFC 0 tx packets` — Number of transmitted level 0 priority-based flow control frames
 
-    This counter does not increment when the interface is operating in
-    full-duplex mode.
+* `PFC 1 rx packets` — Number of received level 1 priority-based flow control frames
 
-Out broadcast packets
+* `PFC 1 tx packets` — Number of transmitted level 1 priority-based flow control frames
 
-:   The total number of packets that higher-level protocols requested be
-    transmitted, and that were addressed to a broadcast address at this
-    sub-layer, including those that were discarded or not sent.
+* `PFC 2 rx packets` — Number of received level 2 priority-based flow control frames
 
-Out discards
+* `PFC 2 tx packets` — Number of transmitted level 2 priority-based flow control frames
 
-:   The number of outbound packets that were chosen to be discarded even
-    though no errors had been detected to prevent their being
-    transmitted. One possible reason for discarding such a packet could
-    be to free up buffer space.
+* `PFC 3 rx packets` — Number of received level 3 priority-based flow control frames
 
-Out errors
+* `PFC 3 tx packets` — Number of transmitted level 3 priority-based flow control frames
 
-:   For packet-oriented interfaces, the number of outbound packets that
-    could not be transmitted because of errors. For character-oriented
-    or fixed-length interfaces, the number of outbound transmission
-    units that could not be transmitted because of errors.
+* `PFC 4 rx packets` — Number of received level 4 priority-based flow control frames
 
-Out multicast packets
-
-:   The total number of packets that higher-level protocols requested be
-    transmitted, and that were addressed to a multicast address at this
-    sub-layer, including those that were discarded or not sent. For a
-    MAC-layer protocol, this includes both Group and Functional
-    addresses.
-
-Out octets
-
-:   The total number of octets transmitted out of the interface,
-    including framing characters.
-
-Out queue length
-
-:   Transmit queue length.
-
-Out unicast packets
-
-:   The total number of packets that higher-level protocols requested be
-    transmitted, and that were not addressed to a multicast or broadcast
-    address at this sub-layer, including those that were discarded or
-    not sent.
-
-Pause rx frames
-
-:   A count of MAC Control frames received with an opcode indicating the
-    PAUSE operation.
-
-    This counter does not increment when the interface is operating in
-    half-duplex mode.
-
-Pause tx frames
-
-:   A count of MAC Control frames transmitted with an opcode indicating
-    the PAUSE operation.
-
-    This counter does not increment when the interface is operating in
-    half-duplex mode.
-
-PFC 0 rx packets
-
-:   Number of received level 0 priority-based flow control frames.
-
-PFC 0 tx packets
-
-:   Number of transmitted level 0 priority-based flow control frames.
-
-PFC 1 rx packets
-
-:   Number of received level 1 priority-based flow control frames.
-
-PFC 1 tx packets
-
-:   Number of transmitted level 1 priority-based flow control frames.
-
-PFC 2 rx packets
-
-:   Number of received level 2 priority-based flow control frames.
-
-PFC 2 tx packets
-
-:   Number of transmitted level 2 priority-based flow control frames.
-
-PFC 3 rx packets
-
-:   Number of received level 3 priority-based flow control frames.
-
-PFC 3 tx packets
-
-:   Number of transmitted level 3 priority-based flow control frames.
-
-PFC 4 rx packets
-
-:   Number of received level 4 priority-based flow control frames.
-
-PFC 4 tx packets
-
-:   Number of transmitted level 4 priority-based flow control frames.
+* `PFC 4 tx packets` — Number of transmitted level 4 priority-based flow control frames
 
 PFC 5 rx packets
 
@@ -403,7 +309,6 @@ Tx LPI duration
 Yellow discard dropped packets
 
 :   Number of yellow packets discarded.
-```
 
 ### EXIT STATUS
 
