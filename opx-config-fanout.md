@@ -1,6 +1,15 @@
-Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports, or a 100GbE port into four 25GbE SFP28 ports (if supported by the NPU). Each fanned-out port is represented by a Linux interface with a fanout field in the interface name that identifies the fanned-out port.
+### COMMAND
+
+`opx-config-fanout — Using a breakout cable, you can split a 40GbE physical port into four (quad) 10GbE SFP+ ports, or a 100GbE port into four 25GbE SFP28 ports (if supported by the NPU). Each fanned-out port is represented by a Linux interface with a fanout field in the interface name that identifies the fanned-out port.
 
 > **The fanout configuration can be saved persistently over reboots if you edit the `/etc/opx/startup/config-interfaces` file on the target.**
+
+### SYNOPSIS
+
+```
+opx-config-fanout [-h,--help]
+[portID <mode> <interface_speed>]
+```
 
 ## Fanout/Fanin during switch operation
 
