@@ -7,11 +7,11 @@ session.
 
 ```
 opx-configure-mirror [-h,--help]
-[--src_intf <SRC_INTF>] 
-[--dest_intf <DEST_INTF>] 
+[--src_intf <src_intf>] 
+[--dest_intf <dest_intf>] 
 [--direction (ingress | egress | ingress_egress)] 
-[--id <ID>] 
-[--vlan <VLAN>] 
+[--id <id>] 
+[--vlan <vlan>] 
 [--type (span | rspan)]
 ```
 
@@ -19,17 +19,17 @@ opx-configure-mirror [-h,--help]
 
 * `-h,--help` — Displays help text
 
-* `--src_intf` — Port name (such as front panel Ethernet interface) as the
+* `--src_intf <src_intf>` — Port name (such as front panel Ethernet interface) as the
     source interface for this mirroring session
 
-* `--dest_intf` — Port name (such as front-panel Ethernet interface) as the
+* `--dest_intf <dest_intf>` — Port name (such as front-panel Ethernet interface) as the
     destination interface for this mirroring session
 
 * `--direction (ingress | egress | ingress_egress)` — Direction for the mirroring session
 
-* `--id` — Session ID for updating a mirroring session
+* `--id <id>` — Session ID for updating a mirroring session
 
-* `--vlan` — VLAN for RSPAN session; this VLAN has special properties
+* `--vlan <vlan>` — VLAN for RSPAN session; this VLAN has special properties
     and cannot be assigned to any access ports; it works by mirroring
     the traffic from the source ports of an RSPAN session onto a VLAN
     that is dedicated for the RSPAN session; this VLAN is then trunked
