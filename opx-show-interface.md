@@ -19,11 +19,11 @@ opx-show-interface [-h,--help]
     single interface, or a pair of interfaces of the form `<from..to>`,
     which specifies all interfaces from `<from>` to `<to>` inclusive. Examples are:
 
-    `e101-001-0 - Expands to e101-001-0`
+    `e101-001-0 — Expands to e101-001-0`
 
-    `e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0`
+    `e101-001-0,e101-010-0 — Expands to e101-001-0,e101-010-0`
 
-    `e101-001-0,e101-004-0..e101-006-0 - Expands to
+    `e101-001-0,e101-004-0..e101-006-0 — Expands to
     e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
     If the port list is not specified, all Ethernet front-panel ports are
