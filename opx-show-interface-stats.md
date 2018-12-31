@@ -201,114 +201,37 @@ opx-show-interface-stats [-h,--help]
 
 * `PFC 4 tx packets` — Number of transmitted level 4 priority-based flow control frames
 
-PFC 5 rx packets
+* `PFC 5 rx packets` — Number of received level 5 priority-based flow control frames
 
-:   Number of received level 5 priority-based flow control frames.
+* `PFC 5 tx packets` — Number of transmitted level 5 priority-based flow control frames
 
-PFC 5 tx packets
+* `PFC 6 rx packets` — Number of received level 6 priority-based flow control frames
 
-:   Number of transmitted level 5 priority-based flow control frames.
+* `PFC 6 tx packets` — Number of transmitted level 6 priority-based flow control frames
 
-PFC 6 rx packets
+* `PFC 7 rx packets` — Number of received level 7 priority-based flow control frames
 
-:   Number of received level 6 priority-based flow control frames.
+* `PFC 7 tx packets` — Number of transmitted level 7 priority-based flow control frames
 
-PFC 6 tx packets
+* `RED discard dropped packets` — Number of packets dropped due to RED
 
-:   Number of transmitted level 6 priority-based flow control frames.
+* `Rx LPI count` — Number of times state changed from high power mode to low power mode in RX direction
 
-PFC 7 rx packets
+* `Rx LPI duration` — Low power mode duration (in microseconds) in RX direction; this duration is cumulative since EEE enable or last clear of statistics
 
-:   Number of received level 7 priority-based flow control frames.
+* `Single collision frames` — Number of inbound Ethernet frames that are involved in a single collision, and are subsequently transmitted successfully; a frame that is counted by an instance of this counter is also counted by "Out unicast packets", "Out multicast packets", or "Out broadcast packets", and is not counted by "Multiple collision frames"; this counter does not increment when the interface is operating in full-duplex mode
 
-PFC 7 tx packets
+* `SQE test errors` — Number of times that the SQE TEST ERROR is received; SQE TEST ERROR is set in accordance with the rules for verification of the SQE detection mechanism in the PLS Carrier Sense Function as described in IEEE Std. 802.3, 2000 Edition, section 7.2.4.6; this counter does not increment on interfaces operating at speeds greater than 10 Mb/s, or on interfaces operating in full-duplex mode
 
-:   Number of transmitted level 7 priority-based flow control frames.
+* `Symbol errors` — For an interface operating at 100 Mb/s, the number of times there was an invalid data symbol when a valid carrier was present; for an interface operating in half-duplex mode at 1000 Mb/s, the number of times the receiving media is non-idle (a carrier event) for a period of time equal to or greater than slotTime, and during which there was at least one occurrence of an event that causes the PHY to indicate 'Data reception error' or 'carrier extend error' on the GMII; for an interface operating in full-duplex mode at 1000 Mb/s, the number of times the receiving media is non-idle (a carrier event) for a period of time equal to or greater than minFrameSize, and during which there was at least one occurrence of an event that causes the PHY to indicate 'Data reception error' on the GMII; for an interface operating at 10 Gb/s, the number of times the receiving media is non-idle (a carrier event) for a period of time equal to or greater than minFrameSize, and during which there was at least one occurrence of an event that causes the PHY to indicate 'Receive Error' on the XGMII; this counter is incremented at most once per carrier event, even if multiple symbol errors occur  during the carrier event. This counter does not increment if a collision is present; this counter does not increment when the interface is operating at 10 Mb/s
 
-RED discard dropped packets
+* `Time stamp` — Timestamp
 
-:   Number of packets dropped due to RED.
+* `Tx LPI count` — Number of times state changed from high power mode to low power mode in TX direction
 
-Rx LPI count
+* `Tx LPI duration` — Low power mode duration (in microseconds) in TX direction; this duration is cumulative since EEE enable or last clear of statistics
 
-:   Number of times state changed from high power mode to low power mode
-    in RX direction.
-
-Rx LPI duration
-
-:   Low power mode duration (in microseconds) in RX direction. This
-    duration is cumulative since EEE enable or last clear of statistics.
-
-Single collision frames
-
-:   Number of inbound Ethernet frames that are involved in a single
-    collision, and are subsequently transmitted successfully.
-
-    A frame that is counted by an instance of this counter is also counted
-    by "Out unicast packets", "Out multicast packets", or "Out
-    broadcast packets", and is not counted by "Multiple collision
-    frames".
-
-    This counter does not increment when the interface is operating in
-    full-duplex mode.
-
-SQE test errors
-
-:   Number of times that the SQE TEST ERROR is received. The SQE TEST
-    ERROR is set in accordance with the rules for verification of the
-    SQE detection mechanism in the PLS Carrier Sense Function as
-    described in IEEE Std. 802.3, 2000 Edition, section 7.2.4.6.
-
-    This counter does not increment on interfaces operating at speeds
-    greater than 10 Mb/s, or on interfaces operating in full-duplex mode.
-
-Symbol errors
-
-:   For an interface operating at 100 Mb/s, the number of times there
-    was an invalid data symbol when a valid carrier was present.
-
-    For an interface operating in half-duplex mode at 1000 Mb/s, the number
-    of times the receiving media is non-idle (a carrier event) for a period
-    of time equal to or greater than slotTime, and during which there was at
-    least one occurrence of an event that causes the PHY to indicate 'Data
-    reception error' or 'carrier extend error' on the GMII.
-
-    For an interface operating in full-duplex mode at 1000 Mb/s, the number
-    of times the receiving media is non-idle (a carrier event) for a period
-    of time equal to or greater than minFrameSize, and during which there
-    was at least one occurrence of an event that causes the PHY to indicate
-    'Data reception error' on the GMII.
-
-    For an interface operating at 10 Gb/s, the number of times the receiving
-    media is non-idle (a carrier event) for a period of time equal to or
-    greater than minFrameSize, and during which there was at least one
-    occurrence of an event that causes the PHY to indicate 'Receive Error'
-    on the XGMII.
-
-    This counter is incremented at most once per carrier event, even if
-    multiple symbol errors occur during the carrier event. This counter does
-    not increment if a collision is present.
-
-    This counter does not increment when the interface is operating at 10
-    Mb/s.
-
-Time stamp
-
-:   Timestamp.
-
-Tx LPI count
-
-:   Number of times state changed from high power mode to low power mode
-    in TX direction.
-
-Tx LPI duration
-
-:   Low power mode duration (in microseconds) in TX direction. This
-    duration is cumulative since EEE enable or last clear of statistics.
-
-Yellow discard dropped packets
-
-:   Number of yellow packets discarded.
+* `Yellow discard dropped packets` — Number of yellow packets discarded
 
 ### EXIT STATUS
 
