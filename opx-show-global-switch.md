@@ -57,106 +57,62 @@ opx-show-global-switch [-h,--help]
 * `Egress flow table size` — Egress flow table size
 
 * `Ingress buffer pool num` — Ingress buffer pool number
+
 * `Ingress flow table size` — Ingress flow table size
+
 * `IPv4 host size` — IPv4 host size
+
 * `IPv4 route table size` — IPv4 route table size
+
 * `IPv6 extended prefix routes` — IPv6 extended prefix routes
 
-IPv6 extended prefix routes LPM block size
+* `IPv6 extended prefix routes LPM block size` — IPv6 extended prefix routes LPM block size
 
-:    IPv6 extended prefix routes LPM block size.
+* `IPv6 host size` — IPv6 host size
 
-IPv6 host size
+* `IPv6 route table size` — IPv6 route table size
 
-:    IPv6 host size.
+* `L3 nexthop table size` — L3 next-hop table size
 
-IPv6 route table size
+* `LAG hash algorithm` — LAG hash algorithm
 
-:    IPv6 route table size.
+* `LAG hash fields` — LAG hash fields
 
-L3 nexthop table size
+* `LAG hash seed value` — LAG has seed value
 
-:    L3 next-hop table size.
+* `MAC address aging timer` — MAC address aging timer
 
-LAG hash algorithm
+* `Max ECMP entry per group` — Maximum ECMP entry per group
 
-:    LAG hash algorithm.
+* `Max IPv6 extended prefix routes` — Maximum IPv6 extended prefix routes
 
-LAG hash fields
+* `Max MTU` — Maximum MTU
 
-:    LAG hash fields.
+* `Max supported lags` — Maximum supported LAGs
 
-LAG hash seed value
+* `Max VXLAN overlay nexthops` — Maximum VxLAN overlay next-hops
 
-:    LAG has seed value.
+* `Max VXLAN overlay RIFs` — Maximum VxLAN overlay RIFs
 
-MAC address aging timer
+* `Next profile` — Switch profile that will be used after the next boot
 
-:    MAC address aging timer.
+* `NPU identifiers` — Networking processing unit identifiers
 
-Max ECMP entry per group
+* `Number of multicast queues per port` — Number of multicast queues per port
 
-:    Maximum ECMP entry per group.
+* `Number of queues CPU port` — Number of queues per CPU port
 
-Max IPv6 extended prefix routes
+* `Number of queues per port` — Number of queues per port
 
-:    Maximum IPv6 extended prefix routes.
+* `Number of unicast queues per port` — Number of unicast queues per port
 
-Max MTU
+* `Operational status` — Operational status
 
-:    Maximum MTU.
+* `PFC dl cfg params` — PFC DL configuration parameters
 
-Max supported lags
+* `PFC dld interval range max` — PFC DLD interval range maximum
 
-:    Maximum supported LAGs.
-
-Max VXLAN overlay nexthops
-
-:    Maximum VxLAN overlay next-hops.
-
-Max VXLAN overlay RIFs
-
-:    Maximum VxLAN overlay RIFs.
-
-Next profile
-
-:   The switch profile that will be used after the next boot.
-
-NPU identifiers
-
-:    Networking processing unit identifiers.
-
-Number of multicast queues per port
-
-:    Number of multicast queues per port.
-
-Number of queues CPU port
-
-:    Number of queues per CPU port.
-
-Number of queues per port
-
-:    Number of queues per port.
-
-Number of unicast queues per port
-
-:    Number of unicast queues per port.
-
-Operational status
-
-:    Operational status.
-
-PFC dl cfg params
-
-:    PFC DL configuration parameters.
-
-PFC dld interval range max
-
-:    PFC DLD interval range maximum.
-
-PFC dld interval range min
-
-:    PFC DLD interval range minimum.
+* `PFC dld interval range min` — PFC DLD interval range minimum
 
 PFC dlr action
 
