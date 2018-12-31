@@ -16,13 +16,15 @@ opx-config-fanout [-h,--help]
 * `-h,--help` — Displays help text
 * `portID <mode> <interface_speed>` — Sets the port mode and interface speed
 
-## Fanout/Fanin during switch operation
+### EXAMPLES
+
+#### Fanout/Fanin during switch operation
 
 You can fanout a 40GbE port, then return the physical port to 40G operation.
 
     opx-config-fanout portID <mode> <interface_speed>
 
-### Fanout e101-027-0 port
+#### Fanout e101-027-0 port
 
 ```
 root@OPX:/# opx-config-fanout --port e101-027-0 --mode 4x1 --speed 10g 
@@ -43,7 +45,7 @@ Creating interface e101-027-4
 Successfully created interfaces
 ```
 
-### Unconfigure fanout e101-027-0 port
+#### Unconfigure fanout e101-027-0 port
 
 ```
 root@OPX:/# opx-config-fanout --port e101-027-1 --mode 1x1 --speed 40g 
@@ -63,15 +65,15 @@ _port 108
 Creating interface e101-027-0
 Successfully created interfaces
 ```
-## Persistence
+### PERSISTANCE
 
 To persist fanout settings across reboots, see the self-documented `/etc/opx/startup/config-interfaces` file on the target. A copy can also be found in the `opx-platform-config` [repository](https://github.com/open-switch/opx-platform-config/blob/master/common/etc/opx/startup/config-interfaces).
 
-## Special considerations
+### SPECIAL CONSIDERATIONS
 
 Some NPUs have various capabilities or limitations that require special considerations for fanout. 
 
-### Dell EMC S5248F-ON and S5296F-ON
+#### Dell EMC S5248F-ON and S5296F-ON
 
 The S5248F-ON and S5296F-ON require that groups of four ports (known as "port-groups") share the same speed setting. For port-groups, the same `opx-config-fanout` command is used, but with a "4x4" grouping for the 10 and 25 GbE access ports. 
 
@@ -124,7 +126,7 @@ dell-pg/port-groups/port-group/breakout-mode = 7
 dell-pg/port-groups/port-group/id = port-group-8
 ```
 
-### Dell EMC Z9264F-ON
+#### Dell EMC Z9264F-ON
 
 The Z9264F-ON has 64 100GbE QSFP28 ports, but the NPU supports up to 128 physical ports. To avoid exceeding the physical port limit, pairs of ports (known as a "hybrid-group") must be set to "restricted" or "unrestricted" profile modes. Hybrid groups in "unrestricted" mode can not be fanned out, but may operate at 40/100 GbE speeds. Hybrid groups in "restricted" mode only have one operational port that may be fanned out. 
 
