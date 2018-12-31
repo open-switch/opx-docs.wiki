@@ -14,7 +14,7 @@ opx-config-route [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
 * `--vrf_name <vrf>` — VRF name
 
