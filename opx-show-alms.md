@@ -8,9 +8,9 @@
 opx-show-alms [-h,--help]
 ```
 
-### OPTIONS
+### OPTION
 
-* `-h,--help` — Print help text
+`-h,--help` — Print help text
 
 ### EXAMPLE
 
