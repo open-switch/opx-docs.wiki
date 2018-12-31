@@ -1,6 +1,6 @@
-### NAME
+### COMMAND
 
-`opx-show-interface-stats` — Display Ethernet interface statistics counters
+`opx-show-interface-stats` — Displays the statistics for the given front-panel Ethernet interfaces
 
 ### SYNOPSIS
 
@@ -10,205 +10,92 @@ opx-show-interface-stats [-h,--help]
 [--nonzero]
 ```
 
-### DESCRIPTION
-
-This command prints the statistics for the given front-panel Ethernet
-interfaces.
-
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Display help text
 
-:   Print help text.
-
---port <port-list>
-
-:   Specify front panel Ethernet interface(s) to print. A <port-list> is
+* `--port <port-list>` — Specify front-panel Ethernet interface(s) to display. A `<port-list>` is
     a comma-separated list of 1 one more ranges. Each range is either a
-    single interface, or a pair of interfaces of the form <from..to>,
-    which specifies all interfaces from <from> to <to> inclusive.
-    Examples are:
+    single interface, or a pair of interfaces of the form `<from..to>`,
+    which specifies all interfaces from `<from>` to `<to>` inclusive. Examples are:
 
-    e101-001-0 - Expands to e101-001-0
+    `e101-001-0` — Expands to `e101-001-0`
 
-    e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
+    `e101-001-0,e101-010-0` — Expands to `e101-001-0,e101-010-0`
 
-    e101-001-0,e101-004-0..e101-006-0 - Expands to
-    e101-001-0,e101-004-0,e101-005-0,e101-006-0
+    `e101-001-0,e101-004-0..e101-006-0` — Expands to
+    `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
     If the port list is not specified, all Ethernet front-panel ports are
     shown.
 
---nonzero
-
-:   Show only those counters that are not zero.
-```
+* `--nonzero` — Show only those counters that are not zero
 
 ### STATISTICS COUNTERS
 
-```
-Alignment errors
+* `Alignment errors` — Number of inbound Ethernet frames that are not an integral number of octets in length and do not pass the FCS check
 
-:   Number of inbound Ethernet frames that are not an integral number of
-    octets in length and do not pass the FCS check.
+* `Carrier sense errors` — Number of times that the carrier sense condition was lost or never asserted when attempting to transmit a frame; counter is incremented at most once per transmission attempt, even if the carrier sense condition fluctuates during a transmission attempt; counter does not increment when the interface is operating in full-duplex mode
 
-Carrier sense errors
+* `Deferred transmissions` — Number of Ethernet frames for which the first transmission attempt is delayed because the medium is busy; count does not include frames involved in collisions; counter does not increment when the interface is operating in full-duplex mode
 
-:   Number of times that the carrier sense condition was lost or never
-    asserted when attempting to transmit a frame.
+* `ECN marked packets` — Number of packets marked with explicit congestion notification (ECN)
 
-    This counter is incremented at most once per transmission attempt, even
-    if the carrier sense condition fluctuates during a transmission attempt.
+* `Ethernet broadcast packets` — Number of Ethernet broadcast frames
 
-    This counter does not increment when the interface is operating in
-    full-duplex mode.
+* `Ethernet collisions` — Number of Ethernet media access collisions
 
-Deferred transmissions
+* `Ethernet CRC align errors` — Number of CRC align errors
 
-:   Number of Ethernet frames for which the first transmission attempt
-    is delayed because the medium is busy.
+* `Ethernet drop events` — Number of Ethernet drop events
 
-    This count does not include frames involved in collisions.
+* `Ethernet fragments` — Number of Ethernet fragments
 
-    This counter does not increment when the interface is operating in
-    full-duplex mode.
+* `Ethernet in packets (64 octets)` — Number of inbound Ethernet frames exactly 64 octets in length
 
-ECN marked packets
+* `Ethernet in packets (65 to 127 octets)` — Number of inbound Ethernet frames between 65 and 127 octets in length (inclusive)
 
-:   Number of packets marked with explicit congestion notification
-    (ECN).
+* `Ethernet in packets (128 to 255 octets)` — Number of inbound Ethernet frames between 128 and 255 octets in length (inclusive)
 
-Ethernet broadcast packets
+* `Ethernet in packets (256 to 511 octets)` — Number of inbound Ethernet frames between 256 and 511 octets in length (inclusive)
 
-:   Number of Ethernet broadcast frames.
+* `Ethernet in packets (512 to 1023 octets)` — Number of inbound Ethernet frames between 512 and 1023 octets in length (inclusive)
 
-Ethernet collisions
+* `Ethernet in packets (1024 to 1518 octets)` — Number of inbound Ethernet frames between 1024 and 1518 octets in length (inclusive)
 
-:   Number of Ethernet media access collisions.
+* `Ethernet in packets (1519 to 2047 octets)` — Number of inbound Ethernet frames between 1519 and 2047 octets in length (inclusive)
 
-Ethernet CRC align errors
+* `Ethernet in packets (2048 to 4095 octets)` — Number of inbound Ethernet frames between 2048 and 4095 octets in length (inclusive)
 
-:   Number of CRC align errors.
+* `Ethernet in packets (4096 to 9216 octets)` — Number of inbound Ethernet frames between 4096 and 9216 octets in length (inclusive)
 
-Ethernet drop events
+* `Ethernet jabbers` — Number of frames received that were longer than the MTU (excluding framing bits, but including FCS octets), and had either a bad frame; check Sequence (FCS) with an integral number of octets (FCS Error) or a bad FCS with a non-integral number of octets (Alignment Error)
 
-:   Number of Ethernet drop events.
+* `Ethernet multicast packets` — Number of Ethernet multicast frames
 
-Ethernet fragments
+* `Ethernet octets` — Number of octets in all Ethernet frames
 
-:   Number of Ethernet fragments.
+* `Ethernet out packets (64 octets)` — Number of transmitted Ethernet frames exactly 64 octets in length
 
-Ethernet in packets (64 octets)
+* `Ethernet out packets (65 to 127 octets)` — Number of transmitted Ethernet frames between 65 and 127 octets in length
 
-:   Number of inbound Ethernet frames exactly 64 octets in length.
+* `Ethernet out packets (128 to 255 octets)` — Number of transmitted Ethernet frames between 128 and 255 octets in length
 
-Ethernet in packets (65 to 127 octets)
+* `Ethernet out packets (256 to 511 octets)` — Number of transmitted Ethernet frames between 256 and 511 octets in length
 
-:   Number of inbound Ethernet frames between 65 and 127 octets in
-    length (inclusive).
+* `Ethernet out packets (512 to 1023 octets)` — Number of transmitted Ethernet frames between 512 and 1023 octets in length
 
-Ethernet in packets (128 to 255 octets)
+* `Ethernet out packets (1024 to 1518 octets)` — Number of transmitted Ethernet frames between 1024 and 1518 octets in length
 
-:   Number of inbound Ethernet frames between 128 and 255 octets in
-    length (inclusive).
+* `Ethernet out packets (1519 to 2047 octets)` — Number of transmitted Ethernet frames between 1519 and 2047 octets in length
 
-Ethernet in packets (256 to 511 octets)
+* `Ethernet out packets (2048 to 4095 octets)` — Number of transmitted Ethernet frames between 2048 and 4095 octets in length
 
-:   Number of inbound Ethernet frames between 256 and 511 octets in
-    length (inclusive).
+* `Ethernet out packets (4096 to 9216 octets)` — Number of transmitted Ethernet frames between 4096 and 9216 octets in length
 
-Ethernet in packets (512 to 1023 octets)
+* `Ethernet oversize packets` — Number of oversized Ethernet frames
 
-:   Number of inbound Ethernet frames between 512 and 1023 octets in
-    length (inclusive).
-
-Ethernet in packets (1024 to 1518 octets)
-
-:   Number of inbound Ethernet frames between 1024 and 1518 octets in
-    length (inclusive).
-
-Ethernet in packets (1519 to 2047 octets)
-
-:   Number of inbound Ethernet frames between 1519 and 2047 octets in
-    length (inclusive).
-
-Ethernet in packets (2048 to 4095 octets)
-
-:   Number of inbound Ethernet frames between 2048 and 4095 octets in
-    length (inclusive).
-
-Ethernet in packets (4096 to 9216 octets)
-
-:   Number of inbound Ethernet frames between 4096 and 9216 octets in
-    length (inclusive).
-
-Ethernet jabbers
-
-:   Number of frames received that were longer than the MTU (excluding
-    framing bits, but including FCS octets), and had either a bad Frame
-    Check Sequence (FCS) with an integral number of octets (FCS Error)
-    or a bad FCS with a non-integral number of octets (Alignment Error).
-
-Ethernet multicast packets
-
-:   Number of Ethernet multicast frames.
-
-Ethernet octets
-
-:   Number of octets in all Ethernet frames.
-
-Ethernet out packets (64 octets)
-
-:   Number of transmitted Ethernet frames exactly 64 octets in length.
-
-Ethernet out packets (65 to 127 octets)
-
-:   Number of transmitted Ethernet frames between 65 and 127 octets in
-    length.
-
-Ethernet out packets (128 to 255 octets)
-
-:   Number of transmitted Ethernet frames between 128 and 255 octets in
-    length.
-
-Ethernet out packets (256 to 511 octets)
-
-:   Number of transmitted Ethernet frames between 256 and 511 octets in
-    length.
-
-Ethernet out packets (512 to 1023 octets)
-
-:   Number of transmitted Ethernet frames between 512 and 1023 octets in
-    length.
-
-Ethernet out packets (1024 to 1518 octets)
-
-:   Number of transmitted Ethernet frames between 1024 and 1518 octets
-    in length.
-
-Ethernet out packets (1519 to 2047 octets)
-
-:   Number of transmitted Ethernet frames between 1519 and 2047 octets
-    in length.
-
-Ethernet out packets (2048 to 4095 octets)
-
-:   Number of transmitted Ethernet frames between 2048 and 4095 octets
-    in length.
-
-Ethernet out packets (4096 to 9216 octets)
-
-:   Number of transmitted Ethernet frames between 4096 and 9216 octets
-    in length.
-
-Ethernet oversize packets
-
-:   Number of oversized Ethernet frames.
-
-Ethernet packets
-
-:   Number of Ethernet frames.
+* `Ethernet packets` — Number of Ethernet frames
 
 Ethernet rx no errors
 
