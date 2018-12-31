@@ -21,7 +21,7 @@ opx-config-interface [-h,--help]
     `<port-list>` is a comma-separated list of 1 one more ranges. Each
     range is either a single interface, or a pair of interfaces of the
     form `<from..to>`, which specifies all interfaces from `<from>` to
-    <to> inclusive. Examples are:
+    <to> inclusive. Examples:
 
     `e101-001-0` — expands to `e101-001-0`
 
