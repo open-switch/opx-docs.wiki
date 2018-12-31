@@ -22,7 +22,7 @@ opx-configure-mirror [-h,--help]
 * `--src_intf` — Port name (such as front panel Ethernet interface) as the
     source interface for this mirroring session
 
-* `--dest_intf` — Port name (such as front panel Ethernet interface) as the
+* `--dest_intf` — Port name (such as front-panel Ethernet interface) as the
     destination interface for this mirroring session
 
 * `--direction (ingress | egress | ingress_egress)` — Direction for the mirroring session
