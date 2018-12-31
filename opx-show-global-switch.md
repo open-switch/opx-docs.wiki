@@ -14,12 +14,13 @@ opx-show-global-switch [-h,--help]
 
 ### OUTPUT
 
-| Param | Description |
-|------------|-------------|
-| `ACL entry max priority` | Maximum priority of an ACL table entry |
-| `ACL entry min priority` | Minimum priority of an ACL table entry |
-| `ACL table max priority` | Maximum priority of an ACL table |
-| `ACL table min priority` | Minimum priority of an ACL table |
+* `ACL entry max priority` — Maximum priority of an ACL table entry
+
+* `ACL entry min priority` — Minimum priority of an ACL table entry
+
+* `ACL table max priority` — Maximum priority of an ACL table
+
+* `ACL table min priority` — Minimum priority of an ACL table
 
 * `Admin status` — Administrative status
 
@@ -113,41 +114,23 @@ opx-show-global-switch [-h,--help]
 
 * `PFC dld interval range min` — PFC DLD interval range minimum
 
-PFC dlr action
+* `PFC dlr action` — PFC DLR action
 
-:    PFC DLR action.
+* `PFC dlr interval range max` — PFC DLR interval range maximum
 
-PFC dlr interval range max
+* `PFC dlr interval range min` — PFC DLR interval range minimum
 
-:    PFC DLR interval range maximum.
+* `QoS rate adjust` — Quality of service rate adjustment
 
-PFC dlr interval range min
+* `RIF table size` — RIF table size
 
-:    PFC DLR interval range minimum.
+* `Supported profiles` — List of profiles currently supported
 
-QoS rate adjust
+* `Switch mode` — Switch mode
 
-:    Quality of service rate adjustment.
+* `Temperature` — Temperature reading, in degrees Celsius, of the NPU junction sensor
 
-RIF table size
-
-:    RIF table size.
-
-Supported profiles
-
-:   A list of profiles currently supported.
-
-Switch mode
-
-:    Switch mode.
-
-Temperature
-
-:   Temperature reading, in degrees Celsius, of the NPU junction sensor.
-
-Total buffer size
-
-:    Total buffer size.
+* `Total buffer size` — Total buffer size
 
 UFT mode
 
