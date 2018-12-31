@@ -1,6 +1,6 @@
-### NAME
+### COMMAND
 
-`opx-show-global-switch` — Display configuration and switch status
+`opx-show-global-switch` — Displays current configuration and switch status
 
 ### SYNOPSIS
 
@@ -8,129 +8,63 @@
 opx-show-global-switch [-h,--help]
 ```
 
-### DESCRIPTION
-
-This command prints the current configuration and status of switch
-element.
-
 ### OPTIONS
 
-```
--h,--help
-
-:   Print help text.
-```
+* `-h,--help` — Print help text
 
 ### OUTPUT
 
-```
-ACL entry max priority
+* `ACL entry max priority` — Maximum priority of an ACL table entry
 
-:   The maximum priority of an ACL table entry.
+* `ACL entry min priority` — Minimum priority of an ACL table entry
 
-ACL entry min priority
+* `ACL table max priority` — Maximum priority of an ACL table
 
-:   The minimum priority of an ACL table entry.
+* `ACL table min priority` — Minimum priority of an ACL table
 
-ACL table max priority
+* `Admin status` — Administrative status
 
-:   The maximum priority of an ACL table.
+* `Bridge table size` — Bridge table size
 
-ACL table min priority
+* `BST enable` — BST enable
 
-:   The minimum priority of an ACL table.
+* `BST tracking mode` — BST tracking mode
 
-Admin status
+* `Counter refresh interval` — Counter refresh interval
 
-:    Admin status.
+* `Current profile` — Switch profile currently in use
 
-Bridge table size
+* `Deep buffer mode enable` — Deep buffer mode enable
 
-:    Bridge table size.
+* `Default MAC address` — Switch default MAC address
 
-BST enable
+* `Default profile` — Switch default profile
 
-:    BST enable.
+* `Default VLAN id` — VLAN to which untagged incoming Ethernet frames are assigned
 
-BST tracking mode
+* `Disable default VLAN` — Disable default VLAN
 
-:    BST tracking mode.
+* `ECMP group size` — ECMP group size
 
-Counter refresh interval
+* `ECMP hash algorithm` — ECMP hash algorithm
 
-:    Counter refresh interval.
+* `ECMP hash fields` — List of frame/packet fields which are ECMP hash seed value
 
-Current profile
+* `ECN ECT threshold enable` — ECN ECT threshold enable
 
-:   The switch profile currently in use.
+* `Egress buffer pool num` — Egress buffer pool number
 
-Deep buffer mode enable
+* `Egress flow table size` — Egress flow table size
 
-:    Deep buffer mode enable.
+* `Ingress buffer pool num` — Ingress buffer pool number
 
-Default MAC address
+* `Ingress flow table size` — Ingress flow table size
 
-:    The switch default MAC address.
+* `IPv4 host size` — IPv4 host size
 
-Default profile
+* `IPv4 route table size` — IPv4 route table size
 
-:    The switch default profile.
-
-Default VLAN id
-
-:   The VLAN to which untagged incoming Ethernet frames are assigned.
-
-Disable default VLAN
-
-:    Disable default VLAN.
-
-ECMP group size
-
-:    ECMP group size.
-
-ECMP hash algorithm
-
-:    ECMP hash algorithm.
-
-ECMP hash fields
-
-:   The list of frame/packet fields which are
-
-ECMP hash seed value
-
-:    ECMP hash seed value.
-
-ECN ECT threshold enable
-
-:    ECN ECT threshold enable.
-
-Egress buffer pool num
-
-:    Egress buffer pool number.
-
-Egress flow table size
-
-:    Egress flow table size.
-
-Ingress buffer pool num
-
-:    Ingress buffer pool number.
-
-Ingress flow table size
-
-:    Ingress flow table size.
-
-IPv4 host size
-
-:    IPv4 host size.
-
-IPv4 route table size
-
-:    IPv4 route table size.
-
-IPv6 extended prefix routes
-
-:    IPv6 extended prefix routes.
+* `IPv6 extended prefix routes` — IPv6 extended prefix routes
 
 IPv6 extended prefix routes LPM block size
 
@@ -283,7 +217,6 @@ UFT L3 route table size
 VXLAN riot enable
 
 :    VxLAN riot enable.
-```
 
 > **Note that not all fields are shown on all platforms**.
 
