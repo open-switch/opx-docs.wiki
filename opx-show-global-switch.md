@@ -14,9 +14,9 @@ opx-show-global-switch [-h,--help]
 
 ### OUTPUT
 
-|--|--|
-| Param | Description |
-|-----|
+| Parameter| Description |
+|------------|-------------|
+| ACL entry max priority | Maximum priority of an ACL table entry |
 
 * `ACL entry max priority` — Maximum priority of an ACL table entry
 
