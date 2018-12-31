@@ -16,18 +16,18 @@ opx-config-vlan [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
-* `create` — Create a new VLAN
+* `create` — Creates a new VLAN
 
-* `delete` — Delete an existing VLAN
+* `delete` — Deletes an existing VLAN
 
-* `set` — Set the ports (blocked and unblocked) of a VLAN, to the given
+* `set` — Sets the ports (blocked and unblocked) of a VLAN, to the given
     value(s)
 
-* `add` — Add some blocked or unblocked port(s) to the port-list of a VLAN
+* `add` — Adds blocked or unblocked port(s) to the port-list of a VLAN
 
-* `remove` — Remove some blocked or unblocked port(s) from the port-list of a
+* `remove` — Removes blocked or unblocked port(s) from the port-list of a
     VLAN
 
 * `--id <id>` — Unique ID of the VLAN
@@ -37,13 +37,13 @@ opx-config-vlan [-h,--help]
     * `data` — VLAN that carries data traffic
     * `mgmt` — VLAN that carries switch management traffic
 
-* `--ports <port-list>` — List of front panel Ethernet ports to configure as
-    untagged ports. An untagged port accepts traffic for the associated
-    VLAN only. It is also referred as an access port. <port-list> is a
-    comma-separated list of single or a range of interfaces. Each range
+* `--ports <port-list>` — List of front-panel Ethernet ports to configure as
+    untagged ports; an untagged port accepts traffic for the associated
+    VLAN only; it is also referred as an access port; `<port-list>` is a
+    comma-separated list of single or a range of interfaces; each range
     is either a single interface, or a pair of interfaces of the form
-    <from..to>, which specifies all interfaces from <from> to <to>
-    inclusive. Examples are:
+    `<from..to>`, which specifies all interfaces from `<from>` to `<to>`
+    inclusive. Examples:
 
     `e101-001-0` — expands to `e101-001-0`
 
@@ -55,13 +55,12 @@ opx-config-vlan [-h,--help]
     If the port list is not specified, all Ethernet front-panel ports are
     configured.
 
-* `--taggedports <port-list>` — List of front panel Ethernet ports to configure as tagged
-    ports. A tagged port accepts traffic for all VLANs. It is also
-    referred as a trunk port. <port-list> is a comma-separated list of
-    single or a range of interfaces. Each range is either a single
-    interface, or a pair of interfaces of the form <from..to>, which
-    specifies all interfaces from <from> to <to> inclusive. Examples
-    are:
+* `--taggedports <port-list>` — List of front-panel Ethernet ports to configure as tagged
+    ports; a tagged port accepts traffic for all VLANs; it is also
+    referred as a trunk port; `<port-list>` is a comma-separated list of
+    single or a range of interfaces; each range is either a single
+    interface, or a pair of interfaces of the form `<from..to>`, which
+    specifies all interfaces from `<from>` to `<to>` inclusive. Examples:
 
     `e101-001-0` — expands to `e101-001-0`
 
