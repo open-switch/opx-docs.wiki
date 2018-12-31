@@ -132,25 +132,15 @@ opx-show-global-switch [-h,--help]
 
 * `Total buffer size` — Total buffer size
 
-UFT mode
+* `UFT mode` — Current UFT (unified forwarding table) mode
 
-:   The current UFT (unified forwarding table) mode.
+* `UFT host table size` — UFT host table size
 
-UFT host table size
+* `UFT L2 mac table size` — UFT L2 MAC table size
 
-:    UFT host table size.
+* `UFT L3 route table size` — UFT L3 route table size
 
-UFT L2 mac table size
-
-:    UFT L2 MAC table size.
-
-UFT L3 route table size
-
-:    UFT L3 route table size.
-
-VXLAN riot enable
-
-:    VxLAN riot enable.
+* `VXLAN riot enable` — VxLAN riot enable
 
 > **Note that not all fields are shown on all platforms**.
 
