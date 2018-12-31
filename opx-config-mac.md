@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-config-mac` — Creates and deletes FDB entries.
 
