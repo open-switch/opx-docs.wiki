@@ -12,9 +12,9 @@ opx-config-beacon [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — print help text
+* `-h,--help` — Display help text
 
-* `--port <port-list>` — Specify front panel Ethernet interface(s) to configure. A
+* `--port <port-list>` — Specify front-panel Ethernet interface(s) to configure. A
     <port-list> is a comma-separated list of 1 one more ranges. Each
     range is either a single interface, or a pair of interfaces of the
     form <from..to>, which specifies all interfaces from <from> to
