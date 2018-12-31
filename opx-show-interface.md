@@ -134,7 +134,7 @@ e101-031-0 | no      | down               | 40G
 e101-032-0 | no      | down               | 40G
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
