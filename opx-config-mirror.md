@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-config-mirror` — Creates and configures various attributes of a mirroring
 session.
