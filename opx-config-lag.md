@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-config-lag` — Creates and deletes a LAG, and configures various attributes
 of a LAG.
