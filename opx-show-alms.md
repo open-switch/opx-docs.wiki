@@ -20,7 +20,7 @@ $ opx-show-alms
 2018-06-12 11:12:04.805768 Fan tray 2 absent
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
