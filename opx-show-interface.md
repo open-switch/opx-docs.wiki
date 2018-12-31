@@ -49,28 +49,15 @@ opx-show-interface [-h,--help]
 
 * `Duplex` — Configured link duplex of the interface; shown only if auto-negotiation is off
 
-Operational status
+* `Operational status` — Current operational status (such as link status) of the interface
 
-:   Displays the current operational status (such as link status) of the
-    interface.
+* `Supported autonegotiation` — Supported modes of auto-negotiation of the interface
 
-Supported autonegotiation
+* `Supported speed` — List of the link speeds supported by the interface
 
-:   Displays the supported modes of autonegotiation of the interface.
+* `Current speed` — Current link speed of the interface; shown only if operational status is up
 
-Supported speed
-
-:   Displays a list of the link speeds supported by the interface.
-
-Current speed
-
-:   Displays the current link speed of the interface; shown only if
-    operational status is up.
-
-Current duplex
-
-:   Displays the current link duplex of the interface; shown only if
-    operational status is up.
+* `Current duplex` — Current link duplex of the interface; shown only if operational status is up
 
 ### EXIT STATUS
 
