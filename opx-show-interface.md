@@ -17,18 +17,17 @@ opx-show-interface [-h,--help]
 * `--port <port-list>` — Front panel Ethernet interface(s) to display. A <port-list> is
     a comma-separated list of 1 one more ranges. Each range is either a
     single interface, or a pair of interfaces of the form <from..to>,
-    which specifies all interfaces from <from> to <to> inclusive.
-    Examples are:
+    which specifies all interfaces from <from> to <to> inclusive. Examples are:
 
-    e101-001-0 - Expands to e101-001-0
+    `e101-001-0 - Expands to e101-001-0`
 
-    e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0
+    `e101-001-0,e101-010-0 - Expands to e101-001-0,e101-010-0`
 
-    e101-001-0,e101-004-0..e101-006-0 - Expands to
-    e101-001-0,e101-004-0,e101-005-0,e101-006-0
+    `e101-001-0,e101-004-0..e101-006-0 - Expands to
+    e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
     If the port list is not specified, all Ethernet front-panel ports are
-    shown.`
+    shown.
 
 --summary
 
