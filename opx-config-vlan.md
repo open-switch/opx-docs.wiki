@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-config-vlan` — Creates and deletes a VLAN, and configures various attributes
 of a VLAN.
