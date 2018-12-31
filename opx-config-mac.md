@@ -17,11 +17,11 @@ opx-configure-mac [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
 * `--mac` — MAC address in format `00:11:22:33:44:55`
 
-* `--port` — Front panel Ethernet interface
+* `--port` — Front-panel Ethernet interface
 
 * `--vlan` — VLAN ID
 
@@ -31,10 +31,10 @@ opx-configure-mac [-h,--help]
 
 * `--kernel_conf_only` — Specify if the entry should be available in kernel only (not in NPU)
 
-* `--delete-type (single | all | filter)` — List of delete types are:
+* `--delete-type (single | all | filter)` — List of delete types:
     * `single` — Specify MAC address and VLAN ID
-    * `all` — Delete all dynamic FDB entries 
-    * `filter` — Delete dynamic entries based on attributes passed (port, port-vlan, vlan)
+    * `all` — Deletes all dynamic FDB entries 
+    * `filter` — Deletes dynamic entries based on attributes passed (port, port-vlan, vlan)
 
 ### EXIT STATUS
 
