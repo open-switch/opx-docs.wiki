@@ -15,12 +15,12 @@ opx-config-interface [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
-* `--port <port-list>` — Specify front panel Ethernet interface(s) to configure. A
-    <port-list> is a comma-separated list of 1 one more ranges. Each
+* `--port <port-list>` — Front-panel Ethernet interface(s) to configure. A
+    `<port-list>` is a comma-separated list of 1 one more ranges. Each
     range is either a single interface, or a pair of interfaces of the
-    form <from..to>, which specifies all interfaces from <from> to
+    form `<from..to>`, which specifies all interfaces from `<from>` to
     <to> inclusive. Examples are:
 
     `e101-001-0` — expands to `e101-001-0`
@@ -35,13 +35,13 @@ opx-config-interface [-h,--help]
 
 * `--autoneg (on | off)` — Enable or disable link auto-negotiation
 
-* `--speed (10M | 100M | 1G | 10G | 25G | 40G | 100G | 20G | 50G | 200G | 400G | 4G-FC | 8G-FC | 16G-FC | 32G-FC | 2G-FC | 64G-FC | 128G-FC | 4G-FC | 1G-FC)` — Set interface link speed; this only has effect if link
+* `--speed (10M | 100M | 1G | 10G | 25G | 40G | 100G | 20G | 50G | 200G | 400G | 4G-FC | 8G-FC | 16G-FC | 32G-FC | 2G-FC | 64G-FC | 128G-FC | 4G-FC | 1G-FC)` — Sets interface link speed; this only has effect if link
     auto-negotiation is disabled
 
-* `--duplex (half | full)` — Set link duplex; this only has effect if link auto-negotiation is
+* `--duplex (half | full)` — Sets link duplex; this only has effect if link auto-negotiation is
     disabled
 
-* `--fec (auto | off | cl91-rs | cl74-fc | cl108-rs)` — Set link forward error correction
+* `--fec (auto | off | cl91-rs | cl74-fc | cl108-rs)` — Sets link forward error correction
 
 ### EXIT STATUS
 
