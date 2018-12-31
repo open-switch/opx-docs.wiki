@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-config-route` — Creates and deletes static routes in the given namespace (VRF).
 
