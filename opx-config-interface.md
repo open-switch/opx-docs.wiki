@@ -33,7 +33,7 @@ opx-config-interface [-h,--help]
     If the port list is not specified, all Ethernet front-panel ports are
     configured.
 
-* `--autoneg (on | off)` — Enable or disable link auto-negotiation
+* `--autoneg (on | off)` — Enables or disables link auto-negotiation
 
 * `--speed (10M | 100M | 1G | 10G | 25G | 40G | 100G | 20G | 50G | 200G | 400G | 4G-FC | 8G-FC | 16G-FC | 32G-FC | 2G-FC | 64G-FC | 128G-FC | 4G-FC | 1G-FC)` — Sets interface link speed; this only has effect if link
     auto-negotiation is disabled
