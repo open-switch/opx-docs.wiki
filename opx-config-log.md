@@ -15,13 +15,13 @@ opx-configure-log [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
-* `enable` — Enable the logging for a module
+* `enable` — Enables logging for a module
 
-* `disable` — Disable the logging for a module
+* `disable` — Disables logging for a module
 
-* `--module <MODULE>` — Enable/disable logging for a module. List of modules are:
+* `--module <MODULE>` — Enables/disables logging for a module; list of modules:
     * `INTERFACE`
     * `ROUTE`
     * `NBR_MGR`
@@ -40,7 +40,7 @@ opx-configure-log [-h,--help]
     * `BOARD`
     * `ACL`
 
-* `--level <LogLevel>` — Enable/disable logging for a module with the log-level. All levels are enabled if the level argument is not specified. List of log levels are:
+* `--level <LogLevel>` — Enables/disables logging for a module with the log-level; all levels are enabled if the level argument is not specified; list of log-levels:
     * `info`
     * `notice`
     * `warning`
@@ -50,7 +50,7 @@ opx-configure-log [-h,--help]
     * `emerg`
     * `alert`
 
-* `--d` — Shows the logging modules enabled/disabled and the log-level
+* `--d` — Displays the logging modules enabled/disabled and the log-level
     information
 
 ### EXAMPLE
