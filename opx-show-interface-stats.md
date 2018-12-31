@@ -352,7 +352,7 @@ Port e101-001-0
         Yellow discard dropped packets:             0
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
