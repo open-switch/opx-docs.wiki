@@ -55,7 +55,7 @@ opx-config-lag [-h,--help]
     comma-separated list of single or a range of interfaces. Each range
     is either a single interface, or a pair of interfaces of the form
     `<from..to>`, which specifies all interfaces from `<from>` to `<to>`
-    inclusive. Examples are:
+    inclusive. Examples:
 
     `e101-001-0` — expands to `e101-001-0`
 
@@ -73,7 +73,7 @@ opx-config-lag [-h,--help]
     comma-separated list of single or a range of interfaces. Each range
     is either a single interface, or a pair of interfaces of the form
     `<from..to>`, which specifies all interfaces from `<from>` to `<to>`
-    inclusive. Examples are:
+    inclusive. Examples:
 
     `e101-001-0` — expands to `e101-001-0`
 
