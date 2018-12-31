@@ -17,24 +17,24 @@ opx-config-lag [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
-* `create` — Create a new LAG
+* `create` — Creates a new LAG
 
-* `delete` — Delete an existing LAG
+* `delete` — Deletes an existing LAG
 
-* `set` — Set the ports (blocked and unblocked), admin status and MAC learning
+* `set` — Sets the ports (blocked and unblocked), admin status and MAC learning
     mode of a LAG, to the given value(s)
 
-* `add` — Add some blocked or unblocked port(s) to the port-list of a LAG
+* `add` — Adds some blocked or unblocked port(s) to the port-list of a LAG
 
-* `remove` — Remove some blocked or unblocked port(s) from the port-list of a LAG
+* `remove` — Removes some blocked or unblocked port(s) from the port-list of a LAG
 
 * `--name <NAME>` — Name of the LAG
 
 * `--mac-learn-mode (drop | disable | hw | cpu_trap | cpu_log)` — MAC learning mode of the LAG; takes one of the five possible values; by default it is set to 'disable'
 
-    * `drop` — Drop packets with unknown source MAC address; do not learn, do
+    * `drop` — Drops packets with unknown source MAC address; do not learn, do
     not forward
 
     * `disable` — Do not learn new source MAC address; forward based on
@@ -49,12 +49,12 @@ opx-config-lag [-h,--help]
     * `cpu_log` — Trap packets with unknown source MAC address to CPU; do not
     learn; forward based on destination MAC
 
-* `--blockedports <port-list>` — Specify a list of front panel Ethernet ports to configure as blocked
+* `--blockedports <port-list>` — List of front-panel Ethernet ports to configure as blocked
     ports. A blocked port is a member port of the LAG that would not
-    allow the traffic to flow through it. <port-list> is a
+    allow the traffic to flow through it. `<port-list>` is a
     comma-separated list of single or a range of interfaces. Each range
     is either a single interface, or a pair of interfaces of the form
-    <from..to>, which specifies all interfaces from <from> to <to>
+    `<from..to>`, which specifies all interfaces from `<from>` to `<to>`
     inclusive. Examples are:
 
     `e101-001-0` — expands to `e101-001-0`
@@ -67,12 +67,12 @@ opx-config-lag [-h,--help]
     If the port list is not specified, all Ethernet front-panel ports are
     configured.
 
-* `--unblockedports <port-list>` — Specify a list of front panel Ethernet ports to configure as
+* `--unblockedports <port-list>` — List of front-panel Ethernet ports to configure as
     unblocked ports. An unblocked port is a member port of the LAG that
-    would allow the traffic to flow through it. <port-list> is a
+    would allow the traffic to flow through it. `<port-list>` is a
     comma-separated list of single or a range of interfaces. Each range
     is either a single interface, or a pair of interfaces of the form
-    <from..to>, which specifies all interfaces from <from> to <to>
+    `<from..to>`, which specifies all interfaces from `<from>` to `<to>`
     inclusive. Examples are:
 
     `e101-001-0` — expands to `e101-001-0`
@@ -85,7 +85,7 @@ opx-config-lag [-h,--help]
     If the port list is not specified, all Ethernet front-panel ports are
     configured.
 
-* `--enable | --disable` — Set the admin status (enable or disable) of the LAG
+* `--enable | --disable` — Sets the admin status (enable or disable) of the LAG
 
 ### EXIT STATUS
 
