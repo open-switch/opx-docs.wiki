@@ -65,7 +65,7 @@ opx-config-global-switch [-h,--help]
 * `--mac-age-time <time>` — Sets aging timeout for MAC addresses (in seconds); must be a decimal integer
 
 * `--default-vlan-id <vid>` — Sets VLAN ID assigned to inbound frames which are not tagged; must be
-    a decimal integer in the range 1..4095
+    a decimal integer in the range 1 to 4095
 
 * `--disable-default-vlan (on | off)` — Disables default VLAN
 
