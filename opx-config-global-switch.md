@@ -24,15 +24,15 @@ opx-config-global-switch [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Print help text
+* `-h,--help` — Displays help text
 
-* `--switch-mode (store-and-forward | cut-through)` — Set switch forwarding mode
+* `--switch-mode (store-and-forward | cut-through)` — Sets switch forwarding mode
 
-* `--lag-hash-alg (crc | random | xor)` — Set LAG hash algorithm
+* `--lag-hash-alg (crc | random | xor)` — Sets LAG hash algorithm
 
-* `--lag-hash-seed <seed>` — Set LAG hash algorithm seed value; must be a decimal integer
+* `--lag-hash-seed <seed>` — Sets LAG hash algorithm seed value; must be a decimal integer
 
-* `--lag-hash-fields <fields>` — Set frame fields used for LAG hash; comma-separated list of one or
+* `--lag-hash-fields <fields>` — Sets frame fields used for LAG hash; comma-separated list of one or
     more of: 
     * `dest-ip`
     * `dest-mac`
@@ -45,11 +45,11 @@ opx-config-global-switch [-h,--help]
     * `in-port`
     * `src-ip`
 
-* `--ecmp-hash-alg (crc | random | xor)` — Set ECMP hash algorithm
+* `--ecmp-hash-alg (crc | random | xor)` — Sets ECMP hash algorithm
 
-* `--ecmp-hash-seed <seed>` — Set ECMP hash algorithm seed value; must be a decimal integer
+* `--ecmp-hash-seed <seed>` — Sets ECMP hash algorithm seed value; must be a decimal integer
 
-* `--ecmp-hash-fields <fields>` — Set frame fields used for ECMP hash; comma-separated list of one or
+* `--ecmp-hash-fields <fields>` — Sets frame fields used for ECMP hash; comma-separated list of one or
     more of: 
     * `dest-ip`
     * `dest-mac`
@@ -62,18 +62,18 @@ opx-config-global-switch [-h,--help]
     * `in-port`
     * `src-ip`
 
-* `--mac-age-time <time>` — Set aging timeout for MAC addresses (in seconds); must be a decimal integer
+* `--mac-age-time <time>` — Sets aging timeout for MAC addresses (in seconds); must be a decimal integer
 
-* `--default-vlan-id <vid>` — Set VLAN ID assigned to inbound frames which are not tagged; must be
+* `--default-vlan-id <vid>` — Sets VLAN ID assigned to inbound frames which are not tagged; must be
     a decimal integer in the range 1..4095
 
-* `--disable-default-vlan (on | off)` — Disable default VLAN
+* `--disable-default-vlan (on | off)` — Disables default VLAN
 
-* `--default-mac-addr <macaddr>` — Set default MAC address; must be a set of six colon-separated hex octets
+* `--default-mac-addr <macaddr>` — Sets default MAC address; must be a set of six colon-separated hex octets
 
-* `--counter-refresh <time>` — Set time interval for refreshing statistics counters (in seconds); must be a decimal integer
+* `--counter-refresh <time>` — Sets time interval for refreshing statistics counters (in seconds); must be a decimal integer
 
-* `--uft-mode (default| scaled-L2 | scaled-L3-hosts | scaled-L3-routes)` — Set unified forwarding table mode
+* `--uft-mode (default| scaled-L2 | scaled-L3-hosts | scaled-L3-routes)` — Sets unified forwarding table mode
 
 * `--next-profile <profile>` — Switch profile used at next boot; must be a supported profile
 
