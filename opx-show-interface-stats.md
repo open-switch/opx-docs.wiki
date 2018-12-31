@@ -97,148 +97,53 @@ opx-show-interface-stats [-h,--help]
 
 * `Ethernet packets` — Number of Ethernet frames
 
-Ethernet rx no errors
+* `Ethernet rx no errors` — Number of incoming Ethernet frames received with no error
 
-:   Number of incoming Ethernet frames received with no error.
+* `Ethernet rx oversize packets` — Number of oversized incoming Ethernet frames
 
-Ethernet rx oversize packets
+* `Ethernet tx no errors` — Number of outoming Ethernet frames transmitted with no error
 
-:   Number of oversized incoming Ethernet frames.
+* `Ethernet tx oversize packets` — Number of oversized outgoing Ethernet frames
 
-Ethernet tx no errors
+* `Ethernet undersize packets` — Number of undersized Ethernet frames
 
-:   Number of outoming Ethernet frames transmitted with no error.
+* `Excessive collisions` — Number of outbound Ethernet frames for which transmission fails due to excessive collisions; counter does not increment when the interface is operating in full-duplex mode
 
-Ethernet tx oversize packets
+* `FCS errors` — Number of inbound Ethernet frames that are an integral number of octets in length but do not pass the FCS check; count does not include frames received with frame-too-long or frame-too-short error
 
-:   Number of oversized outgoing Ethernet frames.
+* `Frame too long` — Number of inbound Ethernet frames that exceed the maximum permitted frame size; counter is incremented when the `frameTooLong` status is returned by the MAC service to the LLC (or other MAC user); received frames for which multiple error conditions pertain are, according to the conventions of IEEE 802.3 Layer Management, counted exclusively according to the error status presented to the LLC
 
-Ethernet undersize packets
+* `Green discard dropped packets` — Number of green packets discarded
 
-:   Number of undersized Ethernet frames.
+* `In broadcast packets` — Number of inbound Ethernet frames that were addressed to a broadcast address
 
-Excessive collisions
+* `In discards` — Number of inbound frames that were chosen to be discarded even though no errors had been detected to prevent their being deliverable to a higher-layer protocol; one possible reason for discarding such a frame could be to free up buffer space
 
-:   Number of outbound Ethernet frames for which transmission fails due
-    to excessive collisions.
+* `In errors` — Number of inbound Ethernet frames that contained errors preventing them from being deliverable to a higher-layer protocol
 
-    This counter does not increment when the interface is operating in
-    full-duplex mode.
+* `In multicast packets` — Number of packets, delivered by this sub-layer to a higher (sub)layer, that were addressed to a multicast address at this sub-layer; for a MAC-layer protocol this includes both Group and Functional addresses
 
-FCS errors
+* `In octets` — Total number of octets inbound on the interface, including framing characters
 
-:   Number of inbound Ethernet frames that are an integral number of
-    octets in length but do not pass the FCS check. This count does not
-    include frames received with frame-too-long or frame-too-short
-    error.
+* `In unicast packets` — Number of packets, delivered by this sub-layer to a higher (sub)layer, that were not addressed to a multicast or broadcast address at this sub-layer
 
-Frame too long
+* `In unknown opcodes` — Number of inbound Ethernet MAC Control frames that contain an opcode that is not supported
 
-:   Number of inbound Ethernet frames that exceed the maximum permitted
-    frame size.
+* `In unknown protos` — For packet-oriented interfaces, the number of packets received via the interface that were discarded because of an unknown or unsupported protocol; for character-oriented or fixed-length interfaces that support protocol multiplexing, the number of transmission units received via the interface that were discarded because of an unknown or unsupported protocol; for any interface that does not support protocol multiplexing, this counter is not present
 
-    This counter is incremented when the frameTooLong status is returned by
-    the MAC service to the LLC (or other MAC user). Received frames for
-    which multiple error conditions pertain are, according to the
-    conventions of IEEE 802.3 Layer Management, counted exclusively
-    according to the error status presented to the LLC.
+* `Internal MAC receive errors` — Number of inbound Ethernet frames for which reception fails due to an internal MAC sub-layer receive error; a frame is only counted by this counter if it is not counted by "Frame too long", "Alignment errors", or `FCS error"; the precise meaning of this counter is implementation-specific; this counter may count of receive errors that are not otherwise counted
 
-Green discard dropped packets
+* `Internal MAC transmit errors` — Number of outbound Ethernet frames for which transmission fails due to an internal MAC sub-layer transmit error; a frame is only counted by this counter if it is not counted by either "Late collisions", "Excessive collisions", or "Carrier sense errors"; the precise meaning of this counter is implementation-specific; this counter may represent a count of transmission errors that are not otherwise counted
 
-:   Number of green packets discarded.
+* `IP in discards` — Number of IP in discards
 
-In broadcast packets
+* `IP in forwarded datagrams` — Number of forwarded IP datagrams
 
-:   The number of inbound Ethernet frames that were addressed to a
-    broadcast address.
+* `IP in header errors` — Number of incoming IP packets with header errors
 
-In discards
+* `IP in receives` — Number of received IP packets
 
-:   The number of inbound frames that were chosen to be discarded even
-    though no errors had been detected to prevent their being
-    deliverable to a higher-layer protocol. One possible reason for
-    discarding such a frame could be to free up buffer space.
-
-In errors
-
-:   The number of inbound Ethernet frames that contained errors
-    preventing them from being deliverable to a higher-layer protocol.
-
-In multicast packets
-
-:   The number of packets, delivered by this sub-layer to a higher
-    (sub-)layer, that were addressed to a multicast address at this
-    sub-layer. For a MAC-layer protocol, this includes both Group and
-    Functional addresses.
-
-In octets
-
-:   The total number of octets inbound on the interface, including
-    framing characters.
-
-In unicast packets
-
-:   The number of packets, delivered by this sub-layer to a higher
-    (sub-)layer, that were not addressed to a multicast or broadcast
-    address at this sub-layer.
-
-In unknown opcodes
-
-:   Number of inbound Ethernet MAC Control frames that contain an opcode
-    that is not supported.
-
-In unknown protos
-
-:   For packet-oriented interfaces, the number of packets received via
-    the interface that were discarded because of an unknown or
-    unsupported protocol. For character-oriented or fixed-length
-    interfaces that support protocol multiplexing, the number of
-    transmission units received via the interface that were discarded
-    because of an unknown or unsupported protocol. For any interface
-    that does not support protocol multiplexing, this counter is not
-    present.
-
-Internal MAC receive errors
-
-:   Number of inbound Ethernet frames for which reception fails due to
-    an internal MAC sublayer receive error. A frame is only counted by
-    this counter if it is not counted by \"Frame too long\", \"Alignment
-    errors\", or \"FCS errors\".
-
-    The precise meaning of this counter is implementation-specific. In
-    particular, this counter may count of receive errors that are not
-    otherwise counted.
-
-Internal MAC transmit errors
-
-:   Number of outbound Ethernet frames for which transmission fails due
-    to an internal MAC sublayer transmit error. A frame is only counted
-    by this counter if it is not counted by either "Late collisions",
-    "Excessive collisions", or "Carrier sense errors".
-
-    The precise meaning of this counter is implementation-specific. In
-    particular, this counter may represent a count of transmission errors
-    that are not otherwise counted.
-
-IP in discards
-
-:   Number of IP in discards.
-
-IP in forwarded datagrams
-
-:   Number of forwarded IP datagrams.
-
-IP in header errors
-
-:   Number of incoming IP packets with header errors.
-
-IP in receives
-
-:   Number of received IP packets.
-
-IPv6 in address errors
-
-:   Number of IP address errors.
+* `IPv6 in address errors` — Number of IP address errors
 
 IPv6 in discards
 
