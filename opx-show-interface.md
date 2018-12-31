@@ -41,9 +41,9 @@ opx-show-interface [-h,--help]
 
 * `MTU` — Current maximum transmission unit (MTU) of the interface
 
-* `FEC` — Current forward error correction (FEC) setting of the interface.
+* `FEC` — Current forward error correction (FEC) setting of the interface
 
-* `Autonegotiation` — Current link auto-negotiation setting of the interface.
+* `Autonegotiation` — Current link auto-negotiation setting of the interface
 
 * `Speed` — Configured link speed of the interface; shown only if auto-negotiation is off
 
