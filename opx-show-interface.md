@@ -14,10 +14,10 @@ opx-show-interface [-h,--help]
 
 * `-h,--help` — Print help text
 
-* `--port <port-list>` — Front panel Ethernet interface(s) to display. A <port-list> is
-    a comma-separated list of 1 one more ranges. Each range is either a
-    single interface, or a pair of interfaces of the form <from..to>,
-    which specifies all interfaces from <from> to <to> inclusive. Examples are:
+* `--port <port-list>` — Front-panel Ethernet interface(s) to display. A `<port-list>` is
+    a comma-separated list of one one more ranges. Each range is either a
+    single interface, or a pair of interfaces of the form `<from..to>`,
+    which specifies all interfaces from `<from>` to `<to>` inclusive. Examples are:
 
     `e101-001-0 - Expands to e101-001-0`
 
@@ -29,10 +29,7 @@ opx-show-interface [-h,--help]
     If the port list is not specified, all Ethernet front-panel ports are
     shown.
 
---summary
-
-:   Print a summary table, with each interface on a single line.
-```
+* `--summary` — Displays a summary table, with each interface on a single line
 
 ### OUTPUT
 
