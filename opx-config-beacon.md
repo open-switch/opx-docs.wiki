@@ -12,7 +12,7 @@ opx-config-beacon [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Display help text
+* `-h,--help` — Displays help text
 
 * `--port <port-list>` — Specify front-panel Ethernet interface(s) to configure; a
     `<port-list>` is a comma-separated list of 1 one more ranges. Each
