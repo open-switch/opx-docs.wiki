@@ -1,96 +1,58 @@
-### NAME
+### COMMAND
 
-`opx-show-vlan` — Display VLAN configuration
+`opx-show-vlan` — Displays the current configuration of a VLAN 
 
 ### SYNOPSIS
 
 ```
 opx-show-vlan [-h,--help]
-[--id <ID>]
-[--name <NAME>]
-[--ifindex <IFINDEX>]
-[--type <TYPE>]
+[--id <id>]
+[--name <name>]
+[--ifindex <ifindex>]
+[--type <type>]
 [--summary]
 ```
 
-### DESCRIPTION
-
-This command prints the current configuration of a VLAN.
-
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
+* `--id <id>` — Displays configuration information of the VLAN having the given ID
 
---id <ID>
+* `--name <name>` — Displays configuration information of the VLAN having the given
+    name
 
-:   Print the configuration information of the VLAN having the given ID.
+* `--ifindex <ifindex>` — Displays configuration information of the VLAN having the given
+    ifindex
 
---name <NAME>
+* `--type <type>` — Displays configuration information of the VLAN(s) having the given
+    type (data or management)
 
-:   Print the configuration information of the VLAN having the given
-    name.
-
---ifindex <IFINDEX>
-
-:   Print the configuration information of the VLAN having the given
-    ifindex.
-
---type <TYPE>
-
-:   Print the configuration information of the VLAN(s) having the given
-    type (data or management).
-
---summary
-
-:   Print a summary table, with each VLAN on a single line.
-```
+* `--summary` — Displays a summary table, with each VLAN on a single line
 
 ### OUTPUT
 
-```
-VLAN ID
+* `VLAN ID` — Displays the ID assigned to the VLAN
 
-:   Displays the ID assigned to the VLAN.
+* `Name` — Displays the name assigned to the VLAN
 
-Name
+* `Interface Index` — Displays the ifindex assigned to the VLAN
 
-:   Displays the name assigned to the VLAN.
+* `Physical Address` — Displays the Ethernet MAC address assigned to the VLAN
 
-Interface Index
+* `Tagged Ports` — Displays the list of tagged member ports of the VLAN; a tagged port
+    accepts traffic for all the VLANs; it is also referred as a trunk
+    port
 
-:   Displays the ifindex assigned to the VLAN.
+* `Untagged Ports` — Displays the list of untagged member ports of the VLAN; an untagged
+    port accepts traffic for the associated VLAN only; it is also
+    referred as an access port
 
-Physical Address
+* `Learning Mode` — Displays the MAC learning mode configured on the VLAN
 
-:   Displays the Ethernet MAC address assigned to the VLAN.
+* `MTU` — Displays the current maximum transmission unit (MTU) of the VLAN
 
-Tagged Ports
-
-:   Displays the list of tagged member ports of the VLAN. A tagged port
-    accepts traffic for all the VLANs. It is also referred as a trunk
-    port.
-
-Untagged Ports
-
-:   Displays the list of untagged member ports of the VLAN. An untagged
-    port accepts traffic for the associated VLAN only. It is also
-    referred as an access port.
-
-Learning Mode
-
-:   Displays the MAC learning mode configured on the VLAN.
-
-MTU
-
-:   Displays the current maximum transmission unit (MTU) of the vlan.
-
-Type
-
-:   Displays the type(data or management) of the VLAN.
-```
+* `Type` — Displays the type(data or management) of the VLAN
 
 ### EXIT STATUS
 
@@ -121,7 +83,7 @@ ID  | Name  | Type | Tagged ports | Untagged ports
 105 | br105 | data | e101-009-0   | None
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
