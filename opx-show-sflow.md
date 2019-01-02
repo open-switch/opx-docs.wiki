@@ -1,63 +1,38 @@
-### NAME
+### COMMABD
 
-`opx-show-sflow` — Display sFlow configuration and status
+`opx-show-sflow` — Displays the current configuration and status of sFlow sessions
 
 ### SYNOPSIS
 
 ```
 opx-show-sflow [-h,--help] 
-[--id <ID>] 
-[--port <PORT>] 
+[--id <id>] 
+[--port <intf>] 
 [--direction (ingress | egress | ingress_egress)]
 ```
 
-### DESCRIPTION
-
-This command prints the current configuration and status of sFlow
-sessions.
-
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
+* `--id <id>` — Session identifier
 
---id
+* `--port <intf>` — Front-panel Ethernet interface
 
-:   Session identifier.
-
---port
-
-:   Specify front panel Ethernet interface.
-
---direction
-
-:   Specify the direction (ingress/egress/ingress_egress).
-```
+* `--direction` — Direction (ingress/egress/ingress_egress)
 
 ### OUTPUT
 
-```
-Id
+* `Id` — Displays the Sflow session ID
 
-:   Displays the Sflow session ID.
-
-Direction
-
-:   Displays the direction (ingress/egress/ingress\_egress) on which the
+* `Direction` — Displays the direction (ingress/egress/ingress_egress) on which the
     packet sampling is configured
 
-Rate
+* `Rate` — Displays the Sampling rate; one packet out of \<Rate\> no of packets
+    to be sampled through this session
 
-:   Displays the Sampling rate. One packet out of \<Rate\> no of packets
-    to be sampled through this session.
-
-Port
-
-:   Displays the front panel Ethernet interface the session is enabled
-    on.
-```
+* `Port` — Displays the front-panel Ethernet interface the session is enabled
+    on
 
 ### EXIT STATUS
 
@@ -81,7 +56,7 @@ Session ID=2
         Port:      e101-012-0
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
