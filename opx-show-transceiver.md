@@ -1,6 +1,6 @@
-### NAME
+### COMMAND
 
-`opx-show-transceiver` — Display optical transceiver modules
+`opx-show-transceiver` — Displays front-panel optical transceiver modules information
 
 ### SYNOPSIS
 
@@ -10,89 +10,60 @@ opx-show-transceiver [-h,--help]
 [--summary]
 ```
 
-### DESCRIPTION
-
-This command prints information regarding the front-panel optical
-transceiver modules.
-
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
+* `--port <port-list>` — Front-panel port to display; a `<port-list>` is a
+    comma-separated list of one more ranges. Each range is either a
+    single port, or a pair of ports of the form `<from..to>`, which
+    specifies all ports from `<from>` to `<to>` inclusive. Examples:
 
---port <port-list>
+    `1` — expands to `1`
 
-:   Specify front panel port to print. A <port-list> is a
-    comma-separated list of 1 one more ranges. Each range is either a
-    single port, or a pair of ports of the form <from..to>, which
-    specifies all ports from <from> to <to> inclusive. Examples are:
+    `1,10` — expands to `1,10`
 
-    1 — Expands to 1
-
-    1,10 — Expands to 1,10
-
-    1,4..6 — Expands to 1,4,5,6
+    `1,4..6` — expands to `1,4,5,6`
 
     If the port list is not specified, all front-panel optical transceiver
     ports are shown.
 
---summary
-
-:   Print a summary table, with each port on a single line.
-```
+* `--summary` — Displays a summary table, with each port on a single line
 
 ### OUTPUT
 
-```
-Present
+* `Present` — Displays whether an adapter is installed in the port
 
-:   Displays whether an adapter is installed in the port.
+* `Type` — Displays the adapter type; shown only if an adapter is present
 
-Type
+* `Vendor` — Displays the maker of the adapter; shown only if an adapter is
+    present
 
-:   Displays the adapater type. Shown only if an adapter is present.
+* `Vendor part number` — Displays the maker's part number of the adapter; shown only if an
+    adapter is present
 
-Vendor
+* `Vendor revision` — Displays the maker's revision of the adapter; shown only if an
+    adapter is present
 
-:   Displays the maker of the adapter. Shown only if an adapter is
-    present.
+* `Serial number` — Displays the maker's serial number for the adapter; shown only if
+    an adapter is present
 
-Vendor part number
+* `Qualified` — Displays whether the adapter is qualified; shown only if an adapter
+    is present
 
-:   Displays the maker\'s part number of the adapter. Shown only if an
-    adapter is present.
+* `Temperature` — Displays the temperature of the adapter's lasers (in degrees
+    Celsius); shown only if an adapter is present
 
-Vendor revision
+* `Temperature state` — Displays the alarm state of the adapter temperature, one of: 
+    * `low alarm`
+    * `low warning`
+    * `nominal`
+    * `high warning`
+    * `high alarm`
+    All temperature states are shown only if
+    an adapter is present
 
-:   Displays the maker\'s revision of the adapter. Shown only if an
-    adapter is present.
-
-Serial number
-
-:   Displays the maker\'s serial number for the adapater. Shown only if
-    an adapter is present.
-
-Qualified
-
-:   Displays whether the adpater is qualified. Shown only if an adapter
-    is present.
-
-Temperature
-
-:   Displays the temperature of the adapater\'s lasers, in degress
-    Celsius. Shown only if an adapter is present.
-
-Temperature state
-
-:   Displays the alarm state of the adapater temperature, one of: low
-    alarm, low warning, nominal, high warning, high alarm. Shown only if
-    an adapter is present.
-
-Voltage
-
-:   Displays the voltage of the supply to the adapter, in Volts. Shown
+* `Voltage` — Displays the voltage of the supply to the adapter in Volts. Shown
     only if an adapter is present.
 
 Voltage state
@@ -105,7 +76,6 @@ High power mode
 
 :   Displays whether the adapter is operating in high power mode. Shown
     only if an adapter is present.
-```
 
 ### EXIT STATUS
 
