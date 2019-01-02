@@ -1,29 +1,19 @@
-### NAME
+### COMMAND
 
-`opx-show-route` — Show static route
+`opx-show-route` — Displays static routes in the existing namespace (VRF)
 
 ### SYNOPSIS
 
 ```
 opx-config-route [-h,--help]
-[--vrf_name <VRF>]
+[--vrf_name <vrf>]
 ```
-
-### DESCRIPTION
-
-This command displays static routes in the existing namespaces (VRF).
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
-
---vrf_name <VRF>
-
-:   VRF name.
-```
+* `--vrf_name <vrf>` — VRF name
 
 ### EXAMPLE
 
@@ -32,7 +22,7 @@ $ opx-show-route --vrf_name blue
 $ opx-show-route
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
