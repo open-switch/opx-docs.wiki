@@ -1,39 +1,25 @@
-### NAME
+### COMMAND
 
-`opx-show-vrf` — Show VRF details
+`opx-show-vrf` — Displays namespaces (VRF) configuration information
 
 ### SYNOPSIS
 
 ```
 opx-show-vrf [-h,--help]
-[--name <VRF>] 
+[--name <vrf>] 
 [--list] 
 [--summary]
 ```
 
-### DESCRIPTION
-
-This command displays namespaces (VRF) details.
-
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
+* `--name <vrf>` — Displays ports and routes present in given VRF name
 
---name <VRF>
+* `--list` — Displays existing VRF names
 
-:   Display ports and routes present in given VRF name.
-
---list 
-
-:   Display existing VRF names. 
-
---summary 
-
-:   Display VRF name and ports present in it.
-```
+* `--summary` — Displays VRF name and ports present in it
 
 ### EXAMPLE
 
@@ -44,7 +30,7 @@ $ opx-show-vrf --list
 $ opx-show-vrf --summary
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
