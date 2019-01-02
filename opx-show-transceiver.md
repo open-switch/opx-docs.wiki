@@ -54,12 +54,14 @@ opx-show-transceiver [-h,--help]
 * `Temperature` — Displays the temperature of the adapter's lasers (in degrees
     Celsius); shown only if an adapter is present
 
-* `Temperature state` — Displays the alarm state of the adapter temperature, one of: 
+* `Temperature state` — Displays the alarm state of the adapter temperature: 
+
     * `low alarm`
     * `low warning`
     * `nominal`
     * `high warning`
     * `high alarm`
+
     All temperature states are shown only if
     an adapter is present
 
