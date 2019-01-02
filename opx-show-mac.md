@@ -1,4 +1,4 @@
-### NAME
+### COMMAND
 
 `opx-show-mac` — Displays the current configuration of a single FDB entry if MAC and VLAN are passed
 
