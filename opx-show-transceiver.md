@@ -42,30 +42,10 @@ opx-show-transceiver [-h,--help]
 | `Serial number` | Displays the maker's serial number for the adapter; shown only if an adapter is present |
 | `Qualified` | Displays whether the adapter is qualified; shown only if an adapter is present |
 | `Temperature` | Displays the temperature of the adapter's lasers (in degrees Celsius); shown only if an adapter is present |
-| `Temperature state` | Displays the alarm state of the adapter temperature: 
-  * `low alarm`
-  * `low warning`
-  * `nominal`
-  * `high warning`
-  * `high alarm`
-  Temperature states are shown only if an adapter is present |
-
-* `Voltage` — Displays the voltage of the supply to the adapter in Volts. Shown
-    only if an adapter is present.
-
-* `Voltage state` — Displays the alarm state of the supply voltage: 
-
-  * `low alarm`
-  * `low warning`
-  * `nominal`
-  * `high warning`
-  * `high alarm`
-
-  Alarm states are shown only if an
-    adapter is present
-
-* `High power mode` — Displays whether the adapter is operating in high power mode; shown
-    only if an adapter is present
+| `Temperature state` | Displays the alarm state of the adapter temperature: `low alarm`, `low warning`, `nominal`, `high warning`, and `high alarm`. Temperature states are shown only if an adapter is present |
+| `Voltage` | Displays the voltage of the supply to the adapter in Volts; shown only if an adapter is present |
+| `Voltage state` | Displays the alarm state of the supply voltage: `low alarm`, `low warning`, `nominal`, `high warning`, and `high alarm`. Alarm states are shown only if an adapter is present |
+| `High power mode` | Displays whether the adapter is operating in high power mode; shown only if an adapter is present |
 
 ### EXIT STATUS
 
