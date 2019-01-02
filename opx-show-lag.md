@@ -1,101 +1,59 @@
-### NAME
+### COMMAND
 
-`opx-show-lag` — Display LAG configuration and status
+`opx-show-lag` — Displays the current configuration and status of LAG(s).
 
 ### SYNOPSIS
 
 ```
 opx-show-lag [-h,--help] 
-[--id <ID>] 
-[--name <NAME>] 
-[--ifindex <IFINDEX>]
+[--id <id>] 
+[--name <name>] 
+[--ifindex <ifindex>]
 [--summary]
 ```
 
-### DESCRIPTION
-
-This command prints the current configuration and status of LAG(s).
-
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
+* `--id <id>` — Displays configuration and status information of the LAG having the
+    given ID
 
---id <ID>
+* `--name <name>` — Displays the configuration and status information of the LAG having the
+    given name
 
-:   Print the configuration and status information of the LAG having the
-    given ID.
+* `--ifindex <ifindex>` — Displays the configuration and status information of the LAG having the
+    given ifindex
 
---name <NAME>
-
-:   Print the configuration and status information of the LAG having the
-    given name.
-
---ifindex <IFINDEX>
-
-:   Print the configuration and status information of the LAG having the
-    given ifindex.
-
---summary
-
-:   Print a summary table, with each LAG on a single line.
-```
+* `--summary` — Displays a summary table, with each LAG on a single line
 
 ### OUTPUT
 
-```
-LAG ID
+* `LAG ID` — Displays the ID assigned to the LAG
 
-:   Displays the ID assigned to the LAG.
+* `Name` — Displays the name assigned to the LAG
 
-Name
+* `Interface Index` — Displays the ifindex assigned to the LAG
 
-:   Displays the name assigned to the LAG.
+* `Physical Address` — Displays the Ethernet MAC address assigned to the LAG
 
-Interface Index
+* `Number of Ports` — Displays the total number of member ports that the LAG contains
 
-:   Displays the ifindex assigned to the LAG.
+* `Member Ports` — Displays list of ports part if the LAG
 
-Physical Address
+* `Blocked Ports` — Displays the list of member ports of the LAG which are blocked (dont
+    carry any traffic)
 
-:   Displays the Ethernet MAC address assigned to the LAG.
+* `Unblocked Ports` — Displays the list of member ports of the LAG which are unblocked
+    (carry all traffic)
 
-Number of Ports
+* `Learning Mode` — Displays the MAC learning mode configured on the LAG
 
-:   Displays the total number of member ports that the LAG contains.
+* `MTU` — Displays the current maximum transmission unit (MTU) of the LAG
 
-Member Ports
+* `Admin State` — Displays if the lag is administratively enabled
 
-:   Displays list of ports part if the LAG.
-
-Blocked Ports
-
-:   Displays the list of member ports of the LAG which are blocked (dont
-    carry any traffic).
-
-Unblocked Ports
-
-:   Displays the list of member ports of the LAG which are unblocked
-    (carry all traffic).
-
-Learning Mode
-
-:   Displays the MAC learning mode configured on the LAG.
-
-MTU
-
-:   Displays the current maximum transmission unit (MTU) of the LAG.
-
-Admin State
-
-:   Displays if the lag is administratively enabled.
-
-Oper State
-
-:   Displays if the lag is operational.
-```
+* `Oper State` — Displays if the lag is operational
 
 ### EXIT STATUS
 
@@ -131,7 +89,7 @@ IFINDEX | NAME  | MEMBER PORTS            | ADMIN STATE | OPER STATE
 53      | test2 | e101-004-0 e101-001-0   | down        | up
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
