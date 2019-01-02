@@ -1,7 +1,7 @@
 ### COMMAND
 
 `opx-config-log` — Configure logging and logging levels for different
-modules.
+modules
 
 ### SYNOPSIS
 
