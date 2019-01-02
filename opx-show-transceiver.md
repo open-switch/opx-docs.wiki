@@ -56,28 +56,32 @@ opx-show-transceiver [-h,--help]
 
 * `Temperature state` — Displays the alarm state of the adapter temperature: 
 
-    * `low alarm`
-    * `low warning`
-    * `nominal`
-    * `high warning`
-    * `high alarm`
+  * `low alarm`
+  * `low warning`
+  * `nominal`
+  * `high warning`
+  * `high alarm`
 
-    All temperature states are shown only if
+    
+  Temperature states are shown only if
     an adapter is present
 
 * `Voltage` — Displays the voltage of the supply to the adapter in Volts. Shown
     only if an adapter is present.
 
-Voltage state
+* `Voltage state` — Displays the alarm state of the supply voltage: 
 
-:   Displays the alarm state of the supply voltage, one of: low alarm,
-    low warning, nominal, high warning, high alarm. Shown only if an
-    adapter is present.
+  * `low alarm`
+  * `low warning`
+  * `nominal`
+  * `high warning`
+  * `high alarm`
 
-High power mode
+  Alarm states are shown only if an
+    adapter is present
 
-:   Displays whether the adapter is operating in high power mode. Shown
-    only if an adapter is present.
+* `High power mode` — Displays whether the adapter is operating in high power mode; shown
+    only if an adapter is present
 
 ### EXIT STATUS
 
@@ -140,6 +144,6 @@ Port | Present | Type                   | Vendor P/N | Serial #        | Qualifi
 31   | no      |                        |            |                 |
 32   | no      |                        |            |                 |
 ```
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
