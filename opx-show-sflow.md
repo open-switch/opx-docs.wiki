@@ -23,16 +23,12 @@ opx-show-sflow [-h,--help]
 
 ### OUTPUT
 
-* `Id` — Displays the Sflow session ID
-
-* `Direction` — Displays the direction (ingress/egress/ingress_egress) on which the
-    packet sampling is configured
-
-* `Rate` — Displays the Sampling rate; one packet out of \<Rate\> no of packets
-    to be sampled through this session
-
-* `Port` — Displays the front-panel Ethernet interface the session is enabled
-    on
+| Output | Description |
+|------------|-------------|
+| `Id` | Displays the Sflow session ID |
+| `Direction` | Displays the direction (ingress/egress/ingress_egress) on which the packet sampling is configured |
+| `Rate` | Displays the Sampling rate; one packet out of \<Rate\> no of packets to be sampled through this session |
+| `Port` | Displays the front-panel Ethernet interface the session is enabled on |
 
 ### EXIT STATUS
 
