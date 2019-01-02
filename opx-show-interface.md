@@ -33,31 +33,21 @@ opx-show-interface [-h,--help]
 
 ### OUTPUT
 
-* `Interface index` — Interface index assigned to the interface
-
-* `Enabled` — Indicates if the interface is administratively enabled
-
-* `MAC address` — Ethernet MAC address assigned to the interface
-
-* `MTU` — Current maximum transmission unit (MTU) of the interface
-
-* `FEC` — Current forward error correction (FEC) setting of the interface
-
-* `Autonegotiation` — Current link auto-negotiation setting of the interface
-
-* `Speed` — Configured link speed of the interface; shown only if auto-negotiation is off
-
-* `Duplex` — Configured link duplex of the interface; shown only if auto-negotiation is off
-
-* `Operational status` — Current operational status (such as link status) of the interface
-
-* `Supported autonegotiation` — Supported modes of auto-negotiation of the interface
-
-* `Supported speed` — List of the link speeds supported by the interface
-
-* `Current speed` — Current link speed of the interface; shown only if operational status is up
-
-* `Current duplex` — Current link duplex of the interface; shown only if operational status is up
+| Output | Description |
+|------------|-------------|
+| `Interface index` | Interface index assigned to the interface |
+| `Enabled` | Indicates if the interface is administratively enabled |
+| `MAC address` | Ethernet MAC address assigned to the interface |
+| `MTU` | Current maximum transmission unit (MTU) of the interface |
+| `FEC` | Current forward error correction (FEC) setting of the interface |
+| `Autonegotiation` | Current link auto-negotiation setting of the interface |
+| `Speed` | Configured link speed of the interface; shown only if auto-negotiation is off |
+| `Duplex` | Configured link duplex of the interface; shown only if auto-negotiation is off |
+| `Operational status` | Current operational status (such as link status) of the interface |
+| `Supported autonegotiation` | Supported modes of auto-negotiation of the interface |
+| `Supported speed` | List of the link speeds supported by the interface |
+| `Current speed` | Current link speed of the interface; shown only if operational status is up |
+| `Current duplex` | Current link duplex of the interface; shown only if operational status is up |
 
 ### EXIT STATUS
 
