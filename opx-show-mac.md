@@ -20,17 +20,14 @@ opx-show-mac [-h,--help]
 
 ### OUTPUT
 
-* `MAC Addr` — Displays the MAC address
-
-* `VLAN` — Displays the VLAN ID
-
-* `IF-Index` — Displays the kernel ifindex of the port
-
-* `Port` — Displays the front-panel Ethernet interface
-
-* `Actions` — Displays the actions (forward/drop/trap/log) for this FDB entry
-
-* `Static` — Displays whether the entry is static (true/false)
+| Output | Description |
+|------------|-------------|
+| `MAC Addr` | Displays the MAC address |
+| `VLAN` | Displays the VLAN ID |
+| `IF-Index` | Displays the kernel ifindex of the port |
+| `Port` | Displays the front-panel Ethernet interface |
+| `Actions` | Displays the actions (forward/drop/trap/log) for this FDB entry |
+| `Static` | Displays whether the entry is static (true/false) |
 
 ### EXIT STATUS
 
