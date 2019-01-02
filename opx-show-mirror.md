@@ -26,8 +26,7 @@ opx-show-mirror [-h,--help]
 | Output | Description |
 |------------|-------------|
 | `Id` | Displays the Mirroring session ID |
-| `Direction` | Displays the direction (ingress/egress/ingress_egress) on which the
-    mirroring session is configured |
+| `Direction` | Displays the direction (ingress/egress/ingress_egress) on which the mirroring session is configured |
 | `Src Intf` | Displays the port name of the source interface |
 | `Dest Intf` | Displays the port name of the destination interface |
 | `VLAN` | Displays the RSPAN VLAN ID |
