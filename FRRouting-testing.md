@@ -1,4 +1,4 @@
-OPX developers are in the process of validating FRRouting version 6.0 on OPX version 3.0.0. The following features have been tested.
+OPX developers are in the process of validating FRRouting version 6.0 on OPX version 3.1.0. The following features have been tested.
 
 | Feature | Supported? | Notes |
 |:---|:---|:---|
