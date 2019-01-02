@@ -14,21 +14,16 @@ opx-show-global-switch [-h,--help]
 
 ### OUTPUT
 
-* `ACL entry max priority` — Maximum priority of an ACL table entry
-
-* `ACL entry min priority` — Minimum priority of an ACL table entry
-
-* `ACL table max priority` — Maximum priority of an ACL table
-
-* `ACL table min priority` — Minimum priority of an ACL table
-
-* `Admin status` — Administrative status
-
-* `Bridge table size` — Bridge table size
-
-* `BST enable` — BST enable
-
-* `BST tracking mode` — BST tracking mode
+| Output| Description |
+|------------|-------------|
+| `ACL entry max priority` | Maximum priority of an ACL table entry |
+| `ACL entry min priority` | Minimum priority of an ACL table entry |
+| `ACL table max priority` | Maximum priority of an ACL table entry |
+| `ACL table min priority` | Minimum priority of an ACL table entry |
+| `Admin status` | Administrative status |
+| `Bridge table size` | Bridge table size |
+| `BST enable` | BST enable |
+| `BST tracking mode` | BST tracking mode |
 
 * `Counter refresh interval` — Counter refresh interval
 
