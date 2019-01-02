@@ -38,12 +38,8 @@ opx-show-vlan [-h,--help]
 | `Name` | Displays the name assigned to the VLAN |
 | `Interface Index` | Displays the ifindex assigned to the VLAN |
 | `Physical Address` | Displays the Ethernet MAC address assigned to the VLAN |
-| `Tagged Ports` | Displays the list of tagged member ports of the VLAN; a tagged port
-    accepts traffic for all the VLANs; it is also referred as a trunk
-    port |
-| `Untagged Ports` | Displays the list of untagged member ports of the VLAN; an untagged
-    port accepts traffic for the associated VLAN only; it is also
-    referred as an access port |
+| `Tagged Ports` | Displays the list of tagged member ports of the VLAN; a tagged port accepts traffic for all the VLANs; it is also referred as a trunk port |
+| `Untagged Ports` | Displays the list of untagged member ports of the VLAN; an untagged port accepts traffic for the associated VLAN only; it is also referred as an access port |
 | `Learning Mode` | Displays the MAC learning mode configured on the VLAN |
 | `MTU` | Displays the current maximum transmission unit (MTU) of the VLAN |
 | `Type` | Displays the type(data or management) of the VLAN |
