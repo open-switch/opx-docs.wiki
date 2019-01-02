@@ -1,33 +1,24 @@
 ### NAME
 
-`opx-show-log` — Display the Module name and the logging level enabled
+`opx-show-log` — Displays the module(s) summary and log-levels enabled
 
 ### SYNOPSIS
 
 ```
 opx-show-log [-h,--help] 
-[--module <MODULE>]
+[--module <module>]
 ```
-
-### DESCRIPTION
-
-This shows the summary of modules and the log levels enabled.
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
-
---module <MODULE>
-
-:   Pass the module name to display the log levels enabled. List of
-    modules are:
-    INTERFACE
-    ROUTE
-    NBR_MGR
-    L2MAC
+* `--module <MODULE>` — Module name to display the log-levels enabled. List of
+    modules:
+    * `INTERFACE`
+    * `ROUTE`
+    * `NBR_MGR`
+    * `L2MAC`
     NAS_L2
     SYSTEM
     NAS_OS
@@ -41,7 +32,6 @@ This shows the summary of modules and the log levels enabled.
     NAS_COM
     BOARD
     ACL
-```
 
 ### EXAMPLE
 
