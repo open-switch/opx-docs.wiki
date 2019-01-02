@@ -1,63 +1,36 @@
 ### NAME
 
-`opx-show-mac` — Display FDB configuration (single entry)
+`opx-show-mac` — Displays the current configuration of a single FDB entry if MAC and VLAN are passed
 
 ### SYNOPSIS
 
 ```
 opx-show-mac [-h,--help]
-[--mac <MAC>]
-[--vlan <VLAN>]
+[--mac <mac>]
+[--vlan <vlan>]
 ```
-
-### DESCRIPTION
-
-This command prints the current configuration of single FBD entry if MAC
-and VLAN are passed.
 
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
+* `--mac <mac>` — MAC address in : format (00:11:22:33:44:55)
 
---mac
-
-:   Specify the MAC address in : format (00:11:22:33:44:55).
-
---vlan
-
-:   Specify the VLAN id.
-```
+* `--vlan <vlan>` — VLAN ID
 
 ### OUTPUT
 
-```
-MAC Addr
+* `MAC Addr` — Displays the MAC address
 
-:   Displays the MAC address.
+* `VLAN` — Displays the VLAN ID
 
-VLAN
+* `IF-Index` — Displays the kernel ifindex of the port
 
-:   Displays the VLAN id.
+* `Port` — Displays the front-panel Ethernet interface
 
-IF-Index
+* `Actions` — Displays the actions (forward/drop/trap/log) for this FDB entry
 
-:   Displays the kernel ifindex of the port.
-
-Port
-
-:   Displays the front panel Ethernet interface
-
-Actions
-
-:   Displays the actions (forward/drop/trap/log) for this FDB entry.
-
-Static
-
-:   Displays whether the entry is static (True/False).
-```
+* `Static` — Displays whether the entry is static (true/false)
 
 ### EXIT STATUS
 
@@ -78,7 +51,7 @@ MAC Addr          | VLAN | IF-Index | Port       | Actions | Static
 
 Only single entry can be displayed when both MAC and VLAN are provided.
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
