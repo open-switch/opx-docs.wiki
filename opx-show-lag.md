@@ -37,7 +37,7 @@ opx-show-lag [-h,--help]
 | `Physical Address` | Displays the Ethernet MAC address assigned to the LAG |
 | `Number of Ports` | Displays the total number of member ports that the LAG contains |
 | `Member Ports` | Displays list of ports part if the LAG |
-| `Blocked Ports` | Displays the list of member ports of the LAG which are blocked (dont
+| `Blocked Ports` | Displays the list of member ports of the LAG which are blocked (do not
     carry any traffic) |
 | `Unblocked Ports` | Displays the list of member ports of the LAG which are unblocked
     (carry all traffic) |
