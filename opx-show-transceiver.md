@@ -43,13 +43,11 @@ opx-show-transceiver [-h,--help]
 | `Qualified` | Displays whether the adapter is qualified; shown only if an adapter is present |
 | `Temperature` | Displays the temperature of the adapter's lasers (in degrees Celsius); shown only if an adapter is present |
 | `Temperature state` | Displays the alarm state of the adapter temperature: 
-
   * `low alarm`
   * `low warning`
   * `nominal`
   * `high warning`
   * `high alarm`
-
   Temperature states are shown only if an adapter is present |
 
 * `Voltage` — Displays the voltage of the supply to the adapter in Volts. Shown
