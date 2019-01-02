@@ -1,64 +1,38 @@
-### NAME
+### COMMAND
 
-`opx-show-mirror` — Display Mirroring configuration and status
+`opx-show-mirror` — Displays the current configuration and status of mirroring sessions
 
 ### SYNOPSIS
 
 ```
 opx-show-mirror [-h,--help] 
-[--id <ID>]
+[--id <id>]
+[--port <intf>]
 [--type (span | rspan)]
 ```
 
-### DESCRIPTION
-
-This command prints the current configuration and status of Mirroring
-sessions.
-
 ### OPTIONS
 
-```
--h,--help
+* `-h,--help` — Displays help text
 
-:   Print help text.
+* `--id <id>` — Session identifier
 
---id
+* `--port <intf>` — Front-panel Ethernet interface
 
-:   Session identifier.
-
---port
-
-:   Specify front panel Ethernet interface.
-
---type
-
-:   Specify the Mirroring session type (span/rspan).
-```
+* `--type` — Mirroring session type (span/rspan)
 
 ### OUTPUT
 
-```
-Id
+* `Id` — Displays the Mirroring session ID
 
-:   Displays the Mirroring session ID.
+* `Direction` — Displays the direction (ingress/egress/ingress\_egress) on which the
+    mirroring session is configured
 
-Direction
+* `Src Intf` — Displays the port name of the source interface
 
-:   Displays the direction (ingress/egress/ingress\_egress) on which the
-    mirroring session is configured.
+* `Dest Intf` — Displays the port name of the destination interface
 
-Src Intf
-
-:   Displays the port name of the source interface.
-
-Dest Intf
-
-:   Displays the port name of the destination interface.
-
-VLAN
-
-:   Displays the RSPAN VLAN ID.
-```
+* `VLAN` — Displays the RSPAN VLAN ID
 
 ### EXIT STATUS
 
@@ -82,7 +56,7 @@ Session ID=2
         VLAN:                  600
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
