@@ -14,7 +14,7 @@ opx-show-mac [-h,--help]
 
 * `-h,--help` — Displays help text
 
-* `--mac <mac>` — MAC address in : format (00:11:22:33:44:55)
+* `--mac <mac>` — MAC address in : format (`00:11:22:33:44:55`)
 
 * `--vlan <vlan>` — VLAN ID
 
