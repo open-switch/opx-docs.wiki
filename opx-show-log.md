@@ -19,19 +19,19 @@ opx-show-log [-h,--help]
     * `ROUTE`
     * `NBR_MGR`
     * `L2MAC`
-    NAS_L2
-    SYSTEM
-    NAS_OS
-    NETLICAST_SNOOP
-    QOS
-    NDI
-    CPS-EVT
-    DSAPI
-    CPS
-    PAS
-    NAS_COM
-    BOARD
-    ACL
+    * `NAS_L2`
+    * `SYSTEM`
+    * `NAS_OS`
+    * `NETLICAST_SNOOP`
+    * `QOS`
+    * `NDI`
+    * `CPS-EVT`
+    * `DSAPI`
+    * `CPS`
+    * `PAS`
+    * `NAS_COM`
+    * `BOARD`
+    * `ACL`
 
 ### EXAMPLE
 
@@ -40,7 +40,7 @@ $ opx-show-log <enter>
 $ opx-show-log --module INTERFACE
 ```
 
-### REPORTING BUGS
+### REPORT BUGS
 
 To report any OPX software bugs, see [Report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs).
 
