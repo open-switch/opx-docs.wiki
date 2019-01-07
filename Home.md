@@ -10,7 +10,6 @@
 - [Install OPX on Dell EMC ON-series platforms](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-EMC-ON-series-platforms)
 - [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
 - [OPX package operation](https://github.com/open-switch/opx-docs/wiki/OPX-package-operation)
-- [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands)
 - [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 
 ### Build
@@ -19,6 +18,7 @@
 - [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 
 ### Configure
+- [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands)
 - [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
   - [Interfaces](https://github.com/open-switch/opx-docs/wiki/Interfaces)
   - [Layer 2 bridging](https://github.com/open-switch/opx-docs/wiki/Layer-2)
