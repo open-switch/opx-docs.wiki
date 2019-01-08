@@ -34,21 +34,13 @@ opx-config-global-switch [-h,--help]
 | `--ecmp-hash-alg (crc \| random \| xor)` | Sets ECMP hash algorithm |
 | `--ecmp-hash-seed <seed>` | Sets ECMP hash algorithm seed value; must be a decimal integer |
 | `--ecmp-hash-fields <fields>` | Sets frame fields used for ECMP hash; comma-separated list of one or more of `dest-ip`,  `dest-mac`, `l4-dest-port`, `l4-src-port`, `src-mac`, `vlan-id`, `ethertype`, `ip-protocol`, `in-port`, `src-ip` |
-
-* `--mac-age-time <time>` — Sets aging timeout for MAC addresses (in seconds); must be a decimal integer
-
-* `--default-vlan-id <vid>` — Sets VLAN ID assigned to inbound frames which are not tagged; must be
-    a decimal integer in the range 1 to 4095
-
-* `--disable-default-vlan (on | off)` — Disables default VLAN
-
-* `--default-mac-addr <macaddr>` — Sets default MAC address; must be a set of six colon-separated hex octets
-
-* `--counter-refresh <time>` — Sets time interval for refreshing statistics counters (in seconds); must be a decimal integer
-
-* `--uft-mode (default| scaled-L2 | scaled-L3-hosts | scaled-L3-routes)` — Sets unified forwarding table mode
-
-* `--next-profile <profile>` — Switch profile used at next boot; must be a supported profile
+| `--mac-age-time <time>` | Sets aging timeout for MAC addresses (in seconds); must be a decimal integer |
+| `--default-vlan-id <vid>` | Sets VLAN ID assigned to inbound frames which are not tagged; must be a decimal integer in the range 1 to 4095 |
+| `--disable-default-vlan (on \| off)` | Disables default VLAN |
+| `--default-mac-addr <macaddr>` | Sets default MAC address; must be a set of six colon-separated hex octets |
+| `--counter-refresh <time>` | Sets time interval for refreshing statistics counters (in seconds); must be a decimal integer |
+| `--uft-mode (default \| scaled-L2 \| scaled-L3-hosts \| scaled-L3-routes)` | Sets unified forwarding table mode |
+| `--next-profile <profile>` | Switch profile used at next boot; must be a supported profile |
 
 > **Note that not all options are available on all platforms**.
 
