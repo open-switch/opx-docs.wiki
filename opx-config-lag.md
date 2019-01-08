@@ -37,26 +37,12 @@ opx-config-lag [-h,--help]
 || `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0` |
 || `e101-001-0,e101-004-0..e101-006-0` — expands to `e101-001-0,e101-004-0,e101-005-0,e101-006-0` |
 || If the port list is not specified, all Ethernet front-panel ports are configured. |
-
-* `--unblockedports <port-list>` — List of front-panel Ethernet ports to configure as
-    unblocked ports. An unblocked port is a member port of the LAG that
-    would allow the traffic to flow through it. `<port-list>` is a
-    comma-separated list of single or a range of interfaces. Each range
-    is either a single interface, or a pair of interfaces of the form
-    `<from..to>`, which specifies all interfaces from `<from>` to `<to>`
-    inclusive. Examples:
-
-    `e101-001-0` — expands to `e101-001-0`
-
-    `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0`
-
-    `e101-001-0,e101-004-0..e101-006-0` — expands to
-    `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
-
-    If the port list is not specified, all Ethernet front-panel ports are
-    configured.
-
-* `--enable | --disable` — Sets the admin status (enable or disable) of the LAG
+| `--unblockedports <port-list>` | List of front-panel Ethernet ports to configure as unblocked ports. An unblocked port is a member port of the LAG that would allow the traffic to flow through it. `<port-list>` is a comma-separated list of single or a range of interfaces. Each range is either a single interface, or a pair of interfaces of the form `<from..to>`, which specifies all interfaces from `<from>` to `<to>` inclusive. Examples: |
+|| `e101-001-0` — expands to `e101-001-0` |
+|| `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0` |
+|| `e101-001-0,e101-004-0..e101-006-0` — expands to `e101-001-0,e101-004-0,e101-005-0,e101-006-0` |
+|| If the port list is not specified, all Ethernet front-panel ports are configured. |
+| `--enable \| --disable` | Sets the admin status (enable or disable) of the LAG |
 
 ### EXIT STATUS
 
