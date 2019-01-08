@@ -15,43 +15,14 @@ opx-configure-log [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `enable` — Enables logging for a module
-
-* `disable` — Disables logging for a module
-
-* `--module <MODULE>` — Enables/disables logging for a module; list of modules:
-    * `INTERFACE`
-    * `ROUTE`
-    * `NBR_MGR`
-    * `L2MAC`
-    * `NAS_L2`
-    * `SYSTEM`
-    * `NAS_OS`
-    * `NETLICAST_SNOOP`
-    * `QOS`
-    * `NDI`
-    * `CPS-EVT`
-    * `DSAPI`
-    * `CPS`
-    * `PAS`
-    * `NAS_COM`
-    * `BOARD`
-    * `ACL`
-
-* `--level <LogLevel>` — Enables/disables logging for a module with the log-level; all levels are enabled if the level argument is not specified; list of log-levels:
-    * `info`
-    * `notice`
-    * `warning`
-    * `critical`
-    * `error`
-    * `debug`
-    * `emerg`
-    * `alert`
-
-* `--d` — Displays the logging modules enabled/disabled and the log-level
-    information
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `enable` | Enables logging for a module |
+| `disable` | Disables logging for a module |
+| `--module <MODULE>` | Enables/disables logging for a module; list of modules: `INTERFACE`, `ROUTE`, `NBR_MGR`, `L2MAC`, `NAS_L2`, `SYSTEM`, `NAS_OS`, `NETLICAST_SNOOP`, `QOS`, `NDI`, `CPS-EVT`, `DSAPI`, `CPS`, `PAS`, `NAS_COM`, `BOARD`, `ACL` |
+| `--level <LogLevel>` | Enables/disables logging for a module with the log-level; all levels are enabled if the level argument is not specified; list of log-levels: `info`, `notice`, `warning`, `critical`, `error`, `debug`, `emerg`, `alert` |
+| `--d` | Displays the logging modules enabled/disabled and the log-level information |
 
 ### EXAMPLE
 
