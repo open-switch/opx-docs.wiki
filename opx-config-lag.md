@@ -26,30 +26,17 @@ opx-config-lag [-h,--help]
 | `add` | Adds some blocked or unblocked port(s) to the port-list of a LAG |
 | `remove` | Removes some blocked or unblocked port(s) from the port-list of a LAG |
 | `--name <NAME>` | Name of the LAG |
-| `--mac-learn-mode (drop \| disable \| hw \| cpu_trap \| cpu_log)` | MAC learning mode of the LAG; takes one of the five possible values; by default it is set to 'disable'. |
+| `--mac-learn-mode (drop \| disable \| hw \| cpu_trap \| cpu_log)` | MAC learning mode of the LAG; takes one of the five possible values; by default it is set to `disable`. |
 ||`drop` — Drops packets with unknown source MAC address; do not learn, do not forward |
 ||`disable` — Do not learn new source MAC address; forward based on destination MAC |
 || `hw` — Hardware learning; learn source MAC address; forward based on destination |
 || `cpu_trap` — Trap packets with unknown source MAC address to CPU; do not learn; do not forward |
 || `cpu_log` — Trap packets with unknown source MAC address to CPU; do not learn; forward based on destination MAC |
-
-* `--blockedports <port-list>` — List of front-panel Ethernet ports to configure as blocked
-    ports. A blocked port is a member port of the LAG that would not
-    allow the traffic to flow through it. `<port-list>` is a
-    comma-separated list of single or a range of interfaces. Each range
-    is either a single interface, or a pair of interfaces of the form
-    `<from..to>`, which specifies all interfaces from `<from>` to `<to>`
-    inclusive. Examples:
-
-    `e101-001-0` — expands to `e101-001-0`
-
-    `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0`
-
-    `e101-001-0,e101-004-0..e101-006-0` — expands to
-    `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
-
-    If the port list is not specified, all Ethernet front-panel ports are
-    configured.
+| `--blockedports <port-list>` | List of front-panel Ethernet ports to configure as blocked ports. A blocked port is a member port of the LAG that would not allow the traffic to flow through it. `<port-list>` is a comma-separated list of single or a range of interfaces. Each range is either a single interface, or a pair of interfaces of the form `<from..to>`, which specifies all interfaces from `<from>` to `<to>` inclusive. Examples: |
+|| `e101-001-0` — expands to `e101-001-0` |
+|| `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0` |
+|| `e101-001-0,e101-004-0..e101-006-0` — expands to `e101-001-0,e101-004-0,e101-005-0,e101-006-0` |
+|| If the port list is not specified, all Ethernet front-panel ports are configured. |
 
 * `--unblockedports <port-list>` — List of front-panel Ethernet ports to configure as
     unblocked ports. An unblocked port is a member port of the LAG that
