@@ -29,10 +29,9 @@ opx-config-lag [-h,--help]
 | `--mac-learn-mode (drop \| disable \| hw \| cpu_trap \| cpu_log)` | MAC learning mode of the LAG; takes one of the five possible values; by default it is set to 'disable'. |
 ||`drop` — Drops packets with unknown source MAC address; do not learn, do not forward |
 ||`disable` — Do not learn new source MAC address; forward based on destination MAC |
-`hw` — Hardware learning; learn source MAC address; forward based on destination; `cpu_trap` — Trap packets with unknown source MAC address to CPU; do not learn; do not forward |
-
-    * `cpu_log` — Trap packets with unknown source MAC address to CPU; do not
-    learn; forward based on destination MAC
+|| `hw` — Hardware learning; learn source MAC address; forward based on destination |
+|| `cpu_trap` — Trap packets with unknown source MAC address to CPU; do not learn; do not forward |
+|| `cpu_log` — Trap packets with unknown source MAC address to CPU; do not learn; forward based on destination MAC |
 
 * `--blockedports <port-list>` — List of front-panel Ethernet ports to configure as blocked
     ports. A blocked port is a member port of the LAG that would not
