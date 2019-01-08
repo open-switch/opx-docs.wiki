@@ -27,27 +27,13 @@ opx-config-global-switch [-h,--help]
 | Option | Description |
 |------------|-------------|
 | `-h,--help` | Displays help text |
-| `--switch-mode (store-and-forward  cut-through)` | Sets switch forwarding mode |
+| `--switch-mode (store-and-forward \| cut-through)` | Sets switch forwarding mode |
 | `--lag-hash-alg (crc \| random \| xor)` | Sets LAG hash algorithm |
 | `--lag-hash-seed <seed>` | Sets LAG hash algorithm seed value; must be a decimal integer |
 | `--lag-hash-fields <fields>` | Sets frame fields used for LAG hash; comma-separated list of one or more of `dest-ip`, `dest-mac`, `l4-dest-port`, `l4-src-port`, `src-mac`, `vlan-id`, `ethertype`, `ip-protocol`, `in-port`, `src-ip` |
-
-* `--ecmp-hash-alg (crc | random | xor)` — Sets ECMP hash algorithm
-
-* `--ecmp-hash-seed <seed>` — Sets ECMP hash algorithm seed value; must be a decimal integer
-
-* `--ecmp-hash-fields <fields>` — Sets frame fields used for ECMP hash; comma-separated list of one or
-    more of: 
-    * `dest-ip`
-    * `dest-mac`
-    * `l4-dest-port`
-    * `l4-src-port`
-    * `src-mac`
-    * `vlan-id`
-    * `ethertype`
-    * `ip-protocol`
-    * `in-port`
-    * `src-ip`
+| `--ecmp-hash-alg (crc \| random \| xor)` | Sets ECMP hash algorithm |
+| `--ecmp-hash-seed <seed>` | Sets ECMP hash algorithm seed value; must be a decimal integer |
+| `--ecmp-hash-fields <fields>` | Sets frame fields used for ECMP hash; comma-separated list of one or more of `dest-ip`,  `dest-mac`, `l4-dest-port`, `l4-src-port`, `src-mac`, `vlan-id`, `ethertype`, `ip-protocol`, `in-port`, `src-ip` |
 
 * `--mac-age-time <time>` — Sets aging timeout for MAC addresses (in seconds); must be a decimal integer
 
