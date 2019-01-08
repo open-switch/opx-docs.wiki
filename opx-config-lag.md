@@ -17,34 +17,16 @@ opx-config-lag [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `create` — Creates a new LAG
-
-* `delete` — Deletes an existing LAG
-
-* `set` — Sets the ports (blocked and unblocked), admin status and MAC learning
-    mode of a LAG, to the given value(s)
-
-* `add` — Adds some blocked or unblocked port(s) to the port-list of a LAG
-
-* `remove` — Removes some blocked or unblocked port(s) from the port-list of a LAG
-
-* `--name <NAME>` — Name of the LAG
-
-* `--mac-learn-mode (drop | disable | hw | cpu_trap | cpu_log)` — MAC learning mode of the LAG; takes one of the five possible values; by default it is set to 'disable'
-
-    * `drop` — Drops packets with unknown source MAC address; do not learn, do
-    not forward
-
-    * `disable` — Do not learn new source MAC address; forward based on
-    destination MAC
-
-    * `hw` — Hardware learning; learn source MAC address; forward based on
-    destination
-
-    * `cpu_trap` — Trap packets with unknown source MAC address to CPU; do
-    not learn; do not forward
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `create` | Creates a new LAG |
+| `delete` | Deletes an existing LAG |
+| `set` | Sets the ports (blocked and unblocked), admin status and MAC learning mode of a LAG, to the given value(s) |
+| `add` | Adds some blocked or unblocked port(s) to the port-list of a LAG |
+| `remove` | Removes some blocked or unblocked port(s) from the port-list of a LAG |
+| `--name <NAME>` | Name of the LAG |
+| `--mac-learn-mode (drop \| disable \| hw \| cpu_trap \| cpu_log)` | MAC learning mode of the LAG; takes one of the five possible values; by default it is set to 'disable'. `drop` — Drops packets with unknown source MAC address; do not learn, do not forward; `disable` — Do not learn new source MAC address; forward based on destination MAC; `hw` — Hardware learning; learn source MAC address; forward based on destination; `cpu_trap` — Trap packets with unknown source MAC address to CPU; do not learn; do not forward |
 
     * `cpu_log` — Trap packets with unknown source MAC address to CPU; do not
     learn; forward based on destination MAC
