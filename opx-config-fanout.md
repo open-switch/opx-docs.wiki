@@ -13,8 +13,10 @@ opx-config-fanout [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-* `portID <mode> <interface_speed>` — Sets the port mode and interface speed to fanout or fanin during switch operation
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `portID <mode> <interface_speed>` | Sets the port mode and interface speed to fanout or fanin during switch operation |
 
 ### EXAMPLES
 
