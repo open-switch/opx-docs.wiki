@@ -12,9 +12,10 @@ opx-config-beacon [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--port <port-list>` — Front-panel Ethernet interface(s) to configure; a
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--port <port-list>` | Front-panel Ethernet interface(s) to configure; a
     `<port-list>` is a comma-separated list of 1 one more ranges. Each
     range is either a single interface, or a pair of interfaces of the
     form `<from..to>`, which specifies all interfaces from <from> to
@@ -27,7 +28,7 @@ opx-config-beacon [-h,--help]
     `e101-001-0,e101-004-0..e101-006-0` — expands to
     `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
 
-    If the port list is not specified, the chassis beacon LED is set.
+    If the port list is not specified, the chassis beacon LED is set. |
 
 ### EXIT STATUS
 
