@@ -13,13 +13,12 @@ opx-show-vrf [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--name <vrf>` — Displays ports and routes present in given VRF name
-
-* `--list` — Displays existing VRF names
-
-* `--summary` — Displays VRF name and ports present in it
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--name <vrf>` | Displays ports and routes present in given VRF name |
+| `--list` | Displays existing VRF names |
+| `--summary` | Displays VRF name and ports present |
 
 ### EXAMPLE
 
