@@ -14,13 +14,12 @@ opx-config-route [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--vrf_name <vrf>` — VRF name
-
-* `--nh <next-hop-address>` — Next-hop address
-
-* `--dst <destination-address>` — Destination address
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--vrf_name <vrf>` | VRF name |
+| `--nh <next-hop-address>` | Next-hop address |
+| `--dst <destination-address>` | Destination address |
 
 ### EXIT STATUS
 
