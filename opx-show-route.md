@@ -11,9 +11,10 @@ opx-config-route [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--vrf_name <vrf>` — VRF name
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--vrf_name <vrf>` | VRF name |
 
 ### EXAMPLE
 
