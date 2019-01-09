@@ -5,7 +5,7 @@
 ### SYNOPSIS
 
 ```
-opx-config-route [-h,--help]
+opx-config-vrf [-h,--help]
 [create | delete | add | remove] 
 [--name <vrf>] 
 [--ports <port-names>]
