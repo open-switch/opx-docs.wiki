@@ -14,18 +14,13 @@ opx-show-lag [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--id <id>` — Displays configuration and status information of the LAG having the
-    given ID
-
-* `--name <name>` — Displays the configuration and status information of the LAG having the
-    given name
-
-* `--ifindex <ifindex>` — Displays the configuration and status information of the LAG having the
-    given ifindex
-
-* `--summary` — Displays a summary table, with each LAG on a single line
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--id <id>` | Displays configuration and status information of the LAG having the given ID |
+| `--name <name>` | Displays the configuration and status information of the LAG having the given name |
+| `--ifindex <ifindex>` | Displays the configuration and status information of the LAG having the given ifindex |
+| `--summary` | Displays a summary table, with each LAG on a single line |
 
 ### OUTPUT
 
