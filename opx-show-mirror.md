@@ -13,13 +13,12 @@ opx-show-mirror [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--id <id>` — Session identifier
-
-* `--port <intf>` — Front-panel Ethernet interface
-
-* `--type` — Mirroring session type (span/rspan)
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--id <id>` | Session identifier |
+| `--port <intf>` | Front-panel Ethernet interface |
+| `--type` | Mirroring session type (span/rspan) |
 
 ### OUTPUT
 
