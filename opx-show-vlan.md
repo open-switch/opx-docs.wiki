@@ -15,20 +15,14 @@ opx-show-vlan [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--id <id>` — Displays configuration information of the VLAN having the given ID
-
-* `--name <name>` — Displays configuration information of the VLAN having the given
-    name
-
-* `--ifindex <ifindex>` — Displays configuration information of the VLAN having the given
-    ifindex
-
-* `--type <type>` — Displays configuration information of the VLAN(s) having the given
-    type (data or management)
-
-* `--summary` — Displays a summary table, with each VLAN on a single line
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--id <id>` | Displays configuration information of the VLAN having the given ID |
+| `--name <name>` | Displays configuration information of the VLAN having the given name |
+| `--ifindex <ifindex>` | Displays configuration information of the VLAN having the given ifindex |
+| `--type <type>` | Displays configuration information of the VLAN(s) having the given type (data or management) |
+| `--summary` | Displays a summary table, with each VLAN on a single line |
 
 ### OUTPUT
 
