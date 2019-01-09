@@ -12,23 +12,15 @@ opx-show-transceiver [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--port <port-list>` — Front-panel port to display; a `<port-list>` is a
-    comma-separated list of one more ranges. Each range is either a
-    single port, or a pair of ports of the form `<from..to>`, which
-    specifies all ports from `<from>` to `<to>` inclusive. Examples:
-
-    `1` — expands to `1`
-
-    `1,10` — expands to `1,10`
-
-    `1,4..6` — expands to `1,4,5,6`
-
-    If the port list is not specified, all front-panel optical transceiver
-    ports are shown.
-
-* `--summary` — Displays a summary table, with each port on a single line
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--port <port-list>` | Front-panel port to display; a `<port-list>` is a comma-separated list of one more ranges. Each range is either a single port, or a pair of ports of the form `<from..to>`, which specifies all ports from `<from>` to `<to>` inclusive. Examples: |
+|| `1` — expands to `1` |
+|| `1,10` — expands to `1,10` |
+|| `1,4..6` — expands to `1,4,5,6` |
+|| If the port list is not specified, all front-panel optical transceiver ports are shown |
+| `--summary` | Displays a summary table, with each port on a single line |
 
 ### OUTPUT
 
