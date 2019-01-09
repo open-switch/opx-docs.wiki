@@ -13,19 +13,15 @@ opx-config-vrf [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `create` — Creates a new VRF
-
-* `delete` — Deletes an existing VRF
-
-* `add` — Adds port(s) to the port-list of a VRF
-
-* `remove` — Removes port(s) from the port-list of a VRF
-
-* `--name <vrf>` — VRF name
-
-* `--ports <port-names>` — Ports to be part of VRF
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `create` | Creates a new VRF |
+| `delete` | Deletes an existing VRF |
+| `add` | Adds port(s) to the port-list of a VRF |
+| `remove` | Removes port(s) from the port-list of a VRF |
+| `--name <vrf>` | VRF name |
+| `--ports <port-names>` | Ports to be part of VRF |
 
 ### EXIT STATUS
 
