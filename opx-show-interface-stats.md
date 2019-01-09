@@ -12,24 +12,15 @@ opx-show-interface-stats [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--port <port-list>` — Specify front-panel Ethernet interface(s) to display; a `<port-list>` is
-    a comma-separated list of 1 one more ranges; each range is either a
-    single interface, or a pair of interfaces of the form `<from..to>`,
-    which specifies all interfaces from `<from>` to `<to>` inclusive. Examples:
-
-    `e101-001-0` — expands to `e101-001-0`
-
-    `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0`
-
-    `e101-001-0,e101-004-0..e101-006-0` — expands to
-    `e101-001-0,e101-004-0,e101-005-0,e101-006-0`
-
-    If the port list is not specified, all Ethernet front-panel ports are
-    shown.
-
-* `--nonzero` — Display only those counters that are not zero
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--port <port-list>` | Specify front-panel Ethernet interface(s) to display; a `<port-list>` is a comma-separated list of one more ranges; each range is either a single interface, or a pair of interfaces of the form `<from..to>`, which specifies all interfaces from `<from>` to `<to>` inclusive. Examples: |
+|| `e101-001-0` — expands to `e101-001-0` |
+|| `e101-001-0,e101-010-0` — expands to `e101-001-0,e101-010-0` |
+|| `e101-001-0,e101-004-0..e101-006-0` — expands to `e101-001-0,e101-004-0,e101-005-0,e101-006-0` |
+|| If the port list is not specified, all Ethernet front-panel ports are shown |
+| `--nonzero` | Display only those counters that are not zero |
 
 ### STATISTICS COUNTERS
 
