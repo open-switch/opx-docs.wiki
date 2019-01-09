@@ -10,7 +10,9 @@ opx-show-global-switch [-h,--help]
 
 ### OPTION
 
-`-h,--help` — Print help text
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
 
 ### OUTPUT
 
