@@ -11,27 +11,10 @@ opx-show-log [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--module <MODULE>` — Module name to display the log-levels enabled. List of
-    modules:
-    * `INTERFACE`
-    * `ROUTE`
-    * `NBR_MGR`
-    * `L2MAC`
-    * `NAS_L2`
-    * `SYSTEM`
-    * `NAS_OS`
-    * `NETLICAST_SNOOP`
-    * `QOS`
-    * `NDI`
-    * `CPS-EVT`
-    * `DSAPI`
-    * `CPS`
-    * `PAS`
-    * `NAS_COM`
-    * `BOARD`
-    * `ACL`
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--module <MODULE>` | Module name to display the log-levels enabled. List of modules: `INTERFACE`, `ROUTE`, `NBR_MGR`, `L2MAC`, `NAS_L2`, `SYSTEM`, `NAS_OS`, `NETLICAST_SNOOP`, `QOS`, `NDI`, `CPS-EVT`, `DSAPI`, `CPS`, `PAS`, `NAS_COM`, `BOARD`, `ACL` |
 
 ### EXAMPLE
 
