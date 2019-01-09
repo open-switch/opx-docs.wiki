@@ -15,16 +15,13 @@ opx-configure-sflow [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--port <port>` — Front-panel Ethernet interface to configure
-
-* `--direction (ingress | egress | ingress_egress)` — Packet sampling direction
-
-* `--rate <rate>` — Sampling rate; one packet out of number of
-    packets to be sampled through this session
-
-* `--id <id>` — Session ID
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--port <port>` | Front-panel Ethernet interface to configure |
+| `--direction (ingress \| egress \| ingress_egress)` | Packet sampling direction |
+| `--rate <rate>` | Sampling rate; one packet out of number of packets to be sampled through this session |
+| `--id <id>` | Session ID |
 
 ### EXIT STATUS
 
