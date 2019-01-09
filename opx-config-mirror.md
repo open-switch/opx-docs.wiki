@@ -17,26 +17,15 @@ opx-configure-mirror [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--src_intf <src_intf>` — Port name (such as front panel Ethernet interface) as the
-    source interface for this mirroring session
-
-* `--dest_intf <dest_intf>` — Port name (such as front-panel Ethernet interface) as the
-    destination interface for this mirroring session
-
-* `--direction (ingress | egress | ingress_egress)` — Direction for the mirroring session
-
-* `--id <id>` — Session ID for updating a mirroring session
-
-* `--vlan <vlan>` — VLAN for RSPAN session; this VLAN has special properties
-    and cannot be assigned to any access ports; it works by mirroring
-    the traffic from the source ports of an RSPAN session onto a VLAN
-    that is dedicated for the RSPAN session; this VLAN is then trunked
-    to other switches, allowing the RSPAN session traffic to be
-    transported across multiple switches
-
-* `--type (span | rspan)` — Mirroring session type
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--src_intf <src_intf>` | Port name (such as front-panel Ethernet interface) as the source interface for this mirroring session |
+| `--dest_intf <dest_intf>` | Port name (such as front-panel Ethernet interface) as the destination interface for this mirroring session |
+| `--direction (ingress \| egress \| ingress_egress)` | Direction for the mirroring session |
+| `--id <id>` | Session ID for updating a mirroring session |
+| `--vlan <vlan>` | VLAN for RSPAN session; this VLAN has special properties and cannot be assigned to any access ports; it works by mirroring the traffic from the source ports of an RSPAN session onto a VLAN that is dedicated for the RSPAN session; this VLAN is then trunked to other switches, allowing the RSPAN session traffic to be transported across multiple switches |
+| `--type (span \| rspan)` | Mirroring session type |
 
 ### EXIT STATUS
 
