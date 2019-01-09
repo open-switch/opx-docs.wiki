@@ -13,13 +13,12 @@ opx-show-sflow [-h,--help]
 
 ### OPTIONS
 
-* `-h,--help` — Displays help text
-
-* `--id <id>` — Session identifier
-
-* `--port <intf>` — Front-panel Ethernet interface
-
-* `--direction` — Direction (ingress/egress/ingress_egress)
+| Option | Description |
+|------------|-------------|
+| `-h,--help` | Displays help text |
+| `--id <id>` | Session identifier |
+| `--port <intf>` | Front-panel Ethernet interface |
+| `--direction` | Direction (ingress/egress/ingress_egress) |
 
 ### OUTPUT
 
