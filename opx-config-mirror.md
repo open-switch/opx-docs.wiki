@@ -6,7 +6,7 @@ session.
 ### SYNOPSIS
 
 ```
-opx-configure-mirror [-h,--help]
+opx-config-mirror [-h,--help]
 [--src_intf <src_intf>] 
 [--dest_intf <dest_intf>] 
 [--direction (ingress | egress | ingress_egress)] 
