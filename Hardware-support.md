@@ -19,6 +19,6 @@ This information describes the OPX hardware support.
 | 10G | Dell EMC | S4128F-ON | 28x10GBase-T; 2x40G-QSFP+; 2x100G-QFSP28 | Broadcom Maverick | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
 | 10G | Dell EMC | S4112T-ON | 12x10G-SFP+ | Broadcom Maverick | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
 | 10G | Dell EMC | S4112F-ON | 12x10GBase-T | Broadcom Maverick | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
-| 10G | Dell EMC | S4048T-ON | 48x10G-T; 6x40G-QSFP+ | Broadcom Trident 2+| [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
-| 10G | Dell EMC | S4048-ON | 48x10G-SFP+; 6x40G-QSFP+ | Broadcom Trident 2 | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
-| 1G | Dell EMC | S3048-ON | 48x1G-T; 4x10G-SFP+ | Broadcom Helix 4| [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
+| 10G | Dell EMC | S4048T-ON | 48x10G-T; 6x40G-QSFP+ | Broadcom Trident2+| [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
+| 10G | Dell EMC | S4048-ON | 48x10G-SFP+; 6x40G-QSFP+ | Broadcom Trident2 | [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
+| 1G | Dell EMC | S3048-ON | 48x1G-T; 4x10G-SFP+ | Broadcom Helix4| [3.1.0](http://archive.openswitch.net/installers/3.1.0/Dell-EMC/PKGS_OPX-3.1.0-installer-x86_64.bin) |
