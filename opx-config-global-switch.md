@@ -1,6 +1,6 @@
 ### COMMAND
 
-`opx-config-global-switch` — Sets various attributes of the front-panel Ethernet interface.
+`opx-config-global-switch` — Configure global attributes of the switch.
 
 ### SYNOPSIS
 
