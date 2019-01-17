@@ -1,6 +1,6 @@
 ### COMMAND
 
-`opx-config-lag` — Creates and deletes a LAG, and configures various attributes
+`opx-config-lag` — Creates and deletes a link aggregation group (LAG), and configures various attributes
 of a LAG.
 
 ### SYNOPSIS
