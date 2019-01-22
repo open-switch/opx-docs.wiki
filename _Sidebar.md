@@ -19,7 +19,7 @@
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
   * [RADIUS](https://github.com/open-switch/opx-docs/wiki/RADIUS)
   * [TACACS+](https://github.com/open-switch/opx-docs/wiki/TACACS)
-  * [VRF](https://github.com/open-switch/opx-docs/wiki/FRRouting)
+  * [VRF](https://github.com/open-switch/opx-docs/wiki/VRF)
   * [ZTP](https://github.com/open-switch/opx-docs/wiki/Zero-touch-provisioning)
   * [Porting guide](https://github.com/open-switch/opx-docs/wiki/OPX-porting-guide)
 * **Develop**
