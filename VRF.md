@@ -40,7 +40,69 @@ Key: 1.292.44.2883617.2883612.2883613.
 ni/network-instances/network-instance/name = blue
 Key: 1.292.44.2883617.2883612.2883613.
 ni/network-instances/network-instance/name = default
-root@OPX:~#
 ```
 
-## CPS commands
+### CPS commands
+
+Although not recommended, these example show how to setup VRF using CPS commands.
+
+#### Create a Management VRF with one interface and separate blue VRF
+
+```
+root@OPX:~# cps_set_oid.py -oper create ni/if/interfaces/interface ni/if/interfaces/interface/bind-ni-name="blue"
+root@OPX:~#
+root@OPX:~# cps_set_oid.py -oper create ni/if/interfaces/interface ni/if/interfaces/interface/bind-ni-name="management" if/interfaces/interface/name="e101-002-0"
+Success
+Key: 1.292.44.2883617.2883612.2883613.
+vrf-mgmt/ni/if/interfaces/interface/ifname = e101-002-0
+vrf-mgmt/ni/if/interfaces/interface/mac-addr = 00:0c:29:df:84:a5
+if/interfaces/interface/name = e101-002-0
+vrf-mgmt/ni/if/interfaces/interface/ifindex = 14
+cps/object-group/return-code = 0
+ni/if/interfaces/interface/bind-ni-name = management
+```
+
+#### Add additional interface to the Management VRF and setup IP address
+
+```
+root@OPX:~# cps_set_oid.py -oper create base-ip/ipv4/address base-ip/ipv4/vrf-name="management" base-ip/ipv4/name="e101-001-0" base-ip/ipv4/address/prefix-length=16 base-ip/ipv4/address/ip=0a0b4618
+```
+
+#### Query the Management VRF
+
+```
+root@OPX:~# cps_get_oid.py -qua target ni/network-instances ni/network-instances/network-instance/name="management"
+
+============ni/network-instances==========
+
+ni/network-instances/network-instance/name = management
+```
+
+#### Query all VRFs
+
+```
+root@OPX:~# cps_get_oid.py -qua target ni/network-instances
+
+============ni/network-instances==========
+
+ni/network-instances/network-instance/name = management
+------------------------------------------------
+ni/network-instances/network-instance/name = blue
+------------------------------------------------
+ni/network-instances/network-instance/name = default
+------------------------------------------------
+```
+
+## View VRF info with Linux tools
+
+You can use Linux tools to view VRF information since they are just network namespaces. Do not use Linux tools to manipulate the VRF - use the VRF configuration script.
+
+#### View list of namespaces (VRFs)
+
+```
+root@OPX:~# ip netns list
+blue (id: 1)
+default
+management (id: 1024)
+vportnetns
+```
