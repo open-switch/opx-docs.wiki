@@ -1,4 +1,4 @@
-OPX currently uses the Linux kernel’s network namespace to create VRFs. As a result of this approach, isolation extends beyond Layer 3 (L3). Using namespace also isolates interfaces to a particular namespace - separate processes may need to be created for monitoring services so they monitor their own individual namespace.
+OPX currently uses the Linux kernel’s network namespace to create VRFs. As a result of this approach, isolation extends beyond Layer 3 (L3). Using namespace also isolates interfaces to a particular namespace — separate processes may need to be created for monitoring services so they monitor their own individual namespace.
 
 ## Usage
 
@@ -95,7 +95,7 @@ ni/network-instances/network-instance/name = default
 
 ## View VRF info with Linux tools
 
-You can use Linux tools to view VRF information since they are just network namespaces. Do not use Linux tools to manipulate the VRF - use the VRF configuration script.
+You can use Linux tools to view VRF information since they are just network namespaces. Do not use Linux tools to manipulate the VRF — use the VRF configuration script.
 
 #### View list of namespaces (VRFs)
 
