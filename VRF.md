@@ -44,7 +44,7 @@ ni/network-instances/network-instance/name = default
 
 ### CPS commands
 
-Although not recommended, these example show how to setup VRF using CPS commands.
+These example show how to setup VRF using CPS commands.
 
 #### Create a Management VRF with one interface and separate blue VRF
 
