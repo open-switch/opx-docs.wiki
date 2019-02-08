@@ -87,6 +87,7 @@
 ### Resources
 - Join [Rocket.Chat conversation](https://chat.openswitch.net)
 - Join [mailing list](mailto:ops-dev@lists.openswitch.net)
+- [Software downloads](http://archive.openswitch.net/)
 
 ### Videos
 - [Keynote: Open Networking 2.0 - Raising the Game for the Networking Industry](https://youtu.be/Eozh9dErmxc), ONS 2018
