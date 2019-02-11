@@ -87,7 +87,7 @@
 ### Resources
 - Join [Rocket.Chat conversation](https://chat.openswitch.net)
 - Join [mailing list](mailto:ops-dev@lists.openswitch.net)
-- [Software downloads](http://archive.openswitch.net/)
+- [OPX 3.1.0 release notes](http://archive.openswitch.net/docs/3.1.0/openswitch_opx_310_rel_notes.pdf)
 
 ### Videos
 - [Keynote: Open Networking 2.0 - Raising the Game for the Networking Industry](https://youtu.be/Eozh9dErmxc), ONS 2018
