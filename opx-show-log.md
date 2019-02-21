@@ -19,7 +19,7 @@ opx-show-log [-h,--help]
 ### EXAMPLE
 
 ```
-$ opx-show-log <enter>
+$ opx-show-log
 $ opx-show-log --module INTERFACE
 ```
 
