@@ -53,9 +53,18 @@ Otherwise, the exit status is 0.
 
 ### EXAMPLE
 
+#### Create LAG
 ```
 $ opx-config-lag create --name lag1 --blockedports e101-002-0 --unblockedports e101-003-0..e101-005-0
+```
+
+#### Set LAG
+```
 $ opx-config-lag set --name lag1 --enable
+```
+
+#### Delete LAG
+```
 $ opx-config-lag delete --name lag1
 ```
 
