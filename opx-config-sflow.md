@@ -30,8 +30,14 @@ opx-configure-sflow [-h,--help]
 
 ### EXAMPLE
 
+#### Create sFlow session
+
 ```
 $ opx-config-sflow create --port e101-019-0 --direction ingress --rate 1000
+```
+
+#### Set sFlow session
+```
 $ opx-config-sflow set --id 7 --direction ingress_egress --rate 600
 ```
 
