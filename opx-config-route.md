@@ -6,6 +6,7 @@
 
 ```
 opx-config-route [-h,--help] 
+{create | delete | set}
 [--vrf_name <vrf>]
 [--ip_addr <ip_addr>]
 [--dst <destination_address>]
@@ -13,7 +14,6 @@ opx-config-route [-h,--help]
 [--ifname <ifname>]
 [--nh_ifindex <next-hop_ifindex>]
 [--nh_vrf_name <next-hop_vrf_name] 
-{create | delete | set}
 ```
 
 ### OPTIONS
