@@ -36,11 +36,28 @@ Otherwise, the exit status is 0.
 
 ### EXAMPLE
 
+#### Create new static route
 ```
 $ opx-config-route create --vrf_name default --dst 100.1.1.0/24 --nh_addr 10.1.1.1 10.1.1.2
-$ opx-config-route create --ip_addr 10.1.1.3/24 --ifname e101-003-0
-$ opx-config-route create --vrf_name blue --dst 11.1.1.0/24 --nh_vrf_name red --ifname v-e101-001-0
+```
+
+#### Delete static route
+```
 $ opx-config-route delete --vrf_name default --dst 100.1.1.0/24
+```
+
+#### Configure IP to an interface in default VRF
+```
+$ opx-config-route create --ip_addr 10.1.1.3/24 --ifname e101-003-0
+```
+
+#### Enable VRF route leaking
+```
+$ opx-config-route create --vrf_name blue --dst 11.1.1.0/24 --nh_vrf_name red --ifname v-e101-001-0
+```
+
+#### Remove VRF route leak
+```
 $ opx-config-route delete --vrf_name blue --dst 11.1.1.0/24 --nh_vrf_name red
 ```
 
