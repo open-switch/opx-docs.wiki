@@ -6,10 +6,14 @@
 
 ```
 opx-config-route [-h,--help] 
-[create | delete | set] 
 [--vrf_name <vrf>]
-[--nh <next-hop-address>] 
-[--dst <destination-address>]
+[--ip_addr <ip_addr>]
+[--dst <destination_address>]
+[--nh_addr <next-hop_address>]
+[--ifname <ifname>]
+[--nh_ifindex <next-hop_ifindex>]
+[--nh_vrf_name <next-hop_vrf_name] 
+{create | delete | set}
 ```
 
 ### OPTIONS
@@ -17,9 +21,13 @@ opx-config-route [-h,--help]
 | Option | Description |
 |------------|-------------|
 | `-h,--help` | Displays help text |
-| `--vrf_name <vrf>` | VRF name |
-| `--nh <next-hop-address>` | Next-hop address |
-| `--dst <destination-address>` | Destination address |
+| `--vrf_name <vrf>` | Existing VRF name |
+| `--ip_addr <ip_addr> | Configures IPv4 or IPv6 address to an interface |
+| `--dst <destination_address>` | Destination route address |
+| `--nh_addr <next-hop_address>` | Next-hop addresses, separated by space |
+| `--ifname <ifname>` | Interface name |
+| `--nh_ifindex <next-hop_ifindex> | Next-hop interface, separated by space |
+| `--nh_vrf_name <next-hop_vrf_name> | VRF route leaking |
 
 ### EXIT STATUS
 
@@ -29,9 +37,11 @@ Otherwise, the exit status is 0.
 ### EXAMPLE
 
 ```
-$ opx-config-route create --vrf_name default --dst 192.168.10.2/24 --nh "127.0.0.1 127.0.0.2"
-$ opx-config-route set --vrf_name default --dst 192.168.10.2 --nh "127.0.0.1 127.0.0.3"
-$ opx-config-route del --vrf_name default --dst 192.168.10.2
+$ opx-config-route create --vrf_name default --dst 100.1.1.0/24 --nh_addr 10.1.1.1 10.1.1.2
+$ opx-config-route create --ip_addr 10.1.1.3/24 --ifname e101-003-0
+$ opx-config-route create --vrf_name blue --dst 11.1.1.0/24 --nh_vrf_name red --ifname v-e101-001-0
+$ opx-config-route delete --vrf_name default --dst 100.1.1.0/24
+$ opx-config-route delete --vrf_name blue --dst 11.1.1.0/24 --nh_vrf_name red
 ```
 
 ### REPORT BUGS
