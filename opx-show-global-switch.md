@@ -83,7 +83,7 @@ opx-show-global-switch [-h,--help]
 | `UFT L3 route table size` | UFT L3 route table size |
 | `VXLAN riot enable` | VxLAN riot enable |
 
-> **Note that not all fields are shown on all platforms**.
+> **NOTE**: Not all fields are shown on all platforms.
 
 ### EXIT STATUS
 
