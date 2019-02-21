@@ -8,7 +8,6 @@
 opx-show-vrf [-h,--help]
 [--name <vrf>] 
 [--list] 
-[--summary]
 ```
 
 ### OPTIONS
@@ -16,17 +15,15 @@ opx-show-vrf [-h,--help]
 | Option | Description |
 |------------|-------------|
 | `-h,--help` | Displays help text |
-| `--name <vrf>` | Displays ports and routes present in given VRF name |
+| `--name <vrf>` | Displays specific VRF details |
 | `--list` | Displays existing VRF names |
-| `--summary` | Displays VRF name and ports present |
 
 ### EXAMPLE
 
 ```
-$ opx-show-vrf --name blue
 $ opx-show-vrf
+$ opx-show-vrf --name blue
 $ opx-show-vrf --list
-$ opx-show-vrf --summary
 ```
 
 ### REPORT BUGS
