@@ -7,7 +7,7 @@ of a LAG.
 
 ```
 opx-config-lag [-h,--help]
-[create  | delete | set | add | remove]
+{create  | delete | set | add | remove}
 [--name <NAME>]
 [--mac-learn-mode (drop | disable | hw | cpu_log | cpu_trap)]
 [--blockedports <port-list>]
