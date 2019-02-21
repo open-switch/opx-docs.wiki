@@ -53,7 +53,7 @@ Inter-VRF route leaking allows you to leak static routes that you configure in a
 > **NOTE**: OPX does not support specifying a next-hop IP address in the static route for leaking. Routes can be leaked by specifying the interface name in a static route.
 
 ```
-opx-config-route create --vrf_name blue --dst 11.1.1.0/24 --nh_vrf_name "red" --ifname v-e101-001-0
+opx-config-route create --vrf_name blue --dst 11.1.1.0/24 --nh_vrf_name red --ifname v-e101-001-0
 ```
 
 To view the static route, use `opx-show-route-vrf_name blue`.
