@@ -19,8 +19,8 @@ opx-config-route [-h,--help]
 ### EXAMPLE
 
 ```
-$ opx-show-route --vrf_name blue
 $ opx-show-route
+$ opx-show-route --vrf_name blue
 ```
 
 ### REPORT BUGS
