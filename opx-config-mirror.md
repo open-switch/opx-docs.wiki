@@ -35,9 +35,18 @@ opx-config-mirror [-h,--help]
 
 ### EXAMPLE
 
+#### Create mirroring session
 ```
 $ opx-config-mirror create --src_intf e101-012-0 --dest_intf e101-013-0 --direction ingress --type span
+```
+
+#### Set mirroring session
+```
 $ opx-config-mirror set --id 4  --dest_intf e101-014-0 --direction ingress_egress --src_intf e101-012-0
+```
+
+#### Create ingress mirroring session
+```
 $ opx-config-mirror create --src_intf e101-009-0 --dest_intf e101-010-0 --direction ingress --vlan 700 --type rspan
 ```
 
