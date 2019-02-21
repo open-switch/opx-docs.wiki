@@ -38,8 +38,14 @@ opx-configure-mac [-h,--help]
 2 if serious trouble (the CPS commit fails)
 
 ### EXAMPLE
+
+#### Create FDB entry
 ```
 $ opx-config-mac create --mac 00:00:12:34:56:90 --vlan 800 --port e101-021-0 --static
+```
+
+#### Delete FDB entry
+```
 $ opx-config-mac delete --mac 00:00:12:34:56:90 --vlan 800 --delete-type single
 ```
 
