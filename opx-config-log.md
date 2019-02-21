@@ -38,7 +38,7 @@ $ opx-config-log enable --module ROUTE --level debug
 $ opx-config-log disable --module ROUTE --level debug
 ```
 
-#### PAS module logging
+#### Module logging
 ```
 $ opx-config-log enable --module PAS
 $ opx-config-log disable --module PAS
