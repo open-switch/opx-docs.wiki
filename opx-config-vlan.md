@@ -7,7 +7,7 @@ of a VLAN.
 
 ```
 opx-config-vlan [-h,--help] 
-[create | delete | set | add | remove] 
+{create | delete | set | add | remove}
 [--id <id>] 
 [--type (data | mgmt)] 
 [--ports <port-list>] 
