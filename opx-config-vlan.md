@@ -48,9 +48,18 @@ Otherwise, the exit status is 0.
 
 ### EXAMPLE
 
+#### Create VLAN
 ```
 $ opx-config-vlan create --id 101 --ports e101-002-0 --taggedports e101-003-0..e101-005-0
+```
+
+#### Set VLAN
+```
 $ opx-config-vlan set --id 101 --ports e101-003-0,e101-005-0
+```
+
+#### Delete VLAN
+```
 $ opx-config-vlan delete --id 101
 ```
 
