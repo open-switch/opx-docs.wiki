@@ -51,10 +51,18 @@ $ opx-config-route delete --vrf_name default --dst 100.1.1.0/24
 $ opx-config-route create --ip_addr 10.1.1.3/24 --ifname e101-003-0
 ```
 
+#### VRF route leaking
+
+Inter-VRF route leaking allows you to leak static routes that you configure in a default or non-default VRF instance that is available to other VRF instances.
+
+> **NOTE**: OPX does not support specifying a next-hop IP address in the static route for leaking. Routes can be leaked by specifying the interface name in a static route.
+
 #### Enable VRF route leaking
 ```
 $ opx-config-route create --vrf_name blue --dst 11.1.1.0/24 --nh_vrf_name red --ifname v-e101-001-0
 ```
+
+To view the static route, use `opx-show-route --vrf_name blue`.
 
 #### Remove VRF route leak
 ```
