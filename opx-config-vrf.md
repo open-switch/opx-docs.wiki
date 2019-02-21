@@ -1,12 +1,12 @@
 ### COMMAND
 
-`opx-config-vrf` — Creates namespace (VRF) and add or remove ports to it. This command supports VRF route leaking.
+`opx-config-vrf` — Creates namespace (VRF) and add or remove ports to it. This command also supports VRF route leaking.
 
 ### SYNOPSIS
 
 ```
 opx-config-vrf [-h,--help]
-[create | delete | add | remove] 
+{create | delete | add | remove}
 [--name <vrf>] 
 [--ports <port-names>]
 ```
@@ -30,9 +30,18 @@ Otherwise, the exit status is 0.
 
 ### EXAMPLE
 
+#### Create VRF
 ```
 $ opx-config-vrf create --name blue --port e101-001-0,e101-004-0
+```
+
+#### Remove VRF ports
+```
 $ opx-config-vrf remove --name red --port e101-001-0,e101-002-0
+```
+
+#### Delete VRF
+```
 $ opx-config-vrf delete --name red
 ```
 > **NOTE**: You must remove ports from the VRF before deleting the ports.
