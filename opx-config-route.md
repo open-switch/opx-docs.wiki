@@ -22,12 +22,12 @@ opx-config-route [-h,--help]
 |------------|-------------|
 | `-h,--help` | Displays help text |
 | `--vrf_name <vrf>` | Existing VRF name |
-| `--ip_addr <ip_addr> | Configures IPv4 or IPv6 address to an interface |
+| `--ip_addr <ip_addr>` | Configures IPv4 or IPv6 address to an interface |
 | `--dst <destination_address>` | Destination route address |
 | `--nh_addr <next-hop_address>` | Next-hop addresses, separated by space |
 | `--ifname <ifname>` | Interface name |
-| `--nh_ifindex <next-hop_ifindex> | Next-hop interface, separated by space |
-| `--nh_vrf_name <next-hop_vrf_name> | VRF route leaking |
+| `--nh_ifindex <next-hop_ifindex>` | Next-hop interface, separated by space |
+| `--nh_vrf_name <next-hop_vrf_name>` | VRF route leaking |
 
 ### EXIT STATUS
 
