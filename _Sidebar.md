@@ -7,7 +7,6 @@
   * [Install OPX](https://github.com/open-switch/opx-docs/wiki/Install-OPX-on-Dell-EMC-ON-Series-platforms)
   * [Run virtual machine](https://github.com/open-switch/opx-docs/wiki/Run-virtual-machine)
   * [OPX package operation](https://github.com/open-switch/opx-docs/wiki/OPX-package-operation)
-  * [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands)
   * [Hardware virtualization](https://github.com/open-switch/opx-docs/wiki/Hardware-virtualization)
 * **Build**
   * [Build installer image](https://github.com/open-switch/opx-onie-installer/blob/master/README.md)
@@ -15,6 +14,7 @@
   * [Repositories](https://github.com/open-switch/opx-docs/wiki/Repositories)
 * **Configure**
   * [Network integration](https://github.com/open-switch/opx-docs/wiki/Network-integration)
+  * [OPX commands](https://github.com/open-switch/opx-docs/wiki/OPX-commands)
   * [FRRouting](https://github.com/open-switch/opx-docs/wiki/FRRouting)
   * [VRF](https://github.com/open-switch/opx-docs/wiki/VRF)
   * [Containers](https://github.com/open-switch/opx-docs/wiki/Containers)
