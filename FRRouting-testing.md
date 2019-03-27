@@ -5,6 +5,7 @@ OPX developers are in the process of validating FRRouting version 6.0 on OPX ver
 |VRF | ✔️ | NetNS backend |
 |OSPFv2 | ✔️ | |
 |OSPFv2 VRF | ✔️ | |
+|OSPF Unnumbered | ✔️ | Must configure link local IPV4 address (169.254.x.x) on the loopback instead of global IP addresses, and the same loopback address (169.254.x.x) should be configured or shared on the interfaces. OSPF should be enabled inside the interface configuration instead of the global OSPF configuration. |
 |OSPFv3 | ✔️ | |
 |BGP IPv4 | ✔️ | Tested BGP IPv4 neighborship / route learning |
 |BGP IPv6 | ✔️ | Tested BGP IPv6 neighborship, next-hop changes with link local and global IPv6 addresses, local preference with IPv6 , data traffic check with non-ECMP/ECMP |
