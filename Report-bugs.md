@@ -14,6 +14,9 @@ Use the following guidelines to report bugs, and include all of the information 
 9. Have you found a workaround that resolves your problem?
 10. Include additional notes.
 
+## Security issues
+To report and discuss security issues, you can send an email to [security@lists.openswitch.net](mailto:security@lists.openswitch.net).
+
 ## Additional help
 For additional assistance, you can also send an email to [dev@lists.openswitch.net](mailto:dev@lists.openswitch.net) to post a message to all list members.
 
