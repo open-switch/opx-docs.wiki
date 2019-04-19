@@ -1,3 +1,5 @@
+![](https://github.com/open-switch/opx-docs/blob/master/images/cii_badge.png)
+
 ## Welcome to OpenSwitch OPX Wiki!
 
 - [OpenSwitch OPX system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-system-overview)
