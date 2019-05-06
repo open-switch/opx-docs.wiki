@@ -74,7 +74,7 @@
 - [To OpenSwitch OPX](https://github.com/open-switch/opx-docs/wiki/Contribute-to-OpenSwitch-OPX)
 - [To documentation](https://github.com/open-switch/opx-docs/wiki/Documentation-guide)
 - [To OpenSwitch](http://governance.openswitch.net/governance/contributor-onboarding.html#contributing)
-- [To report bugs](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
+- [To report bugs and security issues](https://github.com/open-switch/opx-docs/wiki/Report-bugs)
 
 ### DevOps
 - [Ansible](https://github.com/open-switch/opx-docs/wiki/ansible)
