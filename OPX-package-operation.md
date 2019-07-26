@@ -20,7 +20,7 @@ permitted by applicable law.
 admin@OPX:~$
 ```
 
-## Mangement interface
+## Management interface
 The Management port name is **eth0**, and the Management interface is configured to automatically obtain its IP address using DHCP by default. You can change the behavior by modifying the `/etc/network/interfaces` file with these parameters:
 
     auto eth0
