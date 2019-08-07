@@ -134,7 +134,7 @@ OPX supports spanning-tree provisioning using the CPS API:
 
 You can run spanning-tree protocols (STPs) including rapid spanning-tree protocol (RSTP), per-VLAN spanning-tree (PVST), and multiple spanning-tree (MST).
 
-> **STP is not suppported on a bridge which has multiple member interfaces with different VLAN IDs**.
+> **STP is not supported on a bridge which has multiple member interfaces with different VLAN IDs**.
 
 See the `dell-base-stp.yang` model for the supported STP parameters. See [CPS application templates](https://github.com/open-switch/opx-docs/wiki/CPS-application-templates) for information about how to configure the system using YANG models and the CPS API.
 
