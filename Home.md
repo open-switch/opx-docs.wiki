@@ -1,5 +1,7 @@
 ![](https://github.com/open-switch/opx-docs/blob/master/images/cii_badge.png)
 
+[OPX Reaches Maturity: Thank you!](https://www.openswitch.net/news-and-events/2020/08/10/2835)
+
 ## Welcome to OpenSwitch OPX Wiki!
 
 - [OpenSwitch OPX system overview](https://github.com/open-switch/opx-docs/wiki/OpenSwitch-OPX-system-overview)
